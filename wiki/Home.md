@@ -21,6 +21,8 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 | ✈️ **AirScout e FT8** | Gli aerei di AirScout e le stazioni scelte in WSJT-X, JTDX, MSHV, NBMODES. → [[Altri programmi|Altri-programmi]] |
 | ⚠️ **Overlap e limiti** | Sa quanto gira il tuo rotore, ti avvisa in overlap, rispetta i settori vietati. → [[Limiti e overlap|Limiti-e-overlap]] |
 | 🌐 **Propagazione** | MUF di KC2G e ovale aurorale NOAA sulla mappa. → [[Propagazione]] |
+| 📡 **Beacon 50 MHz … 47 GHz** | Elenco IARU R1, soprattutto dai 1296 MHz in su: raggiungibili o dietro l'orizzonte, un clic punta. → [[Beacon]] |
+| ★ **Memorie e tasti** | Memorie di puntamento, parcheggio automatico, taratura guidata, scorciatoie, temi notturni. → [[Memorie, parcheggio, tasti|Memorie]] |
 | 🔌 **Scheda relè** | KMTronic 8/16 relè (rete o USB) e Modbus: antenne, settori, bande, blocco TX mentre gira. → [[Scheda relè|Rele]] |
 | ❓ **Aiuto e PDF** | Il manuale è dentro il programma (F1) e si esporta in PDF. → [[Aiuto e manuale PDF|Aiuto]] |
 | 🗣️ **37 lingue** | L'interfaccia parla la tua lingua: si sceglie in Impostazioni › Stazione. |

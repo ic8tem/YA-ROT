@@ -5,7 +5,7 @@ import os, re, sys, glob
 dst = sys.argv[1]
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = ["Primo-avvio", "Strisce", "Mappa", "Zone", "Antenne", "Rotori", "Limiti-e-overlap", "Inseguimento", "Propagazione",
-         "Altri-programmi", "Rele", "Aiuto", "CALL3.TXT", "Dati-e-file", "Installazione"]
+         "Altri-programmi", "Rele", "Memorie", "Beacon", "Aiuto", "CALL3.TXT", "Dati-e-file", "Installazione"]
 NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "es": "Español", "pt": "Português"}
 INTRO = {
     "en": "Antenna rotator control with an azimuthal map, by Costantino IC8TEM. Compact strips for small screens, clickable azimuth clock, up to 4 antennas on one rotator, pointing zones, Moon, Sun, satellites, AirScout and FT8 programs, KC2G and auroral oval, KMTronic/Modbus relay board, built-in help with PDF export, 37 languages.",

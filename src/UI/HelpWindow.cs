@@ -17,7 +17,7 @@ namespace YaRot
     public static class HelpText
     {
         /// <summary>Ordine dei capitoli, come la barra laterale del wiki.</summary>
-        public static readonly string[] Order = { "Primo-avvio", "Strisce", "Mappa", "Zone", "Antenne", "Rotori", "Limiti-e-overlap", "Inseguimento", "Propagazione", "Altri-programmi", "Rele", "Aiuto", "CALL3.TXT", "Dati-e-file", "Installazione" };
+        public static readonly string[] Order = { "Primo-avvio", "Strisce", "Mappa", "Zone", "Antenne", "Rotori", "Limiti-e-overlap", "Inseguimento", "Propagazione", "Altri-programmi", "Rele", "Memorie", "Beacon", "Aiuto", "CALL3.TXT", "Dati-e-file", "Installazione" };
 
         public static List<HelpChapter> Load(string lang)
         {

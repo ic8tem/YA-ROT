@@ -30,8 +30,9 @@ namespace YaRot
         bool _quit, _started;
         /// <summary>Si alza ogni secondo e a ogni lettura del rotore: le strisce si aggiornano.</summary>
         public event Action Refreshed;
-        Horizon Hz = Horizon.Load();
-        static readonly HttpClient Http = MakeHttp();
+        public Horizon Hz = Horizon.Load();
+        public static MainWindow Instance;
+        public static readonly HttpClient Http = MakeHttp();
 
         AzMap Map;
         TextBlock lblAz, lblEl, lblTarget, lblAlert, lblStatus, lblRotor, lblSearch, lblTrack, lblRemote, lblSky;
@@ -64,6 +65,17 @@ namespace YaRot
 
         public MainWindow(AppSettings s)
         {
+            Instance = this;
+            DiagLog.Startup(Version);
+            try
+            {
+                Opened += (_, _) =>
+                {
+                    foreach (var sc in Screens.All)
+                        DiagLog.Write("schermo", $"{(sc.IsPrimary ? "principale" : "secondario")} · area {sc.Bounds} · area utile {sc.WorkingArea} · ridimensionamento {sc.Scaling:0.##}");
+                };
+            }
+            catch { }
             S = s;
             Rot = new RotorController(S);
             Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale");
@@ -90,7 +102,9 @@ namespace YaRot
                 if (TestMapSwitch) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; }
                 if (!S.FirstRunDone && !Screenshots)
                 {
-                    await new FirstRunWindow(S, Http).ShowDialog(this);
+                    var fr = new FirstRunWindow(S, Http);
+                    await fr.ShowDialog(this);
+                    if (fr.Done) { BuildUi(); Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale"); }
                     Map.Rebuild();
                 }
                 if (S.ModUdp) Udp.Start(S.Udp);
@@ -147,7 +161,9 @@ namespace YaRot
                 if (double.IsFinite(Width) && Width > 0) S.WinW = Width; if (double.IsFinite(Height) && Height > 0) S.WinH = Height;
                 S.Save();
                 Udp.Stop();
+                ParkBeforeExit();
                 Rot.Dispose();
+                try { _n1mmOut?.Dispose(); } catch { }
             };
             Closed += (_, _) => (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
         }
@@ -372,7 +388,17 @@ namespace YaRot
             cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), Width = 230, FontSize = 12.5, MaxDropDownHeight = 420, IsVisible = others.Count > 0 };
             cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { GoZone(z); cbOther.SelectedItem = null; } };
             string name = Zones.ContNames.TryGetValue(cont, out var n) ? n : cont;
-            return U.Card("Zone di puntamento", U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
+            var mem = new WrapPanel();
+            for (int i = 0; i < S.Memories.Count; i++)
+            {
+                var m = S.Memories[i]; var az = MemoryAz(m);
+                var b = U.Pill("★ " + m.Name, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (az.HasValue ? $"{az.Value:0.0}°" : m.Target));
+                b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
+                mem.Children.Add(b);
+            }
+            return U.Card("Zone di puntamento", S.Memories.Count > 0 ? U.Lbl("Memorie", 11.5, true, Pal.Muted) : null, S.Memories.Count > 0 ? mem : null,
+                U.Row(U.Pill("Beacon…", () => BeaconWindow.Open(this), false, null, "Beacon 50 MHz … 47 GHz (B)"), U.Pill("Taratura…", () => CalibrationWindow.Open(this), false, null, "Taratura guidata del rotore (T)")),
+                U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
                 U.Lbl("DX", 11.5, true, Pal.Muted), Wrap(Zones.Dx(cont, S.ZonesShown)), cbOther);
         }
 
@@ -388,6 +414,7 @@ namespace YaRot
 
         public void ShowStrip()
         {
+            DiagLog.Write("vista", "striscia " + (S.View == "verticale" ? "verticale" : "orizzontale"));
             if (S.View == "mappa") S.View = "orizzontale";
             try { _strip?.Close(); } catch { }
             _strip = new StripWindow(this);
@@ -398,6 +425,7 @@ namespace YaRot
 
         public void ShowMapWindow(bool keepStrip)
         {
+            DiagLog.Write("vista", "finestra con la mappa" + (keepStrip ? " (striscia aperta)" : ""));
             // prima si mostra la finestra con la mappa, poi si chiude la striscia: il programma non resta mai senza finestre
             try { Show(); Activate(); Map?.Rebuild(); }
             catch (Exception ex) { ErrorLog.Write("apertura della mappa", ex); }
@@ -405,7 +433,113 @@ namespace YaRot
         }
 
         public void Quit() { _quit = true; Close(); }
-        void OnKeyHelp(object s, Avalonia.Input.KeyEventArgs e) { if (e.Key == Avalonia.Input.Key.F1) HelpWindow.Open(S, this); }
+        void OnKeyHelp(object s, Avalonia.Input.KeyEventArgs e) => HandleKey(e, this);
+
+        /// <summary>
+        /// Scorciatoie da tastiera (0.6.0), uguali nella mappa, nelle strisce e nei beacon: Esc o Spazio = STOP, ←/→ = −10/+10 (con Maiusc ±1),
+        /// P = Park, A = antenna successiva, 1…9 = memorie di puntamento (senza memorie: le zone), B = beacon, M = mappa/striscia,
+        /// T = taratura, F1 = aiuto, Ctrl+, = impostazioni. Mentre si scrive in un campo valgono solo Esc e F1.
+        /// </summary>
+        public void HandleKey(Avalonia.Input.KeyEventArgs e, Window w)
+        {
+            var k = e.Key; var mod = e.KeyModifiers;
+            bool typing = w.FocusManager?.GetFocusedElement() is TextBox;
+            if (k == Avalonia.Input.Key.F1) { HelpWindow.Open(S, w); e.Handled = true; return; }
+            if (k == Avalonia.Input.Key.Escape) { Rot.Stop(); Log("STOP", true); e.Handled = true; return; }
+            if (typing) return;
+            bool shift = mod.HasFlag(Avalonia.Input.KeyModifiers.Shift), ctrl = mod.HasFlag(Avalonia.Input.KeyModifiers.Control);
+            switch (k)
+            {
+                case Avalonia.Input.Key.Space: Rot.Stop(); Log("STOP", true); break;
+                case Avalonia.Input.Key.Left: Nudge(shift ? -1 : -10); break;
+                case Avalonia.Input.Key.Right: Nudge(shift ? 1 : 10); break;
+                case Avalonia.Input.Key.P: GoHeading(S.Rotor.ParkAz, null, "park"); break;
+                case Avalonia.Input.Key.A: if (S.Antennas.Count > 1) SetActiveAntenna((S.ActiveAntenna + 1) % S.Antennas.Count); break;
+                case Avalonia.Input.Key.B: BeaconWindow.Open(this); break;
+                case Avalonia.Input.Key.T: CalibrationWindow.Open(this); break;
+                case Avalonia.Input.Key.M: if (S.View == "mappa") ShowStrip(); else ShowMapWindow(false); break;
+                case Avalonia.Input.Key.OemComma when ctrl: OpenSettings(); break;
+                default:
+                    if (k >= Avalonia.Input.Key.D1 && k <= Avalonia.Input.Key.D9 || k >= Avalonia.Input.Key.NumPad1 && k <= Avalonia.Input.Key.NumPad9)
+                    {
+                        int n = k >= Avalonia.Input.Key.NumPad1 ? k - Avalonia.Input.Key.NumPad1 : k - Avalonia.Input.Key.D1;
+                        if (S.Memories.Count > 0) { if (n < S.Memories.Count) GoMemory(S.Memories[n]); }
+                        else
+                        {
+                            var zz = Zones.Home(Continent, S.ZonesShown).Concat(Zones.Dx(Continent, S.ZonesShown)).ToList();
+                            if (n < zz.Count) GoZone(zz[n]);
+                        }
+                        break;
+                    }
+                    return;
+            }
+            e.Handled = true;
+        }
+
+        // ============================================================ memorie di puntamento
+
+        /// <summary>Azimut di una memoria: numero = azimut, altrimenti locatore (dal proprio QTH).</summary>
+        public double? MemoryAz(Memory m)
+        {
+            var t = (m.Target ?? "").Trim();
+            var n = U.Num(t.TrimEnd('°'));
+            if (n.HasValue) return Geo.Norm360(n.Value);
+            if (Locator.TryParse(S.Locator, out var me) && Locator.TryParse(t, out var p)) return Geo.Azimuth(me, p);
+            return null;
+        }
+
+        public void GoMemory(Memory m)
+        {
+            var az = MemoryAz(m);
+            if (az.HasValue) GoTarget(az.Value, null, "★ " + m.Name);
+            else Alert(L.F("Memoria «{0}»: scrivi un azimut o un locatore", m.Name));
+        }
+
+        // ============================================================ parcheggio automatico e posizione verso N1MM
+
+        DateTime _lastMove = DateTime.UtcNow, _lastN1mm = DateTime.MinValue;
+        double? _lastAzSeen;
+        bool _autoParked;
+        System.Net.Sockets.UdpClient _n1mmOut;
+        string _lastN1mmSent = "";
+
+        void SafetyTick(DateTime now)
+        {
+            var az = Rot.GeoAz;
+            if (az.HasValue && (!_lastAzSeen.HasValue || Math.Abs(az.Value - _lastAzSeen.Value) > 0.5)) { _lastAzSeen = az; _lastMove = now; _autoParked = false; }
+            if (Rot.CommandedRotorAz.HasValue && RotorMoving) { _lastMove = now; _autoParked = false; }
+            // parcheggio dopo N minuti di fermo (non durante l'inseguimento)
+            if (S.AutoParkMin > 0 && Rot.Connected && !TrackOn && !_autoParked && (now - _lastMove).TotalMinutes >= S.AutoParkMin)
+            {
+                _autoParked = true;
+                if (!az.HasValue || Math.Abs(Geo.Norm360(az.Value - S.Rotor.ParkAz + 180) - 180) > 2)
+                    if (GoHeading(S.Rotor.ParkAz, null, L.F("parcheggio dopo {0} minuti di fermo", S.AutoParkMin))) _lastMove = now;
+            }
+            // posizione verso N1MM Logger+ (formato del server di rotori di N1MM, porta 13010 di serie)
+            if (S.N1mmSend && az.HasValue && (now - _lastN1mm).TotalSeconds >= 1)
+            {
+                string xml = "<?xml version=\"1.0\" encoding=\"utf-8\"?><N1MMRotor><rotor>" + System.Security.SecurityElement.Escape(S.N1mmRotorName) + "</rotor><heading>"
+                    + az.Value.ToString("0.0", CultureInfo.InvariantCulture) + "</heading><freqband>" + (Band == "" ? "0" : Band) + "</freqband></N1MMRotor>";
+                if (xml != _lastN1mmSent || (now - _lastN1mm).TotalSeconds >= 5)
+                {
+                    try
+                    {
+                        _n1mmOut ??= new System.Net.Sockets.UdpClient();
+                        var b = System.Text.Encoding.UTF8.GetBytes(xml);
+                        _n1mmOut.Send(b, b.Length, S.N1mmSendAddress, S.N1mmSendPort);
+                        _lastN1mmSent = xml; _lastN1mm = now;
+                    }
+                    catch (Exception ex) { _lastN1mm = now.AddSeconds(30); Log("N1MM: " + ex.Message, false); }
+                }
+            }
+        }
+
+        /// <summary>Chiusura: se richiesto, parcheggia e aspetta un attimo che il comando parta.</summary>
+        void ParkBeforeExit()
+        {
+            if (!S.ParkOnExit || !Rot.Connected) return;
+            try { if (GoHeading(S.Rotor.ParkAz, null, "park alla chiusura")) Thread.Sleep(800); } catch { }
+        }
 
         /// <summary>Colori dei pulsanti dei relè (verde = acceso) e stato della scheda; lo usano anche le strisce.</summary>
         public static void PaintRelay(Button b, bool on)
@@ -878,6 +1012,7 @@ namespace YaRot
                 });
             }
             RelayTick(now);
+            SafetyTick(now);
             UpdateAlert();
             Refreshed?.Invoke();
             string udp = Udp.Active.Count > 0 ? "UDP: " + string.Join(", ", Udp.Active) : "UDP spento";
@@ -887,6 +1022,7 @@ namespace YaRot
 
         void Log(string s, bool status)
         {
+            DiagLog.Write("registro", s);
             string line = $"{DateTime.UtcNow:HH:mm:ss} {s}";
             _log.Add(line); if (_log.Count > 500) _log.RemoveAt(0);
             if (status && lblStatus != null) lblStatus.Text = line;
@@ -943,7 +1079,7 @@ namespace YaRot
                 S.Relay.Relays[4].TxBlock = true; S.Relay.Relays[5].Bands = "144";
                 var w = new SettingsWindow(S, Http, Rot, Hz, _log);
                 w.Show(this);
-                string[] names = { "stazione", "viste-moduli", "antenne", "zone", "rotore", "mappe", "limiti-orizzonte", "udp-ft8", "rele", "dati" };
+                string[] names = { "stazione", "viste-moduli", "antenne", "zone", "rotore", "mappe", "limiti-orizzonte", "udp-ft8", "rele", "memorie", "dati" };
                 for (int i = 0; i < names.Length; i++) { w.Tabs.SelectedIndex = i; await Shot(w, dir, $"{10 + i}-impostazioni-{names[i]}"); }
                 w.Close();
                 StartRelays(); BuildUi();
@@ -956,6 +1092,18 @@ namespace YaRot
                 var hw = Avalonia.Application.Current?.ApplicationLifetime is Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime lt ? lt.Windows.OfType<HelpWindow>().FirstOrDefault() : null;
                 if (hw != null) { await Shot(hw, dir, "08-aiuto"); hw.Close(); }
                 HelpPdf.Write(Path.Combine(dir, "YA-ROT-manuale.pdf"), HelpText.Load(L.Code));
+                // beacon (elenco IARU scaricato da internet) e taratura guidata
+                S.Memories = new List<Memory> { new Memory { Name = "Faito", Target = "95" }, new Memory { Name = "IK0ABC", Target = "JN61FW" } };
+                try { await Beacons.UpdateAsync(Http, S.BeaconUrl); } catch (Exception ex) { File.AppendAllText(Path.Combine(dir, "beacon.txt"), ex.ToString()); Beacons.LoadLocal(); }
+                BeaconWindow.Open(this);
+                await Task.Delay(1500);
+                var bw = (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Windows.OfType<BeaconWindow>().FirstOrDefault();
+                if (bw != null) { await Shot(bw, dir, "21-beacon"); bw.Close(); }
+                CalibrationWindow.Open(this);
+                await Task.Delay(800);
+                var cw = (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Windows.OfType<CalibrationWindow>().FirstOrDefault();
+                if (cw != null) { await Shot(cw, dir, "22-taratura"); cw.Close(); }
+                BuildUi();
                 // strisce compatte, con un dipolo dei 20 m a 120° sullo stesso rotore
                 S.Antennas.Add(new AntennaDef { Name = "Dipolo 20 m", Offset = 120, BeamWidth = 78, Bidirectional = true, Color = "#D97B00" });
                 Map.AntennaAz = 40; Map.Refresh();
@@ -989,6 +1137,7 @@ namespace YaRot
             await w.ShowDialog(IsVisible ? this : (Window)_strip ?? this);
             if (!w.Saved) return;
             S.Save();
+            DiagLog.Write("impostazioni", $"salvate · vista {S.View} · rotore {S.Rotor.Type} {S.Rotor.Port} {S.Rotor.Baud} · locatore {S.Locator} · lingua {S.Language} · tema {S.Schema} · relè {S.ModRelays} · aggiornamento {S.AutoUpdate}");
             if (w.Horizon != null) Hz = w.Horizon;
             Pal.Load(S.Schema);
             bool wasConnected = Rot.Connected;

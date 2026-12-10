@@ -1,3 +1,4 @@
+using System.Globalization;
 // YA-ROT - striscia compatta (bozzetto approvato da IC8TEM il 10/12/2026): orizzontale in basso o in alto (108 px) oppure
 // verticale a destra o a sinistra (200 px), sempre in primo piano, meno del 15% di uno schermo 1366×768.
 // Contiene l'orologio azimutale cliccabile con la mappa stilizzata, l'azimut, i comandi, le zone e l'inseguimento.
@@ -26,7 +27,7 @@ namespace YaRot
         TextBlock lblRelay;
         bool _filling;
 
-        const double StripW = 200;
+        double StripVW => Math.Max(150, Math.Min(400, S.StripVWPx <= 0 ? 200 : S.StripVWPx));
         double StripH => Math.Max(80, Math.Min(260, S.StripHPx <= 0 ? 108 : S.StripHPx));
         bool _docking;
         readonly DispatcherTimer _settle = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(700) };
@@ -37,7 +38,9 @@ namespace YaRot
             Title = "YA-ROT" + Instance.Tag;
             Icon = m.Icon;
             Topmost = true;
-            CanResize = true;   // senza cornice: si ridimensiona con le maniglie sui bordi
+            // niente cornice e niente bordo di ridimensionamento di Windows (che sporgeva oltre l'area utile e finiva sotto la
+            // barra delle applicazioni): le maniglie sui bordi ridimensionano a mano
+            CanResize = false;
             SystemDecorations = SystemDecorations.None;
             ShowInTaskbar = true;
             Background = Pal.B(Pal.Back);
@@ -46,12 +49,14 @@ namespace YaRot
             MenuItem Mi(string t, Action a) { var mi = new MenuItem { Header = L.T(t) }; mi.Click += (_, _) => a(); return mi; }
             ContextMenu = new ContextMenu { ItemsSource = new object[] {
                 Mi("Mappa", () => M.ShowMapWindow(false)), Mi("Impostazioni", M.OpenSettings), Mi("Aiuto", () => HelpWindow.Open(S, this)),
-                Mi("Misure di serie della striscia", ResetSize), new Separator(), Mi("Chiudi YA-ROT", M.Quit) } };
-            Opened += (_, _) => Dock();
+                Mi("Misure di serie della striscia", ResetSize), Mi("Beacon", () => BeaconWindow.Open(M)), Mi("Taratura del rotore", () => CalibrationWindow.Open(M)),
+                Mi("Apri il file di log", DiagLog.Open), new Separator(), Mi("Chiudi YA-ROT", M.Quit) } };
+            // posizionamento all'apertura e di nuovo dopo un attimo: Windows aggiorna la scala quando la finestra arriva sul monitor
+            Opened += async (_, _) => { Dock(); await Task.Delay(700); Dock(); };
             // dopo uno spostamento o un ridimensionamento a mano si salvano misure e posizione, poi si riaggancia al bordo
             _settle.Tick += (_, _) => { _settle.Stop(); Settle(); };
-            PositionChanged += (_, _) => { if (!_docking && !Vertical) { _settle.Stop(); _settle.Start(); } };
-            SizeChanged += (_, _) => { if (!_docking && !Vertical) { _settle.Stop(); _settle.Start(); } };
+            PositionChanged += (_, _) => { if (!_docking) { _settle.Stop(); _settle.Start(); } };
+            SizeChanged += (_, _) => { if (!_docking) { _settle.Stop(); _settle.Start(); } };
             Closed += (_, _) => _settle.Stop();
             m.Refreshed += OnRefresh;
             Closed += (_, _) => m.Refreshed -= OnRefresh;
@@ -59,17 +64,70 @@ namespace YaRot
 
         bool Vertical => S.View == "verticale";
 
+        /// <summary>
+        /// Pixel fisici per unità di Avalonia DI QUESTA finestra. Su Windows con monitor 4K e ridimensionamento al 150-200% la scala
+        /// dello schermo e quella della finestra possono differire finché la finestra non è sul monitor: usare quella sbagliata
+        /// faceva uscire la striscia dallo schermo (a destra e sotto la barra delle applicazioni). Si usa la scala della finestra.
+        /// </summary>
+        double Scale(Avalonia.Platform.Screen scr)
+        {
+            double d = DesktopScaling, r = RenderScaling;
+            double k = d > 0.1 ? d : r > 0.1 ? r : scr.Scaling;
+            if (Math.Abs(k - scr.Scaling) > 0.01) DiagLog.Write("striscia", $"scala finestra {k:0.##} ≠ scala schermo {scr.Scaling:0.##}: uso quella della finestra");
+            return k;
+        }
+
+        /// <summary>Dopo il posizionamento: se la finestra (cornice compresa) esce dall'area utile, la si rimette dentro.</summary>
+        void KeepInside()
+        {
+            var scr = Screens.ScreenFromVisual(this) ?? Screens.Primary;
+            if (scr == null) return;
+            var wa = scr.WorkingArea; double k = Scale(scr);
+            var fs = FrameSize ?? Bounds.Size;
+            int w = (int)Math.Ceiling(fs.Width * k), h = (int)Math.Ceiling(fs.Height * k);
+            int x = Position.X, y = Position.Y;
+            bool fix = false;
+            if (w > wa.Width) { Width = Math.Max(150, wa.Width / k - (fs.Width - Bounds.Width)); w = wa.Width; fix = true; }
+            if (h > wa.Height) { Height = Math.Max(80, wa.Height / k - (fs.Height - Bounds.Height)); h = wa.Height; fix = true; }
+            if (x + w > wa.Right) { x = wa.Right - w; fix = true; }
+            if (y + h > wa.Bottom) { y = wa.Bottom - h; fix = true; }
+            if (x < wa.X) { x = wa.X; fix = true; }
+            if (y < wa.Y) { y = wa.Y; fix = true; }
+            if (fix)
+            {
+                _docking = true;
+                Position = new PixelPoint(x, y);
+                Dispatcher.UIThread.Post(() => _docking = false, DispatcherPriority.Background);
+                DiagLog.Write("striscia", $"rimessa dentro l'area utile {wa}: {Bounds.Width:0}×{Bounds.Height:0} in {Position}");
+            }
+        }
+
         void Dock()
         {
             var scr = Screens.ScreenFromVisual(this) ?? Screens.Primary;
             if (scr == null) return;
-            var wa = scr.WorkingArea; double k = scr.Scaling;
+            var wa = scr.WorkingArea; double k = Scale(scr);
+            Dispatcher.UIThread.Post(() =>
+            {
+                KeepInside();
+                DiagLog.Write("striscia", $"{(Vertical ? "verticale" : "orizzontale")} · area utile {wa} · scala {k:0.##} (schermo {scr.Scaling:0.##}) · finestra {Bounds.Width:0}×{Bounds.Height:0} in {Position} · cornice {FrameSize}");
+            }, DispatcherPriority.Background);
             if (Vertical)
             {
-                Width = StripW; Height = wa.Height / k;
-                int off = (Instance.N - 1) * (int)Math.Round(StripW * k);   // le altre istanze si affiancano
-                int x = S.StripEdgeV == "sinistra" ? wa.X + off : wa.Right - (int)Math.Round(StripW * k) - off;
-                Position = new PixelPoint(x, wa.Y);
+                _docking = true;
+                try
+                {
+                    double fullH = wa.Height / k;
+                    double h = S.StripVHPx >= 300 ? Math.Min(S.StripVHPx, fullH) : fullH;
+                    Width = StripVW; Height = h;
+                    int wp = (int)Math.Round(StripVW * k), hp = (int)Math.Round(h * k);
+                    int off = (Instance.N - 1) * wp;   // le altre istanze si affiancano
+                    int x = S.StripVXPx >= 0 ? wa.X + S.StripVXPx : S.StripEdgeV == "sinistra" ? wa.X + off : wa.Right - wp - off;
+                    x = Math.Max(wa.X, Math.Min(wa.Right - wp, x));
+                    int y = hp < wa.Height && S.StripVYPx >= 0 ? Math.Max(wa.Y, Math.Min(wa.Bottom - hp, wa.Y + S.StripVYPx)) : wa.Y;
+                    Position = new PixelPoint(x, y);
+                }
+                finally { Dispatcher.UIThread.Post(() => _docking = false, DispatcherPriority.Background); }
             }
             else
             {
@@ -100,10 +158,11 @@ namespace YaRot
         /// <summary>Misure scelte a mano: altezza e larghezza in pixel, bordo sinistro, bordo alto o basso secondo dove si è lasciata.</summary>
         void Settle()
         {
-            if (Vertical || MainWindow.Screenshots || Bounds.Width < 200 || Bounds.Height < 40) return;
+            if (Vertical) { SettleV(); return; }
+            if (MainWindow.Screenshots || Bounds.Width < 200 || Bounds.Height < 40) return;
             var scr = Screens.ScreenFromVisual(this) ?? Screens.Primary;
             if (scr == null) return;
-            var wa = scr.WorkingArea; double k = scr.Scaling;
+            var wa = scr.WorkingArea; double k = Scale(scr);
             double full = wa.Width / k;
             int h = (int)Math.Round(Math.Max(80, Math.Min(260, Bounds.Height)));
             int w = (int)Math.Round(Bounds.Width);
@@ -122,18 +181,72 @@ namespace YaRot
             Dock();
         }
 
-        /// <summary>Torna alle misure di serie: tutta la larghezza, 108 px.</summary>
-        public void ResetSize() { S.StripHPx = 108; S.StripWPx = 0; S.StripXPx = -1; S.StripYPx = -1; M.S.Save(); Rebuild(); Dock(); }
+        /// <summary>Striscia verticale: larghezza (150…400 px), altezza (tutto lo schermo se arriva ai bordi), posizione libera o agganciata a destra/sinistra.</summary>
+        void SettleV()
+        {
+            if (MainWindow.Screenshots || Bounds.Width < 100 || Bounds.Height < 200) return;
+            var scr = Screens.ScreenFromVisual(this) ?? Screens.Primary;
+            if (scr == null) return;
+            var wa = scr.WorkingArea; double k = Scale(scr);
+            double fullH = wa.Height / k;
+            int w = (int)Math.Round(Math.Max(150, Math.Min(400, Bounds.Width)));
+            int h = (int)Math.Round(Bounds.Height);
+            bool rebuild = Math.Abs(w - StripVW) > 2;
+            int wp = (int)Math.Round(w * k);
+            S.StripVWPx = w;
+            S.StripVHPx = h >= fullH - 4 ? 0 : Math.Max(300, h);
+            S.StripVYPx = S.StripVHPx == 0 ? -1 : Math.Max(0, Position.Y - wa.Y);
+            int snap = (int)Math.Round(40 * k);
+            if (Position.X - wa.X <= snap) { S.StripEdgeV = "sinistra"; S.StripVXPx = -1; }
+            else if (wa.Right - (Position.X + wp) <= snap) { S.StripEdgeV = "destra"; S.StripVXPx = -1; }
+            else S.StripVXPx = Position.X - wa.X;
+            M.S.Save();
+            if (rebuild) Rebuild();
+            Dock();
+        }
+
+        /// <summary>Torna alle misure di serie della striscia in uso.</summary>
+        public void ResetSize()
+        {
+            if (Vertical) { S.StripVWPx = 200; S.StripVHPx = 0; S.StripVXPx = -1; S.StripVYPx = -1; }
+            else { S.StripHPx = 108; S.StripWPx = 0; S.StripXPx = -1; S.StripYPx = -1; }
+            M.S.Save(); Rebuild(); Dock();
+        }
 
         Control Grip(Cursor cur, WindowEdge edge, double w, double h, HorizontalAlignment ha, VerticalAlignment va)
         {
             var b = new Border { Width = w, Height = h, HorizontalAlignment = ha, VerticalAlignment = va, Background = Brushes.Transparent, Cursor = cur };
             ToolTip.SetTip(b, L.T("Trascina per cambiare la misura; doppio clic per tornare alla misura di serie"));
+            PixelPoint start = default; PixelPoint pos0 = default; Size size0 = default; bool drag = false;
             b.PointerPressed += (_, e) =>
             {
                 if (!e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) return;
                 if (e.ClickCount >= 2) { ResetSize(); return; }
-                BeginResizeDrag(edge, e);
+                start = this.PointToScreen(e.GetPosition(this)); pos0 = Position; size0 = Bounds.Size; drag = true;
+                e.Pointer.Capture(b); e.Handled = true;
+            };
+            b.PointerMoved += (_, e) =>
+            {
+                if (!drag) return;
+                var now = this.PointToScreen(e.GetPosition(this));
+                double k = RenderScaling > 0 ? RenderScaling : 1;
+                double dx = (now.X - start.X) / k, dy = (now.Y - start.Y) / k;
+                _docking = true;
+                switch (edge)
+                {
+                    case WindowEdge.East: Width = Math.Max(150, size0.Width + dx); break;
+                    case WindowEdge.West: Width = Math.Max(150, size0.Width - dx); Position = new PixelPoint(pos0.X + (int)Math.Round((size0.Width - Width) * k), pos0.Y); break;
+                    case WindowEdge.South: Height = Math.Max(80, size0.Height + dy); break;
+                    case WindowEdge.North: Height = Math.Max(80, size0.Height - dy); Position = new PixelPoint(pos0.X, pos0.Y + (int)Math.Round((size0.Height - Height) * k)); break;
+                }
+            };
+            b.PointerReleased += (_, e) =>
+            {
+                if (!drag) return;
+                drag = false; e.Pointer.Capture(null);
+                _docking = false;
+                DiagLog.Write("striscia", $"misura cambiata a mano: {Bounds.Width:0}×{Bounds.Height:0} in {Position}");
+                Settle();
             };
             return b;
         }
@@ -175,16 +288,50 @@ namespace YaRot
             var zones = Zones.Home(cont, S.ZonesShown).Concat(Zones.Dx(cont, S.ZonesShown)).ToList();
             Locator.TryParse(S.Locator, out var me);
             var wp = new WrapPanel { ClipToBounds = true };
-            foreach (var z in zones)
+            Button Small(string t, Action a, bool on, string tip)
+            {
+                var b = U.Pill(t, a, on, null, tip);
+                b.FontSize = 11.5; b.Padding = new Thickness(8, 1); b.Margin = new Thickness(0, 0, 4, 4); b.MinHeight = 23;
+                if (Vertical) b.Width = Math.Floor((StripVW - 18) / 2) - 4;
+                return b;
+            }
+            bool beaconMode = S.StripPanel == "beacon";
+            // memorie personali (prima di tutto)
+            if (!beaconMode)
+                for (int i = 0; i < S.Memories.Count; i++)
+                {
+                    var m = S.Memories[i]; var maz = M.MemoryAz(m);
+                    wp.Children.Add(Small("★" + m.Name + (maz.HasValue ? $" {maz.Value:0}°" : ""), () => M.GoMemory(m), false, (i < 9 ? $"[{i + 1}] " : "") + m.Target));
+                }
+            // beacon raggiungibili al posto delle zone
+            if (beaconMode)
+            {
+                if (Beacons.All.Count == 0) Beacons.LoadLocal();
+                foreach (var bc in BeaconWindow.Filtered(S).Take(40))
+                {
+                    var b2 = bc;
+                    string band = bc.MHz >= 1000 ? (bc.MHz >= 10000 ? (bc.MHz / 1000).ToString("0", CultureInfo.InvariantCulture) + "G" : (bc.MHz / 1000).ToString("0.#", CultureInfo.InvariantCulture) + "G") : bc.Band;
+                    wp.Children.Add(Small($"{bc.Call.Split('/')[0]} {band} {bc.Az:0}°", () => M.GoTarget(b2.Az, null, $"{b2.Call} {b2.MHz.ToString("0.###", CultureInfo.InvariantCulture)} MHz"), false,
+                        $"{bc.MHz.ToString("0.000", CultureInfo.InvariantCulture)} MHz · {bc.Locator} · {bc.Km:0} km · {bc.Az:0.0}°"));
+                }
+                if (wp.Children.Count == 0) wp.Children.Add(U.Lbl("Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri", 11, false, Pal.Muted));
+            }
+            foreach (var z in beaconMode ? new List<Zone>() : zones)
             {
                 var zz = z;
                 var b = U.Pill($"{z.Prefix} {Geo.Azimuth(me, z.Pos):0}°", () => M.GoZone(zz), false, null, $"{z.City} · {Geo.DistKm(me, z.Pos):0} km");
                 b.FontSize = 11.5; b.Padding = new Thickness(8, 1); b.Margin = new Thickness(0, 0, 4, 4); b.MinHeight = 23;
-                if (Vertical) b.Width = 84;
+                if (Vertical) b.Width = Math.Floor((StripVW - 18) / 2) - 4;
                 wp.Children.Add(b);
             }
             var others = Zones.Others(cont, S.ZonesShown);
-            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0, MinHeight = 23 };
+            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode, MinHeight = 23 };
+            // interruttore Zone / Beacon e apertura della finestra dei beacon
+            panelSwitch = U.Row(
+                Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode),
+                Small2("Beacon", () => { S.StripPanel = "beacon"; S.Save(); Rebuild(); }, beaconMode),
+                Small2("…", () => BeaconWindow.Open(M), false));
+            panelSwitch.Spacing = 3;
             cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { M.GoZone(z); cbOther.SelectedItem = null; } };
 
             // inseguimento
@@ -211,7 +358,7 @@ namespace YaRot
                 }
             lblRelay = U.Lbl("", 10.5, true, Pal.Muted); lblRelay.TextWrapping = TextWrapping.NoWrap; lblRelay.TextTrimming = TextTrimming.CharacterEllipsis;
             var bHelp = U.Pill("?", () => HelpWindow.Open(S, this), true, null, "Aiuto (F1)");
-            KeyDown += (_, e) => { if (e.Key == Key.F1) HelpWindow.Open(S, this); };
+            KeyDown += (_, e) => M.HandleKey(e, this);
 
             var bMap = U.Pill("Mappa", () => M.ShowMapWindow(true), false, null, "Apre la finestra con la mappa grande");
             var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
@@ -219,7 +366,7 @@ namespace YaRot
             var bClose = U.Pill("×", () => M.Quit(), false, null, "Chiude YA-ROT");
             var bEdge = U.Pill("⇅", () =>
             {
-                if (Vertical) S.StripEdgeV = S.StripEdgeV == "sinistra" ? "destra" : "sinistra";
+                if (Vertical) { S.StripEdgeV = S.StripEdgeV == "sinistra" ? "destra" : "sinistra"; S.StripVXPx = -1; }
                 else { S.StripEdgeH = S.StripEdgeH == "alto" ? "basso" : "alto"; S.StripYPx = -1; }
                 M.S.Save(); Rebuild(); Dock();
             }, false, null, "Sposta la striscia sull'altro bordo dello schermo");
@@ -227,7 +374,8 @@ namespace YaRot
             Control content;
             if (Vertical)
             {
-                dial.Height = 180;
+                dial.Height = Math.Max(130, StripVW - 24); dial.Width = dial.Height; dial.HorizontalAlignment = HorizontalAlignment.Center;
+                wp.Width = StripVW - 18; wp.HorizontalAlignment = HorizontalAlignment.Left;
                 var head = new Border
                 {
                     Background = Pal.B(Pal.Track), Padding = new Thickness(8, 4),
@@ -240,18 +388,23 @@ namespace YaRot
                 body.Children.Add(U.Row(txtAz, vai));
                 body.Children.Add(U.Row(stop, minus, plus));
                 body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
-                body.Children.Add(U.Lbl("Zone", 11, true, Pal.Muted)); body.Children.Add(wp); body.Children.Add(cbOther);
+                body.Children.Add(panelSwitch); body.Children.Add(wp); body.Children.Add(cbOther);
                 if (S.ModRelays) { body.Children.Add(U.Lbl("Relè", 11, true, Pal.Muted)); body.Children.Add(relWrap); body.Children.Add(lblRelay); }
                 body.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
                 body.Children.Add(U.Row(cbMode, chkTrack)); body.Children.Add(cbObj); body.Children.Add(lblTrack); body.Children.Add(lblRemote);
                 body.Children.Add(lblRotor);
-                cbAnt.Width = 182; cbOther.Width = 182; cbObj.Width = 182;
+                cbAnt.Width = StripVW - 18; cbOther.Width = StripVW - 18; cbObj.Width = StripVW - 18;
                 var foot = U.Row(bMap, bTurn, bSet); foot.Margin = new Thickness(8, 4);
                 var dp = new DockPanel();
                 DockPanel.SetDock(head, Avalonia.Controls.Dock.Top); dp.Children.Add(head);
                 DockPanel.SetDock(foot, Avalonia.Controls.Dock.Bottom); dp.Children.Add(foot);
                 dp.Children.Add(new ScrollViewer { Content = body, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled });
-                content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(3, 0, 0, 0), Child = dp };
+                bool leftEdge = S.StripEdgeV == "sinistra" && S.StripVXPx < 0;
+                var layerV = new Grid();
+                layerV.Children.Add(dp);
+                layerV.Children.Add(Grip(new Cursor(StandardCursorType.SizeWestEast), leftEdge ? WindowEdge.East : WindowEdge.West, 5, double.NaN, leftEdge ? HorizontalAlignment.Right : HorizontalAlignment.Left, VerticalAlignment.Stretch));
+                layerV.Children.Add(Grip(new Cursor(StandardCursorType.SizeNorthSouth), WindowEdge.South, double.NaN, 5, HorizontalAlignment.Stretch, VerticalAlignment.Bottom));
+                content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = leftEdge ? new Thickness(0, 0, 3, 0) : new Thickness(3, 0, 0, 0), Child = layerV };
             }
             else
             {
@@ -273,7 +426,7 @@ namespace YaRot
                 c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, plus)); c2.Children.Add(cbAnt); cbAnt.Width = 180;
                 Col(c2, 2);
                 var c3 = new DockPanel { Margin = new Thickness(10, 6, 6, 4) };
-                var zt = U.Row(U.Lbl("Zone", 11, true, Pal.Muted), cbOther); cbOther.Width = 150;
+                var zt = U.Row(panelSwitch, cbOther); cbOther.Width = 150;
                 DockPanel.SetDock(zt, Avalonia.Controls.Dock.Top); c3.Children.Add(zt);
                 wp.MaxHeight = 56; wp.Margin = new Thickness(0, 4, 0, 0);
                 c3.Children.Add(wp);
@@ -313,6 +466,14 @@ namespace YaRot
             }
             Content = content;
             OnRefresh();
+        }
+
+        StackPanel panelSwitch;
+        static Button Small2(string t, Action a, bool on)
+        {
+            var b = U.Pill(t, a, on, null, t == "…" ? "Finestra dei beacon (B)" : null);
+            b.FontSize = 11; b.Padding = new Thickness(7, 0); b.MinHeight = 20; b.Height = 20;
+            return b;
         }
 
         static Control DockRight(Control c) { DockPanel.SetDock(c, Avalonia.Controls.Dock.Right); return c; }

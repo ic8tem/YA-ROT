@@ -264,9 +264,12 @@ namespace YaRot
 
         // ------------------------------------------------------------ disegno
 
+        /// <summary>Grandezza delle scritte (0.6.0): cresce con la mappa sui monitor grandi (4K) ed è regolabile nelle impostazioni.</summary>
+        static double TextScale = 1;
+
         static FormattedText Txt(string s, double size, Color c, bool bold = false) =>
             new FormattedText(s, CultureInfo.CurrentCulture, FlowDirection.LeftToRight,
-                new Typeface(FontFamily.Default, FontStyle.Normal, bold ? FontWeight.Bold : FontWeight.Normal), size, Pal.B(c));
+                new Typeface(FontFamily.Default, FontStyle.Normal, bold ? FontWeight.Bold : FontWeight.Normal), size * TextScale, Pal.B(c));
 
         static void DrawCentered(DrawingContext ctx, FormattedText t, Point p) =>
             ctx.DrawText(t, new Point(p.X - t.Width / 2, p.Y - t.Height / 2));
@@ -316,6 +319,7 @@ namespace YaRot
 
         public override void Render(DrawingContext ctx)
         {
+            TextScale = Math.Max(1, Math.Min(2.6, Math.Min(Bounds.Width, Bounds.Height) / 720.0)) * (S?.MapTextScale ?? 1);
             if (S == null) return;
             Layout(Bounds.Size);
             EnsureGeometry();

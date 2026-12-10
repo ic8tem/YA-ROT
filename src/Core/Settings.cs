@@ -54,6 +54,12 @@ namespace YaRot
     }
 
     /// <summary>Un relè della scheda: nome, antenna collegata, settore per le antenne fisse, bande, blocco TX.</summary>
+    public sealed class Memory
+    {
+        public string Name = "", Target = "";      // Target: azimut in gradi oppure locatore
+        public override string ToString() => Name;
+    }
+
     public sealed class RelayDef
     {
         public string Name = "";
@@ -164,7 +170,17 @@ namespace YaRot
         public string LastSource = "Cas A";
         public double WinW = 900, WinH = 600;
         public bool AutoConnect = false;
-        public bool AutoUpdate = true;             // controllo delle versioni nuove su GitHub con avviso (setup firmato)
+        public bool AutoUpdate = true;
+        // 0.6.0 (IC8TEM 10/12/2026)
+        public int AutoParkMin = 0;                // parcheggio dopo N minuti di fermo (0 = spento)
+        public bool ParkOnExit = false;            // parcheggio alla chiusura
+        public List<Memory> Memories = new List<Memory>();   // memorie di puntamento personali
+        public bool N1mmSend = false; public string N1mmSendAddress = "127.0.0.1"; public int N1mmSendPort = 13010; public string N1mmRotorName = "YA-ROT";
+        public int StripVWPx = 200, StripVHPx = 0, StripVXPx = -1, StripVYPx = -1;   // striscia verticale regolabile (0/-1 = di serie)
+        public double MapTextScale = 1.0;          // grandezza delle scritte della mappa (si somma all'adattamento automatico ai monitor grandi)
+        public string BeaconUrl = "", BeaconBands = "1296,2320,3400,5760,10368,24048,47088";
+        public bool BeaconOnlyReach = true; public int BeaconMaxKm = 0; public double BeaconRadiusKm = 700;
+        public string StripPanel = "zone";         // striscia: zone | beacon             // controllo delle versioni nuove su GitHub con avviso (setup firmato)
 
         [JsonIgnore] public MapProfile Map => MapMode == "mondiale" ? World : Continental;
         [JsonIgnore] public AntennaDef Antenna => Antennas[Math.Max(0, Math.Min(Antennas.Count - 1, ActiveAntenna))];
@@ -247,6 +263,7 @@ namespace YaRot
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
             ZonesShown ??= new List<string>();
+            Memories ??= new List<Memory>(); StripVWPx = Math.Max(150, Math.Min(400, StripVWPx)); MapTextScale = Math.Max(0.7, Math.Min(2.5, MapTextScale));
             Relay ??= new RelaySettings(); Relay.Relays ??= new List<RelayDef>();
             Relay.Channels = Relay.Channels > 8 ? 16 : 8;
             while (Relay.Relays.Count < 16) Relay.Relays.Add(new RelayDef { Name = "Relè " + (Relay.Relays.Count + 1) });

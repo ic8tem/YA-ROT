@@ -40,12 +40,13 @@ namespace YaRot
                 Tab("Limiti e orizzonte", Limits(hz)),
                 Tab("UDP e FT8", UdpTab()),
                 Tab("Relè", RelayTab()),
+                Tab("Memorie e altro", MemoryTab()),
                 Tab("Dati", DataTab()),
                 Tab("Registro", LogTab(log)),
             };
             Action openHelp = () =>
             {
-                string[] pages = { "Primo-avvio", "Strisce", "Antenne", "Zone", "Rotori", "Mappa", "Limiti-e-overlap", "Altri-programmi", "Rele", "Dati-e-file", "Dati-e-file" };
+                string[] pages = { "Primo-avvio", "Strisce", "Antenne", "Zone", "Rotori", "Mappa", "Limiti-e-overlap", "Altri-programmi", "Rele", "Memorie", "Dati-e-file", "Dati-e-file" };
                 HelpWindow.Open(S, this, pages[Math.Max(0, Math.Min(pages.Length - 1, tabs.SelectedIndex))]);
             };
             var help = U.Pill("?", openHelp, false, null, "Aiuto su questa pagina (F1)");
@@ -521,6 +522,48 @@ namespace YaRot
             return sp;
         }
 
+        // ------------------------------------------------------------ memorie, parcheggio, N1MM, mappa, beacon (0.6.0)
+
+        Control MemoryTab()
+        {
+            var sp = new StackPanel { Spacing = 6 };
+            var mem = new TextBox { AcceptsReturn = true, Height = 150, FontSize = 12.5, Watermark = L.T("una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW"),
+                Text = string.Join("\n", S.Memories.Select(m => m.Name + " ; " + m.Target)) };
+            sp.Children.Add(U.Card("Memorie di puntamento",
+                U.Lbl("Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).", 11.5, false, Pal.Muted), mem));
+            var parkMin = Text(S.AutoParkMin.ToString(), 60);
+            var parkExit = U.Check("Parcheggia alla chiusura di YA-ROT", S.ParkOnExit);
+            sp.Children.Add(U.Card("Parcheggio automatico",
+                U.Field("Dopo minuti di fermo (0 = mai)", parkMin, "Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata"),
+                parkExit, U.Pill("Taratura guidata…", () => { var m = MainWindow.Instance; if (m != null) CalibrationWindow.Open(m); })));
+            var n1 = U.Check("Invia la posizione dell'antenna a N1MM Logger+", S.N1mmSend);
+            var n1a = Text(S.N1mmSendAddress, 120); var n1p = Text(S.N1mmSendPort.ToString(), 70); var n1n = Text(S.N1mmRotorName, 110);
+            sp.Children.Add(U.Card("N1MM Logger+ in tutte e due le direzioni",
+                U.Lbl("N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).", 11.5, false, Pal.Muted),
+                n1, U.Field("Indirizzo e porta", U.Row(n1a, n1p)), U.Field("Nome del rotore in N1MM", n1n)));
+            var scale = Text(S.MapTextScale.ToString("0.##", CultureInfo.InvariantCulture), 60);
+            sp.Children.Add(U.Card("Mappa grande e monitor 4K",
+                U.Field("Grandezza delle scritte (×)", scale, "1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5")));
+            var burl = Text(S.BeaconUrl, 360);
+            sp.Children.Add(U.Card("Beacon",
+                U.Field("Indirizzo dell'elenco (vuoto = IARU Regione 1)", burl, Beacons.DefaultUrl),
+                U.Lbl("I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.", 11.5, false, Pal.Muted),
+                U.Pill("Apri la finestra dei beacon", () => { var m = MainWindow.Instance; if (m != null) BeaconWindow.Open(m); })));
+            _save.Add(() =>
+            {
+                S.Memories = (mem.Text ?? "").Split('\n').Select(l => l.Trim()).Where(l => l != "")
+                    .Select(l => { var p = l.Split(';', 2); return new Memory { Name = p[0].Trim(), Target = p.Length > 1 ? p[1].Trim() : "" }; })
+                    .Where(m => m.Name != "").ToList();
+                S.AutoParkMin = int.TryParse(parkMin.Text, out int pm) ? Math.Max(0, pm) : 0;
+                S.ParkOnExit = parkExit.IsChecked == true;
+                S.N1mmSend = n1.IsChecked == true; S.N1mmSendAddress = (n1a.Text ?? "127.0.0.1").Trim();
+                S.N1mmSendPort = int.TryParse(n1p.Text, out int np) && np > 0 && np < 65536 ? np : 13010; S.N1mmRotorName = string.IsNullOrWhiteSpace(n1n.Text) ? "YA-ROT" : n1n.Text.Trim();
+                S.MapTextScale = Math.Max(0.7, Math.Min(2.5, U.Num(scale.Text) ?? 1));
+                S.BeaconUrl = (burl.Text ?? "").Trim();
+            });
+            return sp;
+        }
+
         // ------------------------------------------------------------ dati
 
         Control DataTab()
@@ -572,7 +615,7 @@ namespace YaRot
                 IsReadOnly = true, AcceptsReturn = true, FontFamily = Pal.Mono, FontSize = 11.5, Height = 400,
                 Text = string.Join("\n", log.AsEnumerable().Reverse().Take(300))
             };
-            return new StackPanel { Spacing = 4, Children = { U.Lbl("Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.", 11.5, false, Pal.Muted), tb } };
+            return new StackPanel { Spacing = 4, Children = { U.Row(U.Pill("Apri il file di log", DiagLog.Open, true), U.Lbl(L.T("Dati/log, un file al giorno"), 11.5, false, Pal.Muted)), U.Lbl("Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.", 11.5, false, Pal.Muted), tb } };
         }
     }
 }

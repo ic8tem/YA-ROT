@@ -29,6 +29,7 @@ namespace YaRot
         {
             try
             {
+                DiagLog.Write("errore", where + ": " + ex);
                 lock (L)
                     File.AppendAllText(Path.Combine(AppSettings.DataDir, "errori.txt"),
                         $"{DateTime.UtcNow:yyyy-MM-dd HH:mm:ss} UTC  {where}: {ex}\n\n");

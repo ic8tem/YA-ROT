@@ -82,38 +82,79 @@ namespace YaRot
         }
     }
 
-    /// <summary>Al primo avvio: locatore, quota del suolo letta da Copernicus e altezza dell'antenna sul suolo.</summary>
+    /// <summary>
+    /// Primo avvio (0.6.0, completato su segnalazione di IC8TEM): nominativo, lingua, locatore con la quota del suolo (Copernicus) e
+    /// l'altezza dell'antenna, rotore (protocollo, porta, velocità, collegamento all'avvio), vista all'avvio e tema. Tutto si
+    /// cambia poi nelle impostazioni.
+    /// </summary>
     public sealed class FirstRunWindow : Window
     {
+        public bool Done;
+
         public FirstRunWindow(AppSettings s, HttpClient http)
         {
             Title = "YA-ROT – " + L.T("primo avvio");
-            Width = 520; SizeToContent = SizeToContent.Height;
+            Width = 620; SizeToContent = SizeToContent.Height;
             Background = Pal.B(Pal.Back);
-            WindowStartupLocation = WindowStartupLocation.CenterOwner;
+            WindowStartupLocation = WindowStartupLocation.CenterScreen;
+            var call = U.Box(s.Call, 140, "IC8TEM");
+            var langs = L.All.Select(x => x[1]).ToList();
+            var lang = U.Combo(langs, L.All[Math.Max(0, L.IndexOf(L.Code))][1], 220);
             var panel = new StationPanel(s, http);
+            var type = U.Combo(Rotor.Types, Rotor.Types.FirstOrDefault(t => t == s.Rotor.Type) ?? Rotor.Types[0], 220);
+            var ports = new List<string>();
+            try { ports.AddRange(System.IO.Ports.SerialPort.GetPortNames().Distinct().OrderBy(x => x)); } catch { }
+            if (!ports.Contains(s.Rotor.Port)) ports.Insert(0, s.Rotor.Port);
+            var port = U.Combo(ports, s.Rotor.Port, 120);
+            var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, s.Rotor.Baud.ToString(), 100);
+            var auto = U.Check("Collega il rotore all'avvio", true);
+            string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
+            var view = U.Combo(views, s.View == "verticale" ? views[1] : s.View == "mappa" ? views[2] : views[0], 220); view.ItemTemplate = U.TrTemplate;
+            var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220);
             var err = U.Lbl("", 12, false, Pal.Red);
             var ok = U.Pill("Fatto", () =>
             {
                 if (!panel.Save()) { err.Text = L.T("Scrivi un locatore valido (4, 6, 8 o 10 caratteri)"); return; }
-                s.FirstRunDone = true; s.Save(); Close();
+                s.Call = (call.Text ?? "").Trim().ToUpperInvariant();
+                if (lang.SelectedIndex >= 0) { s.Language = L.All[lang.SelectedIndex][0]; L.Init(s.Language); }
+                s.Rotor.Type = type.SelectedItem as string ?? s.Rotor.Type;
+                s.Rotor.Port = port.SelectedItem as string ?? s.Rotor.Port;
+                s.Rotor.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : s.Rotor.Baud;
+                s.AutoConnect = auto.IsChecked == true;
+                s.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
+                s.Schema = Math.Max(0, theme.SelectedIndex); Pal.Load(s.Schema);
+                s.FirstRunDone = true; s.Save();
+                DiagLog.Write("primo avvio", $"{s.Call} {s.Locator} · lingua {s.Language} · rotore {s.Rotor.Type} {s.Rotor.Port} {s.Rotor.Baud} · vista {s.View} · tema {s.Schema}");
+                Done = true; Close();
             }, true);
             var later = U.Pill("Più tardi", () => Close());
             var bottom = U.Row(ok, later); bottom.HorizontalAlignment = HorizontalAlignment.Right;
-            Content = new Border
+            Content = new ScrollViewer
             {
-                Padding = new Thickness(14),
-                Child = new StackPanel
+                Content = new Border
                 {
-                    Spacing = 8,
-                    Children =
+                    Padding = new Thickness(14),
+                    Child = new StackPanel
                     {
-                        U.Lbl("Benvenuto in YA-ROT", 16, true),
-                        U.Lbl("Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.", 12.5, false, Pal.Muted),
-                        U.Card("", panel), err, bottom
+                        Spacing = 8,
+                        Children =
+                        {
+                            U.Lbl("Benvenuto in YA-ROT", 16, true),
+                            U.Card("Stazione", U.Field("Nominativo", call), U.Field("Lingua", lang)),
+                            U.Card("Posizione e antenna",
+                                U.Lbl("Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.", 11.5, false, Pal.Muted),
+                                panel),
+                            U.Card("Rotore",
+                                U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"),
+                                U.Field("Porta seriale e baud", U.Row(port, baud)), auto,
+                                U.Lbl("Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.", 11.5, false, Pal.Muted)),
+                            U.Card("Aspetto", U.Field("Vista all'avvio", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"), U.Field("Tema", theme)),
+                            err, bottom
+                        }
                     }
                 }
             };
+            MaxHeight = 900;
         }
     }
 }

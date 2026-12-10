@@ -21,8 +21,10 @@ namespace YaRot
         // YAEC (Chiaro, Notte, Nero, 8 pastelli, Blu, Viola, Verde), YA-MS (Scia meteorica) e IP-TRX-CTRL (Chiaro, Notte, Nero di IP-TRX-CTRL)
         public static readonly string[] SchemaNames = { "Chiaro", "Notte", "Nero",
             "Pastello azzurro", "Pastello arancione", "Pastello acquamarina", "Pastello verde", "Pastello rosa", "Pastello lilla", "Pastello indaco", "Pastello marrone",
-            "Scia meteorica", "Chiaro (IP-TRX-CTRL)", "Notte (IP-TRX-CTRL)", "Nero (IP-TRX-CTRL)", "Blu", "Viola", "Verde" };
-        static readonly bool[] SchemaScuro = { false, true, true, false, false, false, false, false, false, false, false, true, false, true, true, true, true, true };
+            "Scia meteorica", "Chiaro (IP-TRX-CTRL)", "Notte (IP-TRX-CTRL)", "Nero (IP-TRX-CTRL)", "Blu", "Viola", "Verde",
+            "Notte rossa (shack)", "Notte attenuata" };   // 0.6.0: temi notturni a basso contrasto (IC8TEM 10/12/2026)
+        public const int SchemaNotteRossa = 18, SchemaNotteAttenuata = 19;
+        static readonly bool[] SchemaScuro = { false, true, true, false, false, false, false, false, false, false, false, true, false, true, true, true, true, true, true, true };
         public static bool Dark { get { return SchemaScuro[Math.Max(0, Math.Min(SchemaScuro.Length - 1, Schema))]; } }
         public const int SchemaScia = 11;
         static readonly Color[] PastelloTinta = { Rgb(70, 150, 230), Rgb(240, 140, 50), Rgb(40, 180, 170), Rgb(80, 170, 90), Rgb(230, 110, 160), Rgb(160, 120, 210), Rgb(80, 90, 190), Rgb(150, 105, 70) };
@@ -63,7 +65,25 @@ namespace YaRot
         public static void Load(int schema)
         {
             Schema = Math.Max(0, Math.Min(SchemaNames.Length - 1, schema));
-            if (Schema > SchemaScia)
+            if (Schema >= SchemaNotteRossa)
+            {
+                // notte rossa: solo rossi e ambra scuri su nero, non abbaglia e non rovina la visione notturna;
+                // notte attenuata: grigi caldi a basso contrasto
+                bool rossa = Schema == SchemaNotteRossa;
+                Color fg = rossa ? Rgb(210, 70, 55) : Rgb(170, 160, 145), mu = rossa ? Rgb(130, 45, 35) : Rgb(115, 108, 98);
+                Back = rossa ? Rgb(6, 0, 0) : Rgb(18, 17, 16); Panel = rossa ? Rgb(16, 3, 2) : Rgb(26, 25, 23); Panel2 = rossa ? Rgb(26, 6, 4) : Rgb(34, 32, 30);
+                Panel3 = rossa ? Rgb(30, 8, 6) : Rgb(38, 36, 33); Track = rossa ? Rgb(10, 1, 0) : Rgb(12, 12, 11); Border = rossa ? Rgb(60, 14, 10) : Rgb(52, 49, 45);
+                Fore = fg; Muted = mu;
+                Accent = rossa ? Rgb(235, 95, 60) : Rgb(190, 150, 90); AccentSoft = rossa ? Rgb(40, 10, 6) : Rgb(44, 38, 30); AccentFore = Back;
+                Violet = rossa ? Rgb(180, 70, 90) : Rgb(150, 130, 160); Green = rossa ? Rgb(200, 110, 40) : Rgb(120, 160, 110);
+                Yellow = rossa ? Rgb(220, 130, 40) : Rgb(190, 165, 95); Orange = rossa ? Rgb(230, 110, 30) : Rgb(200, 140, 70);
+                Red = rossa ? Rgb(255, 60, 40) : Rgb(200, 90, 80); Cyan = rossa ? Rgb(190, 90, 80) : Rgb(120, 150, 155);
+                Field = Panel; FieldFore = fg; ChartBg = Back; ChartGrid = Border; ChartText = mu;
+                OkBg = rossa ? Rgb(30, 10, 4) : Rgb(30, 38, 28); WarnBg = rossa ? Rgb(45, 14, 4) : Rgb(48, 38, 24); WarnText = rossa ? Rgb(240, 120, 60) : Rgb(210, 175, 120);
+                BarFore = fg; BarMuted = mu; BarHover = Panel2;
+                Pill = Panel3; PillFore = fg; PillBorder = Border; PillHover = Panel2; CodeBack = Field;
+            }
+            else if (Schema > SchemaScia)
             {
                 // i sei temi di IP-TRX-CTRL, come in E-LAYER ANALYZER (LoadIp)
                 string[] c = IpColori[Schema - SchemaScia - 1];
