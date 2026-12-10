@@ -618,27 +618,27 @@ namespace YaRot
         {
             var m = CurrentPoint();
             if (m == null) { Alert(L.T("Per riempire il pulsante scegli un punto sulla mappa o collega il rotore")); return; }
-            S.Presets[i] = m; S.Save();
+            S.QuickSlots[i] = m; S.Save();
             Log(L.F("pulsante {0}: {1} ({2})", i + 1, m.Name, m.Target), true);
             BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
         }
 
         public void ClearPreset(int i)
         {
-            S.Presets[i] = new Memory(); S.Save();
+            S.QuickSlots[i] = new Memory(); S.Save();
             BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
         }
 
         /// <summary>Pulsante n. i: pieno punta, vuoto memorizza il punto attuale; tasto destro: salva qui / svuota.</summary>
         public Button PresetPill(int i, bool compact)
         {
-            var p = S.Presets[i];
+            var p = S.QuickSlots[i];
             bool empty = string.IsNullOrWhiteSpace(p.Target);
             var maz = empty ? null : MemoryAz(p);
             string text = empty ? $"{i + 1} +" : $"{i + 1} {p.Name}" + (compact && maz.HasValue ? $" {maz.Value:0}°" : "");
             string tip = empty ? L.T("Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale")
                                : (maz.HasValue ? $"{maz.Value:0.0}° · " : "") + p.Target + " · " + L.T("tasto destro: salva qui o svuota");
-            var b = U.Pill(text, () => { if (empty) StorePreset(i); else GoMemory(S.Presets[i]); }, false, null, tip);
+            var b = U.Pill(text, () => { if (empty) StorePreset(i); else GoMemory(S.QuickSlots[i]); }, false, null, tip);
             if (empty) b.Opacity = 0.65;
             var save = new MenuItem { Header = L.T("Salva qui il punto attuale") }; save.Click += (_, _) => StorePreset(i);
             var clr = new MenuItem { Header = L.T("Svuota il pulsante"), IsEnabled = !empty }; clr.Click += (_, _) => ClearPreset(i);
@@ -715,7 +715,7 @@ namespace YaRot
                     if (k >= Avalonia.Input.Key.D1 && k <= Avalonia.Input.Key.D9 || k >= Avalonia.Input.Key.NumPad1 && k <= Avalonia.Input.Key.NumPad9)
                     {
                         int n = k >= Avalonia.Input.Key.NumPad1 ? k - Avalonia.Input.Key.NumPad1 : k - Avalonia.Input.Key.D1;
-                        if (ctrl) { if (n < 6 && !string.IsNullOrWhiteSpace(S.Presets[n].Target)) GoMemory(S.Presets[n]); }   // Ctrl+1…6: pulsanti a scelta
+                        if (ctrl) { if (n < 6 && !string.IsNullOrWhiteSpace(S.QuickSlots[n].Target)) GoMemory(S.QuickSlots[n]); }   // Ctrl+1…6: pulsanti a scelta
                         else if (S.Memories.Count > 0) { if (n < S.Memories.Count) GoMemory(S.Memories[n]); }
                         else
                         {
