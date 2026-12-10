@@ -108,6 +108,8 @@ namespace YaRot
             var port = U.Combo(ports, s.Rotor.Port, 120);
             var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, s.Rotor.Baud.ToString(), 100);
             var auto = U.Check("Collega il rotore all'avvio", true);
+            string[] stops = { "Sud passante (fine corsa a Nord, di serie)", "Nord passante (fine corsa a Sud)" };
+            var stopSide = U.Combo(stops, s.Rotor.NorthPassing ? stops[1] : stops[0], 300); stopSide.ItemTemplate = U.TrTemplate;
             string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
             var view = U.Combo(views, s.View == "verticale" ? views[1] : s.View == "mappa" ? views[2] : views[0], 220); view.ItemTemplate = U.TrTemplate;
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220);
@@ -121,6 +123,7 @@ namespace YaRot
                 s.Rotor.Port = port.SelectedItem as string ?? s.Rotor.Port;
                 s.Rotor.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : s.Rotor.Baud;
                 s.AutoConnect = auto.IsChecked == true;
+                s.Rotor.NorthPassing = stopSide.SelectedIndex == 1;
                 s.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
                 s.Schema = Math.Max(0, theme.SelectedIndex); Pal.Load(s.Schema);
                 s.FirstRunDone = true; s.Save();
@@ -146,7 +149,8 @@ namespace YaRot
                                 panel),
                             U.Card("Rotore",
                                 U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"),
-                                U.Field("Porta seriale e baud", U.Row(port, baud)), auto,
+                                U.Field("Porta seriale e baud", U.Row(port, baud)),
+                                U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord"), auto,
                                 U.Lbl("Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.", 11.5, false, Pal.Muted)),
                             U.Card("Aspetto", U.Field("Vista all'avvio", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"), U.Field("Tema", theme)),
                             err, bottom

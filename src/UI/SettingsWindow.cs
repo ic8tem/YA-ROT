@@ -239,6 +239,8 @@ namespace YaRot
             var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, r.Baud.ToString(), 100);
             var dtr = U.Check("DTR", r.Dtr); var rts = U.Check("RTS", r.Rts);
             var el = U.Check("Il rotore ha anche l'elevazione", r.HasElevation);
+            string[] stops = { "Sud passante (fine corsa a Nord, di serie)", "Nord passante (fine corsa a Sud)" };
+            var stopSide = U.Combo(stops, r.NorthPassing ? stops[1] : stops[0], 300); stopSide.ItemTemplate = U.TrTemplate;
             var idAz = Text(r.ProsistelIdAz, 40); var idEl = Text(r.ProsistelIdEl, 40);
             var mult = U.Combo(new[] { "1", "10" }, N(r.ProsistelMult), 70);
             var stop = U.Combo(new[] { "997", "977", "999", "9777", "9999" }, r.ProsistelStop.ToString(), 90);
@@ -269,6 +271,7 @@ namespace YaRot
             };
             Vis();
             sp.Children.Add(U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"));
+            sp.Children.Add(U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta"));
             sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros);
             sp.Children.Add(el);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
@@ -279,6 +282,7 @@ namespace YaRot
             {
                 string before = $"{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
                 r.Type = type.SelectedItem as string ?? r.Type;
+                r.NorthPassing = stopSide.SelectedIndex == 1;
                 r.Port = port.SelectedItem as string ?? r.Port;
                 r.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : r.Baud;
                 r.Dtr = dtr.IsChecked == true; r.Rts = rts.IsChecked == true; r.HasElevation = el.IsChecked == true;

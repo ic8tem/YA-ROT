@@ -89,6 +89,15 @@ namespace YaRot
                 var plain = cand.Where(c => c >= 0 && c < 360).ToList();
                 if (plain.Count > 0) cand = plain;
             }
+            // rotore «nord passante» (fine corsa a Sud) con escursione di un giro: il percorso va da 180° a 540° passando per il Nord;
+            // al controllore si manda sempre l'angolo 0…360, è lui che gira dal lato giusto
+            if (_s.Rotor.NorthPassing && max - min <= 360.5)
+            {
+                double U(double x) { x = Geo.Norm360(x); return x < 180 ? x + 360 : x; }
+                double tgt = Geo.Norm360(baseRot), from = U(cur), to = U(tgt);
+                if (CrossesSector(from, to, off)) { why = L.F("per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato", geoTarget) + " (" + L.T("nord passante") + ")"; return null; }
+                return tgt;
+            }
             if (cand.Count == 0) { why = L.F("{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)", geoTarget, min, max); return null; }
             var ok = cand.Where(c => !CrossesSector(cur, c, off)).OrderBy(c => Math.Abs(c - cur)).ToList();
             if (ok.Count == 0) { why = L.F("per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato", geoTarget); return null; }

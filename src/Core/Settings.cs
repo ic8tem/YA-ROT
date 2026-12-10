@@ -35,6 +35,8 @@ namespace YaRot
         public int Baud = 9600;
         public bool Dtr = true, Rts = true;
         public bool HasElevation = false;
+        // 0.6.0 (IC8TEM 10/12/2026): rotori a 360° con il fine corsa a Sud («nord passante»): da 283° a 87° si gira passando per il Nord
+        public bool NorthPassing = false;
         // Prosistel
         public string ProsistelIdAz = "A", ProsistelIdEl = "B";
         public double ProsistelMult = 1;    // 1 modelli D, 10 Combi-Track
