@@ -262,9 +262,7 @@ namespace YaRot
             var r = S.Rotor;
             var sp = new StackPanel { Spacing = 4 };
             var type = U.Combo(Rotor.Types, Rotor.Types.FirstOrDefault(t => t == r.Type || (r.Type.StartsWith("rotctld") && t.StartsWith("rotctld"))) ?? Rotor.Types[0], 240);
-            var ports = SerialPort.GetPortNames().Distinct().OrderBy(p => p).ToList();
-            if (!ports.Contains(r.Port)) ports.Insert(0, r.Port);
-            var port = new ComboBox { ItemsSource = ports, SelectedItem = r.Port, Width = 120, FontSize = 12.5 };
+            var port = SerialPorts.Combo(r.Port, OperatingSystem.IsWindows() ? 120 : 220);
             var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, r.Baud.ToString(), 100);
             var dtr = U.Check("DTR", r.Dtr); var rts = U.Check("RTS", r.Rts);
             var el = U.Check("Il rotore ha anche l'elevazione", r.HasElevation);
@@ -287,7 +285,7 @@ namespace YaRot
             var net = new StackPanel { Spacing = 4 };
             net.Children.Add(U.Field("rotctld: indirizzo e porta", U.Row(host, tcp)));
             var ser = new StackPanel { Spacing = 4 };
-            ser.Children.Add(U.Field("Porta seriale", U.Row(port, U.Pill("Aggiorna", () => { var l = SerialPort.GetPortNames().Distinct().OrderBy(p => p).ToList(); port.ItemsSource = l; }))));
+            ser.Children.Add(U.Field("Porta seriale", U.Row(port, U.Pill("Aggiorna", () => { var sel = port.SelectedItem as string; var l = SerialPorts.List(); if (sel != null && !l.Contains(sel)) l.Insert(0, sel); port.ItemsSource = l; port.SelectedItem = sel; }, false, null, "L'elenco si aggiorna anche da solo quando apri la tendina"))));
             ser.Children.Add(U.Field("Velocità", U.Row(baud, dtr, rts)));
             void Vis()
             {
@@ -501,9 +499,7 @@ namespace YaRot
             var ch = U.Combo(new[] { "8", "16" }, r.Channels > 8 ? "16" : "8", 70);
             var host = Text(r.Host, 140); var port = Text(r.Port.ToString(), 60);
             var user = Text(r.User, 90); var pwd = new TextBox { Text = r.Password, Width = 90, PasswordChar = '•', FontSize = 12.5 };
-            var ports = new List<string>(); try { ports.AddRange(SerialPort.GetPortNames().OrderBy(x => x)); } catch { }
-            if (!ports.Contains(r.SerialPort)) ports.Insert(0, r.SerialPort);
-            var com = U.Combo(ports, r.SerialPort, 110);
+            var com = SerialPorts.Combo(r.SerialPort, OperatingSystem.IsWindows() ? 110 : 200);
             var baud = Text(r.Baud.ToString(), 70); var addr = Text(r.ModbusAddress.ToString(), 50);
             var testLbl = U.Lbl("", 11.5, false, Pal.Muted);
             var test = U.Pill("Prova la scheda", async () =>

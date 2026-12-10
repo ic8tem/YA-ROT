@@ -469,3 +469,5 @@ Prosistel: overlap del controllore (°)	Prosistel: juhtseadme ülekate (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Juhtseadme menüüs määratud (0 = puudub). Juhtseade loeb 0…359 ja valib pöörde ise; YA-ROT jälgib 0 läbimist ja näitab OVERLAP
 overlap: impostalo in Rotore	ülekate: määra jaotises Rootor
 oltre 360 = escursione totale (500 → 140)	üle 360 = kogu pöördeulatus (500 → 140)
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Arvuti, kus rotctld töötab (127.0.0.1 = see) ja selle TCP-port, vaikimisi 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	Nimekiri uueneb ka ise, kui avad rippmenüü

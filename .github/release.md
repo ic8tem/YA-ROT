@@ -1,5 +1,9 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.1**:
+- **porte seriali aggiornate da sole**: l'elenco si rilegge ogni volta che apri la tendina (adattatori USB collegati o tolti); su Linux e Mac compaiono anche /dev/ttyUSB*, /dev/ttyACM*, /dev/serial/by-id e /dev/cu.usb*; su Linux e Mac la porta di serie non è più «COM3» ma il primo adattatore USB trovato;
+- **primo avvio con rotctld**: scegliendo «rotctld (Hamlib in rete)» al posto di porta e baud compaiono indirizzo e porta TCP.
+
 **Novità della 0.7.0**:
 - **icona con l'azimut** nell'area di notifica di Windows, nell'area di stato di Linux e nella barra dei menu del Mac: numero dell'azimut colorato (blu, arancio in overlap, rosso con un avviso, grigio se il rotore è scollegato), suggerimento con rotore e bersaglio, menu completo (STOP, Park, ±10°, memorie, zone, beacon, inseguimento, striscia, mappa, impostazioni, log, chiudi); l'azimut compare anche nel titolo, quindi sul pulsante della barra delle applicazioni;
 - **la mappa è la finestra del primo avvio**, poi YA-ROT chiede se aggiungere la **finestra ancorata a lato** (verticale o orizzontale), che resta aperta insieme alla mappa; nuova opzione **finestra a lato mobile**: stessa misura, si sposta dove vuoi senza agganciarsi ai bordi;

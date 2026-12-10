@@ -472,3 +472,5 @@ Prosistel: overlap del controllore (°)	Prosistel: перекрытие конт
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Заданное в меню контроллера (0 = нет). Контроллер читает 0…359 и сам выбирает оборот; YA-ROT отслеживает переход через 0 и показывает OVERLAP
 overlap: impostalo in Rotore	перекрытие: задайте в разделе Поворотное устройство
 oltre 360 = escursione totale (500 → 140)	больше 360 = полный диапазон (500 → 140)
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Компьютер, где работает rotctld (127.0.0.1 = этот), и его TCP-порт, по умолчанию 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	Список обновляется и сам при открытии выпадающего меню

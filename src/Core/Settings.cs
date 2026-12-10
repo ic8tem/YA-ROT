@@ -269,7 +269,9 @@ namespace YaRot
         void Fix()
         {
             Continental ??= new MapProfile(); World ??= new MapProfile { RadiusKm = 20015, RingKm = 2500, Grid = "campi", HighDetail = false };
-            Rotor ??= new RotorSettings(); Udp ??= new UdpSettings(); Sectors ??= new List<Sector>(); Presets ??= new List<Preset>();
+            Rotor ??= new RotorSettings();
+            // su Linux e Mac «COM3» non esiste: si propone il primo adattatore USB trovato
+            if (!OperatingSystem.IsWindows() && Rotor.Port.StartsWith("COM", StringComparison.OrdinalIgnoreCase)) Rotor.Port = SerialPorts.Default(); Udp ??= new UdpSettings(); Sectors ??= new List<Sector>(); Presets ??= new List<Preset>();
             World.RadiusKm = Math.Max(1000, Math.Min(20015, World.RadiusKm));
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));

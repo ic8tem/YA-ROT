@@ -472,3 +472,5 @@ Prosistel: overlap del controllore (°)	Prosistel：控制器重叠角（°）
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	控制器菜单中设置的值（0 = 无）。控制器读取 0…359 并自行选择圈数；YA-ROT 跟踪经过 0 的情况并显示 OVERLAP
 overlap: impostalo in Rotore	重叠角：请在“转台”中设置
 oltre 360 = escursione totale (500 → 140)	大于 360 = 总范围（500 → 140）
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	运行 rotctld 的电脑（127.0.0.1 = 本机）及其 TCP 端口，默认 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	打开下拉列表时列表也会自动刷新

@@ -469,3 +469,5 @@ Prosistel: overlap del controllore (°)	Prosistel: تداخل المتحكم (°
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	القيمة المضبوطة في قائمة المتحكم (0 = لا شيء). يقرأ المتحكم 0…359 ويختار الدورة بنفسه؛ يتابع YA-ROT المرور عبر 0 ويعرض OVERLAP
 overlap: impostalo in Rotore	التداخل: اضبطه في الدوّار
 oltre 360 = escursione totale (500 → 140)	أكثر من 360 = المدى الكلي (500 → 140)
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	الحاسوب الذي يعمل عليه rotctld (127.0.0.1 = هذا) ومنفذ TCP الخاص به، افتراضيًا 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	تتحدث القائمة تلقائيًا أيضًا عند فتح القائمة المنسدلة

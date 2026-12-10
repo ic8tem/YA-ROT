@@ -103,10 +103,9 @@ namespace YaRot
             var lang = U.Combo(langs, L.All[Math.Max(0, L.IndexOf(L.Code))][1], 220);
             var panel = new StationPanel(s, http);
             var type = U.Combo(Rotor.Types, Rotor.Types.FirstOrDefault(t => t == s.Rotor.Type) ?? Rotor.Types[0], 220);
-            var ports = new List<string>();
-            try { ports.AddRange(System.IO.Ports.SerialPort.GetPortNames().Distinct().OrderBy(x => x)); } catch { }
-            if (!ports.Contains(s.Rotor.Port)) ports.Insert(0, s.Rotor.Port);
-            var port = U.Combo(ports, s.Rotor.Port, 120);
+            var port = SerialPorts.Combo(s.Rotor.Port, OperatingSystem.IsWindows() ? 120 : 220);
+            // rotctld (Hamlib in rete): al posto di porta e baud, indirizzo e porta TCP
+            var host = U.Box(s.Rotor.Host, 160, "127.0.0.1"); var tcp = U.Box(s.Rotor.TcpPort.ToString(), 70, "4533");
             var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, s.Rotor.Baud.ToString(), 100);
             var auto = U.Check("Collega il rotore all'avvio", true);
             string[] stops = { "Sud passante (fine corsa a Nord, di serie)", "Nord passante (fine corsa a Sud)" };
@@ -114,6 +113,10 @@ namespace YaRot
             string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
             var view = U.Combo(views, s.View == "verticale" ? views[1] : s.View == "mappa" ? views[2] : views[0], 220); view.ItemTemplate = U.TrTemplate;
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220); theme.ItemTemplate = U.TrTemplate;
+            var serRow = U.Field("Porta seriale e baud", U.Row(port, baud));
+            var netRow = U.Field("rotctld: indirizzo e porta", U.Row(host, tcp), "Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533");
+            void Vis() { bool net = (type.SelectedItem as string ?? "").StartsWith("rotctld"); serRow.IsVisible = !net; netRow.IsVisible = net; }
+            Vis(); type.SelectionChanged += (_, _) => Vis();
             var err = U.Lbl("", 12, false, Pal.Red);
             var ok = U.Pill("Fatto", () =>
             {
@@ -122,6 +125,8 @@ namespace YaRot
                 if (lang.SelectedIndex >= 0) { s.Language = L.All[lang.SelectedIndex][0]; L.Init(s.Language); }
                 s.Rotor.Type = type.SelectedItem as string ?? s.Rotor.Type;
                 s.Rotor.Port = port.SelectedItem as string ?? s.Rotor.Port;
+                s.Rotor.Host = string.IsNullOrWhiteSpace(host.Text) ? "127.0.0.1" : host.Text.Trim();
+                s.Rotor.TcpPort = int.TryParse(tcp.Text, out int tp) && tp > 0 && tp < 65536 ? tp : 4533;
                 s.Rotor.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : s.Rotor.Baud;
                 s.AutoConnect = auto.IsChecked == true;
                 s.Rotor.NorthPassing = stopSide.SelectedIndex == 1;
@@ -150,7 +155,8 @@ namespace YaRot
                                 panel),
                             U.Card("Rotore",
                                 U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"),
-                                U.Field("Porta seriale e baud", U.Row(port, baud)),
+                                serRow,
+                                netRow,
                                 U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord"), auto,
                                 U.Lbl("Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.", 11.5, false, Pal.Muted)),
                             U.Card("Aspetto", U.Field("Tema", theme)),

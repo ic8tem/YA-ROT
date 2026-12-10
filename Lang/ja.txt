@@ -472,3 +472,5 @@ Prosistel: overlap del controllore (°)	Prosistel：コントローラーのオ�
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	コントローラーのメニューで設定した値（0 = なし）。コントローラーは 0…359 を読み、周回を自分で選びます。YA-ROT は 0 の通過を追跡して OVERLAP を表示します
 overlap: impostalo in Rotore	オーバーラップ：「ローテーター」で設定してください
 oltre 360 = escursione totale (500 → 140)	360 超 = 全回転範囲（500 → 140）
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	rotctld が動いているコンピューター（127.0.0.1 = このPC）とその TCP ポート、既定は 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	ドロップダウンを開くとリストも自動で更新されます

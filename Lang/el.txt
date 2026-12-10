@@ -469,3 +469,5 @@ Prosistel: overlap del controllore (°)	Prosistel: επικάλυψη του ε�
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Αυτή που έχει οριστεί στο μενού του ελεγκτή (0 = καμία). Ο ελεγκτής διαβάζει 0…359 και επιλέγει μόνος τη στροφή· το YA-ROT παρακολουθεί το πέρασμα από το 0 και δείχνει OVERLAP
 overlap: impostalo in Rotore	επικάλυψη: ορίστε την στο Περιστροφέας
 oltre 360 = escursione totale (500 → 140)	πάνω από 360 = συνολικό εύρος (500 → 140)
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Ο υπολογιστής όπου τρέχει το rotctld (127.0.0.1 = αυτός) και η θύρα TCP του, προεπιλογή 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	Η λίστα ενημερώνεται και μόνη της όταν ανοίγετε το αναπτυσσόμενο μενού
