@@ -21,3 +21,11 @@ De izquierda a derecha: **reloj azimutal** con mapa estilizado y lóbulos; azimu
 
 ## Vistas y módulos
 En **Ajustes › Vistas y módulos** eliges la vista al iniciar, los bordes y el tamaño de las barras. Los **módulos** se apagan: satélites, Luna/Sol/radiofuentes, propagación, órdenes UDP y FT8, horizonte del terreno, placa de relés. Lo apagado no aparece y no descarga nada.
+
+## Icono en el área de notificación
+
+YA-ROT muestra un icono con el azimut en el área de notificación de Windows, el área de estado de Linux o la barra de menús del Mac. El color indica el estado: azul normal, naranja en overlap, rojo con un aviso, gris con el rotor desconectado. Un clic trae la ventana al frente; el menú tiene STOP, Aparcar, ±10°, memorias, zonas, balizas, seguimiento, franja, mapa, ajustes, log y Cerrar. El azimut aparece también en el botón de la barra de tareas. Se desactiva en Ajustes › Vistas y módulos.
+
+## Ventana lateral junto al mapa
+
+Con la vista «Ventana con el mapa» la franja (vertical u horizontal) puede quedar abierta, anclada a un lado de la pantalla: Ajustes › Vistas y módulos › «Con el mapa, también la ventana lateral». Con «La ventana lateral se mueve libremente» la franja mantiene su tamaño pero se arrastra donde quieras, sin anclarse a los bordes.

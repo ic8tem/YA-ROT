@@ -31,3 +31,11 @@ From left to right:
 In **Settings › Views and modules** choose the view at start-up and the strip edges.
 
 **Modules** can be switched off when not needed: satellites, Moon/Sun/radio sources, propagation, UDP and FT8 commands, terrain horizon, relay board. What is off is not shown and downloads nothing.
+
+## Notification area icon
+
+YA-ROT shows an icon with the azimuth in the Windows notification area, the Linux status area or the Mac menu bar. Its colour shows the state: blue normal, orange in overlap, red with a warning, grey with the rotator disconnected. A click brings the window to the front; the menu has STOP, Park, ±10°, memories, zones, beacons, tracking, strip, map, settings, log and Close. The azimuth also appears on the taskbar button. Switch it off in Settings › Views and modules.
+
+## Side window together with the map
+
+With the «Map window» view the strip (vertical or horizontal) can stay open, docked at one side of the screen: Settings › Views and modules › «With the map, also the side window». With «The side window moves freely» the strip keeps its size but can be dragged anywhere, without snapping to the edges.

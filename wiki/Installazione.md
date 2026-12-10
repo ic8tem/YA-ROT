@@ -25,3 +25,7 @@ sudo usermod -aG dialout $USER
 Serve il .NET 8 SDK.
 - Windows: `compila.bat`, oppure `avvia.bat` che compila al primo avvio. Per Windows 7: `compila_win7.bat`.
 - Linux, Raspberry, Mac: `./compila.sh`.
+
+## Aggiornamento automatico
+
+YA-ROT controlla ogni 5 minuti se c'è una versione nuova. Dopo l'installazione si chiude e si riapre da solo (Windows, Linux e Mac), aspettando che la copia vecchia abbia finito, parcheggio compreso.

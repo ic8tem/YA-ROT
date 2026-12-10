@@ -27,3 +27,7 @@ Al primo avvio il programma scarica anche alcuni dati da internet: le coste e i 
   - **Preset**;
   - **Sole e Luna**.
 - **In basso**: l'ora UTC, gli ascolti UDP attivi e l'ultimo messaggio.
+
+## Mappa e finestra a lato
+
+Dopo le prime impostazioni si apre la finestra con la mappa; YA-ROT chiede poi se aggiungere la finestra ancorata a lato dello schermo (verticale o orizzontale) e se deve potersi spostare liberamente. Si cambia in ogni momento in Impostazioni › Viste e moduli.

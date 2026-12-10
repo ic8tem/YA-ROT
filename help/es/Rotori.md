@@ -27,3 +27,7 @@ Los protocolos están reescritos en C# a partir de los drivers de [Hamlib](https
 - **Lectura de posición**: cada cuántos milisegundos se consulta el controlador (1000 por defecto).
 - **Corrección de azimut**: se suma al azimut leído si el norte del rotor no es el norte verdadero.
 - **Umbral de seguimiento**: en seguimiento el rotor solo se mueve si el desvío supera este valor.
+
+## Prosistel con overlap
+
+Los controladores Prosistel leen y aceptan siempre 0…359° y eligen ellos mismos la vuelta en la zona de overlap. En Ajustes › Rotor escribe el overlap configurado en el menú del controlador: YA-ROT sigue el paso por 0, muestra el recorrido real (por ejemplo 0…450°) y el recuadro OVERLAP. Con 0 la franja recuerda configurarlo.

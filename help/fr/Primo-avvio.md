@@ -16,3 +16,7 @@ Au premier démarrage, le programme télécharge aussi quelques données : côte
 - **À gauche** : la carte.
 - **À droite**, de haut en bas : **Antenne** (azimut et élévation lus, champ de saisie, STOP, ±10°, Parking), **Lobe de l'antenne**, **Chercher une station**, **Poursuite**, **Depuis d'autres programmes**, **Zones** et **Relais**, **Soleil et Lune**.
 - **En bas** : l'heure UTC, les écoutes UDP actives et le dernier message.
+
+## Carte et fenêtre latérale
+
+Après les premiers réglages, la fenêtre avec la carte s'ouvre ; YA-ROT demande ensuite s'il faut ajouter la fenêtre ancrée sur le côté de l'écran (verticale ou horizontale) et si elle doit pouvoir se déplacer librement. Modifiable à tout moment dans Réglages › Vues et modules.

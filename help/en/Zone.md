@@ -22,3 +22,11 @@ YA-ROT recognises your **continent** from **cty.dat** (AD1C) using your callsign
 | Oceania and Pacific | YB Jakarta, DU Manila, VK2 Sydney, VK3 Melbourne, ZL1 Auckland, VK4 Brisbane | VK6 Perth, ZL2 Wellington, KH6 Hawaii, 3D2 Fiji, FK New Caledonia, 5W Samoa |
 
 Stations on other continents get these DX directions: UA3A, DL, I0, G, K2, K6, PY2, LU·A, LU·X, ZS1, HZ, BY1, JA1, VK2, ZL1.
+
+## Quick pointing
+
+Six user buttons, always at the top (map and strips). An empty button («1 +») is filled with one click: it stores the point chosen on the map or in the search, otherwise the antenna's current azimuth. When filled, a click points. Right-click: «Save the current point here» or «Clear the button». Keyboard: Ctrl+1…6.
+
+## Cities of my country
+
+The most populous cities of your country become pills (at the bottom of the zones box; in the strips with the «Cities» button). The list comes from Natural Earth and is downloaded once into Dati/; the country is taken from the locator or chosen in Settings › Zones, where you also choose how many cities to show. Cities less than 25 km from the station are not shown.

@@ -36,3 +36,7 @@ Il programma ti dice il motivo:
 - **Lettura posizione**: ogni quanti millisecondi si interroga il controllore (predefinito 1000).
 - **Correzione azimut**: si somma all'azimut letto. Serve se il nord del rotore non coincide con il nord vero.
 - **Scarto per inseguire**: in inseguimento il rotore si muove solo quando lo scarto supera questo valore. Così non si consuma il motore.
+
+## Prosistel con overlap
+
+I controllori Prosistel leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. In Impostazioni › Rotore scrivi l'overlap impostato nel menu del controllore: YA-ROT segue il passaggio per lo 0, mostra l'escursione vera (per esempio 0…450°) e il riquadro OVERLAP. Con 0 la striscia ricorda di impostarlo.

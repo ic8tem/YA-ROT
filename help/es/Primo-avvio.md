@@ -16,3 +16,7 @@ En el primer inicio el programa descarga también algunos datos: costas y fronte
 - **A la izquierda**: el mapa.
 - **A la derecha**, de arriba abajo: **Antena** (azimut y elevación leídos, campo para escribir, STOP, ±10°, Aparcar), **Lóbulo de la antena**, **Buscar una estación**, **Seguimiento**, **Desde otros programas**, **Zonas** y **Relés**, **Sol y Luna**.
 - **Abajo**: hora UTC, escuchas UDP activas y último mensaje.
+
+## Mapa y ventana lateral
+
+Tras los primeros ajustes se abre la ventana con el mapa; luego YA-ROT pregunta si añadir la ventana anclada al lado de la pantalla (vertical u horizontal) y si debe poder moverse libremente. Se cambia cuando quieras en Ajustes › Vistas y módulos.

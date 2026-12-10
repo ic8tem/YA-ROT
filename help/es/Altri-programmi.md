@@ -16,3 +16,7 @@ En AirScout, **Options › Track**: elige la salida UDP **«AirScout»** (puerto
 Un doble clic en una decodificación de WSJT-X, JTDX, NBMODES-IC8TEM o MSHV escribe indicativo y localizador del DX en el archivo de estado. YA-ROT lo lee cada segundo, muestra la estación en verde y, con **«Girar hacia la estación elegida»**, gira la antena respetando sectores prohibidos y recorrido. Si falta el localizador lo busca en el CALL3.TXT. La frecuencia mueve los **relés de banda**. Para **MSHV** añade en los ajustes la carpeta de su `mshv_status.txt`.
 
 La escucha UDP en el puerto 2237 está apagada por defecto; con una dirección multicast como 224.0.0.1 se comparte el puerto. Con **«Aceptar órdenes»** apagado, YA-ROT muestra lo que llega sin mover la antena.
+
+## Control externo rotctld (Hamlib)
+
+YA-ROT hace de servidor rotctld en el puerto TCP 4533 (Ajustes › UDP y FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG y los demás programas Hamlib leen la posición y mandan el rotor, sea cual sea. En Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost, puerto 4533. Comandos: p, P az el, S, K, M, _, \dump_state. Por defecto solo desde este PC; hay una opción para la red local. Si el rotor es también un rotctld en el puerto 4533 de este PC, YA-ROT usa el 4534.

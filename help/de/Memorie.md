@@ -19,3 +19,7 @@ Esc/Leertaste = STOP · ←/→ = −10°/+10° (Umschalt ±1°) · P = Parken �
 
 ## Nachtdesigns und 4K
 Designs **Rote Nacht (Shack)** und **Gedimmte Nacht**; die Kartenschrift wächst mit dem Fenster (Faktor 0,7…2,5 einstellbar); die senkrechte Leiste ist in Breite, Höhe und Position einstellbar.
+
+## Speicher aus dem Fenster
+
+Die Taste «★ +» (Karte und Leisten) legt einen Speicher mit dem auf der Karte gewählten Punkt oder, falls keiner gewählt ist, mit dem aktuellen Azimut an. Rechtsklick auf einen Speicher: «Speicher entfernen».

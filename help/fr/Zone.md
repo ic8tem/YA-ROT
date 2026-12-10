@@ -20,3 +20,11 @@ YA-ROT reconnaît votre **continent** dans le **cty.dat** (AD1C) d'après l'indi
 | Afrique | SU Le Caire, 5N Lagos, 9Q Kinshasa, ZS6 Johannesburg, 5Z Nairobi, CN Casablanca | ZS1 Le Cap, 6W Dakar |
 | Asie | JA1 Tokyo, VU2 New Delhi, BY4 Shanghai, BY1 Pékin, S2 Dacca, HL Séoul | HZ Arabie, 4X Tel Aviv, A6 Dubaï, HS Bangkok, 9V Singapour, UA9 Novossibirsk, UA0 Vladivostok |
 | Océanie et Pacifique | YB Jakarta, DU Manille, VK2 Sydney, VK3 Melbourne, ZL1 Auckland, VK4 Brisbane | VK6 Perth, ZL2 Wellington, KH6 Hawaï, 3D2 Fidji, FK Nouvelle-Calédonie, 5W Samoa |
+
+## Pointages rapides
+
+Six boutons au choix, toujours en tête (carte et bandes). Un bouton vide («1 +») se remplit d'un clic : il mémorise le point choisi sur la carte ou dans la recherche, sinon l'azimut actuel. Rempli, un clic pointe. Clic droit : «Enregistrer ici le point actuel» ou «Vider le bouton». Clavier : Ctrl+1…6.
+
+## Villes de mon pays
+
+Les villes les plus peuplées de votre pays deviennent des boutons (en bas du cadre des zones ; dans les bandes avec le bouton «Villes»). La liste vient de Natural Earth et se télécharge une fois dans Dati/ ; le pays se déduit du locator ou se choisit dans Réglages › Zones, avec le nombre de villes. Les villes à moins de 25 km de la station n'apparaissent pas.

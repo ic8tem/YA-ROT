@@ -16,3 +16,7 @@ Descarga el paquete adecuado de la página Releases (github.com/ic8tem/YA-ROT/re
 - **Windows**: el instalador pone el programa en `C:\YA-ROT` sin pedir derechos de administrador.
 - **Mac**: arrastra la carpeta YA-ROT a Aplicaciones; la primera vez clic derecho en YA-ROT.app › Abrir, porque el programa no está firmado por Apple.
 - **Linux**: los paquetes instalan en `/opt/YA-ROT` con entrada en el menú. Para el puerto serie añade tu usuario al grupo `dialout`: `sudo usermod -aG dialout $USER`
+
+## Actualización automática
+
+YA-ROT busca una versión nueva cada 5 minutos. Tras la instalación se cierra y se vuelve a abrir solo (Windows, Linux y Mac), esperando a que la copia antigua termine, aparcamiento incluido.

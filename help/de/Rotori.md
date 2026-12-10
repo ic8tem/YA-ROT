@@ -27,3 +27,7 @@ Die Protokolle sind aus den [Hamlib](https://github.com/Hamlib/Hamlib)-Treibern 
 - **Positionsabfrage**: alle wie viele Millisekunden das Steuergerät abgefragt wird (Standard 1000).
 - **Azimutkorrektur**: wird zum gelesenen Azimut addiert, wenn der Rotor-Nordpunkt nicht der wahre Norden ist.
 - **Nachführschwelle**: bei der Nachführung bewegt sich der Rotor nur, wenn die Abweichung diesen Wert überschreitet.
+
+## Prosistel mit Overlap
+
+Prosistel-Steuergeräte lesen und akzeptieren immer 0…359° und wählen die Umdrehung im Overlap selbst. Trage unter Einstellungen › Rotor den im Menü des Steuergeräts eingestellten Overlap ein: YA-ROT verfolgt den Durchgang durch 0, zeigt den echten Drehbereich (zum Beispiel 0…450°) und das OVERLAP-Feld. Bei 0 erinnert die Leiste daran.

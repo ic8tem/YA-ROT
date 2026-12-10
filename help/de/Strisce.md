@@ -21,3 +21,11 @@ Von links nach rechts: **Azimut-Uhr** mit stilisierter Karte und Antennenkeulen;
 
 ## Ansichten und Module
 In **Einstellungen › Ansichten und Module** wählst du die Ansicht beim Start, die Ränder der Leisten und ihre Größe. **Module** lassen sich abschalten: Satelliten, Mond/Sonne/Radioquellen, Ausbreitung, UDP- und FT8-Befehle, Horizont aus dem Gelände, Relaiskarte. Was ausgeschaltet ist, wird nicht angezeigt und lädt nichts herunter.
+
+## Symbol im Infobereich
+
+YA-ROT zeigt ein Symbol mit dem Azimut im Infobereich von Windows, im Statusbereich von Linux oder in der Menüleiste des Mac. Die Farbe zeigt den Zustand: blau normal, orange im Overlap, rot bei einer Warnung, grau bei getrenntem Rotor. Ein Klick holt das Fenster nach vorne; das Menü bietet STOP, Parken, ±10°, Speicher, Zonen, Baken, Nachführung, Leiste, Karte, Einstellungen, Log und Beenden. Der Azimut steht auch auf der Taskleistenschaltfläche. Abschaltbar unter Einstellungen › Ansichten und Module.
+
+## Seitenfenster zusammen mit der Karte
+
+Mit der Ansicht «Kartenfenster» kann die Leiste (senkrecht oder waagerecht) am Bildschirmrand angedockt offen bleiben: Einstellungen › Ansichten und Module › «Mit der Karte auch das Seitenfenster». Mit «Das Seitenfenster lässt sich frei verschieben» behält die Leiste ihre Größe, lässt sich aber überallhin ziehen, ohne an den Rändern einzurasten.

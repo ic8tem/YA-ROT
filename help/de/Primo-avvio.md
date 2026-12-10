@@ -16,3 +16,7 @@ Beim ersten Start lädt das Programm auch einige Daten aus dem Internet: Küsten
 - **Links**: die Karte.
 - **Rechts**, von oben nach unten: **Antenne** (gelesener Azimut und Elevation, Eingabefeld, STOP, ±10°, Parken), **Antennenkeule**, **Station suchen**, **Nachführung**, **Von anderen Programmen**, **Zonen** und **Relais**, **Sonne und Mond**.
 - **Unten**: UTC-Zeit, aktive UDP-Empfänger und die letzte Meldung.
+
+## Karte und Seitenfenster
+
+Nach den ersten Einstellungen öffnet sich das Kartenfenster; dann fragt YA-ROT, ob das am Bildschirmrand angedockte Fenster (senkrecht oder waagerecht) dazukommen soll und ob es frei verschiebbar sein soll. Jederzeit änderbar unter Einstellungen › Ansichten und Module.

@@ -27,3 +27,7 @@ Quando in WSJT-X, JTDX, NBMODES-IC8TEM o MSHV fai doppio clic su una decodifica,
 L'ascolto UDP sulla porta 2237 è spento di serie, per non togliere i pacchetti ad altri programmi. Se lo accendi, puoi usare un indirizzo multicast come 224.0.0.1 per condividere la porta.
 
 Con **«Accetta i comandi»** spento, YA-ROT mostra cosa arriva ma non muove l'antenna.
+
+## Controllo esterno rotctld (Hamlib)
+
+YA-ROT fa da server rotctld sulla porta TCP 4533 (Impostazioni › UDP e FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib leggono la posizione e comandano il rotore, qualunque esso sia. In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost, porta 4533. Comandi: p, P az el, S, K, M, _, \dump_state. Di serie accetta solo da questo PC; c'è l'opzione per la rete locale. Se anche il rotore è un rotctld sulla 4533 di questo PC, YA-ROT usa la 4534.

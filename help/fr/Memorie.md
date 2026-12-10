@@ -19,3 +19,7 @@ Avec **Envoyer la position de l'antenne à N1MM Logger+**, YA-ROT renvoie l'azim
 
 ## Thèmes de nuit et 4K
 Thèmes **Nuit rouge (shack)** et **Nuit atténuée** ; le texte de la carte grandit avec la fenêtre (facteur 0,7…2,5) ; le bandeau vertical se règle en largeur, hauteur et position.
+
+## Mémoires depuis la fenêtre
+
+Le bouton «★ +» (carte et bandes) ajoute une mémoire avec le point choisi sur la carte ou, à défaut, l'azimut actuel. Clic droit sur une mémoire : «Retirer la mémoire».

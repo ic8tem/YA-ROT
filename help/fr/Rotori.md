@@ -27,3 +27,7 @@ Les protocoles sont réécrits en C# d'après les pilotes [Hamlib](https://githu
 - **Lecture de la position** : intervalle d'interrogation du contrôleur (1000 ms par défaut).
 - **Correction d'azimut** : ajoutée à l'azimut lu si le nord du rotor n'est pas le nord vrai.
 - **Écart de poursuite** : en poursuite, le rotor ne bouge que si l'écart dépasse cette valeur.
+
+## Prosistel avec overlap
+
+Les contrôleurs Prosistel lisent et acceptent toujours 0…359° et choisissent eux-mêmes le tour dans la zone d'overlap. Dans Réglages › Rotor, indiquez l'overlap réglé dans le menu du contrôleur : YA-ROT suit le passage par 0, affiche le débattement réel (par exemple 0…450°) et le cadre OVERLAP. Avec 0, la bande rappelle de le régler.

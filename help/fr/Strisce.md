@@ -21,3 +21,11 @@ De gauche à droite : **horloge azimutale** avec carte stylisée et lobes ; azim
 
 ## Vues et modules
 Dans **Paramètres › Vues et modules** choisissez la vue au démarrage, les bords et la taille des bandeaux. Les **modules** se désactivent : satellites, Lune/Soleil/radiosources, propagation, commandes UDP et FT8, horizon du terrain, carte relais. Ce qui est désactivé n'apparaît pas et ne télécharge rien.
+
+## Icône dans la zone de notification
+
+YA-ROT affiche une icône avec l'azimut dans la zone de notification de Windows, la zone d'état de Linux ou la barre des menus du Mac. La couleur indique l'état : bleu normal, orange en overlap, rouge avec un avertissement, gris rotor déconnecté. Un clic ramène la fenêtre au premier plan ; le menu propose STOP, Parking, ±10°, mémoires, zones, balises, poursuite, bande, carte, réglages, journal et Fermer. L'azimut apparaît aussi sur le bouton de la barre des tâches. Désactivable dans Réglages › Vues et modules.
+
+## Fenêtre latérale avec la carte
+
+Avec la vue «Fenêtre avec la carte», la bande (verticale ou horizontale) peut rester ouverte, ancrée sur un côté de l'écran : Réglages › Vues et modules › «Avec la carte, aussi la fenêtre latérale». Avec «La fenêtre latérale se déplace librement», la bande garde sa taille mais se déplace où vous voulez, sans s'accrocher aux bords.

@@ -23,3 +23,7 @@ On first start the program also downloads some data from the internet: coastline
   - **Zones** and **Relays**;
   - **Sun and Moon**.
 - **Bottom**: UTC time, active UDP listeners and the last message.
+
+## Map and side window
+
+After the first settings the map window opens; YA-ROT then asks whether to add the window docked at the side of the screen (vertical or horizontal) and whether it should move freely. Change it at any time in Settings › Views and modules.

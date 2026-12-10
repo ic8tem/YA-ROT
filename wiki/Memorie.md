@@ -38,3 +38,7 @@ Mentre scrivi in un campo valgono solo Esc e F1.
 - In **Impostazioni › Stazione › Tema** ci sono **Notte rossa (shack)**, con rossi e ambra scuri su nero, e **Notte attenuata**, con grigi caldi a basso contrasto.
 - Sulla mappa grande le scritte crescono da sole con la finestra; in **Memorie e altro** si aggiunge un fattore da 0,7 a 2,5.
 - La **striscia verticale** si regola come quella orizzontale: larghezza dal bordo interno, altezza dal bordo basso, posizione trascinando la testata (si aggancia vicino ai bordi destro e sinistro).
+
+## Memorie dalla finestra
+
+Il pulsante «★ +» (nella mappa e nelle strisce) aggiunge una memoria con il punto scelto sulla mappa o, se non c'è, l'azimut attuale. Tasto destro su una memoria: «Togli la memoria».

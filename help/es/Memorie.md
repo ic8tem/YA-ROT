@@ -19,3 +19,7 @@ Esc/Espacio = STOP · ←/→ = −10°/+10° (Mayús ±1°) · P = aparcar · A
 
 ## Temas nocturnos y 4K
 Temas **Noche roja (shack)** y **Noche atenuada**; el texto del mapa crece con la ventana (factor 0,7…2,5); la barra vertical se ajusta en ancho, alto y posición.
+
+## Memorias desde la ventana
+
+El botón «★ +» (mapa y franjas) añade una memoria con el punto elegido en el mapa o, si no hay, el azimut actual. Clic derecho en una memoria: «Quitar la memoria».

@@ -1,5 +1,16 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.0**:
+- **icona con l'azimut** nell'area di notifica di Windows, nell'area di stato di Linux e nella barra dei menu del Mac: numero dell'azimut colorato (blu, arancio in overlap, rosso con un avviso, grigio se il rotore è scollegato), suggerimento con rotore e bersaglio, menu completo (STOP, Park, ±10°, memorie, zone, beacon, inseguimento, striscia, mappa, impostazioni, log, chiudi); l'azimut compare anche nel titolo, quindi sul pulsante della barra delle applicazioni;
+- **la mappa è la finestra del primo avvio**, poi YA-ROT chiede se aggiungere la **finestra ancorata a lato** (verticale o orizzontale), che resta aperta insieme alla mappa; nuova opzione **finestra a lato mobile**: stessa misura, si sposta dove vuoi senza agganciarsi ai bordi;
+- **6 pulsanti di puntamento a scelta** (Puntamenti rapidi): vuoti si riempiono con un clic con il punto scelto sulla mappa o l'azimut attuale; tasto destro per salvarne un altro o svuotarli; Ctrl+1…6; **memorie create dalla finestra** con «★ +» e tolte con il tasto destro;
+- **città della propria nazione** come pillole (le più popolose, elenco Natural Earth), anche nelle strisce con il pulsante «Città»; la nazione si ricava dal locatore o si sceglie in Impostazioni › Zone;
+- **controllo esterno rotctld** (protocollo di rete Hamlib, porta TCP 4533): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib leggono la posizione e comandano YA-ROT, qualunque rotore ci sia dietro; provato a ogni compilazione con il vero rotctl di Hamlib;
+- **Prosistel con overlap**: si indica l'overlap impostato nel controllore; YA-ROT segue il passaggio per lo 0, mostra l'escursione vera e OVERLAP;
+- **aggiornamento**: controllo delle versioni nuove ogni 5 minuti; dopo l'installazione YA-ROT **si chiude e si riapre da solo** (Windows, Linux e Mac), aspettando che la copia vecchia abbia finito il parcheggio;
+- **37 lingue complete come YA-NEC**: tradotti tutti i testi dell'interfaccia, impostazioni comprese;
+- i pulsanti della finestra con la mappa partono alla pressione: con mappa e striscia aperte insieme su Windows il clic non va più perso.
+
 **Novità della 0.6.0**:
 - **beacon da 50 MHz a 47 GHz**, soprattutto dai 1296 MHz in su (elenco IARU Regione 1): finestra con mappa e filtri per banda, pallino pieno se raggiungibile e vuoto se dietro l'orizzonte del terreno o oltre la portata, un clic punta; nelle strisce i pulsanti **Zone / Beacon**; beacon personali e importazione da file (anche dalla pagina IARU salvata dal browser);
 - **rotore nord passante o sud passante** (fine corsa a Sud o a Nord): con il fine corsa a Sud da 283° a 87° si passa per il Nord, anche con i settori vietati; si sceglie nel primo avvio e in Impostazioni › Rotore;

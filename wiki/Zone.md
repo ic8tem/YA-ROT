@@ -24,3 +24,11 @@ YA-ROT riconosce il tuo **continente** dal **cty.dat** (AD1C) in base al nominat
 | Oceania e Pacifico | YB Giacarta, DU Manila, VK2 Sydney, VK3 Melbourne, ZL1 Auckland, VK4 Brisbane | VK6 Perth, ZL2 Wellington, KH6 Hawaii, 3D2 Figi, FK Nuova Caledonia, 5W Samoa |
 
 Agli altri continenti si propongono come DX: UA3A, DL, I0, G, K2, K6, PY2, LU·A, LU·X, ZS1, HZ, BY1, JA1, VK2, ZL1.
+
+## Puntamenti rapidi
+
+Sei pulsanti a scelta, sempre in cima (mappa e strisce). Un pulsante vuoto («1 +») si riempie con un clic: memorizza il punto scelto sulla mappa o nella ricerca, altrimenti l'azimut attuale dell'antenna. Pieno, un clic punta. Tasto destro: «Salva qui il punto attuale» o «Svuota il pulsante». Da tastiera Ctrl+1…6.
+
+## Città della mia nazione
+
+Le città più popolose della propria nazione diventano pillole (in fondo al riquadro delle zone; nelle strisce con il pulsante «Città»). L'elenco viene da Natural Earth e si scarica una volta in Dati/; la nazione si ricava dal locatore o si sceglie in Impostazioni › Zone, dove si decide anche quante città mostrare. Le città a meno di 25 km dalla stazione non compaiono.
