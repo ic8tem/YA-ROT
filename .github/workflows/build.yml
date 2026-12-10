@@ -37,6 +37,8 @@ jobs:
   pacchetti:
     if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
     runs-on: ${{ matrix.os }}
+    # 0.7.1: se GitHub non assegna un Mac (code lunghe o guasti), Windows e Linux escono lo stesso; il Mac si aggiunge rilanciando
+    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     strategy:
       fail-fast: false
       matrix:
@@ -84,7 +86,7 @@ jobs:
   # Installatori costruiti dagli zip appena compilati.
   # Windows: setup.exe con Inno Setup (C:\YA-ROT, senza amministratore); Linux: .deb e .rpm (/opt/YA-ROT); Mac: .dmg.
   installatori-windows:
-    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    if: always() && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
     needs: [ pacchetti ]
     runs-on: windows-latest
     steps:
@@ -123,7 +125,7 @@ jobs:
 
   # Come YA-MS e YA-NEC. Pacchetti per architettura, ciascuno sul suo runner (l'AppImage ARM64 si costruisce su un processore ARM).
   installatori-linux:
-    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    if: always() && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
     needs: [ pacchetti ]
     strategy:
       fail-fast: false
@@ -178,9 +180,10 @@ jobs:
           path: dist/*
 
   installatori-mac:
-    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    if: always() && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
     needs: [ pacchetti ]
     runs-on: macos-latest
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -203,7 +206,7 @@ jobs:
           path: dist/*
 
   release:
-    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release'
+    if: always() && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release') && needs.installatori-windows.result == 'success' && needs.installatori-linux.result == 'success'
     needs: [ pacchetti, installatori-windows, installatori-linux, installatori-mac ]
     runs-on: ubuntu-latest
     steps:
