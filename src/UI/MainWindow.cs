@@ -27,7 +27,7 @@ namespace YaRot
         double? _lastRotAz;
         public string Band = "";
         public double FreqMHz;
-        bool _quit;
+        bool _quit, _started;
         /// <summary>Si alza ogni secondo e a ogni lettura del rotore: le strisce si aggiornano.</summary>
         public event Action Refreshed;
         Horizon Hz = Horizon.Load();
@@ -83,6 +83,10 @@ namespace YaRot
 
             Opened += async (_, _) =>
             {
+                // Avalonia rilancia Opened ogni volta che la finestra nascosta torna visibile (clic su «Mappa» dalla striscia):
+                // l'avvio va fatto una volta sola, altrimenti riapriva la striscia e nascondeva di nuovo la mappa
+                if (_started) return;
+                _started = true;
                 if (TestMapSwitch) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; }
                 if (!S.FirstRunDone && !Screenshots)
                 {
