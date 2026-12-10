@@ -125,7 +125,7 @@ namespace YaRot
                 s.Rotor.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : s.Rotor.Baud;
                 s.AutoConnect = auto.IsChecked == true;
                 s.Rotor.NorthPassing = stopSide.SelectedIndex == 1;
-                s.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
+                s.View = "mappa";   // 0.7.0: al primo avvio la finestra principale è la mappa; la finestra a lato si chiede subito dopo
                 s.Schema = Math.Max(0, theme.SelectedIndex); Pal.Load(s.Schema);
                 s.FirstRunDone = true; s.Save();
                 DiagLog.Write("primo avvio", $"{s.Call} {s.Locator} · lingua {s.Language} · rotore {s.Rotor.Type} {s.Rotor.Port} {s.Rotor.Baud} · vista {s.View} · tema {s.Schema}");
@@ -153,7 +153,7 @@ namespace YaRot
                                 U.Field("Porta seriale e baud", U.Row(port, baud)),
                                 U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord"), auto,
                                 U.Lbl("Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.", 11.5, false, Pal.Muted)),
-                            U.Card("Aspetto", U.Field("Vista all'avvio", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"), U.Field("Tema", theme)),
+                            U.Card("Aspetto", U.Field("Tema", theme)),
                             err, bottom
                         }
                     }

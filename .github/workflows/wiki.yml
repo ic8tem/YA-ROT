@@ -34,7 +34,20 @@ jobs:
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
           # prova: avvio normale con la striscia e clic su Mappa (segnalazione di un utente)
           rm -f pub/YA-ROT/Dati/YA-ROT.json pub/YA-ROT/Dati/errori.txt
-          timeout 120 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-mappa && echo "uscita: 0" || echo "uscita: $?"
+          sudo apt-get install -y -qq libhamlib-utils > /dev/null || true
+          ( timeout 120 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-mappa && echo "uscita: 0" || echo "uscita: $?" ) &
+          sleep 9
+          # controllo esterno rotctld (0.7.0): il vero rotctl di Hamlib (modello 2 = NET rotctl) e un client a mano
+          echo "--- rotctl"; for c in "_" "p" "P 123 0" "S" "K"; do timeout 5 rotctl -m 2 -r 127.0.0.1:4533 $c 2>&1 | sed "s/^/[$c] /"; done
+          echo "--- socket"; python3 -c "
+          import socket
+          s=socket.create_connection(('127.0.0.1',4533),3); s.settimeout(2)
+          for c in ['\\dump_state','+\\get_pos','P 200.5 0','+\\get_info','q']:
+              s.sendall((c+'\n').encode()); import time; time.sleep(0.3)
+              try: print(repr(c), '->', repr(s.recv(4000).decode()))
+              except Exception as e: print(repr(c), '->', e)
+          " || true
+          wait
           cat pub/YA-ROT/Dati/prova-mappa.txt 2>/dev/null || echo "prova-mappa.txt mancante"
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || echo "nessun errore"
           cat pub/YA-ROT/Dati/log/*.log 2>/dev/null | tail -60 || true

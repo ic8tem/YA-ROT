@@ -67,8 +67,18 @@ Name: "{autodesktop}\YA-ROT"; Filename: "{app}\YA-ROT.exe"; WorkingDir: "{app}";
 [Run]
 Filename: "{app}\YA-ROT.exe"; Description: "{cm:LaunchProgram,YA-ROT}"; Flags: nowait postinstall skipifsilent
 ; aggiornamento automatico (setup silenzioso lanciato da YA-ROT): a fine installazione si riapre il programma
-Filename: "{app}\YA-ROT.exe"; Flags: nowait; Check: WizardSilent
+; dalla 0.7.0 YA-ROT passa /NORELAUNCH e si riapre con il suo script, dopo essersi chiuso del tutto
+Filename: "{app}\YA-ROT.exe"; Flags: nowait; Check: RiapriDopoAggiornamento
 
 [UninstallDelete]
 ; si tolgono solo i file temporanei; impostazioni e modelli dell'utente in Dati\ restano (l'utente li cancella se vuole)
 Type: filesandordirs; Name: "{app}\Dati\tmp"
+
+[Code]
+function RiapriDopoAggiornamento: Boolean;
+var i: Integer;
+begin
+  Result := WizardSilent;
+  for i := 1 to ParamCount do
+    if CompareText(ParamStr(i), '/NORELAUNCH') = 0 then Result := False;
+end;

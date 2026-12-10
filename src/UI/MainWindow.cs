@@ -16,6 +16,7 @@ namespace YaRot
         public readonly AppSettings S;
         public readonly RotorController Rot;
         readonly Listeners Udp = new Listeners();
+        readonly RotctldServer Rctl = new RotctldServer();
         readonly StatusFileWatcher StatusFiles = new StatusFileWatcher();
         public readonly MapData Data = new MapData();
         public readonly Satellites Sats = new Satellites();
@@ -87,6 +88,10 @@ namespace YaRot
             Rot.Changed += () => Dispatcher.UIThread.Post(UpdateRotor);
             Rot.Trace += t => Dispatcher.UIThread.Post(() => Log("rotore: " + t, false));
             Udp.Position = () => (Rot.GeoAz, Rot.El);
+            Rctl.Position = () => (Rot.GeoAz, Rot.El);
+            Rctl.Range = () => Rot.Range;
+            Rctl.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
+            Rctl.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
             Udp.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
             Udp.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
             StatusFiles.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
@@ -105,15 +110,18 @@ namespace YaRot
                 {
                     var fr = new FirstRunWindow(S, Http);
                     await fr.ShowDialog(this);
-                    if (fr.Done) { BuildUi(); Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale"); }
+                    if (fr.Done) { _askSide = true; BuildUi(); Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale"); }
                     Map.Rebuild();
                 }
                 if (S.ModUdp) Udp.Start(S.Udp);
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
+                StartRotctld();
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
+                if (_askSide) await AskSideStrip();
                 if (!Screenshots && S.View != "mappa") ShowStrip();
+                else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
                 if (TestMapSwitch)
                 {
                     await Task.Delay(4000);
@@ -139,8 +147,14 @@ namespace YaRot
                     if (owner != null) await w.ShowDialog(owner); else { w.Show(); return; }
                     if (w.Install && Updater.RunSetup(pkg)) Quit();
                 });
-                Updater.Ready += v => Dispatcher.UIThread.Post(() =>
-                    new UpdateWindow(L.F("YA-ROT {0} installato", v), L.T("La versione nuova entra in funzione al prossimo avvio di YA-ROT."), L.T("OK"), false).Show());
+                // Linux e Mac: installata la versione nuova, YA-ROT si chiude e si riapre (o più tardi, se si preferisce)
+                Updater.Ready += v => Dispatcher.UIThread.Post(async () =>
+                {
+                    var w = new UpdateWindow(L.F("YA-ROT {0} installato", v), L.T("YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano."), L.T("Riavvia adesso"), true);
+                    var owner = IsVisible ? this : (Window)_strip;
+                    if (owner != null) await w.ShowDialog(owner); else { w.Show(); return; }
+                    if (w.Install && Updater.Relaunch()) Quit();
+                });
                 Updater.Available += (v, manual) => Dispatcher.UIThread.Post(async () =>
                 {
                     var w = new UpdateWindow(L.F("È disponibile YA-ROT {0}", v), L.T("Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download."), L.T("Apri la pagina"), true);
@@ -157,7 +171,9 @@ namespace YaRot
                 timer.Start();
                 var maps = Data.LoadAsync(Http, S.Map.HighDetail);
                 var sats = S.ModSatellites ? Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, false) : Task.CompletedTask;
-                if (Screenshots) { await Task.WhenAll(maps, sats); await TakeScreenshots(); }
+                Cities.Changed += () => Dispatcher.UIThread.Post(() => { if (Cities.All.Count > 0) { BuildUi(); _strip?.Rebuild(); } });
+                var cities = S.CitiesShow || Screenshots ? Cities.LoadAsync(Http) : Task.CompletedTask;
+                if (Screenshots) { await Task.WhenAll(maps, sats, cities); await TakeScreenshots(); }
                 else await maps;
             };
             Closing += (_, e) =>
@@ -169,6 +185,7 @@ namespace YaRot
                 if (double.IsFinite(Width) && Width > 0) S.WinW = Width; if (double.IsFinite(Height) && Height > 0) S.WinH = Height;
                 S.Save();
                 Udp.Stop();
+                Rctl.Stop();
                 ParkBeforeExit();
                 try { _tray?.Dispose(); } catch { }
                 Rot.Dispose();
@@ -404,13 +421,50 @@ namespace YaRot
                 b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                 mem.Children.Add(b);
             }
+            // città della propria nazione (0.7.0)
+            var cityWrap = new WrapPanel();
+            string country = "";
+            if (S.CitiesShow && Locator.TryParse(S.Locator, out var meC))
+            {
+                country = Cities.CountryFor(S, meC);
+                foreach (var c in Cities.ForStation(S, meC))
+                {
+                    var cc = c;
+                    var b = U.Pill(c.Name, () => GoCity(cc), false, null, $"{Geo.Azimuth(meC, c.Pos):0}° · {Geo.DistKm(meC, c.Pos):0} km");
+                    b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
+                    cityWrap.Children.Add(b);
+                }
+            }
+            bool cities = cityWrap.Children.Count > 0;
             var addMem = U.Pill("★ +", AddMemory, false, null, "Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)");
             addMem.Margin = new Thickness(0, 0, 4, 4); addMem.Padding = new Thickness(9, 2);
             mem.Children.Add(addMem);
             return U.Card("Zone di puntamento", U.Lbl("Memorie", 11.5, true, Pal.Muted), mem,
                 U.Row(U.Pill("Beacon…", () => BeaconWindow.Open(this), false, null, "Beacon 50 MHz … 47 GHz (B)"), U.Pill("Taratura…", () => CalibrationWindow.Open(this), false, null, "Taratura guidata del rotore (T)")),
                 U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
-                U.Lbl("DX", 11.5, true, Pal.Muted), Wrap(Zones.Dx(cont, S.ZonesShown)), cbOther);
+                U.Lbl("DX", 11.5, true, Pal.Muted), Wrap(Zones.Dx(cont, S.ZonesShown)), cbOther,
+                cities ? U.Lbl(country, 11.5, true, Pal.Muted) : null, cities ? cityWrap : null);
+        }
+
+        /// <summary>Server rotctld: se anche il rotore è un rotctld sulla stessa porta di questo PC, si usa la porta successiva.</summary>
+        void StartRotctld()
+        {
+            Rctl.Stop();
+            if (!S.ModUdp || !S.Udp.RotctldEnabled || Screenshots) return;
+            int port = S.Udp.RotctldPort + (Instance.N - 1) * 10;
+            bool clash = S.Rotor.Type.StartsWith("rotctld") && S.Rotor.TcpPort == port && (S.Rotor.Host == "127.0.0.1" || S.Rotor.Host == "localhost" || S.Rotor.Host == "::1");
+            if (clash) port++;
+            Rctl.Start(port, S.Udp.RotctldLan);
+            if (Rctl.Error != "") Alert(Rctl.Error);
+            else Log(L.F("rotctld in ascolto sulla porta TCP {0}", port) + (clash ? " " + L.T("(la 4533 la usa il rotore)") : ""), false);
+        }
+
+        public void GoCity(City c)
+        {
+            if (!Locator.TryParse(S.Locator, out var me)) return;
+            double az = Geo.Azimuth(me, c.Pos), km = Geo.DistKm(me, c.Pos);
+            if (lblSearch != null) SetPoint(c.Pos, az, km, "", c.Name);
+            GoTarget(az, null, c.Name);
         }
 
         public void GoZone(Zone z)
@@ -435,6 +489,42 @@ namespace YaRot
             Hide();
         }
 
+        /// <summary>0.7.0: finestra a lato (verticale o orizzontale) aperta insieme alla mappa, che resta la finestra principale.</summary>
+        public void ShowSideStrip()
+        {
+            if (S.SideStrip == "" || S.View != "mappa") return;
+            DiagLog.Write("vista", "mappa con la finestra a lato " + S.SideStrip + (S.StripFloat ? " (mobile)" : ""));
+            try { _strip?.CloseForSwitch(); } catch { }
+            _strip = new StripWindow(this);
+            var mine = _strip;
+            _strip.Closed += (_, _) => { if (_strip == mine) _strip = null; };   // chiusa la finestra a lato, la mappa resta
+            _strip.Show();
+        }
+
+        /// <summary>Primo avvio: la mappa è la finestra principale, poi si chiede se aggiungere la finestra a lato.</summary>
+        async Task AskSideStrip()
+        {
+            var w = new Window
+            {
+                Title = "YA-ROT", Width = 470, SizeToContent = SizeToContent.Height, CanResize = false,
+                WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = Pal.B(Pal.Back)
+            };
+            string pick = "";
+            var flt = U.Check("Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)", false);
+            void Choose(string v) { pick = v; w.Close(); }
+            var sp = new StackPanel { Spacing = 10, Margin = new Thickness(18, 14) };
+            sp.Children.Add(U.Lbl("Vuoi anche la finestra ancorata a lato dello schermo?", 15, true, Pal.Fore));
+            sp.Children.Add(U.Lbl("Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.", 12.5, false, Pal.Muted));
+            sp.Children.Add(flt);
+            var row = U.Row(U.Pill("Sì, verticale", () => Choose("verticale"), true), U.Pill("Sì, orizzontale", () => Choose("orizzontale")), U.Pill("No, solo la mappa", () => Choose("")));
+            row.HorizontalAlignment = HorizontalAlignment.Right;
+            sp.Children.Add(row);
+            w.Content = sp;
+            await w.ShowDialog(this);
+            S.SideStrip = pick; S.StripFloat = flt.IsChecked == true; S.Save();
+            DiagLog.Write("primo avvio", "finestra a lato: " + (pick == "" ? "no" : pick) + (S.StripFloat ? " (mobile)" : ""));
+        }
+
         public void ShowMapWindow(bool keepStrip)
         {
             DiagLog.Write("vista", "finestra con la mappa" + (keepStrip ? " (striscia aperta)" : ""));
@@ -449,6 +539,7 @@ namespace YaRot
         // ============================================================ icona nell'area di notifica (Windows, Linux, macOS)
 
         Tray _tray;
+        bool _askSide;
         string _lastTitleAz = "";
         public bool HasAlert => _alert != "";
         public bool StripVisible => _strip != null && _strip.IsVisible;
@@ -477,7 +568,7 @@ namespace YaRot
         /// <summary>Clic sull'icona: porta davanti la striscia o la mappa (e la riapre se era nascosta).</summary>
         public void ToggleFromTray()
         {
-            if (S.View == "mappa") { ShowMapWindow(true); return; }
+            if (S.View == "mappa") { ShowMapWindow(true); if (S.SideStrip != "" && _strip == null) ShowSideStrip(); return; }
             if (_strip == null) ShowStrip();
             else { if (!_strip.IsVisible) _strip.Show(); _strip.Activate(); }
         }
@@ -1257,11 +1348,16 @@ namespace YaRot
             if (w.RotorChanged && wasConnected) { Rot.Disconnect(); Rot.Connect(); }
             Udp.Stop();
             if (S.ModUdp) Udp.Start(S.Udp);
+            StartRotctld();
             if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
             StartRelays();
             BuildUi();
             StartTray();
-            if (S.View == "mappa") { if (_strip != null) ShowMapWindow(false); }
+            if (S.View == "mappa")
+            {
+                if (S.SideStrip != "") { ShowMapWindow(true); ShowSideStrip(); }
+                else if (_strip != null) ShowMapWindow(false);
+            }
             else if (_strip == null) ShowStrip();
             else _strip.Redock();
             Map.Hz = Hz;

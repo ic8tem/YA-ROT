@@ -46,7 +46,10 @@ namespace YaRot
                 BorderThickness = new Thickness(1), BorderBrush = Pal.B(accent || back.HasValue ? back ?? Pal.Accent : Pal.PillBorder),
                 Background = Pal.B(back ?? (accent ? Pal.Accent : Pal.Pill)),
                 Foreground = Pal.B(accent || back.HasValue ? Pal.Rgb(255, 255, 255) : Pal.PillFore),
-                VerticalAlignment = VerticalAlignment.Center
+                VerticalAlignment = VerticalAlignment.Center,
+                // 0.7.0: il comando parte alla pressione, non al rilascio: con due finestre aperte su Windows il rilascio
+                // a volte non arrivava al pulsante e il clic andava perso
+                ClickMode = ClickMode.Press
             };
             if (accent || back.HasValue) b.Classes.Add("accento");
             if (tip != null) ToolTip.SetTip(b, L.T(tip));

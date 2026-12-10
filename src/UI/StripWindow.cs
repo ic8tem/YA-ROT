@@ -48,7 +48,7 @@ namespace YaRot
             // tasto destro sulla striscia: le stesse azioni dei pulsanti, compresa l'uscita
             MenuItem Mi(string t, Action a) { var mi = new MenuItem { Header = L.T(t) }; mi.Click += (_, _) => a(); return mi; }
             ContextMenu = new ContextMenu { ItemsSource = new object[] {
-                Mi("Mappa", () => M.ShowMapWindow(false)), Mi("Impostazioni", M.OpenSettings), Mi("Aiuto", () => HelpWindow.Open(S, this)),
+                Mi("Mappa", () => M.ShowMapWindow(Side)), Mi("Impostazioni", M.OpenSettings), Mi("Aiuto", () => HelpWindow.Open(S, this)),
                 Mi("Misure di serie della striscia", ResetSize), Mi("Beacon", () => BeaconWindow.Open(M)), Mi("Taratura del rotore", () => CalibrationWindow.Open(M)),
                 Mi("Apri il file di log", DiagLog.Open), new Separator(), Mi("Chiudi YA-ROT", M.Quit) } };
             // posizionamento all'apertura e di nuovo dopo un attimo: Windows aggiorna la scala quando la finestra arriva sul monitor
@@ -62,7 +62,9 @@ namespace YaRot
             Closed += (_, _) => m.Refreshed -= OnRefresh;
         }
 
-        bool Vertical => S.View == "verticale";
+        bool Vertical => S.View == "verticale" || (S.View == "mappa" && S.SideStrip == "verticale");
+        /// <summary>Finestra a lato aperta insieme alla mappa (0.7.0).</summary>
+        bool Side => S.View == "mappa" && S.SideStrip != "";
 
         /// <summary>
         /// Pixel fisici per unità di Avalonia DI QUESTA finestra. Su Windows con monitor 4K e ridimensionamento al 150-200% la scala
@@ -172,8 +174,9 @@ namespace YaRot
             S.StripWPx = w >= full - 4 ? 0 : Math.Max(300, w);
             S.StripXPx = S.StripWPx == 0 ? -1 : Math.Max(0, Position.X - wa.X);
             // vicino al bordo alto o basso (entro 40 px) si aggancia, altrimenti resta dove l'hai lasciata
-            int snap = (int)Math.Round(40 * k);
-            if (Position.Y - wa.Y <= snap) { S.StripEdgeH = "alto"; S.StripYPx = -1; }
+            int snap = S.StripFloat ? -1 : (int)Math.Round(40 * k);   // mobile: nessun aggancio ai bordi
+            if (S.StripFloat) { S.StripYPx = Math.Max(0, Position.Y - wa.Y); if (S.StripWPx > 0) S.StripXPx = Math.Max(0, Position.X - wa.X); }
+            else if (Position.Y - wa.Y <= snap) { S.StripEdgeH = "alto"; S.StripYPx = -1; }
             else if (wa.Bottom - (Position.Y + hp) <= snap) { S.StripEdgeH = "basso"; S.StripYPx = -1; }
             else S.StripYPx = Position.Y - wa.Y;
             M.S.Save();
@@ -196,8 +199,9 @@ namespace YaRot
             S.StripVWPx = w;
             S.StripVHPx = h >= fullH - 4 ? 0 : Math.Max(300, h);
             S.StripVYPx = S.StripVHPx == 0 ? -1 : Math.Max(0, Position.Y - wa.Y);
-            int snap = (int)Math.Round(40 * k);
-            if (Position.X - wa.X <= snap) { S.StripEdgeV = "sinistra"; S.StripVXPx = -1; }
+            int snap = S.StripFloat ? -1 : (int)Math.Round(40 * k);
+            if (S.StripFloat) { S.StripVXPx = Math.Max(0, Position.X - wa.X); if (S.StripVHPx > 0) S.StripVYPx = Math.Max(0, Position.Y - wa.Y); }
+            else if (Position.X - wa.X <= snap) { S.StripEdgeV = "sinistra"; S.StripVXPx = -1; }
             else if (wa.Right - (Position.X + wp) <= snap) { S.StripEdgeV = "destra"; S.StripVXPx = -1; }
             else S.StripVXPx = Position.X - wa.X;
             M.S.Save();
@@ -215,6 +219,7 @@ namespace YaRot
 
         Control Grip(Cursor cur, WindowEdge edge, double w, double h, HorizontalAlignment ha, VerticalAlignment va)
         {
+            if (S.StripFloat) return new Border { Width = 0, Height = 0, IsVisible = false };   // mobile: stessa misura, niente maniglie
             var b = new Border { Width = w, Height = h, HorizontalAlignment = ha, VerticalAlignment = va, Background = Brushes.Transparent, Cursor = cur };
             ToolTip.SetTip(b, L.T("Trascina per cambiare la misura; doppio clic per tornare alla misura di serie"));
             PixelPoint start = default; PixelPoint pos0 = default; Size size0 = default; bool drag = false;
@@ -259,7 +264,8 @@ namespace YaRot
 
         void Switch(string view)
         {
-            S.View = view;
+            if (Side) S.SideStrip = view; else S.View = view;
+            S.Save();
             Rebuild();
             Dock();
         }
@@ -297,7 +303,7 @@ namespace YaRot
                 if (Vertical) b.Width = Math.Floor((StripVW - 18) / 2) - 4;
                 return b;
             }
-            bool beaconMode = S.StripPanel == "beacon";
+            bool beaconMode = S.StripPanel == "beacon", cityMode = S.StripPanel == "citta" && S.CitiesShow;
             // memorie personali (prima di tutto)
             if (!beaconMode)
                 for (int i = 0; i < S.Memories.Count; i++)
@@ -321,7 +327,17 @@ namespace YaRot
                 }
                 if (wp.Children.Count == 0) wp.Children.Add(U.Lbl("Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri", 11, false, Pal.Muted));
             }
-            foreach (var z in beaconMode ? new List<Zone>() : zones)
+            // città della propria nazione al posto delle zone
+            if (cityMode)
+            {
+                foreach (var c in Cities.ForStation(S, me))
+                {
+                    var cc = c;
+                    wp.Children.Add(Small($"{c.Name} {Geo.Azimuth(me, c.Pos):0}°", () => M.GoCity(cc), false, $"{c.Name} · {Geo.DistKm(me, c.Pos):0} km"));
+                }
+                if (wp.Children.Count == 0) wp.Children.Add(U.Lbl(Cities.Status != "" ? Cities.Status : "Nessuna città: attivale in Impostazioni › Zone", 11, false, Pal.Muted));
+            }
+            foreach (var z in beaconMode || cityMode ? new List<Zone>() : zones)
             {
                 var zz = z;
                 var b = U.Pill($"{z.Prefix} {Geo.Azimuth(me, z.Pos):0}°", () => M.GoZone(zz), false, null, $"{z.City} · {Geo.DistKm(me, z.Pos):0} km");
@@ -330,10 +346,11 @@ namespace YaRot
                 wp.Children.Add(b);
             }
             var others = Zones.Others(cont, S.ZonesShown);
-            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode, MinHeight = 23 };
+            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode && !cityMode, MinHeight = 23 };
             // interruttore Zone / Beacon e apertura della finestra dei beacon
             panelSwitch = U.Row(
-                Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode),
+                Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode && !cityMode),
+                S.CitiesShow ? Small2("Città", () => { S.StripPanel = "citta"; S.Save(); Rebuild(); }, cityMode) : null,
                 Small2("Beacon", () => { S.StripPanel = "beacon"; S.Save(); Rebuild(); }, beaconMode),
                 Small2("…", () => BeaconWindow.Open(M), false),
                 Small2("★+", M.AddMemory, false));

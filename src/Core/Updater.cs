@@ -264,13 +264,52 @@ namespace YaRot
                     try { File.Delete(pkg); File.Delete(pkg + ".ok"); } catch { }
                     return false;
                 }
-                var psi = new ProcessStartInfo(pkg, "/SILENT /SUPPRESSMSGBOXES /NORESTART /NOCANCEL /CLOSEAPPLICATIONS /DIR=\"" + AppDir + "\"") { UseShellExecute = true };
-                Process.Start(psi);
+                // 0.7.0: uno script nascosto aspetta che YA-ROT sia chiuso (parcheggio compreso), installa e lo riapre;
+                // il setup non lo riapre da sé (/NORELAUNCH), così non partono due copie e non resta il blocco dell'istanza
+                int pid = Environment.ProcessId;
+                string exe = Path.Combine(AppDir, "YA-ROT.exe");
+                string inst = Instance.N > 1 ? " --istanza " + Instance.N : "";
+                string cmd = Path.Combine(UpdDir, "riavvio.cmd");
+                File.WriteAllText(cmd, string.Join("\r\n", new[]
+                {
+                    "@echo off", "chcp 65001 >nul",
+                    ":attesa",
+                    $"tasklist /FI \"PID eq {pid}\" 2>nul | find \"{pid}\" >nul",
+                    "if not errorlevel 1 (ping -n 2 127.0.0.1 >nul & goto attesa)",
+                    $"start \"\" /wait \"{pkg}\" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /NOCANCEL /NORELAUNCH /DIR=\"{AppDir}\"",
+                    $"start \"\" \"{exe}\"{inst}", ""
+                }), new System.Text.UTF8Encoding(false));
+                Process.Start(new ProcessStartInfo("cmd.exe", "/c \"" + cmd + "\"") { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden });
                 try { File.WriteAllText(Path.Combine(UpdDir, "applicato.txt"), L.F("aggiornato da {0} a {1} il {2}", Current, Path.GetFileName(pkg).Split('-')[2], DateTime.Now.ToString("dd/MM/yyyy HH:mm"))); } catch { }
                 Set(L.F("installazione avviata: {0}", Path.GetFileName(pkg)));
                 return true;
             }
             catch (Exception ex) { Set(L.F("il setup non è partito: {0}", ex.Message)); return false; }
+        }
+
+        /// <summary>Linux e Mac: dopo l'installazione YA-ROT si riapre da sé (la copia nuova aspetta che questa sia chiusa).</summary>
+        public static bool Relaunch()
+        {
+            try
+            {
+                var exe = Environment.ProcessPath;
+                if (string.IsNullOrEmpty(exe) || !File.Exists(exe)) return false;
+                var psi = new ProcessStartInfo(exe) { UseShellExecute = false, WorkingDirectory = AppDir };
+                psi.ArgumentList.Add("--attendi-pid"); psi.ArgumentList.Add(Environment.ProcessId.ToString(CultureInfo.InvariantCulture));
+                if (Instance.N > 1) { psi.ArgumentList.Add("--istanza"); psi.ArgumentList.Add(Instance.N.ToString(CultureInfo.InvariantCulture)); }
+                Process.Start(psi);
+                return true;
+            }
+            catch (Exception ex) { Set(L.F("riavvio non riuscito: {0}", ex.Message)); return false; }
+        }
+
+        /// <summary>--attendi-pid N: aspetta (al massimo 2 minuti, il parcheggio può durare) che la copia precedente sia chiusa.</summary>
+        public static void WaitForPrevious(string[] args)
+        {
+            int i = Array.IndexOf(args, "--attendi-pid");
+            if (i < 0 || i + 1 >= args.Length || !int.TryParse(args[i + 1], out int pid)) return;
+            try { using var p = Process.GetProcessById(pid); p.WaitForExit(120000); } catch { }
+            Thread.Sleep(300);
         }
 
         static void Install(string pkg, string oldV, string newV)
@@ -316,7 +355,7 @@ namespace YaRot
 #endif
                     }
                     File.WriteAllText(Path.Combine(UpdDir, "applicato.txt"), L.F("aggiornato da {0} a {1} il {2}", oldV, newV, DateTime.Now.ToString("dd/MM/yyyy HH:mm")));
-                    Set(L.F("versione {0} installata: entra in funzione al prossimo avvio di YA-ROT", newV));
+                    Set(L.F("versione {0} installata: YA-ROT si chiude e si riapre", newV));
                     Stop();
                     if (_announced != newV) { _announced = newV; try { Ready?.Invoke(newV); } catch { } }
                 }

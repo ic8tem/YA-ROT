@@ -98,6 +98,7 @@ namespace YaRot
         public bool WsjtForward = false; public string WsjtForwardAddress = "127.0.0.1"; public int WsjtForwardPort = 2238;
         public bool FollowWsjtDx = false;   // ruota da solo verso il DX scelto in WSJT-X
         public bool AcceptRemote = true;    // i comandi da UDP e dai file di stato muovono il rotore
+        public bool RotctldEnabled = true; public int RotctldPort = 4533; public bool RotctldLan = false;   // 0.7.0: server rotctld (Hamlib)
         // file di stato dei programmi FT8 (wsjtx_status.txt di WSJT-X, JTDX, NBMODES-IC8TEM; mshv_status.txt di MSHV)
         public bool StatusFilesEnabled = true;
         public List<string> StatusFiles = new List<string>();
@@ -153,7 +154,12 @@ namespace YaRot
         public RelaySettings Relay = new RelaySettings();
         public string Language = "";               // vuoto = quella del sistema
         public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio
-        public List<string> ZonesShown = new List<string>();   // vuoto = zone di serie (le più popolose del proprio continente e le DX)
+        public List<string> ZonesShown = new List<string>();
+        public string SideStrip = "";                 // 0.7.0: con la vista "mappa", finestra a lato insieme: "" | verticale | orizzontale
+        public bool StripFloat = false;               // 0.7.0: la finestra a lato si sposta liberamente, stessa misura, senza aggancio ai bordi
+        public bool CitiesShow = true;                // 0.7.0: città della propria nazione come pillole (Natural Earth)
+        public int CitiesCount = 12;
+        public string CitiesCountry = "";             // vuoto = dalla posizione del locatore   // vuoto = zone di serie (le più popolose del proprio continente e le DX)
         public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
         public double HorizonClosedDeg = 1.0;      // oltre questa elevazione l'orizzonte si considera chiuso
         public List<Sector> Sectors = new List<Sector>();

@@ -118,9 +118,14 @@ namespace YaRot
             var edgeV = U.Combo(new[] { "destra", "sinistra" }, S.StripEdgeV, 100);
             var dialKm = Text(S.DialRadiusKm <= 0 ? "0" : N(S.DialRadiusKm), 90);
             var showKm = U.Check("Scrivi la distanza in km nell'orologio", S.DialShowKm);
+            string[] sides = { "Nessuna", "Verticale", "Orizzontale" };
+            var side = U.Combo(sides, S.SideStrip == "verticale" ? sides[1] : S.SideStrip == "orizzontale" ? sides[2] : sides[0], 160); side.ItemTemplate = U.TrTemplate;
+            var floatS = U.Check("La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)", S.StripFloat);
             var stripH = Text(S.StripHPx.ToString(), 70); var stripW = Text(S.StripWPx.ToString(), 70);
             sp.Children.Add(U.Card("Vista all'avvio",
                 U.Field("Vista", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"),
+                U.Field("Con la mappa, anche la finestra a lato", side, "Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa"),
+                floatS,
                 U.Field("Striscia orizzontale sul bordo", edgeH),
                 U.Field("Striscia verticale sul bordo", edgeV),
                 U.Field("Striscia orizzontale: altezza e larghezza (px)", U.Row(stripH, U.Lbl("×", 12), stripW), "Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola"),
@@ -138,6 +143,7 @@ namespace YaRot
             _save.Add(() =>
             {
                 S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
+                S.SideStrip = side.SelectedIndex == 1 ? "verticale" : side.SelectedIndex == 2 ? "orizzontale" : ""; S.StripFloat = floatS.IsChecked == true;
                 S.StripEdgeH = edgeH.SelectedItem as string ?? "basso"; S.StripEdgeV = edgeV.SelectedItem as string ?? "destra";
                 int sh = (int)D(stripH, 108), sw = (int)D(stripW, 0);
                 if (sh != S.StripHPx || sw != S.StripWPx) { S.StripHPx = Math.Max(80, Math.Min(260, sh)); S.StripWPx = sw < 300 ? 0 : sw; if (S.StripWPx == 0) S.StripXPx = -1; }
@@ -205,6 +211,24 @@ namespace YaRot
             // le spunte mostrano l'elenco in uso: tutte con l'elenco completo, quelle scelte con «le mie», altrimenti quelle di serie
             var shown = S.ZoneSet == "completo" ? Zones.All.Select(Zones.Key).ToList()
                       : S.ZoneSet == "mio" && S.ZonesShown.Count > 0 ? S.ZonesShown : Zones.Defaults(S.Continent != "" ? S.Continent : auto);
+            // città della propria nazione (Natural Earth, scaricate una volta)
+            var cShow = U.Check("Mostra le città della mia nazione come pillole", S.CitiesShow);
+            var cCount = U.Box(S.CitiesCount.ToString(CultureInfo.InvariantCulture), 60, "12");
+            var countries = new List<string> { L.T("Automatica (dal locatore)") };
+            countries.AddRange(Cities.Countries());
+            var cCountry = U.Combo(countries, S.CitiesCountry != "" && countries.Contains(S.CitiesCountry) ? S.CitiesCountry : countries[0], 300);
+            string autoCountry = Locator.TryParse(S.Locator, out var meC) ? Cities.CountryNear(meC) : "";
+            sp.Children.Add(U.Card("Città della mia nazione", cShow,
+                U.Field("Quante (le più popolose)", cCount),
+                U.Field("Nazione", cCountry),
+                U.Lbl(Cities.All.Count == 0 ? (Cities.Status != "" ? Cities.Status : L.T("L'elenco delle città (Natural Earth) si scarica al primo uso.")) :
+                    L.F("Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.", autoCountry), 11.5, false, Pal.Muted)));
+            _save.Add(() =>
+            {
+                S.CitiesShow = cShow.IsChecked == true;
+                if (int.TryParse(cCount.Text, out int n)) S.CitiesCount = Math.Clamp(n, 1, 60);
+                S.CitiesCountry = cCountry.SelectedIndex <= 0 ? "" : cCountry.SelectedItem as string ?? "";
+            });
             var initial = new HashSet<string>(shown);
             var checks = new List<(Zone z, CheckBox c)>();
             foreach (var g in Zones.All.GroupBy(z => z.Cont))
@@ -425,6 +449,13 @@ namespace YaRot
                 U.Field("AirScout", U.Row(air, airP), "In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione"),
                 U.Lbl("AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.", 11.5, false, Pal.Muted)));
 
+            var rc = U.Check("Server rotctld (Hamlib)", u.RotctldEnabled); var rcP = Text(u.RotctldPort.ToString(), 70);
+            var rcLan = U.Check("Accetta anche dagli altri PC della rete", u.RotctldLan);
+            sp.Children.Add(U.Card("Controllo esterno rotctld (TCP)",
+                U.Field("Porta TCP", U.Row(rc, rcP), "Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano"),
+                rcLan,
+                U.Lbl("In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).", 11.5, false, Pal.Muted)));
+
             var ws = U.Check("Ascolta WSJT-X / JTDX / MSHV in UDP", u.WsjtEnabled);
             var wsA = Text(u.WsjtAddress, 130); var wsP = Text(u.WsjtPort.ToString(), 70);
             var fw = U.Check("Ripeti i pacchetti verso", u.WsjtForward); var fwA = Text(u.WsjtForwardAddress, 130); var fwP = Text(u.WsjtForwardPort.ToString(), 70);
@@ -443,6 +474,7 @@ namespace YaRot
             {
                 int P(TextBox t, int d) => int.TryParse(t.Text, out int v) && v > 0 && v < 65536 ? v : d;
                 u.PstEnabled = pst.IsChecked == true; u.PstPort = P(pstP, 12000);
+                u.RotctldEnabled = rc.IsChecked == true; u.RotctldPort = P(rcP, 4533); u.RotctldLan = rcLan.IsChecked == true;
                 u.N1mmEnabled = n1.IsChecked == true; u.N1mmPort = P(n1P, 12040);
                 u.WinTestEnabled = wt.IsChecked == true; u.WinTestPort = P(wtP, 9871);
                 u.AirScoutEnabled = air.IsChecked == true; u.AirScoutPort = P(airP, 9872);
