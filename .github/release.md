@@ -33,6 +33,7 @@ Prima versione pubblica (0.1.0, sperimentale):
 | Qualsiasi Linux ARM64 (AppImage) | [YA-ROT-@VER@-aarch64.AppImage](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-aarch64.AppImage) | [YA-ROT-@VER@-linux-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-arm64.tar.gz) |
 | Alpine / musl x64 | - | [YA-ROT-@VER@-alpine-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-alpine-x64.tar.gz) |
 | Alpine / musl ARM64 | - | [YA-ROT-@VER@-alpine-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-alpine-arm64.tar.gz) |
+| FreeBSD amd64 (sperimentale, non verificato) | - | [YA-ROT-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 **Installatori:** Windows `setup.exe` in `C:\YA-ROT` senza diritti di amministratore (menu Start, desktop, disinstallazione da App installate; impostazioni e dati restano in `C:\YA-ROT\Dati`); `.deb`, `.rpm`, Arch (`sudo pacman -U ./ya-rot-...pkg.tar.zst`) e Slackware (da root `installpkg ya-rot-...txz`) in `/opt/YA-ROT` con il comando `ya-rot` e la voce nel menu (si aggiornano con il gestore dei pacchetti); AppImage: si rende eseguibile e si avvia, al primo avvio copia il programma in `~/YA-ROT` (si aggiorna scaricando il nuovo AppImage); `.dmg` per Mac: trascina la cartella YA-ROT in Applicazioni.
 

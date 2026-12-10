@@ -202,9 +202,57 @@ jobs:
           name: installatori-mac
           path: dist/*
 
+  # FreeBSD amd64 (SPERIMENTALE, NON VERIFICATO), aggiunto il 10/12/2026 su richiesta di IC8TEM, come YA-MS, E-LAYER ANALYZER e YAEC.
+  # (Claude) Microsoft non distribuisce .NET per FreeBSD: si usa il .NET della comunita' (pkg install dotnet, oggi 10.x, solo amd64).
+  # Pacchetto "dipendente dal framework" (YA-ROT.dll + script di avvio), con RollForward=Major per partire anche con .NET 9/10.
+  # Ogni passo ha continue-on-error: se il pacchetto FreeBSD non esce, la release delle altre piattaforme non si ferma.
+  freebsd:
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Versione
+        run: echo "VER=$(tr -d ' \r\n' < VERSION)" >> $GITHUB_ENV
+      - name: Compila (dipendente dal framework, senza eseguibile nativo)
+        continue-on-error: true
+        run: dotnet publish YA-ROT.csproj -c Release --self-contained false -p:UseAppHost=false -p:RollForward=Major -p:Version=$VER -p:DebugType=none -o pubf/YA-ROT
+      - name: Pacchetto FreeBSD (sperimentale)
+        continue-on-error: true
+        run: |
+          set -e
+          D=pubf/YA-ROT
+          test -f "$D/YA-ROT.dll"
+          true
+          printf '%s\n' '#!/bin/sh' '# YA-ROT su FreeBSD (sperimentale, non verificato): serve il .NET della comunita'"'"' FreeBSD (pkg install dotnet)' \
+            'cd "$(dirname "$0")" && exec dotnet YA-ROT.dll "$@"' > "$D/YA-ROT"
+          chmod +x "$D/YA-ROT"
+          printf '%s\n' "YA-ROT $VER per FreeBSD amd64 - PACCHETTO SPERIMENTALE, NON VERIFICATO" "" \
+            "Microsoft non distribuisce .NET per FreeBSD e la grafica Avalonia non ha le librerie native per FreeBSD." \
+            "Serve il .NET della comunita' FreeBSD: pkg install dotnet (amd64; il programma parte con .NET 8 o successivo)." \
+            "Servono le librerie native di SkiaSharp e HarfBuzzSharp compilate per FreeBSD (libSkiaSharp.so, libHarfBuzzSharp.so):" \
+            "per libSkiaSharp.so si puo' provare il port graphics/libskiasharp; libHarfBuzzSharp.so va compilata a parte;" \
+            "vanno messe in questa cartella: senza, il programma non apre la finestra." \
+            "Porta seriale del rotore: su FreeBSD non e' garantita (manca la libreria nativa di System.IO.Ports);" \
+            "i collegamenti di rete (UDP/TCP verso PstRotator, rotctld) non ne hanno bisogno." \
+            "Le versioni nuove si scaricano dalla pagina delle Release." \
+            "Avvio: ./YA-ROT (script che esegue: dotnet YA-ROT.dll)" > "$D/LEGGIMI-FREEBSD.txt"
+          mkdir -p dist
+          F="YA-ROT-$VER-freebsd-amd64-sperimentale.tar.gz"
+          tar -C pubf -czf "dist/$F" YA-ROT
+          (cd dist && sha256sum "$F" > "$F.sha256")
+          ls -l dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: freebsd
+          path: dist/*
+          if-no-files-found: ignore
+
   release:
     if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release'
-    needs: [ pacchetti, installatori-windows, installatori-linux, installatori-mac ]
+    needs: [ pacchetti, installatori-windows, installatori-linux, installatori-mac, freebsd ]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
