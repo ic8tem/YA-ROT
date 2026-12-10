@@ -83,6 +83,9 @@ namespace YaRot
         public bool ShowGrayline = true, ShowSunMoon = true, ShowLobe = true, ShowSectors = true, ShowSources = false;
         public double BeamWidth = 32;              // apertura del lobo a −3 dB (gradi)
         public double AntennaAglM = 8;             // altezza dell'antenna sul suolo (orizzonte dal terreno)
+        public double GroundAslM = double.NaN;     // quota del suolo al QTH (Copernicus DEM GLO-90), NaN = non ancora letta
+        public string GroundLocator = "";          // locatore per cui è stata letta la quota del suolo
+        public bool FirstRunDone = false;
         public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
         public double HorizonClosedDeg = 1.0;      // oltre questa elevazione l'orizzonte si considera chiuso
         public List<Sector> Sectors = new List<Sector>();

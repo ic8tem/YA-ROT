@@ -1,6 +1,6 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
-**Novità della 0.1.1**: locatore fino a 10 caratteri (precisione di circa 20 m, per puntare anche i dischi); azimut, elevazione e distanze al decimo; scarto d'inseguimento fino a 0,1°.
+**Novità della 0.1.1**: locatore fino a 10 caratteri (precisione di circa 20 m, per puntare anche i dischi); azimut, elevazione e distanze al decimo; scarto d'inseguimento fino a 0,1°; al primo avvio il programma legge la quota del suolo al QTH (Copernicus DEM GLO-90) e chiede l'altezza dell'antenna sul suolo.
 
 Prima versione pubblica (0.1.0, sperimentale):
 - mappa azimutale equidistante continentale e mondiale, linea grigia, Sole e Luna, lobo dell'antenna a scelta;

@@ -68,6 +68,11 @@ namespace YaRot
 
             Opened += async (_, _) =>
             {
+                if (!S.FirstRunDone && !Screenshots)
+                {
+                    await new FirstRunWindow(S, Http).ShowDialog(this);
+                    Map.Rebuild();
+                }
                 Udp.Start(S.Udp);
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
                 if (S.AutoConnect) Rot.Connect();
@@ -551,7 +556,7 @@ namespace YaRot
             try
             {
                 Width = 1100; Height = 720;
-                S.Locator = "JN70CN83CL"; S.Sectors = new List<Sector> { new Sector { From = 125, To = 150, Note = "esempio" } };
+                S.Locator = "JN70CN83CL"; S.FirstRunDone = true; S.Sectors = new List<Sector> { new Sector { From = 125, To = 150, Note = "esempio" } };
                 if (S.Continental.HighDetail) await Data.LoadHighAsync(Http);
                 Map.Rebuild();
                 Map.AntennaAz = 40; Map.TargetAz = 40;
@@ -567,6 +572,11 @@ namespace YaRot
                 Map.Overlap = true; Map.AntennaAz = 60;
                 await Shot(Map, dir, "04-overlap");
                 Map.Overlap = false;
+                var fr = new FirstRunWindow(S, Http);
+                fr.Show(this);
+                await Task.Delay(4000);   // lettura della quota del suolo
+                await Shot(fr, dir, "05-primo-avvio");
+                fr.Close();
                 var w = new SettingsWindow(S, Http, Rot, Hz, _log);
                 w.Show(this);
                 string[] names = { "stazione", "rotore", "mappe", "limiti-orizzonte", "udp-ft8", "dati" };

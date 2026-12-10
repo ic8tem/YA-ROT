@@ -64,6 +64,16 @@ namespace YaRot
             File.WriteAllText(FilePath, sb.ToString());
         }
 
+        /// <summary>Quota del suolo (m s.l.m.) in un punto: Copernicus DEM GLO-90 tramite Open-Meteo.</summary>
+        public static async Task<double> GroundAsync(HttpClient http, LatLon p, CancellationToken ct = default)
+        {
+            string url = "https://api.open-meteo.com/v1/elevation?latitude=" + p.Lat.ToString("0.#####", CultureInfo.InvariantCulture) +
+                         "&longitude=" + p.Lon.ToString("0.#####", CultureInfo.InvariantCulture);
+            using var doc = JsonDocument.Parse(await http.GetStringAsync(url, ct));
+            var e = doc.RootElement.GetProperty("elevation")[0];
+            return e.ValueKind == JsonValueKind.Number ? e.GetDouble() : 0;
+        }
+
         static readonly double[] Distances = BuildDistances();
         static double[] BuildDistances()
         {

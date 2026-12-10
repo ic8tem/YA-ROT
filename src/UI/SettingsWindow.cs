@@ -64,23 +64,24 @@ namespace YaRot
         Control Station()
         {
             var sp = new StackPanel { Spacing = 4 };
-            var loc = Text(S.Locator, 140); var call = Text(S.Call, 140); var h = Text(N(S.HeightM), 80);
-            var agl = Text(N(S.AntennaAglM), 80); var f = Text(N(S.FreqMHz), 100);
+            var call = Text(S.Call, 140);
+            var station = new StationPanel(S, Http);
+            var h = Text(N(S.HeightM), 80);
+            var f = Text(N(S.FreqMHz), 100);
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, S.Schema))], 220);
             var auto = U.Check("Collega il rotore all'avvio", S.AutoConnect);
             sp.Children.Add(U.Field("Nominativo", call));
-            sp.Children.Add(U.Field("Locatore (fino a 10 caratteri)", loc, "Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri (es. JN70CN83CL) la posizione è precisa a circa 20 m: utile per puntare i dischi"));
-            sp.Children.Add(U.Field("Quota antenna s.l.m. (m)", h, "Per Luna e satelliti (correzione topocentrica)"));
-            sp.Children.Add(U.Field("Antenna sul suolo (m)", agl, "Per il calcolo dell'orizzonte dal terreno"));
+            sp.Children.Add(station);
+            sp.Children.Add(U.Field("Antenna s.l.m. a mano (m)", h, "Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna"));
             sp.Children.Add(U.Field("Frequenza di lavoro (MHz)", f, "Per i flussi indicativi delle radiosorgenti"));
             sp.Children.Add(U.Field("Tema", theme));
             sp.Children.Add(auto);
             _save.Add(() =>
             {
-                string l = (loc.Text ?? "").Trim().ToUpperInvariant();
-                if (Locator.IsValid(l)) S.Locator = l;
                 S.Call = (call.Text ?? "").Trim().ToUpperInvariant();
-                S.HeightM = D(h, S.HeightM); S.AntennaAglM = D(agl, S.AntennaAglM); S.FreqMHz = D(f, S.FreqMHz);
+                S.HeightM = D(h, S.HeightM);
+                station.Save();   // se la quota del suolo è nota, l'altezza sul mare diventa suolo + antenna
+                S.FreqMHz = D(f, S.FreqMHz);
                 S.Schema = Math.Max(0, theme.SelectedIndex); S.AutoConnect = auto.IsChecked == true;
             });
             return sp;
