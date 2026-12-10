@@ -105,7 +105,11 @@ CASK = '''cask "ya-rot" do
   EOS
 end
 '''
-open(os.path.join(h, 'ya-rot.rb'), 'w').write(CASK.replace('@VER@', ver).replace('@SHAARM@', sha(dmg['arm']).lower()).replace('@SHAINTEL@', sha(dmg['intel']).lower()))
+# 0.7.2: se i .dmg mancano (GitHub non ha assegnato un Mac) la ricetta Homebrew si salta, il resto si genera lo stesso
+if all(os.path.exists(os.path.join(dist, dmg[k])) for k in dmg):
+    open(os.path.join(h, 'ya-rot.rb'), 'w').write(CASK.replace('@VER@', ver).replace('@SHAARM@', sha(dmg['arm']).lower()).replace('@SHAINTEL@', sha(dmg['intel']).lower()))
+else:
+    print('Homebrew saltato: .dmg del Mac assenti')
 
 # --- Flatpak / Flathub: compilato dai sorgenti, file preparati dal workflow flathub-files (packaging/flathub/make-flathub.sh)
 print('descrizioni scritte in', out)
