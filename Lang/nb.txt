@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	overlap: angi under Rotor
 oltre 360 = escursione totale (500 → 140)	over 360 = totalt dreieområde (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Datamaskinen der rotctld kjører (127.0.0.1 = denne) og dens TCP-port, 4533 som standard
 L'elenco si aggiorna anche da solo quando apri la tendina	Listen oppdateres også av seg selv når du åpner nedtrekkslisten
+Mappa e striscia verticale a lato	Kart og loddrett stripe på siden
+Mappa e striscia orizzontale a lato	Kart og vannrett stripe på siden
+Solo striscia orizzontale	Bare vannrett stripe
+Solo striscia verticale	Bare loddrett stripe
+Rifai la prima configurazione…	Gjør første oppsett på nytt…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Åpner velkomstvinduet igjen: stasjon, lokator, rotor, visning og tema
+Impostazioni salvate in {0}	Innstillinger lagret i {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: tilgang nektet. På Linux legg brukeren til i gruppen dialout (sudo usermod -aG dialout $USER) og logg inn på nytt; eller porten brukes av et annet program

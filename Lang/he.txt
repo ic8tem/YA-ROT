@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	חפיפה: הגדר אותה ברוטור
 oltre 360 = escursione totale (500 → 140)	מעל 360 = הטווח הכולל (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	המחשב שבו רץ rotctld (127.0.0.1 = זה) ופורט ה-TCP שלו, ברירת מחדל 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	הרשימה מתעדכנת גם מעצמה כשפותחים את הרשימה הנפתחת
+Mappa e striscia verticale a lato	מפה ופס אנכי בצד
+Mappa e striscia orizzontale a lato	מפה ופס אופקי בצד
+Solo striscia orizzontale	פס אופקי בלבד
+Solo striscia verticale	פס אנכי בלבד
+Rifai la prima configurazione…	בצע שוב את ההגדרה הראשונית…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	פותח שוב את חלון הפתיחה: תחנה, לוקטור, רוטור, תצוגה וערכת נושא
+Impostazioni salvate in {0}	ההגדרות נשמרו ב-{0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: ההרשאה נדחתה. בלינוקס הוסף את המשתמש לקבוצה dialout ‏(sudo usermod -aG dialout $USER) והתחבר מחדש; או שהפורט בשימוש תוכנה אחרת

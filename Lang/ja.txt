@@ -474,3 +474,11 @@ overlap: impostalo in Rotore	オーバーラップ：「ローテーター」で
 oltre 360 = escursione totale (500 → 140)	360 超 = 全回転範囲（500 → 140）
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	rotctld が動いているコンピューター（127.0.0.1 = このPC）とその TCP ポート、既定は 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	ドロップダウンを開くとリストも自動で更新されます
+Mappa e striscia verticale a lato	地図と横に縦バー
+Mappa e striscia orizzontale a lato	地図と横に横バー
+Solo striscia orizzontale	横バーのみ
+Solo striscia verticale	縦バーのみ
+Rifai la prima configurazione…	初期設定をやり直す…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	ようこそウィンドウを再度開きます：局、ロケーター、ローテーター、表示、テーマ
+Impostazioni salvate in {0}	設定の保存先：{0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}：アクセスが拒否されました。Linux ではユーザーを dialout グループに追加し（sudo usermod -aG dialout $USER）、再ログインしてください。または他のプログラムがポートを使用中です

@@ -110,7 +110,8 @@ namespace YaRot
                 {
                     var fr = new FirstRunWindow(S, Http);
                     await fr.ShowDialog(this);
-                    if (fr.Done) { _askSide = true; BuildUi(); Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale"); }
+                    IsEnabled = true; Activate();   // su alcuni desktop Linux la finestra restava bloccata dopo il dialogo
+                    if (fr.Done) { BuildUi(); Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale"); }
                     Map.Rebuild();
                 }
                 if (S.ModUdp) Udp.Start(S.Udp);
@@ -119,7 +120,6 @@ namespace YaRot
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
-                if (_askSide) await AskSideStrip();
                 if (!Screenshots && S.View != "mappa") ShowStrip();
                 else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
                 if (TestMapSwitch)
@@ -404,7 +404,7 @@ namespace YaRot
                 {
                     var zz2 = z;
                     double az = Locator.TryParse(S.Locator, out var me) ? Geo.Azimuth(me, z.Pos) : 0;
-                    var b = U.Pill(z.Prefix, () => GoZone(zz2), false, null, $"{z.City} · {az:0}°");
+                    var b = U.AimPill(z.Prefix, () => GoZone(zz2), false, null, $"{z.City} · {az:0}°");
                     b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                     wp.Children.Add(b);
                 }
@@ -430,7 +430,7 @@ namespace YaRot
                 foreach (var c in Cities.ForStation(S, meC))
                 {
                     var cc = c;
-                    var b = U.Pill(c.Name, () => GoCity(cc), false, null, $"{Geo.Azimuth(meC, c.Pos):0}° · {Geo.DistKm(meC, c.Pos):0} km");
+                    var b = U.AimPill(c.Name, () => GoCity(cc), false, null, $"{Geo.Azimuth(meC, c.Pos):0}° · {Geo.DistKm(meC, c.Pos):0} km");
                     b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                     cityWrap.Children.Add(b);
                 }
@@ -638,7 +638,7 @@ namespace YaRot
             string text = empty ? $"{i + 1} +" : $"{i + 1} {p.Name}" + (compact && maz.HasValue ? $" {maz.Value:0}°" : "");
             string tip = empty ? L.T("Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale")
                                : (maz.HasValue ? $"{maz.Value:0.0}° · " : "") + p.Target + " · " + L.T("tasto destro: salva qui o svuota");
-            var b = U.Pill(text, () => { if (empty) StorePreset(i); else GoMemory(S.QuickSlots[i]); }, false, null, tip);
+            var b = U.AimPill(text, () => { if (empty) StorePreset(i); else GoMemory(S.QuickSlots[i]); }, false, null, tip);
             if (empty) b.Opacity = 0.65;
             var save = new MenuItem { Header = L.T("Salva qui il punto attuale") }; save.Click += (_, _) => StorePreset(i);
             var clr = new MenuItem { Header = L.T("Svuota il pulsante"), IsEnabled = !empty }; clr.Click += (_, _) => ClearPreset(i);
@@ -671,7 +671,7 @@ namespace YaRot
         public Button MemoryPill(Memory m, int i, string text)
         {
             var maz = MemoryAz(m);
-            var b = U.Pill(text, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (maz.HasValue ? $"{maz.Value:0.0}°" : m.Target) + " · " + L.T("tasto destro: togli"));
+            var b = U.AimPill(text, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (maz.HasValue ? $"{maz.Value:0.0}°" : m.Target) + " · " + L.T("tasto destro: togli"));
             var del = new MenuItem { Header = L.F("Togli la memoria «{0}»", m.Name) };
             del.Click += (_, _) => RemoveMemory(m);
             b.ContextMenu = new ContextMenu { ItemsSource = new[] { del } };
@@ -1390,14 +1390,25 @@ namespace YaRot
         public async void OpenSettings()
         {
             var w = new SettingsWindow(S, Http, Rot, Hz, _log);
-            await w.ShowDialog(IsVisible ? this : (Window)_strip ?? this);
-            if (!w.Saved) return;
+            var owner = IsVisible ? this : (Window)_strip ?? this;
+            await w.ShowDialog(owner);
+            owner.IsEnabled = true;
+            if (w.RedoFirstRun)
+            {
+                var fr = new FirstRunWindow(S, Http);
+                await fr.ShowDialog(owner);
+                owner.IsEnabled = true;
+                if (!fr.Done) return;
+                DiagLog.Write("impostazioni", "prima configurazione rifatta");
+            }
+            else if (!w.Saved) return;
             S.Save();
             DiagLog.Write("impostazioni", $"salvate · vista {S.View} · rotore {S.Rotor.Type} {S.Rotor.Port} {S.Rotor.Baud} · locatore {S.Locator} · lingua {S.Language} · tema {S.Schema} · relè {S.ModRelays} · aggiornamento {S.AutoUpdate}");
             if (w.Horizon != null) Hz = w.Horizon;
             Pal.Load(S.Schema);
             bool wasConnected = Rot.Connected;
-            if (w.RotorChanged && wasConnected) { Rot.Disconnect(); Rot.Connect(); }
+            if ((w.RotorChanged || w.RedoFirstRun) && wasConnected) { Rot.Disconnect(); Rot.Connect(); }
+            else if (w.RedoFirstRun && S.AutoConnect) Rot.Connect();
             Udp.Stop();
             if (S.ModUdp) Udp.Start(S.Udp);
             StartRotctld();

@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	oorvleueling: stel dit in Rotor
 oltre 360 = escursione totale (500 → 140)	bo 360 = totale bereik (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Die rekenaar waar rotctld loop (127.0.0.1 = hierdie) en sy TCP-poort, by verstek 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	Die lys werk ook self by wanneer jy die aftreklys oopmaak
+Mappa e striscia verticale a lato	Kaart en vertikale strook aan die kant
+Mappa e striscia orizzontale a lato	Kaart en horisontale strook aan die kant
+Solo striscia orizzontale	Slegs horisontale strook
+Solo striscia verticale	Slegs vertikale strook
+Rifai la prima configurazione…	Doen die eerste opstelling weer…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Maak die welkomvenster weer oop: stasie, lokaliseerder, rotor, aansig en tema
+Impostazioni salvate in {0}	Instellings gestoor in {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: toegang geweier. Op Linux voeg die gebruiker by die groep dialout (sudo usermod -aG dialout $USER) en meld weer aan; of ’n ander program gebruik die poort

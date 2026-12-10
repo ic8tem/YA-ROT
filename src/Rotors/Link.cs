@@ -18,7 +18,12 @@ namespace YaRot
                 ReadTimeout = 200, WriteTimeout = 1000, Encoding = Encoding.ASCII
             };
             try { _p.Open(); }
-            catch (UnauthorizedAccessException) { throw new IOException(port + " è già usata da un altro programma (PstRotator, un software di log, Omni-Rig…)"); }
+            catch (UnauthorizedAccessException)
+            {
+                if (!OperatingSystem.IsWindows())
+                    throw new IOException(L.F("{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma", port));
+                throw new IOException(port + " è già usata da un altro programma (PstRotator, un software di log, Omni-Rig…)");
+            }
             catch (FileNotFoundException) { throw new IOException(port + " non esiste: numero di porta sbagliato o cavo scollegato"); }
         }
 

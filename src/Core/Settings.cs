@@ -237,7 +237,7 @@ namespace YaRot
 
         // NaN (quota del suolo non ancora letta) e infiniti si scrivono come "NaN": prima il salvataggio falliva in silenzio
         static readonly JsonSerializerOptions Opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true, NumberHandling = System.Text.Json.Serialization.JsonNumberHandling.AllowNamedFloatingPointLiterals };
-        static string FilePath => Path.Combine(DataDir, "YA-ROT" + Instance.Suffix + ".json");
+        public static string FilePath => Path.Combine(DataDir, "YA-ROT" + Instance.Suffix + ".json");
 
         public static AppSettings Load()
         {

@@ -94,6 +94,8 @@ namespace YaRot
 
         public FirstRunWindow(AppSettings s, HttpClient http)
         {
+            // 0.7.2: su alcuni desktop Linux (KDE) il dialogo si apriva dietro la mappa e la bloccava: lo si porta davanti
+            Opened += (_, _) => { Activate(); Topmost = true; Avalonia.Threading.Dispatcher.UIThread.Post(() => Topmost = false, Avalonia.Threading.DispatcherPriority.Background); };
             Title = "YA-ROT – " + L.T("primo avvio");
             Width = 620; SizeToContent = SizeToContent.Height;
             Background = Pal.B(Pal.Back);
@@ -110,8 +112,11 @@ namespace YaRot
             var auto = U.Check("Collega il rotore all'avvio", true);
             string[] stops = { "Sud passante (fine corsa a Nord, di serie)", "Nord passante (fine corsa a Sud)" };
             var stopSide = U.Combo(stops, s.Rotor.NorthPassing ? stops[1] : stops[0], 300); stopSide.ItemTemplate = U.TrTemplate;
-            string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
-            var view = U.Combo(views, s.View == "verticale" ? views[1] : s.View == "mappa" ? views[2] : views[0], 220); view.ItemTemplate = U.TrTemplate;
+            // 0.7.2: la vista si sceglie di nuovo qui (la domanda in una seconda finestra, su KDE, poteva finire dietro e bloccare la mappa)
+            string[] views = { "Finestra con la mappa", "Mappa e striscia verticale a lato", "Mappa e striscia orizzontale a lato", "Solo striscia orizzontale", "Solo striscia verticale" };
+            int vi = s.View == "orizzontale" ? 3 : s.View == "verticale" ? 4 : s.SideStrip == "verticale" ? 1 : s.SideStrip == "orizzontale" ? 2 : 0;
+            var view = U.Combo(views, views[vi], 300); view.ItemTemplate = U.TrTemplate;
+            var floatS = U.Check("La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)", s.StripFloat);
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220); theme.ItemTemplate = U.TrTemplate;
             var serRow = U.Field("Porta seriale e baud", U.Row(port, baud));
             var netRow = U.Field("rotctld: indirizzo e porta", U.Row(host, tcp), "Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533");
@@ -130,7 +135,10 @@ namespace YaRot
                 s.Rotor.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : s.Rotor.Baud;
                 s.AutoConnect = auto.IsChecked == true;
                 s.Rotor.NorthPassing = stopSide.SelectedIndex == 1;
-                s.View = "mappa";   // 0.7.0: al primo avvio la finestra principale è la mappa; la finestra a lato si chiede subito dopo
+                int v = Math.Max(0, view.SelectedIndex);
+                s.View = v == 3 ? "orizzontale" : v == 4 ? "verticale" : "mappa";
+                s.SideStrip = v == 1 ? "verticale" : v == 2 ? "orizzontale" : "";
+                s.StripFloat = floatS.IsChecked == true;
                 s.Schema = Math.Max(0, theme.SelectedIndex); Pal.Load(s.Schema);
                 s.FirstRunDone = true; s.Save();
                 DiagLog.Write("primo avvio", $"{s.Call} {s.Locator} · lingua {s.Language} · rotore {s.Rotor.Type} {s.Rotor.Port} {s.Rotor.Baud} · vista {s.View} · tema {s.Schema}");
@@ -159,7 +167,7 @@ namespace YaRot
                                 netRow,
                                 U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord"), auto,
                                 U.Lbl("Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.", 11.5, false, Pal.Muted)),
-                            U.Card("Aspetto", U.Field("Tema", theme)),
+                            U.Card("Aspetto", U.Field("Vista all'avvio", view), floatS, U.Field("Tema", theme)),
                             err, bottom
                         }
                     }

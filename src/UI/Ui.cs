@@ -38,6 +38,15 @@ namespace YaRot
             return sp;
         }
 
+        /// <summary>Pillola di puntamento (zone, memorie, città, pulsanti rapidi): parte alla pressione, così con mappa e striscia
+        /// aperte insieme il clic non va perso; i pulsanti che aprono finestre restano al rilascio (0.7.2).</summary>
+        public static Button AimPill(string text, Action click, bool accent = false, Color? back = null, string tip = null)
+        {
+            var b = Pill(text, click, accent, back, tip);
+            b.ClickMode = ClickMode.Press;
+            return b;
+        }
+
         public static Button Pill(string text, Action click, bool accent = false, Color? back = null, string tip = null)
         {
             var b = new Button
@@ -46,10 +55,7 @@ namespace YaRot
                 BorderThickness = new Thickness(1), BorderBrush = Pal.B(accent || back.HasValue ? back ?? Pal.Accent : Pal.PillBorder),
                 Background = Pal.B(back ?? (accent ? Pal.Accent : Pal.Pill)),
                 Foreground = Pal.B(accent || back.HasValue ? Pal.Rgb(255, 255, 255) : Pal.PillFore),
-                VerticalAlignment = VerticalAlignment.Center,
-                // 0.7.0: il comando parte alla pressione, non al rilascio: con due finestre aperte su Windows il rilascio
-                // a volte non arrivava al pulsante e il clic andava perso
-                ClickMode = ClickMode.Press
+                VerticalAlignment = VerticalAlignment.Center
             };
             if (accent || back.HasValue) b.Classes.Add("accento");
             if (tip != null) ToolTip.SetTip(b, L.T(tip));

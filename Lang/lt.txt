@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	persidengimas: nustatykite skiltyje Rotorius
 oltre 360 = escursione totale (500 → 140)	virš 360 = visas diapazonas (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Kompiuteris, kuriame veikia rotctld (127.0.0.1 = šis), ir jo TCP prievadas, numatytasis 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	Sąrašas atsinaujina ir pats, kai atidarote išskleidžiamąjį sąrašą
+Mappa e striscia verticale a lato	Žemėlapis ir vertikali juosta šone
+Mappa e striscia orizzontale a lato	Žemėlapis ir horizontali juosta šone
+Solo striscia orizzontale	Tik horizontali juosta
+Solo striscia verticale	Tik vertikali juosta
+Rifai la prima configurazione…	Iš naujo atlikti pradinę sąranką…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Vėl atidaro sveikinimo langą: stotis, lokatorius, rotorius, rodinys ir tema
+Impostazioni salvate in {0}	Nustatymai išsaugoti: {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: prieiga uždrausta. Linux sistemoje įtraukite naudotoją į grupę dialout (sudo usermod -aG dialout $USER) ir prisijunkite iš naujo; arba prievadą naudoja kita programa

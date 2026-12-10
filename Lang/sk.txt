@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	presah: nastavte v Rotátor
 oltre 360 = escursione totale (500 → 140)	nad 360 = celkový rozsah (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Počítač, kde beží rotctld (127.0.0.1 = tento), a jeho TCP port, predvolený 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	Zoznam sa tiež sám obnoví, keď otvoríte rozbaľovaciu ponuku
+Mappa e striscia verticale a lato	Mapa a zvislý pás po boku
+Mappa e striscia orizzontale a lato	Mapa a vodorovný pás po boku
+Solo striscia orizzontale	Len vodorovný pás
+Solo striscia verticale	Len zvislý pás
+Rifai la prima configurazione…	Znova vykonať prvé nastavenie…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Znova otvorí uvítacie okno: stanica, lokátor, rotátor, zobrazenie a motív
+Impostazioni salvate in {0}	Nastavenia uložené v {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: prístup odmietnutý. V Linuxe pridajte používateľa do skupiny dialout (sudo usermod -aG dialout $USER) a znova sa prihláste; alebo port používa iný program

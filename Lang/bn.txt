@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	ওভারল্যাপ: রোটেটর-এ
 oltre 360 = escursione totale (500 → 140)	360-এর বেশি = মোট পরিসর (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	যে কম্পিউটারে rotctld চলে (127.0.0.1 = এটিই) এবং তার TCP পোর্ট, ডিফল্ট 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	ড্রপ-ডাউন খুললে তালিকা নিজেও হালনাগাদ হয়
+Mappa e striscia verticale a lato	মানচিত্র ও পাশে উল্লম্ব ফিতা
+Mappa e striscia orizzontale a lato	মানচিত্র ও পাশে অনুভূমিক ফিতা
+Solo striscia orizzontale	শুধু অনুভূমিক ফিতা
+Solo striscia verticale	শুধু উল্লম্ব ফিতা
+Rifai la prima configurazione…	প্রাথমিক সেটআপ আবার করুন…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	স্বাগত জানালা আবার খোলে: স্টেশন, লোকেটর, রোটেটর, দৃশ্য ও থিম
+Impostazioni salvate in {0}	সেটিংস সংরক্ষিত: {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: অনুমতি নেই। Linux-এ ব্যবহারকারীকে dialout গোষ্ঠীতে যোগ করুন (sudo usermod -aG dialout $USER) এবং আবার লগ ইন করুন; অথবা পোর্টটি অন্য প্রোগ্রাম ব্যবহার করছে

@@ -298,7 +298,7 @@ namespace YaRot
             var wp = new WrapPanel { ClipToBounds = true };
             Button Small(string t, Action a, bool on, string tip)
             {
-                var b = U.Pill(t, a, on, null, tip);
+                var b = U.AimPill(t, a, on, null, tip);
                 b.FontSize = 11.5; b.Padding = new Thickness(8, 1); b.Margin = new Thickness(0, 0, 4, 4); b.MinHeight = 23;
                 if (Vertical) b.Width = Math.Floor((StripVW - 18) / 2) - 4;
                 return b;
@@ -348,7 +348,7 @@ namespace YaRot
             foreach (var z in beaconMode || cityMode ? new List<Zone>() : zones)
             {
                 var zz = z;
-                var b = U.Pill($"{z.Prefix} {Geo.Azimuth(me, z.Pos):0}°", () => M.GoZone(zz), false, null, $"{z.City} · {Geo.DistKm(me, z.Pos):0} km");
+                var b = U.AimPill($"{z.Prefix} {Geo.Azimuth(me, z.Pos):0}°", () => M.GoZone(zz), false, null, $"{z.City} · {Geo.DistKm(me, z.Pos):0} km");
                 b.FontSize = 11.5; b.Padding = new Thickness(8, 1); b.Margin = new Thickness(0, 0, 4, 4); b.MinHeight = 23;
                 if (Vertical) b.Width = Math.Floor((StripVW - 18) / 2) - 4;
                 wp.Children.Add(b);

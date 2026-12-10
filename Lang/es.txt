@@ -477,3 +477,11 @@ overlap: impostalo in Rotore	overlap: ajústalo en Rotor
 oltre 360 = escursione totale (500 → 140)	más de 360 = recorrido total (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	El ordenador donde funciona rotctld (127.0.0.1 = este) y su puerto TCP, 4533 por defecto
 L'elenco si aggiorna anche da solo quando apri la tendina	La lista también se actualiza sola al abrir el desplegable
+Mappa e striscia verticale a lato	Mapa y franja vertical al lado
+Mappa e striscia orizzontale a lato	Mapa y franja horizontal al lado
+Solo striscia orizzontale	Solo franja horizontal
+Solo striscia verticale	Solo franja vertical
+Rifai la prima configurazione…	Repetir la configuración inicial…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Vuelve a abrir la ventana de bienvenida: estación, locator, rotor, vista y tema
+Impostazioni salvate in {0}	Ajustes guardados en {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: permiso denegado. En Linux añade el usuario al grupo dialout (sudo usermod -aG dialout $USER) y vuelve a iniciar sesión; o el puerto lo usa otro programa

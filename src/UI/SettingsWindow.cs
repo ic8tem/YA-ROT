@@ -16,12 +16,15 @@ namespace YaRot
         readonly RotorController Rot;
         readonly List<Action> _save = new List<Action>();
         public bool Saved, RotorChanged;
+        public bool RedoFirstRun { get; private set; }
         public Horizon Horizon;
         CancellationTokenSource _hzCts;
         public TabControl Tabs;
 
         public SettingsWindow(AppSettings s, HttpClient http, RotorController rot, Horizon hz, List<string> log)
         {
+            // 0.7.2: su alcuni desktop Linux (KDE) il dialogo si apriva dietro la mappa e la bloccava: lo si porta davanti
+            Opened += (_, _) => { Activate(); Topmost = true; Avalonia.Threading.Dispatcher.UIThread.Post(() => Topmost = false, Avalonia.Threading.DispatcherPriority.Background); };
             S = s; Http = http; Rot = rot;
             Title = "YA-ROT – " + L.T("impostazioni");
             Width = 640; Height = 560; MinWidth = 560; MinHeight = 420;
@@ -92,6 +95,9 @@ namespace YaRot
             var lang = U.Combo(langs, L.All[Math.Max(0, L.IndexOf(L.Code))][1], 220);
             sp.Children.Add(U.Field("Lingua", lang, "Vale dal prossimo avvio del programma"));
             sp.Children.Add(auto);
+            // 0.7.2: la prima configurazione si può rifare; e si vede dove sta il file delle impostazioni
+            sp.Children.Add(U.Row(U.Pill("Rifai la prima configurazione…", () => { RedoFirstRun = true; Close(); }, false, null, "Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema")));
+            sp.Children.Add(U.Lbl(L.F("Impostazioni salvate in {0}", AppSettings.FilePath), 11, false, Pal.Muted));
             _save.Add(() =>
             {
                 S.Call = (call.Text ?? "").Trim().ToUpperInvariant();

@@ -471,3 +471,11 @@ overlap: impostalo in Rotore	오버랩: 로테이터에서 설정하세요
 oltre 360 = escursione totale (500 → 140)	360 초과 = 전체 범위 (500 → 140)
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	rotctld가 실행되는 컴퓨터 (127.0.0.1 = 이 PC)와 그 TCP 포트, 기본값 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	드롭다운을 열면 목록도 자동으로 새로 고쳐집니다
+Mappa e striscia verticale a lato	지도와 옆의 세로 막대
+Mappa e striscia orizzontale a lato	지도와 옆의 가로 막대
+Solo striscia orizzontale	가로 막대만
+Solo striscia verticale	세로 막대만
+Rifai la prima configurazione…	초기 설정 다시 하기…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	환영 창을 다시 엽니다: 국, 로케이터, 로테이터, 보기, 테마
+Impostazioni salvate in {0}	설정 저장 위치: {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: 권한이 거부되었습니다. Linux에서는 사용자를 dialout 그룹에 추가하고 (sudo usermod -aG dialout $USER) 다시 로그인하세요. 또는 다른 프로그램이 포트를 사용 중입니다

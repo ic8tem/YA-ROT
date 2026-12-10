@@ -1,5 +1,11 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.2**:
+- **corretto su Linux (KDE)**: dopo la prima configurazione la domanda sulla finestra a lato poteva aprirsi dietro la mappa e bloccarla, così i pulsanti Impostazioni e Collega non rispondevano. Ora la vista si sceglie di nuovo nella finestra di benvenuto (mappa, mappa con striscia a lato, solo striscia) e i dialoghi si portano sempre davanti;
+- **«Rifai la prima configurazione…»** in Impostazioni › Stazione, con il percorso del file delle impostazioni;
+- su Linux, se la porta seriale non si apre per i permessi, il messaggio spiega di aggiungere l'utente al gruppo dialout;
+- i pulsanti normali tornano al clic classico; solo le pillole di puntamento (zone, memorie, città, pulsanti rapidi) partono alla pressione.
+
 **Novità della 0.7.1**:
 - **porte seriali aggiornate da sole**: l'elenco si rilegge ogni volta che apri la tendina (adattatori USB collegati o tolti); su Linux e Mac compaiono anche /dev/ttyUSB*, /dev/ttyACM*, /dev/serial/by-id e /dev/cu.usb*; su Linux e Mac la porta di serie non è più «COM3» ma il primo adattatore USB trovato;
 - **primo avvio con rotctld**: scegliendo «rotctld (Hamlib in rete)» al posto di porta e baud compaiono indirizzo e porta TCP.

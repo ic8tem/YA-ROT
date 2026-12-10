@@ -474,3 +474,11 @@ overlap: impostalo in Rotore	重叠角：请在“转台”中设置
 oltre 360 = escursione totale (500 → 140)	大于 360 = 总范围（500 → 140）
 Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	运行 rotctld 的电脑（127.0.0.1 = 本机）及其 TCP 端口，默认 4533
 L'elenco si aggiorna anche da solo quando apri la tendina	打开下拉列表时列表也会自动刷新
+Mappa e striscia verticale a lato	地图和侧边竖向条
+Mappa e striscia orizzontale a lato	地图和侧边横向条
+Solo striscia orizzontale	仅横向条
+Solo striscia verticale	仅竖向条
+Rifai la prima configurazione…	重新进行首次设置…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	重新打开欢迎窗口：电台、网格定位、转台、视图和主题
+Impostazioni salvate in {0}	设置保存在 {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}：权限被拒绝。在 Linux 上请把用户加入 dialout 组（sudo usermod -aG dialout $USER）后重新登录；或者端口被其他程序占用
