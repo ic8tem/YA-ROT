@@ -546,10 +546,18 @@ namespace YaRot
                 U.Field("Elementi kepleriani (URL)", tle, "Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB"),
                 U.Field("Riscarica dopo (ore)", age),
                 U.Field("Inseguimento: ogni (s)", iv)));
+            var autoUpd = U.Check("Controlla da solo le versioni nuove e avvisami", S.AutoUpdate);
+            var updState = U.Lbl(L.T(Updater.Status), 11.5, false, Pal.Muted);
+            Action<string> onUpd = t => Dispatcher.UIThread.Post(() => updState.Text = t);
+            Updater.Changed += onUpd; Closed += (_, _) => Updater.Changed -= onUpd;
+            sp.Children.Add(U.Card("Aggiornamento",
+                U.Lbl(L.F("Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.", MainWindow.Version), 11.5, false, Pal.Muted),
+                autoUpd, U.Row(U.Pill("Controlla adesso", () => _ = Updater.CheckAsync(true), true), U.Pill("Pagina dei download", UpdateWindow.OpenPage)), updState));
             sp.Children.Add(U.Lbl("Tutti i file stanno in " + AppSettings.DataDir + " (mai in AppData).", 11.5, false, Pal.Muted));
             _save.Add(() =>
             {
                 S.Call3Path = (path.Text ?? "").Trim().Trim('"');
+                if (S.AutoUpdate != (autoUpd.IsChecked == true)) { S.AutoUpdate = autoUpd.IsChecked == true; if (S.AutoUpdate) Updater.Start(true); else Updater.Stop(); }
                 if (!string.IsNullOrWhiteSpace(tle.Text)) S.TleUrl = tle.Text.Trim();
                 S.TleMaxAgeH = Math.Max(1, D(age, 12));
                 S.TrackIntervalS = int.TryParse(iv.Text, out int v) ? Math.Max(1, v) : 2;

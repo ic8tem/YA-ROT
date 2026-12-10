@@ -164,6 +164,7 @@ namespace YaRot
         public string LastSource = "Cas A";
         public double WinW = 900, WinH = 600;
         public bool AutoConnect = false;
+        public bool AutoUpdate = true;             // controllo delle versioni nuove su GitHub con avviso (setup firmato)
 
         [JsonIgnore] public MapProfile Map => MapMode == "mondiale" ? World : Continental;
         [JsonIgnore] public AntennaDef Antenna => Antennas[Math.Max(0, Math.Min(Antennas.Count - 1, ActiveAntenna))];

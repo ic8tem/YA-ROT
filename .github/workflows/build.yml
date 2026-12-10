@@ -218,6 +218,13 @@ jobs:
         run: |
           python3 installer/gestori/genera.py "$VER" dist gestori
           (cd gestori && zip -qr "../dist/YA-ROT-$VER-gestori-winget-scoop-chocolatey-homebrew.zip" .)
+      - name: Impronta e firma per l'aggiornamento automatico (chiave privata nel segreto UPDATE_SIGNING_KEY)
+        env:
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+        run: |
+          shopt -s nullglob
+          python3 tools/firma.py dist/*-setup.exe dist/*-portatile.zip dist/YA-ROT-*-linux-x64.tar.gz dist/YA-ROT-*-linux-arm64.tar.gz
+          ls dist/*.sig 2>/dev/null | wc -l
       - name: Note della versione (tabella dei download con la versione giusta)
         run: sed -i "s/@VER@/$VER/g" .github/release.md
       # softprops fissato alla sua impronta (v2.6.2): un tag spostato da altri non cambia il codice che pubblica la release

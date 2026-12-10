@@ -14,6 +14,7 @@
 [Setup]
 AppId={{7D2815A9-4ABE-468F-BC7C-641502C62500}
 AppName=YA-ROT
+CloseApplications=force
 AppVersion={#YVer}
 AppVerName=YA-ROT {#YVer}
 AppPublisher=Costantino Cerrotta IC8TEM
@@ -65,6 +66,8 @@ Name: "{autodesktop}\YA-ROT"; Filename: "{app}\YA-ROT.exe"; WorkingDir: "{app}";
 
 [Run]
 Filename: "{app}\YA-ROT.exe"; Description: "{cm:LaunchProgram,YA-ROT}"; Flags: nowait postinstall skipifsilent
+; aggiornamento automatico (setup silenzioso lanciato da YA-ROT): a fine installazione si riapre il programma
+Filename: "{app}\YA-ROT.exe"; Flags: nowait; Check: WizardSilent
 
 [UninstallDelete]
 ; si tolgono solo i file temporanei; impostazioni e modelli dell'utente in Dati\ restano (l'utente li cancella se vuole)

@@ -235,3 +235,22 @@ Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB
 Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Saisissez votre locator : le programme lit l'altitude du sol à votre QTH dans le Copernicus DEM. Indiquez ensuite à quelle hauteur au-dessus du sol se trouve l'antenne.
 Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Altitude du terrain du Copernicus DEM GLO-90 (ESA, 90 m) via Open-Meteo
 Altezza dell'antenna (centro elettrico) sopra il terreno	Hauteur de l'antenne (centre électrique) au-dessus du sol
+aggiornamento	mise à jour
+Più tardi	Plus tard
+È disponibile YA-ROT {0}	YA-ROT {0} est disponible
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Téléchargée et vérifiée (signature valide). L'installation ferme YA-ROT et le rouvre à jour ; paramètres et données sont conservés.
+Installa adesso	Installer maintenant
+YA-ROT {0} installato	YA-ROT {0} installé
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	La nouvelle version prend effet au prochain démarrage de YA-ROT.
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Sur ce système la mise à jour se fait à la main : ouvrez la page de téléchargement.
+Apri la pagina	Ouvrir la page
+Controlla da solo le versioni nuove e avvisami	Vérifier seul les nouvelles versions et me prévenir
+Aggiornamento	Mise à jour
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Version installée : {0}. Sous Windows le nouveau setup est téléchargé, vérifié par empreinte et signature numérique et installé après votre confirmation ; paramètres et données sont conservés.
+Controlla adesso	Vérifier maintenant
+Pagina dei download	Page de téléchargement
+non ancora controllato	pas encore vérifié
+hai già l'ultima versione ({0})	vous avez déjà la dernière version ({0})
+versione {0} disponibile su {1}	version {0} disponible sur {1}
+versione {0} scaricata e controllata (firma valida): pronta da installare	version {0} téléchargée et vérifiée (signature valide) : prête à installer
+controllo non riuscito: {0}	vérification échouée : {0}

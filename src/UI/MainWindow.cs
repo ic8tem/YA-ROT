@@ -108,6 +108,28 @@ namespace YaRot
                     File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), $"dopo 4 s: finestra visibile={IsVisible}, larghezza={Bounds.Width}\n");
                     (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
                 }
+                // aggiornamento automatico con avviso
+                Updater.SetupReady += (v, pkg, manual) => Dispatcher.UIThread.Post(async () =>
+                {
+                    var w = new UpdateWindow(L.F("È disponibile YA-ROT {0}", v),
+                        L.T("Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano."),
+                        L.T("Installa adesso"), true);
+                    var owner = IsVisible ? this : (Window)_strip;
+                    if (owner != null) await w.ShowDialog(owner); else { w.Show(); return; }
+                    if (w.Install && Updater.RunSetup(pkg)) Quit();
+                });
+                Updater.Ready += v => Dispatcher.UIThread.Post(() =>
+                    new UpdateWindow(L.F("YA-ROT {0} installato", v), L.T("La versione nuova entra in funzione al prossimo avvio di YA-ROT."), L.T("OK"), false).Show());
+                Updater.Available += (v, manual) => Dispatcher.UIThread.Post(async () =>
+                {
+                    var w = new UpdateWindow(L.F("È disponibile YA-ROT {0}", v), L.T("Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download."), L.T("Apri la pagina"), true);
+                    var owner = IsVisible ? this : (Window)_strip;
+                    if (owner != null) await w.ShowDialog(owner); else { w.Show(); return; }
+                    if (w.Install) UpdateWindow.OpenPage();
+                });
+                var applied = Updater.CleanAfterStart();
+                if (applied != null) Log(applied, true);
+                Updater.Start(S.AutoUpdate);
                 var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
                 timer.Tick += (_, _) => Tick();
                 timer.Start();

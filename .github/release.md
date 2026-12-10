@@ -1,6 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
-**Novità della 0.4.1**: **corretto il clic su «Mappa» dalla striscia che chiudeva il programma** (segnalato con un video su Windows 10 4K). Causa: quando la finestra con la mappa tornava visibile, la procedura di avvio ripartiva, riapriva la striscia e nascondeva di nuovo la mappa, e il programma restava senza finestre. Ora l'avvio avviene una volta sola, il programma si chiude solo con «Chiudi YA-ROT», × o chiudendo la finestra principale, e una prova automatica (avvio con la striscia, clic su Mappa) gira a ogni compilazione.
+**Novità della 0.5.0**:
+- **aggiornamento automatico con avviso**: YA-ROT controlla da solo su GitHub se c'è una versione nuova. Su Windows scarica il setup, lo controlla con l'impronta SHA-256 e la **firma digitale** (ECDSA P-256) e chiede «Installa adesso / Più tardi»: il setup aggiorna in silenzio e riapre il programma; impostazioni e dati restano. Su Linux (archivio tar.gz) sostituisce i file e la versione nuova parte al prossimo avvio; su Mac e con i pacchetti di sistema avvisa con il collegamento ai download. Si spegne in Impostazioni › Dati, dove c'è anche «Controlla adesso».
+- **corretto il clic su «Mappa» dalla striscia che chiudeva il programma** (segnalato con un video su Windows 10 4K): la procedura di avvio ripartiva quando la finestra con la mappa tornava visibile. Ora il programma si chiude solo con «Chiudi YA-ROT», × o chiudendo la finestra principale; una prova automatica (avvio con la striscia, clic su Mappa) gira a ogni compilazione.
 
 **Novità della 0.4.0**:
 - **striscia orizzontale regolabile e spostabile**: altezza (80–260 px) e larghezza si cambiano trascinando i bordi o in Impostazioni › Viste e moduli; la striscia si trascina dove vuoi e si aggancia vicino ai bordi alto e basso; doppio clic su un bordo = misure di serie;
