@@ -1,4 +1,5 @@
 using Avalonia;
+using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 
@@ -16,6 +17,9 @@ namespace YaRot
             {
                 var s = AppSettings.Load();
                 Pal.Load(s.Schema);
+                // il programma si chiude solo con «Chiudi YA-ROT» / × / chiusura della finestra principale: nascondere la mappa e
+                // chiudere la striscia per passare alla mappa non deve mai far credere ad Avalonia che non ci siano più finestre
+                d.ShutdownMode = ShutdownMode.OnExplicitShutdown;
                 L.Init(MainWindow.Screenshots ? "it" : s.Language);   // le schermate del wiki sono in italiano
                 d.MainWindow = new MainWindow(s);
             }
