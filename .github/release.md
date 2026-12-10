@@ -1,5 +1,7 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.4.1**: **corretto il clic su «Mappa» dalla striscia che chiudeva il programma** (segnalato con un video su Windows 10 4K). Causa: quando la finestra con la mappa tornava visibile, la procedura di avvio ripartiva, riapriva la striscia e nascondeva di nuovo la mappa, e il programma restava senza finestre. Ora l'avvio avviene una volta sola, il programma si chiude solo con «Chiudi YA-ROT», × o chiudendo la finestra principale, e una prova automatica (avvio con la striscia, clic su Mappa) gira a ogni compilazione.
+
 **Novità della 0.4.0**:
 - **striscia orizzontale regolabile e spostabile**: altezza (80–260 px) e larghezza si cambiano trascinando i bordi o in Impostazioni › Viste e moduli; la striscia si trascina dove vuoi e si aggancia vicino ai bordi alto e basso; doppio clic su un bordo = misure di serie;
 - i pulsanti **Mappa, ?, Verticale, ⇅, Impostazioni e ×** restano sempre visibili, anche su schermi ad alta risoluzione con il ridimensionamento di Windows; **tasto destro** sulla striscia con **Chiudi YA-ROT**;
