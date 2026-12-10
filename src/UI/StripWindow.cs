@@ -395,7 +395,7 @@ namespace YaRot
                 body.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
                 body.Children.Add(U.Row(cbMode, chkTrack)); body.Children.Add(cbObj); body.Children.Add(lblTrack); body.Children.Add(lblRemote);
                 body.Children.Add(lblRotor);
-                cbAnt.Width = StripVW - 18; cbOther.Width = StripVW - 18; cbObj.Width = StripVW - 18;
+                cbAnt.Width = StripVW - 18; cbOther.Width = StripVW - 18; cbObj.Width = StripVW - 18; cbMode.Width = StripVW - 100;
                 var foot = U.Row(bMap, bTurn, bSet); foot.Margin = new Thickness(8, 4);
                 var dp = new DockPanel();
                 DockPanel.SetDock(head, Avalonia.Controls.Dock.Top); dp.Children.Add(head);

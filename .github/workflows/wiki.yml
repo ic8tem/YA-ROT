@@ -29,6 +29,8 @@ jobs:
           timeout 600 xvfb-run -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --schermate || true
           ls -la pub/YA-ROT/Dati/schermate || true
           cat pub/YA-ROT/Dati/schermate/errore.txt 2>/dev/null || true
+          cat pub/YA-ROT/Dati/schermate/beacon.txt 2>/dev/null || true
+          head -c 3000 pub/YA-ROT/Dati/beacon.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
           # prova: avvio normale con la striscia e clic su Mappa (segnalazione di un utente)
           rm -f pub/YA-ROT/Dati/YA-ROT.json pub/YA-ROT/Dati/errori.txt
