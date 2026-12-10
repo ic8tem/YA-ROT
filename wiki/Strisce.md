@@ -5,6 +5,11 @@ YA-ROT nasce per gli schermi piccoli. Di serie si apre come **striscia**: la fin
 ## Striscia orizzontale
 Alta 108 pixel, in basso (o in alto) sullo schermo: su un 1366×768 occupa il 14% dello schermo.
 
+- **Misure**: trascina il bordo interno (altezza, da 80 a 260 px) o i bordi destro e sinistro (larghezza). Doppio clic su un bordo = misure di serie. Le misure si scrivono anche in Impostazioni › Viste e moduli.
+- **Posizione**: trascina la striscia da un punto libero dove vuoi. Vicino al bordo alto o basso si aggancia, altrimenti resta dove la lasci.
+- Se la striscia è più stretta del contenuto, il contenuto scorre di lato; i pulsanti Mappa, ?, Verticale, ⇅, Impostazioni e × restano sempre visibili a destra.
+- **Tasto destro** sulla striscia: Mappa, Impostazioni, Aiuto, Misure di serie e **Chiudi YA-ROT**.
+
 ![Striscia orizzontale](immagini/06-striscia-orizzontale.png)
 
 Da sinistra a destra:

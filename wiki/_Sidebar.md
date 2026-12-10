@@ -18,4 +18,6 @@
 - [[CALL3.TXT]]
 - [[Dati e file|Dati-e-file]]
 
+🌐 [[EN|Home-en]] · [[DE|Home-de]] · [[FR|Home-fr]] · [[ES|Home-es]]
+
 [⬇ Scarica](https://github.com/ic8tem/YA-ROT/releases)

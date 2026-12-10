@@ -223,7 +223,7 @@ namespace YaRot
                     _relayButtons.Add(b); wp.Children.Add(b);
                 }
                 lblRelay = U.Lbl("", 11.5, false, Pal.Muted);
-                side.Children.Add(U.Card("Relè", wp, lblRelay));
+                side.Children.Insert(Math.Min(2, side.Children.Count), U.Card("Relè", wp, lblRelay));   // subito sotto Antenna e Antenne sul rotore
                 UpdateRelayButtons();
             }
 

@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Büyük haritalı pencereyi açar
 Striscia orizzontale o verticale	Yatay veya dikey şerit
 Chiude YA-ROT	YA-ROT'u kapatır
 TX bloccata: il rotore gira	TX engelli: rotor dönüyor
+Altre zone…	Diğer bölgeler…
+lungo	uzun
+cerco {0} nel CALL3.TXT…	CALL3.TXT içinde {0} aranıyor…
+Imposta il tuo locatore in Impostazioni › Stazione	Lokatörünü Ayarlar › İstasyon bölümüne yaz
+Sole	Güneş
+Luna	Ay
+Scollega	Bağlantıyı kes
+rotore scollegato	rotor bağlı değil
+nessun TLE: premi TLE	TLE yok: TLE'ye bas
+mondo	dünya
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	yükseklik okunamadı ({0}): deniz seviyesinden yüksekliği elle yazabilirsin
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Geçerli bir lokatör yaz (4, 6, 8 veya 10 karakter)
+{0:0} m sul livello del mare	deniz seviyesinden {0:0} m
+lettura…	okunuyor…
+scrivi un locatore valido	geçerli bir lokatör yaz
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	anten deniz seviyesinden {0:0} m yüksekte (Ay ve uydular için)
+Non giro verso {0}° con {1}	{1} ile {0}° yönüne dönmüyorum
+Rotore non collegato: premi Collega	Rotor bağlı değil: Bağlan'a bas
+Non giro verso {0}°	{0}° yönüne dönmüyorum
+Scrivi un azimut da 0 a 360	0 ile 360 arasında bir azimut yaz
+Imposta il tuo locatore nelle impostazioni	Lokatörünü ayarlarda belirt
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Kaydetmek için «ÇAĞRI İŞARETİ LOKATÖR» yaz, örneğin «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT yazılamadı
+il controllore non risponde	kontrol ünitesi yanıt vermiyor
+{0:0}° è dentro un settore vietato	{0:0}° yasak bir sektörde
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° rotor aralığının dışında ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	{0:0}° yönüne ulaşmak için anten yasak bir sektörden geçmek zorunda kalırdı
+rotore non collegato	rotor bağlı değil
+rotore	rotor
+comandato	komut
+escursione	aralık
+senza lettura	okuma yok
+Nessuno	Hiçbiri
+Satellite	Uydu
+Radiosorgente	Radyo kaynağı
+Orizz.	Yatay
+Verticale	Dikey
+Nome	Ad
+Settore (°)	Sektör (°)
+Bande (MHz)	Bantlar (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Boyutu değiştirmek için sürükle; varsayılan boyut için çift tıkla
+Misure di serie della striscia	Şeridin varsayılan boyutu
+Chiudi YA-ROT	YA-ROT'u kapat
+Striscia orizzontale: altezza e larghezza (px)	Yatay şerit: yükseklik ve genişlik (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Yükseklik 80–260 px; genişlik 0 = tüm ekran. Şeridin kenarlarını sürükleyerek de ayarlanır (kenara çift tık = varsayılan boyut); şerit sürüklenerek taşınır

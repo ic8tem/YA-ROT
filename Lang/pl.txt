@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Otwiera okno z dużą mapą
 Striscia orizzontale o verticale	Pasek poziomy lub pionowy
 Chiude YA-ROT	Zamyka YA-ROT
 TX bloccata: il rotore gira	TX zablokowany: rotor się obraca
+Altre zone…	Inne strefy…
+lungo	długa
+cerco {0} nel CALL3.TXT…	szukam {0} w CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Ustaw swój lokator w Ustawienia › Stacja
+Sole	Słońce
+Luna	Księżyc
+Scollega	Rozłącz
+rotore scollegato	rotor rozłączony
+nessun TLE: premi TLE	brak TLE: naciśnij TLE
+mondo	świat
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	nie odczytano wysokości ({0}): możesz wpisać wysokość n.p.m. ręcznie
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Wpisz poprawny lokator (4, 6, 8 lub 10 znaków)
+{0:0} m sul livello del mare	{0:0} m n.p.m.
+lettura…	odczyt…
+scrivi un locatore valido	wpisz poprawny lokator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antena na {0:0} m n.p.m. (dla Księżyca i satelitów)
+Non giro verso {0}° con {1}	Nie obracam na {0}° anteną {1}
+Rotore non collegato: premi Collega	Rotor niepodłączony: naciśnij Połącz
+Non giro verso {0}°	Nie obracam na {0}°
+Scrivi un azimut da 0 a 360	Wpisz azymut od 0 do 360
+Imposta il tuo locatore nelle impostazioni	Ustaw swój lokator w ustawieniach
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Aby zapisać, wpisz «ZNAK LOKATOR», np. «IK0ABC JN61FW»
+CALL3.TXT non scritto	Nie zapisano CALL3.TXT
+il controllore non risponde	sterownik nie odpowiada
+{0:0}° è dentro un settore vietato	{0:0}° jest w sektorze zabronionym
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° jest poza zakresem rotora ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	aby dojść do {0:0}°, antena musiałaby przejść przez sektor zabroniony
+rotore non collegato	rotor niepodłączony
+rotore	rotor
+comandato	zadany
+escursione	zakres
+senza lettura	bez odczytu
+Nessuno	Brak
+Satellite	Satelita
+Radiosorgente	Radioźródło
+Orizz.	Poziomo
+Verticale	Pionowo
+Nome	Nazwa
+Settore (°)	Sektor (°)
+Bande (MHz)	Pasma (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Przeciągnij, aby zmienić rozmiar; dwuklik przywraca rozmiar domyślny
+Misure di serie della striscia	Domyślny rozmiar paska
+Chiudi YA-ROT	Zamknij YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Pasek poziomy: wysokość i szerokość (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Wysokość od 80 do 260 px; szerokość 0 = cały ekran. Można też przeciągać krawędzie paska (dwuklik na krawędzi = rozmiar domyślny), a pasek przesuwa się przeciągając go

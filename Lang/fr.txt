@@ -154,6 +154,84 @@ Apre la finestra con la mappa grande	Ouvre la fenêtre avec la grande carte
 Striscia orizzontale o verticale	Bandeau horizontal ou vertical
 Chiude YA-ROT	Ferme YA-ROT
 TX bloccata: il rotore gira	TX bloquée : le rotor tourne
+Altre zone…	Autres zones…
+lungo	long
+cerco {0} nel CALL3.TXT…	recherche de {0} dans CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Indiquez votre locator dans Paramètres › Station
+Sole	Soleil
+Luna	Lune
+Scollega	Déconnecter
+rotore scollegato	rotor déconnecté
+nessun TLE: premi TLE	pas de TLE : appuyez sur TLE
+mondo	monde
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	altitude non lue ({0}) : vous pouvez saisir l'altitude à la main
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Saisissez un locator valide (4, 6, 8 ou 10 caractères)
+{0:0} m sul livello del mare	{0:0} m au-dessus du niveau de la mer
+lettura…	lecture…
+scrivi un locatore valido	saisissez un locator valide
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenne à {0:0} m au-dessus de la mer (pour la Lune et les satellites)
+Non giro verso {0}° con {1}	Je ne tourne pas vers {0}° avec {1}
+Rotore non collegato: premi Collega	Rotor non connecté : appuyez sur Connecter
+Non giro verso {0}°	Je ne tourne pas vers {0}°
+Scrivi un azimut da 0 a 360	Saisissez un azimut de 0 à 360
+Imposta il tuo locatore nelle impostazioni	Indiquez votre locator dans les paramètres
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Pour enregistrer, saisissez «INDICATIF LOCATOR», par exemple «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT non écrit
+il controllore non risponde	le contrôleur ne répond pas
+{0:0}° è dentro un settore vietato	{0:0}° est dans un secteur interdit
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° est hors du débattement du rotor ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	pour atteindre {0:0}° l'antenne devrait traverser un secteur interdit
+rotore non collegato	rotor non connecté
+rotore	rotor
+comandato	commandé
+escursione	débattement
+senza lettura	sans lecture
+Nessuno	Aucun
+Satellite	Satellite
+Radiosorgente	Radiosource
+Orizz.	Horiz.
+Verticale	Vertical
 Nome	Nom
 Settore (°)	Secteur (°)
 Bande (MHz)	Bandes (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Faites glisser pour changer la taille ; double clic pour revenir à la taille par défaut
+Misure di serie della striscia	Taille par défaut du bandeau
+Chiudi YA-ROT	Fermer YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Bandeau horizontal : hauteur et largeur (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Hauteur de 80 à 260 px ; largeur 0 = tout l'écran. Réglable aussi en faisant glisser les bords (double clic sur un bord = taille par défaut) ; le bandeau se déplace en le faisant glisser
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Jusqu'à 4 antennes sur le même rotor. L'offset est l'angle dont l'antenne est tournée par rapport à la direction du rotor (0…359°) : un dipôle monté à 120° de la yagi a un offset de 120. «Pointer avec» choisit l'antenne à pointer.
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Deux configurations générales de la carte azimutale, choisies avec les boutons en haut. La molette de la souris change le rayon de la carte continentale.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Détail élevé (Natural Earth 1:10M, environ 25 Mo à télécharger une fois)
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Débattement donné par le pilote du rotor (comme Hamlib ; avec rotctld, c'est le rotor configuré qui le donne)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Degrés géographiques de…à dans le sens horaire. Une commande vers un secteur interdit, ou qui devrait le traverser, est refusée avec un avertissement.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Altitudes du Copernicus DEM GLO-90 (ESA) via Open-Meteo, jusqu'à 50 km, réfraction standard. Le programme vous avertit quand vous pointez là où l'horizon est fermé, mais ne vous empêche pas de tourner.
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout : dans Options › Track choisissez la sortie UDP «AirScout» ou «Win-Test» et activez le suivi : YA-ROT tourne en azimut même sans module d'élévation.
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Les fichiers wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) sont trouvés automatiquement dans le dossier temporaire ; pour MSHV, ajoutez ici le chemin de son mshv_status.txt.
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenne : le relais s'active quand vous pointez avec cette antenne. Secteur : il s'active quand l'azimut tombe dans le secteur. Bandes : il s'active avec la fréquence lue dans les programmes FT8. TX : blocage de l'émission pendant que le rotor tourne.
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Mêmes sources que LIVETROPOVHF et MSHV-IC8TEM : WSJT-X Improved, CALL3 EME de W7GJ, grid_data.bin de JTDX, plus les entrées du fichier précédent. Les entrées manuelles et les blocs LIVETROPOVHF/NBMODES restent en tête. Vous pouvez utiliser le CALL3.TXT de LIVETROPOVHF en indiquant ici son chemin.
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Derniers messages (les plus récents en haut) ; le journal complet est dans Dati/registro.txt.
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Utile seulement si l'altitude du sol ne peut pas être lue (hors ligne) : sinon sol + antenne
+Per i flussi indicativi delle radiosorgenti	Pour les flux indicatifs des radiosources
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Les bandeaux occupent moins de 15 % d'un écran 1366×768 et restent au premier plan
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = monde entier ; se change aussi avec la molette sur l'horloge
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	D'après cty.dat (AD1C) selon l'indicatif ; sans indicatif, d'après la position du locator
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut ; pour l'élévation B (Combi-Track) ou E (unité D séparée)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 pour les modèles D, 10 pour le Combi-Track (dixièmes de degré)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib utilise 997 ; les commentaires du pilote citent 977 (arrêt doux) et 999 (rapide) : vérifiez dans le manuel du contrôleur
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protocoles réécrits d'après les pilotes Hamlib ; avec «rotctld» on utilise n'importe quel rotor pris en charge par Hamlib
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Azimut vrai = lu + correction (antenne montée de travers, nord du rotor décalé)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	En poursuite (Lune, satellites, AirScout…) le rotor ne bouge que si l'écart dépasse ces valeurs
+Distanza dal centro al bordo della mappa	Distance du centre au bord de la carte
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Champs (JN) ou carrés (JN70) ; les carrés sont dessinés jusqu'à environ 7000 km de rayon
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	une ligne par secteur, par exemple :\n120-150 toit du voisin\n350-10 câble
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Messages <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, requêtes AZ? et EL? (réponse sur port+1) : utilisé par de nombreux logs, trackers et SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	Dans AirScout : Options › Track › UDP «AirScout» (port 9872) ou «Win-Test» (9871). YA-ROT suit les avions même sans rotor d'élévation
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	chemins supplémentaires, un par ligne (par ex. le dossier de MSHV avec mshv_status.txt)
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Pour partager le port avec d'autres programmes, utilisez une adresse multicast, par exemple 224.0.0.1
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (réseau, comme dans PstRotator), port UDP 12345, USB 9600 bauds ; Modbus pour les cartes RTU/TCP génériques
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic : 192.168.1.199, port 80 (WEB) ou 12345 (UDP) ; Modbus TCP : port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Ceux de la page web de la carte (par défaut admin / admin)
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Par défaut : groupe «amateur» de CelesTrak ; les fréquences viennent de SatNOGS DB
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Saisissez votre locator : le programme lit l'altitude du sol à votre QTH dans le Copernicus DEM. Indiquez ensuite à quelle hauteur au-dessus du sol se trouve l'antenne.
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Altitude du terrain du Copernicus DEM GLO-90 (ESA, 90 m) via Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Hauteur de l'antenne (centre électrique) au-dessus du sol

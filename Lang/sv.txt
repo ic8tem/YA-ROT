@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Öppnar fönstret med den stora kartan
 Striscia orizzontale o verticale	Vågrät eller lodrät list
 Chiude YA-ROT	Stänger YA-ROT
 TX bloccata: il rotore gira	TX spärrad: rotorn vrids
+Altre zone…	Fler zoner…
+lungo	lång
+cerco {0} nel CALL3.TXT…	söker {0} i CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Ange din lokator i Inställningar › Station
+Sole	Sol
+Luna	Måne
+Scollega	Koppla från
+rotore scollegato	rotorn frånkopplad
+nessun TLE: premi TLE	inga TLE: tryck på TLE
+mondo	världen
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	höjden kunde inte läsas ({0}): du kan skriva höjden över havet för hand
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Skriv en giltig lokator (4, 6, 8 eller 10 tecken)
+{0:0} m sul livello del mare	{0:0} m över havet
+lettura…	läser…
+scrivi un locatore valido	skriv en giltig lokator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenn på {0:0} m över havet (för månen och satelliter)
+Non giro verso {0}° con {1}	Jag vrider inte mot {0}° med {1}
+Rotore non collegato: premi Collega	Rotorn inte ansluten: tryck på Anslut
+Non giro verso {0}°	Jag vrider inte mot {0}°
+Scrivi un azimut da 0 a 360	Skriv en azimut från 0 till 360
+Imposta il tuo locatore nelle impostazioni	Ange din lokator i inställningarna
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	För att spara skriv «ANROPSSIGNAL LOKATOR», till exempel «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT inte skriven
+il controllore non risponde	styrenheten svarar inte
+{0:0}° è dentro un settore vietato	{0:0}° ligger i en förbjuden sektor
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° ligger utanför rotorns område ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	för att nå {0:0}° skulle antennen passera en förbjuden sektor
+rotore non collegato	rotorn inte ansluten
+rotore	rotor
+comandato	beordrad
+escursione	vridområde
+senza lettura	utan avläsning
+Nessuno	Ingen
+Satellite	Satellit
+Radiosorgente	Radiokälla
+Orizz.	Vågr.
+Verticale	Lodrät
+Nome	Namn
+Settore (°)	Sektor (°)
+Bande (MHz)	Band (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Dra för att ändra storleken; dubbelklicka för standardstorlek
+Misure di serie della striscia	Listens standardstorlek
+Chiudi YA-ROT	Stäng YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Vågrät list: höjd och bredd (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Höjd 80 till 260 px; bredd 0 = hela skärmen. Kan också ändras genom att dra i kanterna (dubbelklick på en kant = standardstorlek); listen flyttas genom att dra den

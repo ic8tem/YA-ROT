@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Åbner vinduet med det store kort
 Striscia orizzontale o verticale	Vandret eller lodret bjælke
 Chiude YA-ROT	Lukker YA-ROT
 TX bloccata: il rotore gira	TX spærret: rotoren drejer
+Altre zone…	Flere zoner…
+lungo	lang
+cerco {0} nel CALL3.TXT…	søger efter {0} i CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Angiv din lokator i Indstillinger › Station
+Sole	Sol
+Luna	Måne
+Scollega	Afbryd
+rotore scollegato	rotoren afbrudt
+nessun TLE: premi TLE	ingen TLE: tryk på TLE
+mondo	verden
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	højden blev ikke læst ({0}): du kan skrive højden over havet i hånden
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Skriv en gyldig lokator (4, 6, 8 eller 10 tegn)
+{0:0} m sul livello del mare	{0:0} m over havet
+lettura…	læser…
+scrivi un locatore valido	skriv en gyldig lokator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenne i {0:0} m over havet (til månen og satellitter)
+Non giro verso {0}° con {1}	Jeg drejer ikke mod {0}° med {1}
+Rotore non collegato: premi Collega	Rotoren er ikke forbundet: tryk på Forbind
+Non giro verso {0}°	Jeg drejer ikke mod {0}°
+Scrivi un azimut da 0 a 360	Skriv en azimut fra 0 til 360
+Imposta il tuo locatore nelle impostazioni	Angiv din lokator i indstillingerne
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	For at gemme skriv «KALDESIGNAL LOKATOR», for eksempel «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT blev ikke skrevet
+il controllore non risponde	styreenheden svarer ikke
+{0:0}° è dentro un settore vietato	{0:0}° ligger i en forbudt sektor
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° ligger uden for rotorens område ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	for at nå {0:0}° skulle antennen passere en forbudt sektor
+rotore non collegato	rotoren er ikke forbundet
+rotore	rotor
+comandato	kommanderet
+escursione	drejeområde
+senza lettura	uden aflæsning
+Nessuno	Ingen
+Satellite	Satellit
+Radiosorgente	Radiokilde
+Orizz.	Vandr.
+Verticale	Lodret
+Nome	Navn
+Settore (°)	Sektor (°)
+Bande (MHz)	Bånd (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Træk for at ændre størrelsen; dobbeltklik for standardstørrelse
+Misure di serie della striscia	Bjælkens standardstørrelse
+Chiudi YA-ROT	Luk YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Vandret bjælke: højde og bredde (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Højde 80 til 260 px; bredde 0 = hele skærmen. Kan også ændres ved at trække i kanterne (dobbeltklik på en kant = standardstørrelse); bjælken flyttes ved at trække den

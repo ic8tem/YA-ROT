@@ -154,3 +154,84 @@ Apre la finestra con la mappa grande	大きな地図のウィンドウを開く
 Striscia orizzontale o verticale	横または縦のストリップ
 Chiude YA-ROT	YA-ROT を閉じる
 TX bloccata: il rotore gira	TX 禁止中: ローテーター回転中
+Altre zone…	その他のゾーン…
+lungo	ロング
+cerco {0} nel CALL3.TXT…	CALL3.TXT で {0} を検索中…
+Imposta il tuo locatore in Impostazioni › Stazione	設定 › 局 でロケーターを設定してください
+Sole	太陽
+Luna	月
+Scollega	切断
+rotore scollegato	ローテーター未接続
+nessun TLE: premi TLE	TLE なし: TLE を押してください
+mondo	世界
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	標高を読めません ({0}): 海抜高度を手入力できます
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	有効なロケーターを入力してください (4, 6, 8, 10 文字)
+{0:0} m sul livello del mare	海抜 {0:0} m
+lettura…	読み取り中…
+scrivi un locatore valido	有効なロケーターを入力してください
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	アンテナ海抜 {0:0} m (月と衛星用)
+Non giro verso {0}° con {1}	{1} で {0}° へは回転しません
+Rotore non collegato: premi Collega	ローテーター未接続: 接続を押してください
+Non giro verso {0}°	{0}° へは回転しません
+Scrivi un azimut da 0 a 360	0 から 360 の方位を入力してください
+Imposta il tuo locatore nelle impostazioni	設定でロケーターを設定してください
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	保存するには「コールサイン ロケーター」と入力 (例: «IK0ABC JN61FW»)
+CALL3.TXT non scritto	CALL3.TXT を書き込めません
+il controllore non risponde	コントローラーが応答しません
+{0:0}° è dentro un settore vietato	{0:0}° は禁止セクター内です
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° はローテーターの範囲外です ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	{0:0}° に向けるには禁止セクターを通過する必要があります
+rotore non collegato	ローテーター未接続
+rotore	ローテーター
+comandato	指令
+escursione	範囲
+senza lettura	読み取りなし
+Nessuno	なし
+Satellite	衛星
+Radiosorgente	電波源
+Orizz.	横
+Verticale	縦
+Nome	名前
+Settore (°)	セクター (°)
+Bande (MHz)	バンド (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	ドラッグで大きさを変更、ダブルクリックで標準サイズ
+Misure di serie della striscia	ストリップの標準サイズ
+Chiudi YA-ROT	YA-ROT を閉じる
+Striscia orizzontale: altezza e larghezza (px)	横ストリップ: 高さと幅 (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	高さ 80〜260 px、幅 0 = 画面全体。ストリップの端をドラッグしても変更でき (端をダブルクリック = 標準サイズ)、ストリップはドラッグで移動できます
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	同じローテーターに最大 4 本のアンテナ。オフセットはローテーターの向きに対してアンテナが回っている角度 (0…359°) です。八木から 120° の位置に付けたダイポールはオフセット 120。「向けるアンテナ」で向けるアンテナを選びます。
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	方位図の 2 つの全体設定。上のボタンで選びます。マウスホイールで大陸図の半径を変えます。
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	高精細 (Natural Earth 1:10M、約 25 MB を一度だけダウンロード)
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	ローテーターのドライバーによる回転範囲 (Hamlib と同じ。rotctld では設定したローテーターから取得)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	地理上の角度 何度から何度 (時計回り)。禁止セクターへの、または通過するコマンドは警告付きで拒否されます。
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Copernicus DEM GLO-90 (ESA) の標高を Open-Meteo 経由で取得、50 km 以内、標準屈折。水平線が閉じている方向に向けると警告しますが、回転は止めません。
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: Options › Track で UDP 出力「AirScout」か「Win-Test」を選び追尾を有効に。仰角モジュールがなくても YA-ROT は方位を回します。
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) は一時フォルダーで自動的に見つかります。MSHV はここに mshv_status.txt のパスを追加してください。
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	アンテナ: そのアンテナで向けるとリレーがオン。セクター: 方位がセクター内に入るとオン。バンド: FT8 プログラムの周波数でオン。TX: ローテーター回転中は送信禁止。
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	LIVETROPOVHF と MSHV-IC8TEM と同じ情報源: WSJT-X Improved、W7GJ の EME CALL3、JTDX の grid_data.bin、さらに前のファイルの項目。手動項目と LIVETROPOVHF/NBMODES のブロックは先頭に残ります。LIVETROPOVHF の CALL3.TXT を使うにはここにパスを書きます。
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	最近のメッセージ (新しいものが上)。完全なログは Dati/registro.txt にあります。
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	地面の標高を読めない場合 (オフライン) だけ必要。それ以外は地面 + アンテナで計算
+Per i flussi indicativi delle radiosorgenti	電波源のおおよそのフラックス用
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	ストリップは 1366×768 画面の 15% 未満で、常に最前面に表示されます
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = 世界全体。時計の上でマウスホイールでも変更できます
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	コールサインから cty.dat (AD1C) で判定。コールサインがなければロケーターの位置から
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = 方位。仰角は B (Combi-Track) または E (別の D ユニット)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D モデルは 1、Combi-Track は 10 (0.1 度単位)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib は 997 を使用。ドライバーのコメントには 977 (緩停止) と 999 (急停止) もあります。コントローラーの説明書で確認してください
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Hamlib のドライバーから書き直したプロトコル。「rotctld」で Hamlib 対応のどのローテーターも使えます
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	真方位 = 読み取り値 + 補正 (アンテナの取り付けずれ、ローテーターの北のずれ)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	追尾中 (月、衛星、AirScout…) は誤差がこの値を超えたときだけローテーターが動きます
+Distanza dal centro al bordo della mappa	中心から地図の端までの距離
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	フィールド (JN) またはスクエア (JN70)。スクエアは半径約 7000 km まで描画
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	1 行に 1 セクター、例:\n120-150 隣家の屋根\n350-10 ケーブル
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	<PST><AZIMUTH>…</AZIMUTH></PST>、<ELEVATION>、<STOP>、<QRA> メッセージ、AZ? と EL? の問い合わせ (応答はポート+1)。多くのログ、トラッカー、SatDump が使用
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout で: Options › Track › UDP「AirScout」(ポート 9872) または「Win-Test」(9871)。仰角ローテーターがなくても YA-ROT は航空機を追尾します
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	追加のパス、1 行に 1 つ (例: mshv_status.txt のある MSHV フォルダー)
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	他のプログラムとポートを共有するにはマルチキャストアドレス (例: 224.0.0.1) を使います
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (ネットワーク、PstRotator と同じ)、UDP ポート 12345、USB 9600 ボー。汎用 RTU/TCP ボードには Modbus
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199、ポート 80 (WEB) または 12345 (UDP)。Modbus TCP: ポート 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	ボードの Web ページのもの (出荷時 admin / admin)
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	既定: CelesTrak の「amateur」グループ。周波数は SatNOGS DB から
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	ロケーターを入力してください。QTH の地面の標高を Copernicus DEM から読み取ります。次にアンテナの地上高を入力します。
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Copernicus DEM GLO-90 (ESA, 90 m) の地形標高、Open-Meteo 経由
+Altezza dell'antenna (centro elettrico) sopra il terreno	地面からのアンテナ (電気的中心) の高さ

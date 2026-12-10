@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	打開大地圖窗口
 Striscia orizzontale o verticale	水平或垂直條形窗
 Chiude YA-ROT	關閉 YA-ROT
 TX bloccata: il rotore gira	發射已禁止：轉台正在轉動
+Altre zone…	更多區域…
+lungo	長路徑
+cerco {0} nel CALL3.TXT…	正在 CALL3.TXT 中查找 {0}…
+Imposta il tuo locatore in Impostazioni › Stazione	請在 設定 › 電台 中填寫你的網格
+Sole	太陽
+Luna	月亮
+Scollega	中斷連線
+rotore scollegato	轉台未連接
+nessun TLE: premi TLE	沒有 TLE：請按 TLE
+mondo	世界
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	未能讀取海拔 ({0})：可手動填寫海拔高度
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	請輸入有效的網格 (4、6、8 或 10 個字元)
+{0:0} m sul livello del mare	海拔 {0:0} 公尺
+lettura…	讀取中…
+scrivi un locatore valido	請輸入有效的網格
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	天線海拔 {0:0} 公尺 (用於月亮和衛星)
+Non giro verso {0}° con {1}	不用 {1} 轉向 {0}°
+Rotore non collegato: premi Collega	轉台未連接：請按 連接
+Non giro verso {0}°	不轉向 {0}°
+Scrivi un azimut da 0 a 360	請輸入 0 到 360 的方位
+Imposta il tuo locatore nelle impostazioni	請在設定中填寫你的網格
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	儲存時請輸入「呼號 網格」，例如 «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT 未寫入
+il controllore non risponde	控制器無回應
+{0:0}° è dentro un settore vietato	{0:0}° 位於禁止扇區內
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° 超出轉台範圍 ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	要到達 {0:0}°，天線必須經過禁止扇區
+rotore non collegato	轉台未連接
+rotore	轉台
+comandato	指令
+escursione	範圍
+senza lettura	無讀數
+Nessuno	無
+Satellite	衛星
+Radiosorgente	電波源
+Orizz.	水平
+Verticale	垂直
+Nome	名稱
+Settore (°)	扇區 (°)
+Bande (MHz)	波段 (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	拖曳以改變大小；按兩下恢復預設大小
+Misure di serie della striscia	條形窗預設大小
+Chiudi YA-ROT	關閉 YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	水平條形窗：高度和寬度 (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	高度 80–260 px；寬度 0 = 整個螢幕。也可拖曳條形窗邊緣調整 (按兩下邊緣 = 預設大小)，拖曳條形窗可移動位置

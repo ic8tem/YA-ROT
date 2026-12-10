@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Megnyitja a nagy térképes ablakot
 Striscia orizzontale o verticale	Vízszintes vagy függőleges sáv
 Chiude YA-ROT	Bezárja a YA-ROT-ot
 TX bloccata: il rotore gira	TX tiltva: a forgató forog
+Altre zone…	További zónák…
+lungo	hosszú
+cerco {0} nel CALL3.TXT…	{0} keresése a CALL3.TXT-ben…
+Imposta il tuo locatore in Impostazioni › Stazione	Add meg a lokátorodat: Beállítások › Állomás
+Sole	Nap
+Luna	Hold
+Scollega	Bontás
+rotore scollegato	forgató leválasztva
+nessun TLE: premi TLE	nincs TLE: nyomd meg a TLE gombot
+mondo	világ
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	a magasság nem olvasható ({0}): a tengerszint feletti magasság kézzel is megadható
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Adj meg érvényes lokátort (4, 6, 8 vagy 10 karakter)
+{0:0} m sul livello del mare	{0:0} m tengerszint felett
+lettura…	olvasás…
+scrivi un locatore valido	adj meg érvényes lokátort
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenna {0:0} m tengerszint felett (a Holdhoz és a műholdakhoz)
+Non giro verso {0}° con {1}	Nem fordulok {0}° felé ezzel: {1}
+Rotore non collegato: premi Collega	A forgató nincs csatlakoztatva: nyomd meg a Csatlakozás gombot
+Non giro verso {0}°	Nem fordulok {0}° felé
+Scrivi un azimut da 0 a 360	Adj meg 0 és 360 közötti azimutot
+Imposta il tuo locatore nelle impostazioni	Add meg a lokátorodat a beállításokban
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Mentéshez írd be: «HÍVÓJEL LOKÁTOR», például «IK0ABC JN61FW»
+CALL3.TXT non scritto	A CALL3.TXT nem íródott ki
+il controllore non risponde	a vezérlő nem válaszol
+{0:0}° è dentro un settore vietato	{0:0}° tiltott szektorban van
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° kívül esik a forgatási tartományon ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	{0:0}° eléréséhez az antennának tiltott szektoron kellene áthaladnia
+rotore non collegato	a forgató nincs csatlakoztatva
+rotore	forgató
+comandato	parancsolt
+escursione	tartomány
+senza lettura	visszaolvasás nélkül
+Nessuno	Nincs
+Satellite	Műhold
+Radiosorgente	Rádióforrás
+Orizz.	Vízsz.
+Verticale	Függőleges
+Nome	Név
+Settore (°)	Szektor (°)
+Bande (MHz)	Sávok (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Húzd a méret módosításához; dupla kattintás = alapméret
+Misure di serie della striscia	A sáv alapmérete
+Chiudi YA-ROT	YA-ROT bezárása
+Striscia orizzontale: altezza e larghezza (px)	Vízszintes sáv: magasság és szélesség (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Magasság 80–260 px; szélesség 0 = teljes képernyő. A sáv széleinek húzásával is állítható (dupla kattintás a szélen = alapméret), és húzással mozgatható

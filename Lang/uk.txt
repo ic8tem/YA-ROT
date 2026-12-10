@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Відкриває вікно з велик
 Striscia orizzontale o verticale	Горизонтальна або вертикальна смуга
 Chiude YA-ROT	Закриває YA-ROT
 TX bloccata: il rotore gira	TX заблоковано: поворотка обертається
+Altre zone…	Інші зони…
+lungo	довгий
+cerco {0} nel CALL3.TXT…	шукаю {0} у CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Вкажіть свій локатор у Налаштування › Станція
+Sole	Сонце
+Luna	Місяць
+Scollega	Від'єднати
+rotore scollegato	поворотку від'єднано
+nessun TLE: premi TLE	немає TLE: натисніть TLE
+mondo	світ
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	висоту не прочитано ({0}): можна ввести висоту над морем вручну
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Введіть правильний локатор (4, 6, 8 або 10 знаків)
+{0:0} m sul livello del mare	{0:0} м над рівнем моря
+lettura…	читання…
+scrivi un locatore valido	введіть правильний локатор
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	антена на висоті {0:0} м над рівнем моря (для Місяця та супутників)
+Non giro verso {0}° con {1}	Не повертаю на {0}° антеною {1}
+Rotore non collegato: premi Collega	Поворотку не під'єднано: натисніть Під'єднати
+Non giro verso {0}°	Не повертаю на {0}°
+Scrivi un azimut da 0 a 360	Введіть азимут від 0 до 360
+Imposta il tuo locatore nelle impostazioni	Вкажіть свій локатор у налаштуваннях
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Щоб зберегти, введіть «ПОЗИВНИЙ ЛОКАТОР», наприклад «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT не записано
+il controllore non risponde	контролер не відповідає
+{0:0}° è dentro un settore vietato	{0:0}° у забороненому секторі
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° поза діапазоном поворотки ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	щоб дійти до {0:0}°, антені довелося б пройти через заборонений сектор
+rotore non collegato	поворотку не під'єднано
+rotore	поворотка
+comandato	задано
+escursione	діапазон
+senza lettura	без читання положення
+Nessuno	Немає
+Satellite	Супутник
+Radiosorgente	Радіоджерело
+Orizz.	Гориз.
+Verticale	Вертикально
+Nome	Назва
+Settore (°)	Сектор (°)
+Bande (MHz)	Діапазони (МГц)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Перетягніть, щоб змінити розмір; подвійне клацання — розмір за замовчуванням
+Misure di serie della striscia	Розмір смуги за замовчуванням
+Chiudi YA-ROT	Закрити YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Горизонтальна смуга: висота і ширина (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Висота від 80 до 260 px; ширина 0 = увесь екран. Можна також перетягувати краї смуги (подвійне клацання по краю — розмір за замовчуванням), а саму смугу переміщувати перетягуванням

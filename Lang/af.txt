@@ -74,3 +74,128 @@ Mappa	Kaart
 Apre la finestra con la mappa grande	Maak die venster met die groot kaart oop
 Chiude YA-ROT	Sluit YA-ROT
 TX bloccata: il rotore gira	TX geblokkeer: rotor draai
+manuale	handleiding
+Antenne sul rotore	Antennas op die rotor
+mostra	wys
+Lungo	Lang
+Accetta i comandi (UDP, AirScout, FT8)	Aanvaar opdragte (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Draai na die stasie gekies in FT8-programme
+Ovale aurorale NOAA (OVATION)	NOAA-poolligovaal (OVATION)
+linea grigia	grys lyn
+Sole/Luna	Son/Maan
+percorso lungo	lang pad
+Percorso lungo: azimut opposto	Lang pad: teenoorgestelde asimut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Stoor roepsein en lokaliseerder in CALL3.TXT (handinskrywings)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Laai Kepler-elemente (CelesTrak) en frekwensies (SatNOGS) weer af
+Antenna s.l.m. a mano (m)	Antenna bo seevlak met die hand (m)
+Frequenza di lavoro (MHz)	Werksfrekwensie (MHz)
+Scrivi la distanza in km nell'orologio	Skryf die afstand in km in die horlosie
+Vista all'avvio	Aansig by aanskakel
+Striscia orizzontale sul bordo	Horisontale strook aan die rand
+Striscia verticale sul bordo	Vertikale strook aan die rand
+Orologio: raggio della mappa (km)	Horlosie: kaartradius (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satelliete (CelesTrak TLE, SatNOGS-frekwensies)
+Luna, Sole e radiosorgenti	Maan, Son en radiobronne
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Voortplanting: KC2G MUF/foF2 en NOAA-poolligovaal
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP-opdragte en FT8-programme (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Relaiskaart (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Modules (wat af is, wys nie en laai niks af nie)
+Opacità della propagazione (%)	Deursigtigheid van voortplanting (%)
+bidir.	tweerig.
+lobo°	bundel°
+Il rotore ha anche l'elevazione	Die rotor het ook elevasie
+Prosistel: ID azimut / elev.	Prosistel: ID asimut / elev.
+Prosistel: moltiplicatore	Prosistel: vermenigvuldiger
+Prosistel: valore di STOP	Prosistel: STOP-waarde
+rotctld: indirizzo e porta	rotctld: adres en poort
+Velocità	Spoed
+Lettura posizione (ms)	Posisie lees (ms)
+Correzione azimut (°)	Asimutkorreksie (°)
+Posizione di parcheggio (°)	Parkeerposisie (°)
+Scarto per inseguire az / el (°)	Volgdrempel az / el (°)
+Scritte dei locatori	Lokaliseerder-etikette
+Confini di stato	Landsgrense
+Meridiani e paralleli ogni 10°	Meridiane en parallelle elke 10°
+Raggio (km)	Radius (km)
+Cerchi di distanza ogni (km)	Afstandsirkels elke (km)
+Griglia dei locatori	Lokaliseerder-rooster
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Gebruik oorvleueling: bo 360° word die kortste draai gekies
+Escursione del rotore	Rotor se draaibereik
+Azimut minimo / massimo (°)	Asimut minimum / maksimum (°)
+Elevazione min / max (°)	Elevasie min / maks (°)
+Mostra i settori sulla mappa	Wys sektore op die kaart
+Settori vietati (l'antenna non ci punta e non ci passa)	Verbode sektore (die antenna wys nie daarheen nie en gaan nie daardeur nie)
+Mostra sulla mappa dove l'orizzonte è chiuso	Wys op die kaart waar die horison toe is
+Calcola dal terreno	Bereken uit die terrein
+Orizzonte dal terreno (facoltativo, solo informativo)	Horison uit die terrein (opsioneel, slegs inligting)
+Chiuso oltre (° di elevazione)	Toe bo (° elevasie)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotor)
+Comandi dai programmi (porte UDP)	Opdragte van programme (UDP-poorte)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Luister na WSJT-X / JTDX / MSHV oor UDP
+Ripeti i pacchetti verso	Stuur pakkies aan na
+Leggi i file di stato dei programmi FT8	Lees die statuslêers van FT8-programme
+Gira verso la stazione scelta (doppio clic su una decodifica)	Draai na die gekose stasie (dubbelklik op 'n dekodering)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8-programme (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adres en poort
+canali	kanale
+Indirizzo IP e porta	IP-adres en poort
+Utente e password	Gebruiker en wagwoord
+Porta seriale e baud	Seriële poort en baud
+Indirizzo Modbus	Modbus-adres
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX-sluiting: aan terwyl die rotor draai (koppel aan die versterker se PTT-inhibit)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Grendel: slegs een antenna- of sektorrelais aan (eers af, dan aan)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Vaste sektorantennas ook sonder rotor: rig kies die sektorrelais
+Aggiorna CALL3.TXT	Werk CALL3.TXT by
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (roepsein → lokaliseerder)
+Percorso (vuoto = Dati/CALL3.TXT)	Pad (leeg = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Kepler-elemente (URL)
+Riscarica dopo (ore)	Laai weer af na (ure)
+Inseguimento: ogni (s)	Volging: elke (s)
+Suolo al QTH	Grond by QTH
+es. JN70CN83CL	bv. JN70CN83CL
+Striscia orizzontale o verticale	Horisontale of vertikale strook
+Altre zone…	Ander sones…
+lungo	lang
+cerco {0} nel CALL3.TXT…	soek {0} in CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Stel jou lokaliseerder in Instellings › Stasie
+Sole	Son
+Luna	Maan
+Scollega	Ontkoppel
+rotore scollegato	rotor ontkoppel
+nessun TLE: premi TLE	geen TLE: druk TLE
+mondo	wêreld
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	hoogte nie gelees nie ({0}): jy kan die hoogte bo seevlak met die hand invul
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Skryf 'n geldige lokaliseerder (4, 6, 8 of 10 karakters)
+{0:0} m sul livello del mare	{0:0} m bo seevlak
+lettura…	lees…
+scrivi un locatore valido	skryf 'n geldige lokaliseerder
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenna op {0:0} m bo seevlak (vir Maan en satelliete)
+Non giro verso {0}° con {1}	Ek draai nie na {0}° met {1} nie
+Rotore non collegato: premi Collega	Rotor nie gekoppel nie: druk Koppel
+Non giro verso {0}°	Ek draai nie na {0}° nie
+Scrivi un azimut da 0 a 360	Skryf 'n asimut van 0 tot 360
+Imposta il tuo locatore nelle impostazioni	Stel jou lokaliseerder in die instellings
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Om te stoor, skryf «ROEPSEIN LOKALISEERDER», byvoorbeeld «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT nie geskryf nie
+il controllore non risponde	die beheerder antwoord nie
+{0:0}° è dentro un settore vietato	{0:0}° is in 'n verbode sektor
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° is buite die rotor se bereik ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	om {0:0}° te bereik moet die antenna deur 'n verbode sektor gaan
+rotore non collegato	rotor nie gekoppel nie
+rotore	rotor
+comandato	beveel
+escursione	bereik
+senza lettura	sonder terugmelding
+Nessuno	Geen
+Satellite	Satelliet
+Radiosorgente	Radiobron
+Orizz.	Hor.
+Verticale	Vertikaal
+Nome	Naam
+Settore (°)	Sektor (°)
+Bande (MHz)	Bande (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Sleep om die grootte te verander; dubbelklik vir die verstekgrootte
+Misure di serie della striscia	Verstekgrootte van die strook
+Chiudi YA-ROT	Sluit YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Horisontale strook: hoogte en breedte (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Hoogte 80 tot 260 px; breedte 0 = hele skerm. Ook verstelbaar deur die rande te sleep (dubbelklik op 'n rand = verstekgrootte); die strook word geskuif deur dit te sleep

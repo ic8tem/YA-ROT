@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Deschide fereastra cu harta mare
 Striscia orizzontale o verticale	Bandă orizontală sau verticală
 Chiude YA-ROT	Închide YA-ROT
 TX bloccata: il rotore gira	TX blocat: rotorul se rotește
+Altre zone…	Alte zone…
+lungo	lung
+cerco {0} nel CALL3.TXT…	caut {0} în CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Setează locatorul în Setări › Stație
+Sole	Soare
+Luna	Lună
+Scollega	Deconectează
+rotore scollegato	rotor deconectat
+nessun TLE: premi TLE	fără TLE: apasă TLE
+mondo	lume
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	altitudinea necitită ({0}): poți scrie înălțimea deasupra mării manual
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Scrie un locator valid (4, 6, 8 sau 10 caractere)
+{0:0} m sul livello del mare	{0:0} m deasupra nivelului mării
+lettura…	citire…
+scrivi un locatore valido	scrie un locator valid
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenă la {0:0} m deasupra mării (pentru Lună și sateliți)
+Non giro verso {0}° con {1}	Nu rotesc spre {0}° cu {1}
+Rotore non collegato: premi Collega	Rotor neconectat: apasă Conectează
+Non giro verso {0}°	Nu rotesc spre {0}°
+Scrivi un azimut da 0 a 360	Scrie un azimut între 0 și 360
+Imposta il tuo locatore nelle impostazioni	Setează locatorul în setări
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Pentru salvare scrie «INDICATIV LOCATOR», de exemplu «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT nescris
+il controllore non risponde	controlerul nu răspunde
+{0:0}° è dentro un settore vietato	{0:0}° este într-un sector interzis
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° este în afara cursei rotorului ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	pentru a ajunge la {0:0}° antena ar trebui să treacă printr-un sector interzis
+rotore non collegato	rotor neconectat
+rotore	rotor
+comandato	comandat
+escursione	cursă
+senza lettura	fără citire
+Nessuno	Niciunul
+Satellite	Satelit
+Radiosorgente	Radiosursă
+Orizz.	Oriz.
+Verticale	Vertical
+Nome	Nume
+Settore (°)	Sector (°)
+Bande (MHz)	Benzi (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Trage pentru a schimba mărimea; dublu clic pentru mărimea implicită
+Misure di serie della striscia	Mărimea implicită a benzii
+Chiudi YA-ROT	Închide YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Bandă orizontală: înălțime și lățime (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Înălțime între 80 și 260 px; lățime 0 = tot ecranul. Se reglează și trăgând de margini (dublu clic pe margine = mărimea implicită); banda se mută trăgând-o

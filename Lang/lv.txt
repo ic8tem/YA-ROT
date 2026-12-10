@@ -74,3 +74,128 @@ Mappa	Karte
 Apre la finestra con la mappa grande	Atver logu ar lielo karti
 Chiude YA-ROT	Aizver YA-ROT
 TX bloccata: il rotore gira	TX bloķēts: rotators griežas
+manuale	rokasgrāmata
+Antenne sul rotore	Antenas uz rotatora
+mostra	rādīt
+Lungo	Garš
+Accetta i comandi (UDP, AirScout, FT8)	Pieņemt komandas (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Griezt uz FT8 programmās izvēlēto staciju
+Ovale aurorale NOAA (OVATION)	NOAA polārblāzmas ovāls (OVATION)
+linea grigia	pelēkā līnija
+Sole/Luna	Saule/Mēness
+percorso lungo	garais ceļš
+Percorso lungo: azimut opposto	Garais ceļš: pretējais azimuts
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Saglabāt izsaukuma signālu un lokatoru CALL3.TXT (manuāli ieraksti)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Vēlreiz lejupielādēt orbītas elementus (CelesTrak) un frekvences (SatNOGS)
+Antenna s.l.m. a mano (m)	Antena virs jūras līmeņa manuāli (m)
+Frequenza di lavoro (MHz)	Darba frekvence (MHz)
+Scrivi la distanza in km nell'orologio	Rakstīt attālumu km pulkstenī
+Vista all'avvio	Skats startā
+Striscia orizzontale sul bordo	Horizontālā josla pie malas
+Striscia verticale sul bordo	Vertikālā josla pie malas
+Orologio: raggio della mappa (km)	Pulkstenis: kartes rādiuss (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satelīti (CelesTrak TLE, SatNOGS frekvences)
+Luna, Sole e radiosorgenti	Mēness, Saule un radioavoti
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Izplatīšanās: KC2G MUF/foF2 un NOAA polārblāzmas ovāls
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP komandas un FT8 programmas (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Releju plate (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moduļi (izslēgtais netiek rādīts un neko nelejupielādē)
+Opacità della propagazione (%)	Izplatīšanās necaurredzamība (%)
+bidir.	divvirz.
+lobo°	kūlis°
+Il rotore ha anche l'elevazione	Rotatoram ir arī elevācija
+Prosistel: ID azimut / elev.	Prosistel: ID azimuts / elev.
+Prosistel: moltiplicatore	Prosistel: reizinātājs
+Prosistel: valore di STOP	Prosistel: STOP vērtība
+rotctld: indirizzo e porta	rotctld: adrese un ports
+Velocità	Ātrums
+Lettura posizione (ms)	Pozīcijas nolasīšana (ms)
+Correzione azimut (°)	Azimuta korekcija (°)
+Posizione di parcheggio (°)	Novietošanas pozīcija (°)
+Scarto per inseguire az / el (°)	Sekošanas slieksnis az / el (°)
+Scritte dei locatori	Lokatoru uzraksti
+Confini di stato	Valstu robežas
+Meridiani e paralleli ogni 10°	Meridiāni un paralēles ik pēc 10°
+Raggio (km)	Rādiuss (km)
+Cerchi di distanza ogni (km)	Attāluma apļi ik pēc (km)
+Griglia dei locatori	Lokatoru tīkls
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Izmantot overlap: virs 360° izvēlas īsāko pagriezienu
+Escursione del rotore	Rotatora diapazons
+Azimut minimo / massimo (°)	Azimuts min. / maks. (°)
+Elevazione min / max (°)	Elevācija min. / maks. (°)
+Mostra i settori sulla mappa	Rādīt sektorus kartē
+Settori vietati (l'antenna non ci punta e non ci passa)	Aizliegtie sektori (antena tur nevēršas un tiem neiet cauri)
+Mostra sulla mappa dove l'orizzonte è chiuso	Rādīt kartē, kur horizonts ir aizsegts
+Calcola dal terreno	Aprēķināt no reljefa
+Orizzonte dal terreno (facoltativo, solo informativo)	Horizonts no reljefa (pēc izvēles, tikai informācijai)
+Chiuso oltre (° di elevazione)	Aizsegts virs (° elevācija)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotators)
+Comandi dai programmi (porte UDP)	Komandas no programmām (UDP porti)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Klausīties WSJT-X / JTDX / MSHV caur UDP
+Ripeti i pacchetti verso	Pārsūtīt paketes uz
+Leggi i file di stato dei programmi FT8	Lasīt FT8 programmu statusa failus
+Gira verso la stazione scelta (doppio clic su una decodifica)	Griezt uz izvēlēto staciju (dubultklikšķis uz dekodējuma)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 programmas (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adrese un ports
+canali	kanāli
+Indirizzo IP e porta	IP adrese un ports
+Utente e password	Lietotājs un parole
+Porta seriale e baud	Seriālais ports un bodi
+Indirizzo Modbus	Modbus adrese
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX bloķēšana: ieslēgts, kamēr rotators griežas (pievieno pastiprinātāja PTT-inhibit)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Bloķēšana: ieslēgts tikai viens antenas vai sektora relejs (vispirms izslēdz, tad ieslēdz)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Fiksētas sektoru antenas arī bez rotatora: vēršana izvēlas sektora releju
+Aggiorna CALL3.TXT	Atjaunināt CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (izsaukuma signāls → lokators)
+Percorso (vuoto = Dati/CALL3.TXT)	Ceļš (tukšs = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Orbītas elementi (URL)
+Riscarica dopo (ore)	Lejupielādēt vēlreiz pēc (st.)
+Inseguimento: ogni (s)	Sekošana: ik pēc (s)
+Suolo al QTH	Zeme QTH
+es. JN70CN83CL	piem. JN70CN83CL
+Striscia orizzontale o verticale	Horizontāla vai vertikāla josla
+Altre zone…	Citas zonas…
+lungo	garš
+cerco {0} nel CALL3.TXT…	meklēju {0} CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Iestati savu lokatoru: Iestatījumi › Stacija
+Sole	Saule
+Luna	Mēness
+Scollega	Atvienot
+rotore scollegato	rotators atvienots
+nessun TLE: premi TLE	nav TLE: nospied TLE
+mondo	pasaule
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	augstums nav nolasīts ({0}): augstumu virs jūras vari ierakstīt manuāli
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Ieraksti derīgu lokatoru (4, 6, 8 vai 10 rakstzīmes)
+{0:0} m sul livello del mare	{0:0} m virs jūras līmeņa
+lettura…	nolasa…
+scrivi un locatore valido	ieraksti derīgu lokatoru
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antena {0:0} m virs jūras līmeņa (Mēnesim un satelītiem)
+Non giro verso {0}° con {1}	Negriežu uz {0}° ar {1}
+Rotore non collegato: premi Collega	Rotators nav pievienots: nospied Savienot
+Non giro verso {0}°	Negriežu uz {0}°
+Scrivi un azimut da 0 a 360	Ieraksti azimutu no 0 līdz 360
+Imposta il tuo locatore nelle impostazioni	Iestati savu lokatoru iestatījumos
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Lai saglabātu, raksti «IZSAUKUMS LOKATORS», piem. «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT nav ierakstīts
+il controllore non risponde	kontrolieris neatbild
+{0:0}° è dentro un settore vietato	{0:0}° ir aizliegtā sektorā
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° ir ārpus rotatora diapazona ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	lai sasniegtu {0:0}°, antenai būtu jāiet caur aizliegtu sektoru
+rotore non collegato	rotators nav pievienots
+rotore	rotators
+comandato	komandēts
+escursione	diapazons
+senza lettura	bez nolasīšanas
+Nessuno	Nekas
+Satellite	Satelīts
+Radiosorgente	Radioavots
+Orizz.	Horiz.
+Verticale	Vertikāli
+Nome	Nosaukums
+Settore (°)	Sektors (°)
+Bande (MHz)	Joslas (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Velc, lai mainītu izmēru; dubultklikšķis atjauno noklusējuma izmēru
+Misure di serie della striscia	Joslas noklusējuma izmērs
+Chiudi YA-ROT	Aizvērt YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Horizontālā josla: augstums un platums (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Augstums 80–260 px; platums 0 = viss ekrāns. Var mainīt arī velkot joslas malas (dubultklikšķis uz malas = noklusējums); joslu pārvieto, to velkot

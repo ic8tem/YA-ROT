@@ -1,5 +1,14 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.4.0**:
+- **striscia orizzontale regolabile e spostabile**: altezza (80–260 px) e larghezza si cambiano trascinando i bordi o in Impostazioni › Viste e moduli; la striscia si trascina dove vuoi e si aggancia vicino ai bordi alto e basso; doppio clic su un bordo = misure di serie;
+- i pulsanti **Mappa, ?, Verticale, ⇅, Impostazioni e ×** restano sempre visibili, anche su schermi ad alta risoluzione con il ridimensionamento di Windows; **tasto destro** sulla striscia con **Chiudi YA-ROT**;
+- **passaggio dalla striscia alla mappa più robusto**: un errore dell'interfaccia non chiude più il programma, viene scritto in Dati/errori.txt;
+- **corretto**: le impostazioni non si salvavano finché la quota del suolo non era stata letta;
+- **traduzioni**: tutte le scritte delle 37 lingue completate, anche i messaggi dinamici (rotore scollegato, settori vietati, escursione…); suggerimenti lunghi tradotti in tedesco, francese, spagnolo, portoghese, russo, giapponese e cinese (nelle altre lingue in inglese);
+- **aiuto e wiki** in italiano, inglese, tedesco, francese e spagnolo;
+- il riquadro dei **relè** nella finestra con la mappa è subito sotto quello dell'antenna.
+
 **Novità della 0.3.0**:
 - **scheda relè** come in PstRotator: KMTronic W8CR/W16CR (rete HTTP o UDP), KMTronic USB, Modbus RTU/TCP; relè per antenna (si commuta con «Punta con»), per settore di azimut (antenne fisse, anche senza rotore), per banda (frequenza letta da WSJT-X, JTDX, MSHV, NBMODES) e **blocco TX mentre il rotore gira**; interblocco; pulsanti dei relè nelle strisce e nella mappa;
 - **aiuto dentro il programma** (F1 e pulsanti «?»), con indice e ricerca, **esportabile in PDF A4**;

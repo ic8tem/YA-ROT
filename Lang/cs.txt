@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Otevře okno s velkou mapou
 Striscia orizzontale o verticale	Vodorovná nebo svislá lišta
 Chiude YA-ROT	Zavře YA-ROT
 TX bloccata: il rotore gira	TX blokováno: rotátor se otáčí
+Altre zone…	Další zóny…
+lungo	dlouhá
+cerco {0} nel CALL3.TXT…	hledám {0} v CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Nastavte svůj lokátor v Nastavení › Stanice
+Sole	Slunce
+Luna	Měsíc
+Scollega	Odpojit
+rotore scollegato	rotátor odpojen
+nessun TLE: premi TLE	žádné TLE: stiskněte TLE
+mondo	svět
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	nadmořská výška nenačtena ({0}): můžete ji zapsat ručně
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Zadejte platný lokátor (4, 6, 8 nebo 10 znaků)
+{0:0} m sul livello del mare	{0:0} m n. m.
+lettura…	čtu…
+scrivi un locatore valido	zadejte platný lokátor
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	anténa ve výšce {0:0} m n. m. (pro Měsíc a družice)
+Non giro verso {0}° con {1}	Neotočím na {0}° anténou {1}
+Rotore non collegato: premi Collega	Rotátor nepřipojen: stiskněte Připojit
+Non giro verso {0}°	Neotočím na {0}°
+Scrivi un azimut da 0 a 360	Zadejte azimut od 0 do 360
+Imposta il tuo locatore nelle impostazioni	Nastavte svůj lokátor v nastavení
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Pro uložení napište «ZNAČKA LOKÁTOR», např. «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT nezapsán
+il controllore non risponde	řídicí jednotka neodpovídá
+{0:0}° è dentro un settore vietato	{0:0}° je v zakázaném sektoru
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° je mimo rozsah rotátoru ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	k dosažení {0:0}° by anténa musela projít zakázaným sektorem
+rotore non collegato	rotátor nepřipojen
+rotore	rotátor
+comandato	zadáno
+escursione	rozsah
+senza lettura	bez čtení
+Nessuno	Žádný
+Satellite	Družice
+Radiosorgente	Radiový zdroj
+Orizz.	Vodor.
+Verticale	Svisle
+Nome	Název
+Settore (°)	Sektor (°)
+Bande (MHz)	Pásma (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Tažením změníte velikost; dvojklik vrátí výchozí velikost
+Misure di serie della striscia	Výchozí velikost lišty
+Chiudi YA-ROT	Zavřít YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Vodorovná lišta: výška a šířka (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Výška 80 až 260 px; šířka 0 = celá obrazovka. Lze nastavit i tažením okrajů lišty (dvojklik na okraj = výchozí velikost); lišta se přesouvá tažením

@@ -1,5 +1,7 @@
 <p align="center"><img src="immagini/ya-rot.png" width="120"></p>
 
+🌐 [[English|Home-en]] · [[Deutsch|Home-de]] · [[Français|Home-fr]] · [[Español|Home-es]]
+
 <h1 align="center">YA-ROT</h1>
 <p align="center"><b>Il rotore d'antenna, sempre sotto gli occhi.</b><br>
 Una striscia sottile sul bordo dello schermo, una mappa azimutale quando serve.<br>

@@ -154,3 +154,84 @@ Apre la finestra con la mappa grande	Открывает окно с большо
 Striscia orizzontale o verticale	Горизонтальная или вертикальная полоса
 Chiude YA-ROT	Закрывает YA-ROT
 TX bloccata: il rotore gira	TX заблокирован: поворотка вращается
+Altre zone…	Другие зоны…
+lungo	длинный
+cerco {0} nel CALL3.TXT…	ищу {0} в CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Укажите свой локатор в Настройки › Станция
+Sole	Солнце
+Luna	Луна
+Scollega	Отключить
+rotore scollegato	поворотка отключена
+nessun TLE: premi TLE	нет TLE: нажмите TLE
+mondo	мир
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	высота не прочитана ({0}): можно ввести высоту над морем вручную
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Введите правильный локатор (4, 6, 8 или 10 знаков)
+{0:0} m sul livello del mare	{0:0} м над уровнем моря
+lettura…	чтение…
+scrivi un locatore valido	введите правильный локатор
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	антенна на высоте {0:0} м над уровнем моря (для Луны и спутников)
+Non giro verso {0}° con {1}	Не поворачиваю на {0}° антенной {1}
+Rotore non collegato: premi Collega	Поворотка не подключена: нажмите Подключить
+Non giro verso {0}°	Не поворачиваю на {0}°
+Scrivi un azimut da 0 a 360	Введите азимут от 0 до 360
+Imposta il tuo locatore nelle impostazioni	Укажите свой локатор в настройках
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Чтобы сохранить, введите «ПОЗЫВНОЙ ЛОКАТОР», например «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT не записан
+il controllore non risponde	контроллер не отвечает
+{0:0}° è dentro un settore vietato	{0:0}° внутри запрещённого сектора
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° вне диапазона поворотки ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	чтобы дойти до {0:0}°, антенне пришлось бы пройти через запрещённый сектор
+rotore non collegato	поворотка не подключена
+rotore	поворотка
+comandato	задано
+escursione	диапазон
+senza lettura	без чтения положения
+Nessuno	Нет
+Satellite	Спутник
+Radiosorgente	Радиоисточник
+Orizz.	Гориз.
+Verticale	Вертикально
+Nome	Имя
+Settore (°)	Сектор (°)
+Bande (MHz)	Диапазоны (МГц)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Перетащите, чтобы изменить размер; двойной щелчок — размер по умолчанию
+Misure di serie della striscia	Размер полосы по умолчанию
+Chiudi YA-ROT	Закрыть YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Горизонтальная полоса: высота и ширина (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Высота от 80 до 260 px; ширина 0 = весь экран. Можно также перетаскивать края полосы (двойной щелчок по краю — размер по умолчанию), а саму полосу перемещать перетаскиванием
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	До 4 антенн на одной поворотке. Смещение — угол, на который антенна повёрнута относительно направления поворотки (0…359°): диполь, установленный под 120° к яги, имеет смещение 120. «Наводить антенной» выбирает антенну, которую наводят.
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Две общие конфигурации азимутальной карты, выбираются кнопками вверху. Колесом мыши меняется радиус континентальной.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Высокая детализация (Natural Earth 1:10M, около 25 МБ, загружается один раз)
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Диапазон из драйвера поворотки (как в Hamlib; с rotctld его сообщает настроенная поворотка)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Географические градусы от…до по часовой стрелке. Команда в запрещённый сектор или через него отклоняется с предупреждением.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Высоты из Copernicus DEM GLO-90 (ESA) через Open-Meteo, до 50 км, стандартная рефракция. Программа предупреждает, когда вы наводите туда, где горизонт закрыт, но не мешает поворачивать.
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: в Options › Track выберите выход UDP «AirScout» или «Win-Test» и включите сопровождение: YA-ROT поворачивает по азимуту даже без модуля угла места.
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Файлы wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) находятся сами во временной папке; для MSHV добавьте здесь путь к его mshv_status.txt.
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Антенна: реле включается, когда вы наводите этой антенной. Сектор: включается, когда азимут попадает в сектор. Диапазоны: включается по частоте из программ FT8. TX: запрет передачи, пока поворотка вращается.
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Те же источники, что у LIVETROPOVHF и MSHV-IC8TEM: WSJT-X Improved, CALL3 EME от W7GJ, grid_data.bin от JTDX, плюс записи предыдущего файла. Ручные записи и блоки LIVETROPOVHF/NBMODES остаются вверху. Можно использовать CALL3.TXT от LIVETROPOVHF, указав здесь его путь.
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Последние сообщения (новые вверху); полный журнал — в Dati/registro.txt.
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Нужно, только если высоту земли нельзя прочитать (без сети): иначе земля + антенна
+Per i flussi indicativi delle radiosorgenti	Для ориентировочных потоков радиоисточников
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Полосы занимают меньше 15% экрана 1366×768 и всегда поверх других окон
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = весь мир; меняется и колесом мыши на часах
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	По cty.dat (AD1C) по позывному; без позывного — по положению локатора
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = азимут; для угла места B (Combi-Track) или E (отдельный блок D)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 для моделей D, 10 для Combi-Track (десятые доли градуса)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib использует 997; в комментариях драйвера упомянуты 977 (мягкая остановка) и 999 (быстрая): проверьте в руководстве контроллера
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Протоколы переписаны по драйверам Hamlib; с «rotctld» можно использовать любую поворотку, поддерживаемую Hamlib
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Истинный азимут = прочитанный + поправка (антенна установлена криво, север поворотки смещён)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	При сопровождении (Луна, спутники, AirScout…) поворотка движется, только когда отклонение превышает эти значения
+Distanza dal centro al bordo della mappa	Расстояние от центра до края карты
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Поля (JN) или квадраты (JN70); квадраты рисуются до радиуса около 7000 км
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	одна строка на сектор, например:\n120-150 крыша соседа\n350-10 кабель
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Сообщения <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, запросы AZ? и EL? (ответ на порт+1): используется многими журналами, трекерами и SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	В AirScout: Options › Track › UDP «AirScout» (порт 9872) или «Win-Test» (9871). YA-ROT сопровождает самолёты даже без поворотки по углу места
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	дополнительные пути, по одному в строке (например, папка MSHV с mshv_status.txt)
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Чтобы делить порт с другими программами, используйте multicast-адрес, например 224.0.0.1
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (сеть, как в PstRotator), UDP-порт 12345, USB 9600 бод; Modbus для обычных плат RTU/TCP
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, порт 80 (WEB) или 12345 (UDP); Modbus TCP: порт 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Те, что на веб-странице платы (заводские admin / admin)
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	По умолчанию: группа «amateur» CelesTrak; частоты берутся из SatNOGS DB
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Введите свой локатор: программа прочитает высоту земли в вашем QTH из Copernicus DEM. Затем укажите высоту антенны над землёй.
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Высота рельефа из Copernicus DEM GLO-90 (ESA, 90 м) через Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Высота антенны (электрический центр) над землёй

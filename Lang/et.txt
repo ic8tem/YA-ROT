@@ -74,3 +74,128 @@ Mappa	Kaart
 Apre la finestra con la mappa grande	Avab suure kaardiga akna
 Chiude YA-ROT	Sulgeb YA-ROT-i
 TX bloccata: il rotore gira	TX blokeeritud: rootor pöörleb
+manuale	juhend
+Antenne sul rotore	Antennid rootoril
+mostra	näita
+Lungo	Pikk
+Accetta i comandi (UDP, AirScout, FT8)	Võta käske vastu (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Pööra FT8-programmides valitud jaama suunas
+Ovale aurorale NOAA (OVATION)	NOAA virmalisteovaal (OVATION)
+linea grigia	hall joon
+Sole/Luna	Päike/Kuu
+percorso lungo	pikk tee
+Percorso lungo: azimut opposto	Pikk tee: vastupidine asimuut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Salvesta kutsung ja lokaator CALL3.TXT-sse (käsikirjed)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Laadi orbiidielemendid (CelesTrak) ja sagedused (SatNOGS) uuesti
+Antenna s.l.m. a mano (m)	Antenn üle merepinna käsitsi (m)
+Frequenza di lavoro (MHz)	Töösagedus (MHz)
+Scrivi la distanza in km nell'orologio	Kirjuta kaugus km-des kella
+Vista all'avvio	Vaade käivitamisel
+Striscia orizzontale sul bordo	Horisontaalne riba serval
+Striscia verticale sul bordo	Vertikaalne riba serval
+Orologio: raggio della mappa (km)	Kell: kaardi raadius (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satelliidid (CelesTrak TLE, SatNOGS sagedused)
+Luna, Sole e radiosorgenti	Kuu, Päike ja raadioallikad
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Levi: KC2G MUF/foF2 ja NOAA virmalisteovaal
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP-käsud ja FT8-programmid (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Releeplaat (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moodulid (väljalülitatut ei näidata ega laadita)
+Opacità della propagazione (%)	Levi läbipaistmatus (%)
+bidir.	kahes.
+lobo°	kiir°
+Il rotore ha anche l'elevazione	Rootoril on ka kõrgusnurk
+Prosistel: ID azimut / elev.	Prosistel: ID asimuut / kõrgus
+Prosistel: moltiplicatore	Prosistel: kordaja
+Prosistel: valore di STOP	Prosistel: STOP-väärtus
+rotctld: indirizzo e porta	rotctld: aadress ja port
+Velocità	Kiirus
+Lettura posizione (ms)	Asendi lugemine (ms)
+Correzione azimut (°)	Asimuudi parandus (°)
+Posizione di parcheggio (°)	Parkimisasend (°)
+Scarto per inseguire az / el (°)	Jälgimise lävi az / el (°)
+Scritte dei locatori	Lokaatorite sildid
+Confini di stato	Riigipiirid
+Meridiani e paralleli ogni 10°	Meridiaanid ja paralleelid iga 10° järel
+Raggio (km)	Raadius (km)
+Cerchi di distanza ogni (km)	Kauguse ringid iga (km) järel
+Griglia dei locatori	Lokaatorivõrk
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Kasuta ülekatet: üle 360° valitakse lühim pööre
+Escursione del rotore	Rootori pöördeulatus
+Azimut minimo / massimo (°)	Asimuut min / max (°)
+Elevazione min / max (°)	Kõrgusnurk min / max (°)
+Mostra i settori sulla mappa	Näita sektoreid kaardil
+Settori vietati (l'antenna non ci punta e non ci passa)	Keelatud sektorid (antenn ei suundu sinna ega läbi nende)
+Mostra sulla mappa dove l'orizzonte è chiuso	Näita kaardil, kus horisont on suletud
+Calcola dal terreno	Arvuta maastikust
+Orizzonte dal terreno (facoltativo, solo informativo)	Horisont maastikust (valikuline, ainult teave)
+Chiuso oltre (° di elevazione)	Suletud üle (° kõrgusnurk)
+N1MM Logger+ (rotore)	N1MM Logger+ (rootor)
+Comandi dai programmi (porte UDP)	Käsud programmidest (UDP-pordid)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Kuula WSJT-X / JTDX / MSHV UDP kaudu
+Ripeti i pacchetti verso	Edasta paketid aadressile
+Leggi i file di stato dei programmi FT8	Loe FT8-programmide olekufaile
+Gira verso la stazione scelta (doppio clic su una decodifica)	Pööra valitud jaama suunas (topeltklõps dekoodil)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8-programmid (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: aadress ja port
+canali	kanalid
+Indirizzo IP e porta	IP-aadress ja port
+Utente e password	Kasutaja ja parool
+Porta seriale e baud	Jadaport ja baud
+Indirizzo Modbus	Modbusi aadress
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX-lukk: sees, kui rootor pöörleb (ühenda võimendi PTT-inhibit sisendiga)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Blokeering: ainult üks antenni- või sektorirelee sees (enne välja, siis sisse)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Fikseeritud sektorantennid ka ilma rootorita: suunamine valib sektori relee
+Aggiorna CALL3.TXT	Uuenda CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (kutsung → lokaator)
+Percorso (vuoto = Dati/CALL3.TXT)	Tee (tühi = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Orbiidielemendid (URL)
+Riscarica dopo (ore)	Laadi uuesti pärast (tundi)
+Inseguimento: ogni (s)	Jälgimine: iga (s)
+Suolo al QTH	Maapind QTH-s
+es. JN70CN83CL	nt JN70CN83CL
+Striscia orizzontale o verticale	Horisontaalne või vertikaalne riba
+Altre zone…	Muud tsoonid…
+lungo	pikk
+cerco {0} nel CALL3.TXT…	otsin {0} CALL3.TXT-st…
+Imposta il tuo locatore in Impostazioni › Stazione	Sisesta oma lokaator: Seaded › Jaam
+Sole	Päike
+Luna	Kuu
+Scollega	Katkesta
+rotore scollegato	rootor lahti ühendatud
+nessun TLE: premi TLE	TLE puudub: vajuta TLE
+mondo	maailm
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	kõrgust ei loetud ({0}): võid kõrguse merepinnast käsitsi kirjutada
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Kirjuta kehtiv lokaator (4, 6, 8 või 10 märki)
+{0:0} m sul livello del mare	{0:0} m üle merepinna
+lettura…	loen…
+scrivi un locatore valido	kirjuta kehtiv lokaator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenn {0:0} m üle merepinna (Kuu ja satelliitide jaoks)
+Non giro verso {0}° con {1}	Ei pööra {0}° suunas antenniga {1}
+Rotore non collegato: premi Collega	Rootor pole ühendatud: vajuta Ühenda
+Non giro verso {0}°	Ei pööra {0}° suunas
+Scrivi un azimut da 0 a 360	Kirjuta asimuut 0 kuni 360
+Imposta il tuo locatore nelle impostazioni	Sisesta oma lokaator seadetes
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Salvestamiseks kirjuta «KUTSUNG LOKAATOR», nt «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT jäi kirjutamata
+il controllore non risponde	kontroller ei vasta
+{0:0}° è dentro un settore vietato	{0:0}° on keelatud sektoris
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° on väljaspool rootori ulatust ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	{0:0}° saavutamiseks peaks antenn läbima keelatud sektori
+rotore non collegato	rootor pole ühendatud
+rotore	rootor
+comandato	käsk
+escursione	ulatus
+senza lettura	lugemiseta
+Nessuno	Puudub
+Satellite	Satelliit
+Radiosorgente	Raadioallikas
+Orizz.	Horis.
+Verticale	Vertikaalne
+Nome	Nimi
+Settore (°)	Sektor (°)
+Bande (MHz)	Sagedusalad (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Lohista suuruse muutmiseks; topeltklõps taastab vaikesuuruse
+Misure di serie della striscia	Riba vaikesuurus
+Chiudi YA-ROT	Sulge YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Horisontaalne riba: kõrgus ja laius (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Kõrgus 80 kuni 260 px; laius 0 = kogu ekraan. Saab muuta ka riba servi lohistades (topeltklõps serval = vaikesuurus); riba liigutatakse lohistades

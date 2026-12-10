@@ -74,3 +74,128 @@ Mappa	Χάρτης
 Apre la finestra con la mappa grande	Ανοίγει το παράθυρο με τον μεγάλο χάρτη
 Chiude YA-ROT	Κλείνει το YA-ROT
 TX bloccata: il rotore gira	TX μπλοκαρισμένο: ο ρότορας γυρίζει
+manuale	εγχειρίδιο
+Antenne sul rotore	Κεραίες στον ρότορα
+mostra	εμφάνιση
+Lungo	Μακρύ
+Accetta i comandi (UDP, AirScout, FT8)	Αποδοχή εντολών (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Στροφή προς τον σταθμό που επιλέχθηκε στα προγράμματα FT8
+Ovale aurorale NOAA (OVATION)	Σέλας NOAA (OVATION)
+linea grigia	γκρίζα γραμμή
+Sole/Luna	Ήλιος/Σελήνη
+percorso lungo	μακριά διαδρομή
+Percorso lungo: azimut opposto	Μακριά διαδρομή: αντίθετο αζιμούθιο
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Αποθήκευση διακριτικού και locator στο CALL3.TXT (χειροκίνητες εγγραφές)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Νέα λήψη στοιχείων τροχιάς (CelesTrak) και συχνοτήτων (SatNOGS)
+Antenna s.l.m. a mano (m)	Κεραία πάνω από τη θάλασσα χειροκίνητα (m)
+Frequenza di lavoro (MHz)	Συχνότητα εργασίας (MHz)
+Scrivi la distanza in km nell'orologio	Απόσταση σε km στο ρολόι
+Vista all'avvio	Προβολή κατά την εκκίνηση
+Striscia orizzontale sul bordo	Οριζόντια λωρίδα στην άκρη
+Striscia verticale sul bordo	Κάθετη λωρίδα στην άκρη
+Orologio: raggio della mappa (km)	Ρολόι: ακτίνα χάρτη (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Δορυφόροι (TLE CelesTrak, συχνότητες SatNOGS)
+Luna, Sole e radiosorgenti	Σελήνη, Ήλιος και ραδιοπηγές
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Διάδοση: MUF/foF2 του KC2G και σέλας NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Εντολές UDP και προγράμματα FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Κάρτα ρελέ (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Ενότητες (ό,τι απενεργοποιείς δεν εμφανίζεται και δεν κατεβάζει τίποτα)
+Opacità della propagazione (%)	Αδιαφάνεια διάδοσης (%)
+bidir.	αμφίδρ.
+lobo°	λοβός°
+Il rotore ha anche l'elevazione	Ο ρότορας έχει και ανύψωση
+Prosistel: ID azimut / elev.	Prosistel: ID αζιμούθιο / ανύψ.
+Prosistel: moltiplicatore	Prosistel: πολλαπλασιαστής
+Prosistel: valore di STOP	Prosistel: τιμή STOP
+rotctld: indirizzo e porta	rotctld: διεύθυνση και θύρα
+Velocità	Ταχύτητα
+Lettura posizione (ms)	Ανάγνωση θέσης (ms)
+Correzione azimut (°)	Διόρθωση αζιμουθίου (°)
+Posizione di parcheggio (°)	Θέση στάθμευσης (°)
+Scarto per inseguire az / el (°)	Κατώφλι παρακολούθησης az / el (°)
+Scritte dei locatori	Ετικέτες locator
+Confini di stato	Σύνορα κρατών
+Meridiani e paralleli ogni 10°	Μεσημβρινοί και παράλληλοι ανά 10°
+Raggio (km)	Ακτίνα (km)
+Cerchi di distanza ogni (km)	Κύκλοι απόστασης ανά (km)
+Griglia dei locatori	Πλέγμα locator
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Χρήση overlap: πάνω από 360° επιλέγει τη συντομότερη στροφή
+Escursione del rotore	Εύρος περιστροφής
+Azimut minimo / massimo (°)	Αζιμούθιο ελάχιστο / μέγιστο (°)
+Elevazione min / max (°)	Ανύψωση ελάχ. / μέγ. (°)
+Mostra i settori sulla mappa	Εμφάνιση τομέων στον χάρτη
+Settori vietati (l'antenna non ci punta e non ci passa)	Απαγορευμένοι τομείς (η κεραία δεν στρέφεται ούτε περνά από εκεί)
+Mostra sulla mappa dove l'orizzonte è chiuso	Εμφάνιση στον χάρτη όπου ο ορίζοντας είναι κλειστός
+Calcola dal terreno	Υπολογισμός από το έδαφος
+Orizzonte dal terreno (facoltativo, solo informativo)	Ορίζοντας από το έδαφος (προαιρετικό, μόνο ενημερωτικό)
+Chiuso oltre (° di elevazione)	Κλειστός πάνω από (° ανύψωσης)
+N1MM Logger+ (rotore)	N1MM Logger+ (ρότορας)
+Comandi dai programmi (porte UDP)	Εντολές από προγράμματα (θύρες UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Ακρόαση WSJT-X / JTDX / MSHV μέσω UDP
+Ripeti i pacchetti verso	Προώθηση πακέτων προς
+Leggi i file di stato dei programmi FT8	Ανάγνωση αρχείων κατάστασης των προγραμμάτων FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Στροφή προς τον επιλεγμένο σταθμό (διπλό κλικ σε αποκωδικοποίηση)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Προγράμματα FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: διεύθυνση και θύρα
+canali	κανάλια
+Indirizzo IP e porta	Διεύθυνση IP και θύρα
+Utente e password	Χρήστης και κωδικός
+Porta seriale e baud	Σειριακή θύρα και baud
+Indirizzo Modbus	Διεύθυνση Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Φραγή TX: ενεργό όσο γυρίζει ο ρότορας (σύνδεσε στο PTT-inhibit του ενισχυτή)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Αλληλομανδάλωση: μόνο ένα ρελέ κεραίας ή τομέα ενεργό (πρώτα σβήνει, μετά ανάβει)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Σταθερές κεραίες τομέα και χωρίς ρότορα: η στόχευση επιλέγει το ρελέ του τομέα
+Aggiorna CALL3.TXT	Ενημέρωση CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (διακριτικό → locator)
+Percorso (vuoto = Dati/CALL3.TXT)	Διαδρομή (κενό = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Στοιχεία τροχιάς (URL)
+Riscarica dopo (ore)	Νέα λήψη μετά από (ώρες)
+Inseguimento: ogni (s)	Παρακολούθηση: κάθε (s)
+Suolo al QTH	Έδαφος στο QTH
+es. JN70CN83CL	π.χ. JN70CN83CL
+Striscia orizzontale o verticale	Οριζόντια ή κάθετη λωρίδα
+Altre zone…	Άλλες ζώνες…
+lungo	μακριά
+cerco {0} nel CALL3.TXT…	αναζήτηση {0} στο CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Όρισε το locator σου στις Ρυθμίσεις › Σταθμός
+Sole	Ήλιος
+Luna	Σελήνη
+Scollega	Αποσύνδεση
+rotore scollegato	ρότορας αποσυνδεδεμένος
+nessun TLE: premi TLE	χωρίς TLE: πάτησε TLE
+mondo	κόσμος
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	το υψόμετρο δεν διαβάστηκε ({0}): μπορείς να γράψεις το ύψος χειροκίνητα
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Γράψε έγκυρο locator (4, 6, 8 ή 10 χαρακτήρες)
+{0:0} m sul livello del mare	{0:0} m πάνω από τη θάλασσα
+lettura…	ανάγνωση…
+scrivi un locatore valido	γράψε έγκυρο locator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	κεραία σε {0:0} m πάνω από τη θάλασσα (για Σελήνη και δορυφόρους)
+Non giro verso {0}° con {1}	Δεν στρέφω προς {0}° με {1}
+Rotore non collegato: premi Collega	Ο ρότορας δεν είναι συνδεδεμένος: πάτησε Σύνδεση
+Non giro verso {0}°	Δεν στρέφω προς {0}°
+Scrivi un azimut da 0 a 360	Γράψε αζιμούθιο από 0 έως 360
+Imposta il tuo locatore nelle impostazioni	Όρισε το locator σου στις ρυθμίσεις
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Για αποθήκευση γράψε «ΔΙΑΚΡΙΤΙΚΟ LOCATOR», π.χ. «IK0ABC JN61FW»
+CALL3.TXT non scritto	Το CALL3.TXT δεν γράφτηκε
+il controllore non risponde	ο ελεγκτής δεν αποκρίνεται
+{0:0}° è dentro un settore vietato	{0:0}° είναι μέσα σε απαγορευμένο τομέα
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° είναι εκτός εύρους του ρότορα ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	για να φτάσει στις {0:0}° η κεραία θα έπρεπε να περάσει από απαγορευμένο τομέα
+rotore non collegato	ο ρότορας δεν είναι συνδεδεμένος
+rotore	ρότορας
+comandato	εντολή
+escursione	εύρος
+senza lettura	χωρίς ανάγνωση
+Nessuno	Κανένα
+Satellite	Δορυφόρος
+Radiosorgente	Ραδιοπηγή
+Orizz.	Οριζ.
+Verticale	Κάθετη
+Nome	Όνομα
+Settore (°)	Τομέας (°)
+Bande (MHz)	Μπάντες (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Σύρε για αλλαγή μεγέθους· διπλό κλικ για το προεπιλεγμένο μέγεθος
+Misure di serie della striscia	Προεπιλεγμένο μέγεθος λωρίδας
+Chiudi YA-ROT	Κλείσιμο YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Οριζόντια λωρίδα: ύψος και πλάτος (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Ύψος 80 έως 260 px· πλάτος 0 = όλη η οθόνη. Ρυθμίζεται και σύροντας τις άκρες (διπλό κλικ στην άκρη = προεπιλογή)· η λωρίδα μετακινείται σύροντάς την

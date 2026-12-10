@@ -74,3 +74,128 @@ Mappa	मानचित्र
 Apre la finestra con la mappa grande	बड़े मानचित्र वाली विंडो खोलता है
 Chiude YA-ROT	YA-ROT बंद करता है
 TX bloccata: il rotore gira	TX अवरुद्ध: रोटेटर घूम रहा है
+manuale	पुस्तिका
+Antenne sul rotore	रोटेटर पर एंटीना
+mostra	दिखाएँ
+Lungo	लंबा
+Accetta i comandi (UDP, AirScout, FT8)	आदेश स्वीकार करें (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	FT8 प्रोग्रामों में चुने स्टेशन की ओर घुमाएँ
+Ovale aurorale NOAA (OVATION)	NOAA ऑरोरा अंडाकार (OVATION)
+linea grigia	ग्रे लाइन
+Sole/Luna	सूर्य/चंद्रमा
+percorso lungo	लंबा पथ
+Percorso lungo: azimut opposto	लंबा पथ: विपरीत दिगंश
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	कॉलसाइन और लोकेटर CALL3.TXT में सहेजें (हाथ से प्रविष्टियाँ)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	कक्षीय तत्व (CelesTrak) और आवृत्तियाँ (SatNOGS) फिर से डाउनलोड करें
+Antenna s.l.m. a mano (m)	समुद्र तल से एंटीना, हाथ से (m)
+Frequenza di lavoro (MHz)	कार्य आवृत्ति (MHz)
+Scrivi la distanza in km nell'orologio	घड़ी में दूरी km में लिखें
+Vista all'avvio	शुरू होने पर दृश्य
+Striscia orizzontale sul bordo	किनारे पर क्षैतिज पट्टी
+Striscia verticale sul bordo	किनारे पर लंबवत पट्टी
+Orologio: raggio della mappa (km)	घड़ी: मानचित्र त्रिज्या (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	उपग्रह (CelesTrak TLE, SatNOGS आवृत्तियाँ)
+Luna, Sole e radiosorgenti	चंद्रमा, सूर्य और रेडियो स्रोत
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	प्रसार: KC2G MUF/foF2 और NOAA ऑरोरा अंडाकार
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP आदेश और FT8 प्रोग्राम (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	रिले बोर्ड (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	मॉड्यूल (बंद किया गया न दिखता है न कुछ डाउनलोड करता है)
+Opacità della propagazione (%)	प्रसार की अपारदर्शिता (%)
+bidir.	द्विदिश
+lobo°	लोब°
+Il rotore ha anche l'elevazione	रोटेटर में उन्नयन भी है
+Prosistel: ID azimut / elev.	Prosistel: ID दिगंश / उन्नयन
+Prosistel: moltiplicatore	Prosistel: गुणक
+Prosistel: valore di STOP	Prosistel: STOP मान
+rotctld: indirizzo e porta	rotctld: पता और पोर्ट
+Velocità	गति
+Lettura posizione (ms)	स्थिति पढ़ना (ms)
+Correzione azimut (°)	दिगंश सुधार (°)
+Posizione di parcheggio (°)	पार्क स्थिति (°)
+Scarto per inseguire az / el (°)	ट्रैकिंग सीमा az / el (°)
+Scritte dei locatori	लोकेटर लेबल
+Confini di stato	देशों की सीमाएँ
+Meridiani e paralleli ogni 10°	हर 10° पर देशांतर और अक्षांश रेखाएँ
+Raggio (km)	त्रिज्या (km)
+Cerchi di distanza ogni (km)	हर (km) पर दूरी वृत्त
+Griglia dei locatori	लोकेटर ग्रिड
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	ओवरलैप उपयोग करें: 360° से अधिक पर सबसे छोटा घुमाव चुनता है
+Escursione del rotore	रोटेटर की सीमा
+Azimut minimo / massimo (°)	दिगंश न्यूनतम / अधिकतम (°)
+Elevazione min / max (°)	उन्नयन न्यून. / अधि. (°)
+Mostra i settori sulla mappa	मानचित्र पर सेक्टर दिखाएँ
+Settori vietati (l'antenna non ci punta e non ci passa)	वर्जित सेक्टर (एंटीना वहाँ न मुड़ता है न गुज़रता है)
+Mostra sulla mappa dove l'orizzonte è chiuso	मानचित्र पर दिखाएँ जहाँ क्षितिज बंद है
+Calcola dal terreno	भूभाग से गणना करें
+Orizzonte dal terreno (facoltativo, solo informativo)	भूभाग से क्षितिज (वैकल्पिक, केवल जानकारी)
+Chiuso oltre (° di elevazione)	इसके ऊपर बंद (° उन्नयन)
+N1MM Logger+ (rotore)	N1MM Logger+ (रोटेटर)
+Comandi dai programmi (porte UDP)	प्रोग्रामों से आदेश (UDP पोर्ट)
+Ascolta WSJT-X / JTDX / MSHV in UDP	UDP पर WSJT-X / JTDX / MSHV सुनें
+Ripeti i pacchetti verso	पैकेट आगे भेजें
+Leggi i file di stato dei programmi FT8	FT8 प्रोग्रामों की स्थिति फ़ाइलें पढ़ें
+Gira verso la stazione scelta (doppio clic su una decodifica)	चुने गए स्टेशन की ओर घुमाएँ (डिकोड पर डबल क्लिक)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 प्रोग्राम (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: पता और पोर्ट
+canali	चैनल
+Indirizzo IP e porta	IP पता और पोर्ट
+Utente e password	उपयोगकर्ता और पासवर्ड
+Porta seriale e baud	सीरियल पोर्ट और baud
+Indirizzo Modbus	Modbus पता
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX रोक: रोटेटर घूमते समय चालू (एम्पलीफ़ायर के PTT-inhibit से जोड़ें)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	इंटरलॉक: केवल एक एंटीना या सेक्टर रिले चालू (पहले बंद, फिर चालू)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	रोटेटर के बिना भी स्थिर सेक्टर एंटीना: दिशा देने से सेक्टर रिले चुना जाता है
+Aggiorna CALL3.TXT	CALL3.TXT अपडेट करें
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (कॉलसाइन → लोकेटर)
+Percorso (vuoto = Dati/CALL3.TXT)	पथ (खाली = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	कक्षीय तत्व (URL)
+Riscarica dopo (ore)	इतने घंटे बाद फिर डाउनलोड करें
+Inseguimento: ogni (s)	ट्रैकिंग: हर (s)
+Suolo al QTH	QTH पर ज़मीन
+es. JN70CN83CL	उदा. JN70CN83CL
+Striscia orizzontale o verticale	क्षैतिज या लंबवत पट्टी
+Altre zone…	अन्य क्षेत्र…
+lungo	लंबा
+cerco {0} nel CALL3.TXT…	CALL3.TXT में {0} खोज रहे हैं…
+Imposta il tuo locatore in Impostazioni › Stazione	सेटिंग्स › स्टेशन में अपना लोकेटर डालें
+Sole	सूर्य
+Luna	चंद्रमा
+Scollega	डिस्कनेक्ट करें
+rotore scollegato	रोटेटर डिस्कनेक्ट है
+nessun TLE: premi TLE	कोई TLE नहीं: TLE दबाएँ
+mondo	विश्व
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	ऊँचाई नहीं पढ़ी गई ({0}): समुद्र तल से ऊँचाई हाथ से लिख सकते हैं
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	मान्य लोकेटर लिखें (4, 6, 8 या 10 अक्षर)
+{0:0} m sul livello del mare	समुद्र तल से {0:0} m
+lettura…	पढ़ रहे हैं…
+scrivi un locatore valido	मान्य लोकेटर लिखें
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	एंटीना समुद्र तल से {0:0} m पर (चंद्रमा और उपग्रहों के लिए)
+Non giro verso {0}° con {1}	{1} से {0}° की ओर नहीं घुमाऊँगा
+Rotore non collegato: premi Collega	रोटेटर जुड़ा नहीं: कनेक्ट करें दबाएँ
+Non giro verso {0}°	{0}° की ओर नहीं घुमाऊँगा
+Scrivi un azimut da 0 a 360	0 से 360 तक दिगंश लिखें
+Imposta il tuo locatore nelle impostazioni	सेटिंग्स में अपना लोकेटर डालें
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	सहेजने के लिए «कॉलसाइन लोकेटर» लिखें, जैसे «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT नहीं लिखी गई
+il controllore non risponde	नियंत्रक उत्तर नहीं दे रहा
+{0:0}° è dentro un settore vietato	{0:0}° वर्जित सेक्टर में है
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° रोटेटर की सीमा से बाहर है ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	{0:0}° तक पहुँचने के लिए एंटीना को वर्जित सेक्टर से गुज़रना होगा
+rotore non collegato	रोटेटर जुड़ा नहीं
+rotore	रोटेटर
+comandato	आदेशित
+escursione	सीमा
+senza lettura	बिना रीड-बैक
+Nessuno	कोई नहीं
+Satellite	उपग्रह
+Radiosorgente	रेडियो स्रोत
+Orizz.	क्षैतिज
+Verticale	लंबवत
+Nome	नाम
+Settore (°)	सेक्टर (°)
+Bande (MHz)	बैंड (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	आकार बदलने के लिए खींचें; डिफ़ॉल्ट आकार के लिए डबल क्लिक करें
+Misure di serie della striscia	पट्टी का डिफ़ॉल्ट आकार
+Chiudi YA-ROT	YA-ROT बंद करें
+Striscia orizzontale: altezza e larghezza (px)	क्षैतिज पट्टी: ऊँचाई और चौड़ाई (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	ऊँचाई 80 से 260 px; चौड़ाई 0 = पूरी स्क्रीन। पट्टी के किनारे खींचकर भी बदलें (किनारे पर डबल क्लिक = डिफ़ॉल्ट); पट्टी को खींचकर कहीं भी ले जाएँ

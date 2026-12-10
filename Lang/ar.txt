@@ -74,3 +74,128 @@ Mappa	الخريطة
 Apre la finestra con la mappa grande	يفتح نافذة الخريطة الكبيرة
 Chiude YA-ROT	يغلق YA-ROT
 TX bloccata: il rotore gira	الإرسال محظور: الدوّار يدور
+manuale	الدليل
+Antenne sul rotore	الهوائيات على الدوّار
+mostra	إظهار
+Lungo	طويل
+Accetta i comandi (UDP, AirScout, FT8)	قبول الأوامر (UDP، AirScout، FT8)
+Gira verso la stazione scelta nei programmi FT8	التدوير نحو المحطة المختارة في برامج FT8
+Ovale aurorale NOAA (OVATION)	الشكل البيضاوي للشفق NOAA (OVATION)
+linea grigia	الخط الرمادي
+Sole/Luna	الشمس/القمر
+percorso lungo	المسار الطويل
+Percorso lungo: azimut opposto	المسار الطويل: السمت المعاكس
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	حفظ النداء ومحدد الموقع في CALL3.TXT (إدخالات يدوية)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	إعادة تنزيل عناصر المدار (CelesTrak) والترددات (SatNOGS)
+Antenna s.l.m. a mano (m)	ارتفاع الهوائي عن سطح البحر يدويًا (م)
+Frequenza di lavoro (MHz)	تردد العمل (MHz)
+Scrivi la distanza in km nell'orologio	كتابة المسافة بالكيلومتر في الساعة
+Vista all'avvio	العرض عند البدء
+Striscia orizzontale sul bordo	شريط أفقي على الحافة
+Striscia verticale sul bordo	شريط عمودي على الحافة
+Orologio: raggio della mappa (km)	الساعة: نصف قطر الخريطة (كم)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	الأقمار الصناعية (TLE من CelesTrak، ترددات SatNOGS)
+Luna, Sole e radiosorgenti	القمر والشمس والمصادر الراديوية
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	الانتشار: MUF/foF2 من KC2G والشفق NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	أوامر UDP وبرامج FT8 (PstRotator، N1MM، Win-Test، AirScout، WSJT-X…)
+Scheda relè (KMTronic, Modbus)	لوحة المرحلات (KMTronic، Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	الوحدات (ما تطفئه لا يظهر ولا ينزّل شيئًا)
+Opacità della propagazione (%)	عتامة الانتشار (%)
+bidir.	ثنائي الاتجاه
+lobo°	الفص°
+Il rotore ha anche l'elevazione	للدوّار زاوية ارتفاع أيضًا
+Prosistel: ID azimut / elev.	Prosistel: معرّف السمت / الارتفاع
+Prosistel: moltiplicatore	Prosistel: المضاعف
+Prosistel: valore di STOP	Prosistel: قيمة STOP
+rotctld: indirizzo e porta	rotctld: العنوان والمنفذ
+Velocità	السرعة
+Lettura posizione (ms)	قراءة الموضع (مللي ثانية)
+Correzione azimut (°)	تصحيح السمت (°)
+Posizione di parcheggio (°)	موضع الركن (°)
+Scarto per inseguire az / el (°)	عتبة التتبع سمت / ارتفاع (°)
+Scritte dei locatori	تسميات محددات الموقع
+Confini di stato	حدود الدول
+Meridiani e paralleli ogni 10°	خطوط الطول والعرض كل 10°
+Raggio (km)	نصف القطر (كم)
+Cerchi di distanza ogni (km)	دوائر المسافة كل (كم)
+Griglia dei locatori	شبكة محددات الموقع
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	استخدام التداخل: فوق 360° يختار أقصر دوران
+Escursione del rotore	مدى الدوّار
+Azimut minimo / massimo (°)	السمت الأدنى / الأقصى (°)
+Elevazione min / max (°)	الارتفاع الأدنى / الأقصى (°)
+Mostra i settori sulla mappa	إظهار القطاعات على الخريطة
+Settori vietati (l'antenna non ci punta e non ci passa)	قطاعات محظورة (لا يتجه الهوائي إليها ولا يمر بها)
+Mostra sulla mappa dove l'orizzonte è chiuso	إظهار أماكن انسداد الأفق على الخريطة
+Calcola dal terreno	الحساب من التضاريس
+Orizzonte dal terreno (facoltativo, solo informativo)	الأفق من التضاريس (اختياري، للمعلومات فقط)
+Chiuso oltre (° di elevazione)	مسدود فوق (° ارتفاع)
+N1MM Logger+ (rotore)	N1MM Logger+ (الدوّار)
+Comandi dai programmi (porte UDP)	أوامر من البرامج (منافذ UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	الاستماع إلى WSJT-X / JTDX / MSHV عبر UDP
+Ripeti i pacchetti verso	إعادة توجيه الحزم إلى
+Leggi i file di stato dei programmi FT8	قراءة ملفات حالة برامج FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	التدوير نحو المحطة المختارة (نقر مزدوج على فك ترميز)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	برامج FT8 (WSJT-X، JTDX، MSHV، NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: العنوان والمنفذ
+canali	قنوات
+Indirizzo IP e porta	عنوان IP والمنفذ
+Utente e password	المستخدم وكلمة المرور
+Porta seriale e baud	المنفذ التسلسلي والسرعة
+Indirizzo Modbus	عنوان Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	منع الإرسال: يعمل أثناء دوران الدوّار (صِله بمدخل PTT-inhibit للمضخم)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	تعشيق: مرحل هوائي أو قطاع واحد فقط يعمل (يطفئ أولًا ثم يشغّل)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	هوائيات قطاعية ثابتة حتى دون دوّار: التوجيه يختار مرحل القطاع
+Aggiorna CALL3.TXT	تحديث CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (النداء ← محدد الموقع)
+Percorso (vuoto = Dati/CALL3.TXT)	المسار (فارغ = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	عناصر المدار (URL)
+Riscarica dopo (ore)	إعادة التنزيل بعد (ساعات)
+Inseguimento: ogni (s)	التتبع: كل (ث)
+Suolo al QTH	الأرض عند QTH
+es. JN70CN83CL	مثال JN70CN83CL
+Striscia orizzontale o verticale	شريط أفقي أو عمودي
+Altre zone…	مناطق أخرى…
+lungo	طويل
+cerco {0} nel CALL3.TXT…	البحث عن {0} في CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	حدد محدد موقعك في الإعدادات › المحطة
+Sole	الشمس
+Luna	القمر
+Scollega	قطع الاتصال
+rotore scollegato	الدوّار غير متصل
+nessun TLE: premi TLE	لا يوجد TLE: اضغط TLE
+mondo	العالم
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	لم يُقرأ الارتفاع ({0}): يمكنك كتابة الارتفاع عن سطح البحر يدويًا
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	اكتب محدد موقع صالحًا (4 أو 6 أو 8 أو 10 أحرف)
+{0:0} m sul livello del mare	{0:0} م فوق سطح البحر
+lettura…	جارٍ القراءة…
+scrivi un locatore valido	اكتب محدد موقع صالحًا
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	الهوائي على {0:0} م فوق سطح البحر (للقمر والأقمار الصناعية)
+Non giro verso {0}° con {1}	لن أدير نحو {0}° باستخدام {1}
+Rotore non collegato: premi Collega	الدوّار غير متصل: اضغط اتصال
+Non giro verso {0}°	لن أدير نحو {0}°
+Scrivi un azimut da 0 a 360	اكتب سمتًا من 0 إلى 360
+Imposta il tuo locatore nelle impostazioni	حدد محدد موقعك في الإعدادات
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	للحفظ اكتب «النداء محدد_الموقع»، مثلًا «IK0ABC JN61FW»
+CALL3.TXT non scritto	لم يُكتب CALL3.TXT
+il controllore non risponde	وحدة التحكم لا تجيب
+{0:0}° è dentro un settore vietato	{0:0}° داخل قطاع محظور
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° خارج مدى الدوّار ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	للوصول إلى {0:0}° يجب أن يمر الهوائي بقطاع محظور
+rotore non collegato	الدوّار غير متصل
+rotore	الدوّار
+comandato	مأمور
+escursione	المدى
+senza lettura	بلا قراءة
+Nessuno	لا شيء
+Satellite	قمر صناعي
+Radiosorgente	مصدر راديوي
+Orizz.	أفقي
+Verticale	عمودي
+Nome	الاسم
+Settore (°)	القطاع (°)
+Bande (MHz)	النطاقات (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	اسحب لتغيير الحجم؛ نقر مزدوج للعودة إلى الحجم الافتراضي
+Misure di serie della striscia	الحجم الافتراضي للشريط
+Chiudi YA-ROT	إغلاق YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	الشريط الأفقي: الارتفاع والعرض (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	الارتفاع من 80 إلى 260 px؛ العرض 0 = الشاشة كلها. يمكن أيضًا سحب حواف الشريط (نقر مزدوج على الحافة = الافتراضي)، ويُنقل الشريط بسحبه

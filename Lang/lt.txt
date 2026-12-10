@@ -74,3 +74,128 @@ Mappa	Žemėlapis
 Apre la finestra con la mappa grande	Atidaro langą su dideliu žemėlapiu
 Chiude YA-ROT	Uždaro YA-ROT
 TX bloccata: il rotore gira	TX užblokuota: rotatorius sukasi
+manuale	vadovas
+Antenne sul rotore	Antenos ant rotatoriaus
+mostra	rodyti
+Lungo	Ilgas
+Accetta i comandi (UDP, AirScout, FT8)	Priimti komandas (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Sukti į stotį, pasirinktą FT8 programose
+Ovale aurorale NOAA (OVATION)	NOAA pašvaistės ovalas (OVATION)
+linea grigia	pilkoji linija
+Sole/Luna	Saulė/Mėnulis
+percorso lungo	ilgas kelias
+Percorso lungo: azimut opposto	Ilgas kelias: priešingas azimutas
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Įrašyti šaukinį ir lokatorių į CALL3.TXT (rankiniai įrašai)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Iš naujo atsisiųsti orbitos elementus (CelesTrak) ir dažnius (SatNOGS)
+Antenna s.l.m. a mano (m)	Antena virš jūros lygio rankiniu būdu (m)
+Frequenza di lavoro (MHz)	Darbo dažnis (MHz)
+Scrivi la distanza in km nell'orologio	Rašyti atstumą km laikrodyje
+Vista all'avvio	Rodinys paleidžiant
+Striscia orizzontale sul bordo	Horizontali juosta prie krašto
+Striscia verticale sul bordo	Vertikali juosta prie krašto
+Orologio: raggio della mappa (km)	Laikrodis: žemėlapio spindulys (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Palydovai (CelesTrak TLE, SatNOGS dažniai)
+Luna, Sole e radiosorgenti	Mėnulis, Saulė ir radijo šaltiniai
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Sklidimas: KC2G MUF/foF2 ir NOAA pašvaistės ovalas
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP komandos ir FT8 programos (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Relių plokštė (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moduliai (kas išjungta, nerodoma ir nieko nesisiunčia)
+Opacità della propagazione (%)	Sklidimo neskaidrumas (%)
+bidir.	dvikr.
+lobo°	spindulys°
+Il rotore ha anche l'elevazione	Rotatorius turi ir elevaciją
+Prosistel: ID azimut / elev.	Prosistel: ID azimutas / elev.
+Prosistel: moltiplicatore	Prosistel: daugiklis
+Prosistel: valore di STOP	Prosistel: STOP reikšmė
+rotctld: indirizzo e porta	rotctld: adresas ir prievadas
+Velocità	Greitis
+Lettura posizione (ms)	Padėties nuskaitymas (ms)
+Correzione azimut (°)	Azimuto pataisa (°)
+Posizione di parcheggio (°)	Parkavimo padėtis (°)
+Scarto per inseguire az / el (°)	Sekimo slenkstis az / el (°)
+Scritte dei locatori	Lokatorių užrašai
+Confini di stato	Valstybių sienos
+Meridiani e paralleli ogni 10°	Dienovidiniai ir lygiagretės kas 10°
+Raggio (km)	Spindulys (km)
+Cerchi di distanza ogni (km)	Atstumo apskritimai kas (km)
+Griglia dei locatori	Lokatorių tinklelis
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Naudoti overlap: virš 360° pasirenkamas trumpiausias posūkis
+Escursione del rotore	Rotatoriaus diapazonas
+Azimut minimo / massimo (°)	Azimutas min. / maks. (°)
+Elevazione min / max (°)	Elevacija min. / maks. (°)
+Mostra i settori sulla mappa	Rodyti sektorius žemėlapyje
+Settori vietati (l'antenna non ci punta e non ci passa)	Draudžiami sektoriai (antena ten nesisuka ir pro juos nepraeina)
+Mostra sulla mappa dove l'orizzonte è chiuso	Rodyti žemėlapyje, kur horizontas uždengtas
+Calcola dal terreno	Apskaičiuoti iš reljefo
+Orizzonte dal terreno (facoltativo, solo informativo)	Horizontas iš reljefo (neprivaloma, tik informacija)
+Chiuso oltre (° di elevazione)	Uždengtas virš (° elevacija)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotatorius)
+Comandi dai programmi (porte UDP)	Komandos iš programų (UDP prievadai)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Klausytis WSJT-X / JTDX / MSHV per UDP
+Ripeti i pacchetti verso	Persiųsti paketus į
+Leggi i file di stato dei programmi FT8	Skaityti FT8 programų būsenos failus
+Gira verso la stazione scelta (doppio clic su una decodifica)	Sukti į pasirinktą stotį (dukart spustelėjus dekodą)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 programos (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adresas ir prievadas
+canali	kanalai
+Indirizzo IP e porta	IP adresas ir prievadas
+Utente e password	Naudotojas ir slaptažodis
+Porta seriale e baud	Nuoseklusis prievadas ir baudai
+Indirizzo Modbus	Modbus adresas
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX blokavimas: įjungta, kol sukasi rotatorius (prijunk prie stiprintuvo PTT-inhibit)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Blokuotė: įjungta tik viena antenos ar sektoriaus relė (pirma išjungia, paskui įjungia)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Fiksuotos sektorinės antenos ir be rotatoriaus: nukreipimas pasirenka sektoriaus relę
+Aggiorna CALL3.TXT	Atnaujinti CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (šaukinys → lokatorius)
+Percorso (vuoto = Dati/CALL3.TXT)	Kelias (tuščias = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Orbitos elementai (URL)
+Riscarica dopo (ore)	Atsisiųsti iš naujo po (val.)
+Inseguimento: ogni (s)	Sekimas: kas (s)
+Suolo al QTH	Žemė QTH
+es. JN70CN83CL	pvz. JN70CN83CL
+Striscia orizzontale o verticale	Horizontali arba vertikali juosta
+Altre zone…	Kitos zonos…
+lungo	ilgas
+cerco {0} nel CALL3.TXT…	ieškau {0} CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Nustatyk savo lokatorių: Nustatymai › Stotis
+Sole	Saulė
+Luna	Mėnulis
+Scollega	Atjungti
+rotore scollegato	rotatorius atjungtas
+nessun TLE: premi TLE	nėra TLE: paspausk TLE
+mondo	pasaulis
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	aukštis nenuskaitytas ({0}): aukštį virš jūros gali įrašyti rankiniu būdu
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Įrašyk galiojantį lokatorių (4, 6, 8 arba 10 simbolių)
+{0:0} m sul livello del mare	{0:0} m virš jūros lygio
+lettura…	skaitoma…
+scrivi un locatore valido	įrašyk galiojantį lokatorių
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antena {0:0} m virš jūros lygio (Mėnuliui ir palydovams)
+Non giro verso {0}° con {1}	Nesuku į {0}° su {1}
+Rotore non collegato: premi Collega	Rotatorius neprijungtas: paspausk Prijungti
+Non giro verso {0}°	Nesuku į {0}°
+Scrivi un azimut da 0 a 360	Įrašyk azimutą nuo 0 iki 360
+Imposta il tuo locatore nelle impostazioni	Nustatyk savo lokatorių nustatymuose
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Norėdamas įrašyti, rašyk «ŠAUKINYS LOKATORIUS», pvz. «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT neįrašytas
+il controllore non risponde	valdiklis neatsako
+{0:0}° è dentro un settore vietato	{0:0}° yra draudžiamame sektoriuje
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° yra už rotatoriaus diapazono ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	kad pasiektų {0:0}°, antena turėtų praeiti pro draudžiamą sektorių
+rotore non collegato	rotatorius neprijungtas
+rotore	rotatorius
+comandato	nurodyta
+escursione	diapazonas
+senza lettura	be nuskaitymo
+Nessuno	Nieko
+Satellite	Palydovas
+Radiosorgente	Radijo šaltinis
+Orizz.	Horiz.
+Verticale	Vertikaliai
+Nome	Pavadinimas
+Settore (°)	Sektorius (°)
+Bande (MHz)	Juostos (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Vilk, kad pakeistum dydį; dukart spustelėjus grąžinamas numatytasis dydis
+Misure di serie della striscia	Numatytasis juostos dydis
+Chiudi YA-ROT	Uždaryti YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Horizontali juosta: aukštis ir plotis (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Aukštis 80–260 px; plotis 0 = visas ekranas. Galima keisti ir velkant juostos kraštus (dukart spustelėjus kraštą = numatytasis); juosta perkeliama ją velkant

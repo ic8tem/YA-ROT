@@ -41,6 +41,9 @@
     <EmbeddedResource Include="Lang/*.txt" LogicalName="YaRot.Lang.%(Filename).txt" />
     <EmbeddedResource Include="wiki/*.md" Exclude="wiki/_*.md;wiki/Home*.md" LogicalName="help.it.%(Filename).md" />
     <EmbeddedResource Include="help/en/*.md" LogicalName="help.en.%(Filename).md" />
+    <EmbeddedResource Include="help/de/*.md" LogicalName="help.de.%(Filename).md" />
+    <EmbeddedResource Include="help/fr/*.md" LogicalName="help.fr.%(Filename).md" />
+    <EmbeddedResource Include="help/es/*.md" LogicalName="help.es.%(Filename).md" />
     <None Include="COPYING" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <None Include="README.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>

@@ -74,3 +74,128 @@ Mappa	แผนที่
 Apre la finestra con la mappa grande	เปิดหน้าต่างแผนที่ใหญ่
 Chiude YA-ROT	ปิด YA-ROT
 TX bloccata: il rotore gira	TX ถูกระงับ: โรเตเตอร์กำลังหมุน
+manuale	คู่มือ
+Antenne sul rotore	สายอากาศบนโรเตเตอร์
+mostra	แสดง
+Lungo	ยาว
+Accetta i comandi (UDP, AirScout, FT8)	รับคำสั่ง (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	หมุนไปยังสถานีที่เลือกในโปรแกรม FT8
+Ovale aurorale NOAA (OVATION)	วงรีแสงออโรรา NOAA (OVATION)
+linea grigia	เส้นแบ่งกลางวันกลางคืน
+Sole/Luna	ดวงอาทิตย์/ดวงจันทร์
+percorso lungo	เส้นทางยาว
+Percorso lungo: azimut opposto	เส้นทางยาว: มุมทิศตรงข้าม
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	บันทึกสัญญาณเรียกขานและโลเคเตอร์ใน CALL3.TXT (ป้อนเอง)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	ดาวน์โหลดองค์ประกอบวงโคจร (CelesTrak) และความถี่ (SatNOGS) ใหม่
+Antenna s.l.m. a mano (m)	สายอากาศเหนือระดับทะเล ป้อนเอง (m)
+Frequenza di lavoro (MHz)	ความถี่ใช้งาน (MHz)
+Scrivi la distanza in km nell'orologio	แสดงระยะทางเป็น km ในนาฬิกา
+Vista all'avvio	มุมมองเมื่อเริ่ม
+Striscia orizzontale sul bordo	แถบแนวนอนที่ขอบ
+Striscia verticale sul bordo	แถบแนวตั้งที่ขอบ
+Orologio: raggio della mappa (km)	นาฬิกา: รัศมีแผนที่ (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	ดาวเทียม (CelesTrak TLE, ความถี่ SatNOGS)
+Luna, Sole e radiosorgenti	ดวงจันทร์ ดวงอาทิตย์ และแหล่งคลื่นวิทยุ
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	การแพร่กระจาย: MUF/foF2 ของ KC2G และวงรีออโรรา NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	คำสั่ง UDP และโปรแกรม FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	บอร์ดรีเลย์ (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	โมดูล (ที่ปิดไว้จะไม่แสดงและไม่ดาวน์โหลดอะไร)
+Opacità della propagazione (%)	ความทึบของการแพร่กระจาย (%)
+bidir.	สองทาง
+lobo°	โลบ°
+Il rotore ha anche l'elevazione	โรเตเตอร์มีมุมเงยด้วย
+Prosistel: ID azimut / elev.	Prosistel: ID มุมทิศ / มุมเงย
+Prosistel: moltiplicatore	Prosistel: ตัวคูณ
+Prosistel: valore di STOP	Prosistel: ค่า STOP
+rotctld: indirizzo e porta	rotctld: ที่อยู่และพอร์ต
+Velocità	ความเร็ว
+Lettura posizione (ms)	อ่านตำแหน่ง (ms)
+Correzione azimut (°)	แก้มุมทิศ (°)
+Posizione di parcheggio (°)	ตำแหน่งจอด (°)
+Scarto per inseguire az / el (°)	เกณฑ์การติดตาม az / el (°)
+Scritte dei locatori	ป้ายโลเคเตอร์
+Confini di stato	พรมแดนประเทศ
+Meridiani e paralleli ogni 10°	เส้นเมริเดียนและเส้นขนานทุก 10°
+Raggio (km)	รัศมี (km)
+Cerchi di distanza ogni (km)	วงระยะทางทุก (km)
+Griglia dei locatori	ตารางโลเคเตอร์
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	ใช้ overlap: เกิน 360° จะเลือกการหมุนที่สั้นที่สุด
+Escursione del rotore	ช่วงการหมุนของโรเตเตอร์
+Azimut minimo / massimo (°)	มุมทิศ ต่ำสุด / สูงสุด (°)
+Elevazione min / max (°)	มุมเงย ต่ำสุด / สูงสุด (°)
+Mostra i settori sulla mappa	แสดงเซกเตอร์บนแผนที่
+Settori vietati (l'antenna non ci punta e non ci passa)	เซกเตอร์ต้องห้าม (สายอากาศไม่ชี้และไม่ผ่าน)
+Mostra sulla mappa dove l'orizzonte è chiuso	แสดงบนแผนที่ว่าขอบฟ้าถูกบังตรงไหน
+Calcola dal terreno	คำนวณจากภูมิประเทศ
+Orizzonte dal terreno (facoltativo, solo informativo)	ขอบฟ้าจากภูมิประเทศ (ไม่บังคับ ข้อมูลเท่านั้น)
+Chiuso oltre (° di elevazione)	ถูกบังเหนือ (° มุมเงย)
+N1MM Logger+ (rotore)	N1MM Logger+ (โรเตเตอร์)
+Comandi dai programmi (porte UDP)	คำสั่งจากโปรแกรม (พอร์ต UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	ฟัง WSJT-X / JTDX / MSHV ผ่าน UDP
+Ripeti i pacchetti verso	ส่งต่อแพ็กเก็ตไปที่
+Leggi i file di stato dei programmi FT8	อ่านไฟล์สถานะของโปรแกรม FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	หมุนไปยังสถานีที่เลือก (ดับเบิลคลิกที่การถอดรหัส)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	โปรแกรม FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: ที่อยู่และพอร์ต
+canali	ช่อง
+Indirizzo IP e porta	ที่อยู่ IP และพอร์ต
+Utente e password	ผู้ใช้และรหัสผ่าน
+Porta seriale e baud	พอร์ตอนุกรมและ baud
+Indirizzo Modbus	ที่อยู่ Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	ระงับ TX: เปิดขณะโรเตเตอร์หมุน (ต่อเข้ากับ PTT-inhibit ของแอมป์)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	อินเตอร์ล็อก: รีเลย์สายอากาศหรือเซกเตอร์เปิดได้ทีละตัว (ปิดก่อนแล้วเปิด)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	สายอากาศเซกเตอร์คงที่แม้ไม่มีโรเตเตอร์: การชี้จะเลือกรีเลย์ของเซกเตอร์
+Aggiorna CALL3.TXT	อัปเดต CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (สัญญาณเรียกขาน → โลเคเตอร์)
+Percorso (vuoto = Dati/CALL3.TXT)	พาธ (ว่าง = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	องค์ประกอบวงโคจร (URL)
+Riscarica dopo (ore)	ดาวน์โหลดใหม่หลัง (ชั่วโมง)
+Inseguimento: ogni (s)	การติดตาม: ทุก (วินาที)
+Suolo al QTH	พื้นดินที่ QTH
+es. JN70CN83CL	เช่น JN70CN83CL
+Striscia orizzontale o verticale	แถบแนวนอนหรือแนวตั้ง
+Altre zone…	โซนอื่น…
+lungo	ยาว
+cerco {0} nel CALL3.TXT…	กำลังค้นหา {0} ใน CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	ตั้งโลเคเตอร์ของคุณใน การตั้งค่า › สถานี
+Sole	ดวงอาทิตย์
+Luna	ดวงจันทร์
+Scollega	ตัดการเชื่อมต่อ
+rotore scollegato	โรเตเตอร์ไม่ได้เชื่อมต่อ
+nessun TLE: premi TLE	ไม่มี TLE: กด TLE
+mondo	โลก
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	อ่านความสูงไม่ได้ ({0}): ป้อนความสูงเหนือระดับทะเลเองได้
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	ป้อนโลเคเตอร์ที่ถูกต้อง (4, 6, 8 หรือ 10 ตัวอักษร)
+{0:0} m sul livello del mare	{0:0} m เหนือระดับทะเล
+lettura…	กำลังอ่าน…
+scrivi un locatore valido	ป้อนโลเคเตอร์ที่ถูกต้อง
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	สายอากาศอยู่ที่ {0:0} m เหนือระดับทะเล (สำหรับดวงจันทร์และดาวเทียม)
+Non giro verso {0}° con {1}	ไม่หมุนไป {0}° ด้วย {1}
+Rotore non collegato: premi Collega	โรเตเตอร์ไม่ได้เชื่อมต่อ: กด เชื่อมต่อ
+Non giro verso {0}°	ไม่หมุนไป {0}°
+Scrivi un azimut da 0 a 360	ป้อนมุมทิศ 0 ถึง 360
+Imposta il tuo locatore nelle impostazioni	ตั้งโลเคเตอร์ของคุณในการตั้งค่า
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	หากต้องการบันทึก ให้พิมพ์ «สัญญาณเรียกขาน โลเคเตอร์» เช่น «IK0ABC JN61FW»
+CALL3.TXT non scritto	เขียน CALL3.TXT ไม่ได้
+il controllore non risponde	ตัวควบคุมไม่ตอบ
+{0:0}° è dentro un settore vietato	{0:0}° อยู่ในเซกเตอร์ต้องห้าม
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° อยู่นอกช่วงของโรเตเตอร์ ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	การไปถึง {0:0}° สายอากาศต้องผ่านเซกเตอร์ต้องห้าม
+rotore non collegato	โรเตเตอร์ไม่ได้เชื่อมต่อ
+rotore	โรเตเตอร์
+comandato	สั่ง
+escursione	ช่วง
+senza lettura	ไม่มีการอ่านกลับ
+Nessuno	ไม่มี
+Satellite	ดาวเทียม
+Radiosorgente	แหล่งคลื่นวิทยุ
+Orizz.	แนวนอน
+Verticale	แนวตั้ง
+Nome	ชื่อ
+Settore (°)	เซกเตอร์ (°)
+Bande (MHz)	ย่านความถี่ (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	ลากเพื่อเปลี่ยนขนาด ดับเบิลคลิกเพื่อกลับเป็นขนาดเริ่มต้น
+Misure di serie della striscia	ขนาดเริ่มต้นของแถบ
+Chiudi YA-ROT	ปิด YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	แถบแนวนอน: ความสูงและความกว้าง (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	ความสูง 80–260 px ความกว้าง 0 = ทั้งหน้าจอ ปรับได้ด้วยการลากขอบแถบ (ดับเบิลคลิกที่ขอบ = ค่าเริ่มต้น) และย้ายแถบได้ด้วยการลาก

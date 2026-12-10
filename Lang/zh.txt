@@ -154,3 +154,84 @@ Apre la finestra con la mappa grande	打开大地图窗口
 Striscia orizzontale o verticale	水平或垂直条形窗
 Chiude YA-ROT	关闭 YA-ROT
 TX bloccata: il rotore gira	发射已禁止：转台正在转动
+Altre zone…	更多区域…
+lungo	长路径
+cerco {0} nel CALL3.TXT…	正在 CALL3.TXT 中查找 {0}…
+Imposta il tuo locatore in Impostazioni › Stazione	请在 设置 › 电台 中填写你的网格
+Sole	太阳
+Luna	月亮
+Scollega	断开
+rotore scollegato	转台未连接
+nessun TLE: premi TLE	没有 TLE：请按 TLE
+mondo	世界
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	未能读取海拔 ({0})：可手动填写海拔高度
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	请输入有效的网格 (4、6、8 或 10 个字符)
+{0:0} m sul livello del mare	海拔 {0:0} 米
+lettura…	读取中…
+scrivi un locatore valido	请输入有效的网格
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	天线海拔 {0:0} 米 (用于月亮和卫星)
+Non giro verso {0}° con {1}	不用 {1} 转向 {0}°
+Rotore non collegato: premi Collega	转台未连接：请按 连接
+Non giro verso {0}°	不转向 {0}°
+Scrivi un azimut da 0 a 360	请输入 0 到 360 的方位
+Imposta il tuo locatore nelle impostazioni	请在设置中填写你的网格
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	保存时请输入「呼号 网格」，例如 «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT 未写入
+il controllore non risponde	控制器无响应
+{0:0}° è dentro un settore vietato	{0:0}° 位于禁止扇区内
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° 超出转台范围 ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	要到达 {0:0}°，天线必须经过禁止扇区
+rotore non collegato	转台未连接
+rotore	转台
+comandato	指令
+escursione	范围
+senza lettura	无读数
+Nessuno	无
+Satellite	卫星
+Radiosorgente	射电源
+Orizz.	水平
+Verticale	垂直
+Nome	名称
+Settore (°)	扇区 (°)
+Bande (MHz)	波段 (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	拖动以改变大小；双击恢复默认大小
+Misure di serie della striscia	条形窗默认大小
+Chiudi YA-ROT	关闭 YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	水平条形窗：高度和宽度 (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	高度 80–260 px；宽度 0 = 整个屏幕。也可拖动条形窗边缘调整 (双击边缘 = 默认大小)，拖动条形窗可移动位置
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	同一转台最多 4 副天线。偏移是天线相对转台方向转过的角度 (0…359°)：与八木成 120° 安装的偶极子偏移为 120。「指向天线」选择要指向的天线。
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	方位地图的两种总体配置，用上方按钮选择。用鼠标滚轮改变洲际地图的半径。
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	高细节 (Natural Earth 1:10M，约 25 MB，只需下载一次)
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	由转台驱动给出转动范围 (与 Hamlib 相同；使用 rotctld 时由所配置的转台给出)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	地理角度从…到，顺时针。指向禁止扇区或需要穿过禁止扇区的命令会被拒绝并给出警告。
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	通过 Open-Meteo 获取 Copernicus DEM GLO-90 (ESA) 高程，50 公里内，标准折射。指向地平线被遮挡的方向时程序会提醒，但不会阻止转动。
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout：在 Options › Track 中选择 UDP 输出「AirScout」或「Win-Test」并启用跟踪：即使没有仰角模块，YA-ROT 也会转动方位。
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt 文件 (WSJT-X, JTDX, NBMODES-IC8TEM) 会在临时文件夹中自动找到；MSHV 请在此添加其 mshv_status.txt 的路径。
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	天线：用该天线指向时继电器接通。扇区：方位落在扇区内时接通。波段：按 FT8 程序读取的频率接通。TX：转台转动时禁止发射。
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	与 LIVETROPOVHF 和 MSHV-IC8TEM 相同的来源：WSJT-X Improved、W7GJ 的 EME CALL3、JTDX 的 grid_data.bin，再加上旧文件中的条目。手动条目和 LIVETROPOVHF/NBMODES 的区块保留在顶部。在此填写路径即可使用 LIVETROPOVHF 的 CALL3.TXT。
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	最近的消息 (最新在上)；完整日志在 Dati/registro.txt。
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	仅在无法读取地面海拔 (离线) 时需要：否则按地面 + 天线计算
+Per i flussi indicativi delle radiosorgenti	用于射电源的参考流量
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	条形窗占 1366×768 屏幕不到 15%，并始终置顶
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = 整个世界；也可在时钟上用鼠标滚轮更改
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	根据呼号从 cty.dat (AD1C) 判断；没有呼号时根据网格位置
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = 方位；仰角为 B (Combi-Track) 或 E (单独的 D 单元)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D 型为 1，Combi-Track 为 10 (十分之一度)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib 使用 997；驱动注释还提到 977 (缓停) 和 999 (急停)：请查阅控制器手册
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	按 Hamlib 驱动改写的协议；使用「rotctld」可用 Hamlib 支持的任何转台
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	真方位 = 读数 + 校正 (天线装歪、转台北向偏移)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	跟踪时 (月亮、卫星、AirScout…) 只有偏差超过这些值转台才会转动
+Distanza dal centro al bordo della mappa	从中心到地图边缘的距离
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	大区 (JN) 或小区 (JN70)；小区最多绘制到约 7000 公里半径
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	每行一个扇区，例如：\n120-150 邻居屋顶\n350-10 电缆
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	<PST><AZIMUTH>…</AZIMUTH></PST>、<ELEVATION>、<STOP>、<QRA> 消息，AZ? 和 EL? 查询 (在端口+1 回复)：许多日志、跟踪程序和 SatDump 使用
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	在 AirScout 中：Options › Track › UDP「AirScout」(端口 9872) 或「Win-Test」(9871)。即使没有仰角转台，YA-ROT 也能跟踪飞机
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	其他路径，每行一个 (例如含 mshv_status.txt 的 MSHV 文件夹)
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	如需与其他程序共享端口，请使用组播地址，例如 224.0.0.1
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (网络，与 PstRotator 相同)，UDP 端口 12345，USB 9600 波特；通用 RTU/TCP 板使用 Modbus
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic：192.168.1.199，端口 80 (WEB) 或 12345 (UDP)；Modbus TCP：端口 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	继电器板网页上的用户名和密码 (出厂 admin / admin)
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	默认：CelesTrak「amateur」组；频率来自 SatNOGS DB
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	输入你的网格：程序从 Copernicus DEM 读取你 QTH 的地面海拔。然后填写天线离地高度。
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	来自 Copernicus DEM GLO-90 (ESA, 90 米) 的地形海拔，经 Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	天线 (电气中心) 离地高度

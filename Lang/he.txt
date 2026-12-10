@@ -74,3 +74,128 @@ Mappa	מפה
 Apre la finestra con la mappa grande	פותח את החלון עם המפה הגדולה
 Chiude YA-ROT	סוגר את YA-ROT
 TX bloccata: il rotore gira	שידור חסום: הרוטור מסתובב
+manuale	מדריך
+Antenne sul rotore	אנטנות על הרוטור
+mostra	הצג
+Lungo	ארוך
+Accetta i comandi (UDP, AirScout, FT8)	קבל פקודות (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	סובב לתחנה שנבחרה בתוכניות FT8
+Ovale aurorale NOAA (OVATION)	אליפסת הזוהר של NOAA (OVATION)
+linea grigia	הקו האפור
+Sole/Luna	שמש/ירח
+percorso lungo	מסלול ארוך
+Percorso lungo: azimut opposto	מסלול ארוך: אזימוט הפוך
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	שמור אות קריאה ולוקטור ב-CALL3.TXT (רשומות ידניות)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	הורד שוב רכיבי מסלול (CelesTrak) ותדרים (SatNOGS)
+Antenna s.l.m. a mano (m)	גובה האנטנה מעל פני הים ידנית (מ')
+Frequenza di lavoro (MHz)	תדר עבודה (MHz)
+Scrivi la distanza in km nell'orologio	כתוב את המרחק בק"מ בשעון
+Vista all'avvio	תצוגה בהפעלה
+Striscia orizzontale sul bordo	רצועה אופקית בקצה
+Striscia verticale sul bordo	רצועה אנכית בקצה
+Orologio: raggio della mappa (km)	שעון: רדיוס המפה (ק"מ)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	לוויינים (TLE של CelesTrak, תדרי SatNOGS)
+Luna, Sole e radiosorgenti	ירח, שמש ומקורות רדיו
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	התפשטות: MUF/foF2 של KC2G ואליפסת הזוהר של NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	פקודות UDP ותוכניות FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	לוח ממסרים (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	מודולים (מה שכבוי לא מוצג ולא מוריד דבר)
+Opacità della propagazione (%)	אטימות ההתפשטות (%)
+bidir.	דו-כיווני
+lobo°	אונה°
+Il rotore ha anche l'elevazione	לרוטור יש גם הגבהה
+Prosistel: ID azimut / elev.	Prosistel: מזהה אזימוט / הגבהה
+Prosistel: moltiplicatore	Prosistel: מכפיל
+Prosistel: valore di STOP	Prosistel: ערך STOP
+rotctld: indirizzo e porta	rotctld: כתובת ופורט
+Velocità	מהירות
+Lettura posizione (ms)	קריאת מיקום (ms)
+Correzione azimut (°)	תיקון אזימוט (°)
+Posizione di parcheggio (°)	מצב חנייה (°)
+Scarto per inseguire az / el (°)	סף מעקב az / el (°)
+Scritte dei locatori	תוויות לוקטור
+Confini di stato	גבולות מדינות
+Meridiani e paralleli ogni 10°	קווי אורך ורוחב כל 10°
+Raggio (km)	רדיוס (ק"מ)
+Cerchi di distanza ogni (km)	מעגלי מרחק כל (ק"מ)
+Griglia dei locatori	רשת לוקטורים
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	השתמש ב-overlap: מעל 360° נבחר הסיבוב הקצר ביותר
+Escursione del rotore	טווח הרוטור
+Azimut minimo / massimo (°)	אזימוט מינימום / מקסימום (°)
+Elevazione min / max (°)	הגבהה מינ' / מקס' (°)
+Mostra i settori sulla mappa	הצג גזרות במפה
+Settori vietati (l'antenna non ci punta e non ci passa)	גזרות אסורות (האנטנה לא מכוונת אליהן ולא עוברת בהן)
+Mostra sulla mappa dove l'orizzonte è chiuso	הצג במפה היכן האופק חסום
+Calcola dal terreno	חשב מהשטח
+Orizzonte dal terreno (facoltativo, solo informativo)	אופק מהשטח (רשות, למידע בלבד)
+Chiuso oltre (° di elevazione)	חסום מעל (° הגבהה)
+N1MM Logger+ (rotore)	N1MM Logger+ (רוטור)
+Comandi dai programmi (porte UDP)	פקודות מתוכניות (פורטי UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	האזן ל-WSJT-X / JTDX / MSHV ב-UDP
+Ripeti i pacchetti verso	העבר מנות אל
+Leggi i file di stato dei programmi FT8	קרא את קובצי המצב של תוכניות FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	סובב לתחנה שנבחרה (לחיצה כפולה על פענוח)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	תוכניות FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: כתובת ופורט
+canali	ערוצים
+Indirizzo IP e porta	כתובת IP ופורט
+Utente e password	משתמש וסיסמה
+Porta seriale e baud	יציאה טורית ו-baud
+Indirizzo Modbus	כתובת Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	חסימת שידור: פועל כל עוד הרוטור מסתובב (חבר ל-PTT-inhibit של המגבר)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	נעילה הדדית: רק ממסר אנטנה או גזרה אחד פועל (מכבה ואז מדליק)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	אנטנות גזרה קבועות גם ללא רוטור: הכיוון בוחר את ממסר הגזרה
+Aggiorna CALL3.TXT	עדכן CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (אות קריאה → לוקטור)
+Percorso (vuoto = Dati/CALL3.TXT)	נתיב (ריק = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	רכיבי מסלול (URL)
+Riscarica dopo (ore)	הורד שוב אחרי (שעות)
+Inseguimento: ogni (s)	מעקב: כל (שנ')
+Suolo al QTH	קרקע ב-QTH
+es. JN70CN83CL	לדוגמה JN70CN83CL
+Striscia orizzontale o verticale	רצועה אופקית או אנכית
+Altre zone…	אזורים נוספים…
+lungo	ארוך
+cerco {0} nel CALL3.TXT…	מחפש את {0} ב-CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	הגדר את הלוקטור שלך בהגדרות › תחנה
+Sole	שמש
+Luna	ירח
+Scollega	נתק
+rotore scollegato	הרוטור מנותק
+nessun TLE: premi TLE	אין TLE: לחץ TLE
+mondo	עולם
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	הגובה לא נקרא ({0}): אפשר לכתוב את הגובה מעל פני הים ידנית
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	כתוב לוקטור תקין (4, 6, 8 או 10 תווים)
+{0:0} m sul livello del mare	{0:0} מ' מעל פני הים
+lettura…	קורא…
+scrivi un locatore valido	כתוב לוקטור תקין
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	האנטנה בגובה {0:0} מ' מעל פני הים (לירח וללוויינים)
+Non giro verso {0}° con {1}	לא אסובב ל-{0}° עם {1}
+Rotore non collegato: premi Collega	הרוטור לא מחובר: לחץ התחבר
+Non giro verso {0}°	לא אסובב ל-{0}°
+Scrivi un azimut da 0 a 360	כתוב אזימוט בין 0 ל-360
+Imposta il tuo locatore nelle impostazioni	הגדר את הלוקטור שלך בהגדרות
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	לשמירה כתוב «אות_קריאה לוקטור», למשל «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT לא נכתב
+il controllore non risponde	הבקר לא עונה
+{0:0}° è dentro un settore vietato	{0:0}° נמצא בגזרה אסורה
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° מחוץ לטווח הרוטור ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	כדי להגיע ל-{0:0}° האנטנה תצטרך לעבור בגזרה אסורה
+rotore non collegato	הרוטור לא מחובר
+rotore	רוטור
+comandato	נדרש
+escursione	טווח
+senza lettura	ללא קריאה
+Nessuno	ללא
+Satellite	לוויין
+Radiosorgente	מקור רדיו
+Orizz.	אופקי
+Verticale	אנכי
+Nome	שם
+Settore (°)	גזרה (°)
+Bande (MHz)	תחומים (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	גרור כדי לשנות גודל; לחיצה כפולה מחזירה לגודל ברירת המחדל
+Misure di serie della striscia	גודל ברירת המחדל של הרצועה
+Chiudi YA-ROT	סגור את YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	רצועה אופקית: גובה ורוחב (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	גובה 80 עד 260 px; רוחב 0 = כל המסך. אפשר גם לגרור את קצוות הרצועה (לחיצה כפולה על קצה = ברירת מחדל), והרצועה זזה בגרירה

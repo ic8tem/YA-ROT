@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	큰 지도 창 열기
 Striscia orizzontale o verticale	가로 또는 세로 스트립
 Chiude YA-ROT	YA-ROT 닫기
 TX bloccata: il rotore gira	TX 금지: 로테이터 회전 중
+Altre zone…	다른 구역…
+lungo	롱
+cerco {0} nel CALL3.TXT…	CALL3.TXT에서 {0} 찾는 중…
+Imposta il tuo locatore in Impostazioni › Stazione	설정 › 국에서 로케이터를 입력하세요
+Sole	태양
+Luna	달
+Scollega	연결 해제
+rotore scollegato	로테이터 연결 안 됨
+nessun TLE: premi TLE	TLE 없음: TLE를 누르세요
+mondo	세계
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	해발을 읽지 못함 ({0}): 해발 높이를 직접 입력할 수 있습니다
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	올바른 로케이터를 입력하세요 (4, 6, 8 또는 10자)
+{0:0} m sul livello del mare	해발 {0:0} m
+lettura…	읽는 중…
+scrivi un locatore valido	올바른 로케이터를 입력하세요
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	안테나 해발 {0:0} m (달과 위성용)
+Non giro verso {0}° con {1}	{1}(으)로 {0}°에 회전하지 않습니다
+Rotore non collegato: premi Collega	로테이터 연결 안 됨: 연결을 누르세요
+Non giro verso {0}°	{0}°로 회전하지 않습니다
+Scrivi un azimut da 0 a 360	0에서 360 사이의 방위를 입력하세요
+Imposta il tuo locatore nelle impostazioni	설정에서 로케이터를 입력하세요
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	저장하려면 «콜사인 로케이터»를 입력하세요. 예: «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT를 쓰지 못함
+il controllore non risponde	컨트롤러가 응답하지 않습니다
+{0:0}° è dentro un settore vietato	{0:0}°는 금지 구역 안입니다
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}°는 로테이터 범위 밖입니다 ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	{0:0}°에 가려면 안테나가 금지 구역을 지나야 합니다
+rotore non collegato	로테이터 연결 안 됨
+rotore	로테이터
+comandato	명령
+escursione	범위
+senza lettura	읽기 없음
+Nessuno	없음
+Satellite	위성
+Radiosorgente	전파원
+Orizz.	가로
+Verticale	세로
+Nome	이름
+Settore (°)	구역 (°)
+Bande (MHz)	밴드 (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	끌어서 크기 변경, 더블 클릭하면 기본 크기
+Misure di serie della striscia	스트립 기본 크기
+Chiudi YA-ROT	YA-ROT 닫기
+Striscia orizzontale: altezza e larghezza (px)	가로 스트립: 높이와 너비 (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	높이 80–260 px, 너비 0 = 화면 전체. 스트립 가장자리를 끌어서도 조정하며 (가장자리 더블 클릭 = 기본 크기), 스트립은 끌어서 옮깁니다

@@ -74,3 +74,128 @@ Mappa	Peta
 Apre la finestra con la mappa grande	Membuka jendela dengan peta besar
 Chiude YA-ROT	Menutup YA-ROT
 TX bloccata: il rotore gira	TX diblokir: rotator berputar
+manuale	panduan
+Antenne sul rotore	Antena pada rotator
+mostra	tampilkan
+Lungo	Jauh
+Accetta i comandi (UDP, AirScout, FT8)	Terima perintah (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Putar ke stasiun yang dipilih di program FT8
+Ovale aurorale NOAA (OVATION)	Oval aurora NOAA (OVATION)
+linea grigia	garis abu-abu
+Sole/Luna	Matahari/Bulan
+percorso lungo	jalur panjang
+Percorso lungo: azimut opposto	Jalur panjang: azimut berlawanan
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Simpan callsign dan lokator di CALL3.TXT (entri manual)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Unduh ulang elemen Kepler (CelesTrak) dan frekuensi (SatNOGS)
+Antenna s.l.m. a mano (m)	Antena di atas laut, manual (m)
+Frequenza di lavoro (MHz)	Frekuensi kerja (MHz)
+Scrivi la distanza in km nell'orologio	Tulis jarak dalam km di jam
+Vista all'avvio	Tampilan saat mulai
+Striscia orizzontale sul bordo	Strip horizontal di tepi
+Striscia verticale sul bordo	Strip vertikal di tepi
+Orologio: raggio della mappa (km)	Jam: radius peta (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satelit (TLE CelesTrak, frekuensi SatNOGS)
+Luna, Sole e radiosorgenti	Bulan, Matahari dan sumber radio
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Propagasi: MUF/foF2 dari KC2G dan oval aurora NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Perintah UDP dan program FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Papan relai (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Modul (yang dimatikan tidak tampil dan tidak mengunduh apa pun)
+Opacità della propagazione (%)	Opasitas propagasi (%)
+bidir.	dua arah
+lobo°	lobus°
+Il rotore ha anche l'elevazione	Rotator juga punya elevasi
+Prosistel: ID azimut / elev.	Prosistel: ID azimut / elev.
+Prosistel: moltiplicatore	Prosistel: pengali
+Prosistel: valore di STOP	Prosistel: nilai STOP
+rotctld: indirizzo e porta	rotctld: alamat dan port
+Velocità	Kecepatan
+Lettura posizione (ms)	Pembacaan posisi (ms)
+Correzione azimut (°)	Koreksi azimut (°)
+Posizione di parcheggio (°)	Posisi parkir (°)
+Scarto per inseguire az / el (°)	Ambang pelacakan az / el (°)
+Scritte dei locatori	Label lokator
+Confini di stato	Batas negara
+Meridiani e paralleli ogni 10°	Meridian dan paralel setiap 10°
+Raggio (km)	Radius (km)
+Cerchi di distanza ogni (km)	Lingkaran jarak setiap (km)
+Griglia dei locatori	Grid lokator
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Gunakan overlap: di atas 360° memilih putaran terpendek
+Escursione del rotore	Jangkauan rotator
+Azimut minimo / massimo (°)	Azimut minimum / maksimum (°)
+Elevazione min / max (°)	Elevasi min / maks (°)
+Mostra i settori sulla mappa	Tampilkan sektor di peta
+Settori vietati (l'antenna non ci punta e non ci passa)	Sektor terlarang (antena tidak mengarah ke sana dan tidak melewatinya)
+Mostra sulla mappa dove l'orizzonte è chiuso	Tampilkan di peta di mana cakrawala tertutup
+Calcola dal terreno	Hitung dari medan
+Orizzonte dal terreno (facoltativo, solo informativo)	Cakrawala dari medan (opsional, hanya informasi)
+Chiuso oltre (° di elevazione)	Tertutup di atas (° elevasi)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotator)
+Comandi dai programmi (porte UDP)	Perintah dari program (port UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Dengarkan WSJT-X / JTDX / MSHV lewat UDP
+Ripeti i pacchetti verso	Teruskan paket ke
+Leggi i file di stato dei programmi FT8	Baca file status program FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Putar ke stasiun yang dipilih (klik ganda pada dekode)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Program FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: alamat dan port
+canali	kanal
+Indirizzo IP e porta	Alamat IP dan port
+Utente e password	Pengguna dan kata sandi
+Porta seriale e baud	Port serial dan baud
+Indirizzo Modbus	Alamat Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Blok TX: menyala selama rotator berputar (hubungkan ke PTT-inhibit amplifier)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Interlock: hanya satu relai antena atau sektor yang menyala (mati dulu, lalu nyala)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Antena sektor tetap juga tanpa rotator: mengarahkan memilih relai sektor
+Aggiorna CALL3.TXT	Perbarui CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (callsign → lokator)
+Percorso (vuoto = Dati/CALL3.TXT)	Jalur (kosong = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Elemen Kepler (URL)
+Riscarica dopo (ore)	Unduh ulang setelah (jam)
+Inseguimento: ogni (s)	Pelacakan: setiap (dtk)
+Suolo al QTH	Tanah di QTH
+es. JN70CN83CL	mis. JN70CN83CL
+Striscia orizzontale o verticale	Strip horizontal atau vertikal
+Altre zone…	Zona lain…
+lungo	jauh
+cerco {0} nel CALL3.TXT…	mencari {0} di CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Atur lokator Anda di Pengaturan › Stasiun
+Sole	Matahari
+Luna	Bulan
+Scollega	Putuskan
+rotore scollegato	rotator terputus
+nessun TLE: premi TLE	tidak ada TLE: tekan TLE
+mondo	dunia
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	ketinggian tidak terbaca ({0}): Anda bisa menulis ketinggian di atas laut secara manual
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Tulis lokator yang valid (4, 6, 8 atau 10 karakter)
+{0:0} m sul livello del mare	{0:0} m di atas permukaan laut
+lettura…	membaca…
+scrivi un locatore valido	tulis lokator yang valid
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antena pada {0:0} m di atas permukaan laut (untuk Bulan dan satelit)
+Non giro verso {0}° con {1}	Tidak memutar ke {0}° dengan {1}
+Rotore non collegato: premi Collega	Rotator tidak terhubung: tekan Hubungkan
+Non giro verso {0}°	Tidak memutar ke {0}°
+Scrivi un azimut da 0 a 360	Tulis azimut dari 0 sampai 360
+Imposta il tuo locatore nelle impostazioni	Atur lokator Anda di pengaturan
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Untuk menyimpan tulis «CALLSIGN LOKATOR», misalnya «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT tidak tertulis
+il controllore non risponde	pengendali tidak menjawab
+{0:0}° è dentro un settore vietato	{0:0}° berada di sektor terlarang
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° di luar jangkauan rotator ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	untuk mencapai {0:0}° antena harus melewati sektor terlarang
+rotore non collegato	rotator tidak terhubung
+rotore	rotator
+comandato	diperintahkan
+escursione	jangkauan
+senza lettura	tanpa pembacaan
+Nessuno	Tidak ada
+Satellite	Satelit
+Radiosorgente	Sumber radio
+Orizz.	Horiz.
+Verticale	Vertikal
+Nome	Nama
+Settore (°)	Sektor (°)
+Bande (MHz)	Band (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Seret untuk mengubah ukuran; klik ganda untuk ukuran bawaan
+Misure di serie della striscia	Ukuran bawaan strip
+Chiudi YA-ROT	Tutup YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Strip horizontal: tinggi dan lebar (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Tinggi 80 sampai 260 px; lebar 0 = seluruh layar. Bisa juga diatur dengan menyeret tepi strip (klik ganda tepi = ukuran bawaan); strip dipindah dengan menyeretnya

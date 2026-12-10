@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+# YA-ROT - pagine del wiki nelle altre lingue: dai capitoli dell'aiuto (help/<lingua>/*.md) crea <Pagina>-<lingua>.md e
+# Home-<lingua>.md nella cartella del wiki, con le stesse immagini delle pagine italiane. Uso: wiki_lingue.py <cartella del wiki>
+import os, re, sys, glob
+dst = sys.argv[1]
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ORDER = ["Primo-avvio", "Strisce", "Mappa", "Zone", "Antenne", "Rotori", "Limiti-e-overlap", "Inseguimento", "Propagazione",
+         "Altri-programmi", "Rele", "Aiuto", "CALL3.TXT", "Dati-e-file", "Installazione"]
+NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "es": "Español", "pt": "Português"}
+INTRO = {
+    "en": "Antenna rotator control with an azimuthal map, by Costantino IC8TEM. Compact strips for small screens, clickable azimuth clock, up to 4 antennas on one rotator, pointing zones, Moon, Sun, satellites, AirScout and FT8 programs, KC2G and auroral oval, KMTronic/Modbus relay board, built-in help with PDF export, 37 languages.",
+    "de": "Rotorsteuerung mit azimutaler Karte, von Costantino IC8TEM. Kompakte Leisten für kleine Bildschirme, anklickbare Azimut-Uhr, bis zu 4 Antennen an einem Rotor, Richtungszonen, Mond, Sonne, Satelliten, AirScout und FT8-Programme, KC2G und Polarlichtoval, Relaiskarte KMTronic/Modbus, eingebaute Hilfe mit PDF-Export, 37 Sprachen.",
+    "fr": "Commande de rotor d'antenne avec carte azimutale, par Costantino IC8TEM. Bandeaux compacts pour petits écrans, horloge azimutale cliquable, jusqu'à 4 antennes sur un rotor, zones de pointage, Lune, Soleil, satellites, AirScout et programmes FT8, KC2G et ovale auroral, carte relais KMTronic/Modbus, aide intégrée exportable en PDF, 37 langues.",
+    "es": "Control del rotor de antena con mapa azimutal, de Costantino IC8TEM. Barras compactas para pantallas pequeñas, reloj azimutal pulsable, hasta 4 antenas en un rotor, zonas de apuntamiento, Luna, Sol, satélites, AirScout y programas FT8, KC2G y óvalo auroral, placa de relés KMTronic/Modbus, ayuda integrada exportable a PDF, 37 idiomas.",
+}
+DL = {"en": "Download", "de": "Herunterladen", "fr": "Télécharger", "es": "Descargar"}
+langs = sorted(d for d in os.listdir(os.path.join(root, "help")) if os.path.isdir(os.path.join(root, "help", d)))
+def images(page):
+    p = os.path.join(root, "wiki", page + ".md")
+    return [l.strip() for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
+for lang in langs:
+    titles = []
+    for page in ORDER:
+        src = os.path.join(root, "help", lang, page + ".md")
+        if not os.path.exists(src): continue
+        lines = open(src, encoding="utf-8").read().split("\n")
+        title = next((l[2:].strip() for l in lines if l.startswith("# ")), page)
+        titles.append((page, title))
+        imgs = [l for l in images(page) if l.startswith("![")]
+        out = []
+        for i, l in enumerate(lines):
+            out.append(l)
+            if l.startswith("# ") and imgs: out += [""] + imgs[:1]
+        rest = imgs[1:]
+        if rest: out += [""] + rest
+        out += ["", f"[[Home|Home-{lang}]] · 🇮🇹 [[Italiano|{page}]]"]
+        open(os.path.join(dst, f"{page}-{lang}.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+    home = [f"# YA-ROT ({NAMES.get(lang, lang)})", "", '<img src="immagini/ya-rot.png" width="64" align="right">', "", INTRO.get(lang, INTRO["en"]), "",
+            "![](immagini/06-striscia-orizzontale.png)", "", "![](immagini/01-mappa-continentale.png)", ""]
+    home += [f"{i + 1}. [[{t}|{p}-{lang}]]" for i, (p, t) in enumerate(titles)]
+    home += ["", f"⬇️ [{DL.get(lang, DL['en'])}](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]"]
+    open(os.path.join(dst, f"Home-{lang}.md"), "w", encoding="utf-8").write("\n".join(home) + "\n")
+print("lingue del wiki:", ", ".join(langs))

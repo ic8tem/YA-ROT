@@ -74,3 +74,128 @@ Mappa	Kort
 Apre la finestra con la mappa grande	Opnar gluggann með stóra kortinu
 Chiude YA-ROT	Lokar YA-ROT
 TX bloccata: il rotore gira	TX lokað: snúningur á hreyfingu
+manuale	handbók
+Antenne sul rotore	Loftnet á snúningnum
+mostra	sýna
+Lungo	Löng
+Accetta i comandi (UDP, AirScout, FT8)	Taka við skipunum (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Snúa að stöðinni sem valin er í FT8-forritum
+Ovale aurorale NOAA (OVATION)	Norðurljósasporbaugur NOAA (OVATION)
+linea grigia	grá lína
+Sole/Luna	Sól/tungl
+percorso lungo	löng leið
+Percorso lungo: azimut opposto	Löng leið: gagnstætt áttahorn
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Vista kallmerki og staðsetningu í CALL3.TXT (handfærslur)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Sækja aftur brautarstika (CelesTrak) og tíðnir (SatNOGS)
+Antenna s.l.m. a mano (m)	Loftnet yfir sjó handvirkt (m)
+Frequenza di lavoro (MHz)	Vinnutíðni (MHz)
+Scrivi la distanza in km nell'orologio	Skrifa fjarlægð í km í klukkuna
+Vista all'avvio	Sýn við ræsingu
+Striscia orizzontale sul bordo	Lárétt rönd við brún
+Striscia verticale sul bordo	Lóðrétt rönd við brún
+Orologio: raggio della mappa (km)	Klukka: radíus korts (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Gervitungl (CelesTrak TLE, SatNOGS tíðnir)
+Luna, Sole e radiosorgenti	Tungl, sól og útvarpslindir
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Útbreiðsla: MUF/foF2 frá KC2G og norðurljós NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP-skipanir og FT8-forrit (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Liðaspjald (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Einingar (það sem er slökkt sést ekki og sækir ekkert)
+Opacità della propagazione (%)	Ógegnsæi útbreiðslu (%)
+bidir.	tvíátta
+lobo°	geisli°
+Il rotore ha anche l'elevazione	Snúningurinn hefur líka hæðarhorn
+Prosistel: ID azimut / elev.	Prosistel: ID áttahorn / hæð
+Prosistel: moltiplicatore	Prosistel: margfaldari
+Prosistel: valore di STOP	Prosistel: STOP-gildi
+rotctld: indirizzo e porta	rotctld: vistfang og gátt
+Velocità	Hraði
+Lettura posizione (ms)	Lestur stöðu (ms)
+Correzione azimut (°)	Leiðrétting áttahorns (°)
+Posizione di parcheggio (°)	Hvíldarstaða (°)
+Scarto per inseguire az / el (°)	Eltingarþröskuldur az / el (°)
+Scritte dei locatori	Merki staðsetninga
+Confini di stato	Landamæri
+Meridiani e paralleli ogni 10°	Lengdar- og breiddarbaugar á 10° fresti
+Raggio (km)	Radíus (km)
+Cerchi di distanza ogni (km)	Fjarlægðarhringir á (km) fresti
+Griglia dei locatori	Staðsetningarnet
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Nota skörun: yfir 360° er stysti snúningur valinn
+Escursione del rotore	Snúningssvið
+Azimut minimo / massimo (°)	Áttahorn lágm. / hám. (°)
+Elevazione min / max (°)	Hæðarhorn lágm. / hám. (°)
+Mostra i settori sulla mappa	Sýna geira á kortinu
+Settori vietati (l'antenna non ci punta e non ci passa)	Bannaðir geirar (loftnetið beinist ekki þangað né fer þar um)
+Mostra sulla mappa dove l'orizzonte è chiuso	Sýna á korti hvar sjóndeildarhringur er lokaður
+Calcola dal terreno	Reikna úr landslagi
+Orizzonte dal terreno (facoltativo, solo informativo)	Sjóndeildarhringur úr landslagi (valfrjálst, aðeins upplýsingar)
+Chiuso oltre (° di elevazione)	Lokað yfir (° hæðarhorn)
+N1MM Logger+ (rotore)	N1MM Logger+ (snúningur)
+Comandi dai programmi (porte UDP)	Skipanir frá forritum (UDP-gáttir)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Hlusta á WSJT-X / JTDX / MSHV um UDP
+Ripeti i pacchetti verso	Áframsenda pakka til
+Leggi i file di stato dei programmi FT8	Lesa stöðuskrár FT8-forrita
+Gira verso la stazione scelta (doppio clic su una decodifica)	Snúa að valinni stöð (tvísmella á afkóðun)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8-forrit (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: vistfang og gátt
+canali	rásir
+Indirizzo IP e porta	IP-vistfang og gátt
+Utente e password	Notandi og lykilorð
+Porta seriale e baud	Raðtengi og baud
+Indirizzo Modbus	Modbus-vistfang
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX-lás: á meðan snúningurinn snýst (tengja við PTT-inhibit magnara)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Samlæsing: aðeins einn loftnets- eða geiraliði á (fyrst af, svo á)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Föst geiraloftnet líka án snúnings: að beina velur geiraliðann
+Aggiorna CALL3.TXT	Uppfæra CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (kallmerki → staðsetning)
+Percorso (vuoto = Dati/CALL3.TXT)	Slóð (tóm = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Brautarstikar (URL)
+Riscarica dopo (ore)	Sækja aftur eftir (klst.)
+Inseguimento: ogni (s)	Eltun: á (s) fresti
+Suolo al QTH	Jörð við QTH
+es. JN70CN83CL	t.d. JN70CN83CL
+Striscia orizzontale o verticale	Lárétt eða lóðrétt rönd
+Altre zone…	Önnur svæði…
+lungo	löng
+cerco {0} nel CALL3.TXT…	leita að {0} í CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Settu staðsetningu þína í Stillingar › Stöð
+Sole	Sól
+Luna	Tungl
+Scollega	Aftengja
+rotore scollegato	snúningur aftengdur
+nessun TLE: premi TLE	ekkert TLE: ýttu á TLE
+mondo	heimur
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	hæð ekki lesin ({0}): þú getur skrifað hæð yfir sjó handvirkt
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Skrifaðu gilda staðsetningu (4, 6, 8 eða 10 stafir)
+{0:0} m sul livello del mare	{0:0} m yfir sjávarmáli
+lettura…	les…
+scrivi un locatore valido	skrifaðu gilda staðsetningu
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	loftnet í {0:0} m yfir sjávarmáli (fyrir tungl og gervitungl)
+Non giro verso {0}° con {1}	Ég sný ekki í {0}° með {1}
+Rotore non collegato: premi Collega	Snúningur ekki tengdur: ýttu á Tengja
+Non giro verso {0}°	Ég sný ekki í {0}°
+Scrivi un azimut da 0 a 360	Skrifaðu áttahorn frá 0 til 360
+Imposta il tuo locatore nelle impostazioni	Settu staðsetningu þína í stillingunum
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Til að vista skrifaðu «KALLMERKI STAÐSETNING», t.d. «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT ekki skrifað
+il controllore non risponde	stjórnbúnaðurinn svarar ekki
+{0:0}° è dentro un settore vietato	{0:0}° er í bönnuðum geira
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° er utan snúningssviðs ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	til að ná {0:0}° þyrfti loftnetið að fara um bannaðan geira
+rotore non collegato	snúningur ekki tengdur
+rotore	snúningur
+comandato	skipað
+escursione	svið
+senza lettura	án lesturs
+Nessuno	Ekkert
+Satellite	Gervitungl
+Radiosorgente	Útvarpslind
+Orizz.	Lárétt
+Verticale	Lóðrétt
+Nome	Nafn
+Settore (°)	Geiri (°)
+Bande (MHz)	Bönd (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Dragðu til að breyta stærð; tvísmelltu fyrir sjálfgefna stærð
+Misure di serie della striscia	Sjálfgefin stærð randar
+Chiudi YA-ROT	Loka YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Lárétt rönd: hæð og breidd (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Hæð 80 til 260 px; breidd 0 = allur skjárinn. Einnig stillt með því að draga brúnir randarinnar (tvísmella á brún = sjálfgefið); röndin er færð með því að draga hana

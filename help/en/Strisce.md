@@ -5,6 +5,11 @@ YA-ROT is made for small screens. By default it opens as a **strip**: the window
 ## Horizontal strip
 108 pixels high, at the bottom (or top) of the screen: on a 1366×768 display it uses 14% of the screen.
 
+- **Size**: drag the inner edge (height, 80–260 px) or the left/right edges (width). Double click on an edge = default size. The values can also be typed in Settings › Views and modules.
+- **Position**: drag the strip from an empty spot wherever you like. Near the top or bottom edge it snaps, otherwise it stays where you leave it.
+- If the strip is narrower than its content, the content scrolls sideways; the Map, ?, Vertical, ⇅, Settings and × buttons always stay visible on the right.
+- **Right click** on the strip: Map, Settings, Help, Default size and **Close YA-ROT**.
+
 From left to right:
 - **azimuth clock**: a stylised map centred on your QTH, the antenna lobes, the commanded direction;
 - azimuth of the chosen antenna, target, rotator and **OVERLAP** warning;

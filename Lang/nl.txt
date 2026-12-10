@@ -154,3 +154,48 @@ Apre la finestra con la mappa grande	Opent het venster met de grote kaart
 Striscia orizzontale o verticale	Horizontale of verticale balk
 Chiude YA-ROT	Sluit YA-ROT
 TX bloccata: il rotore gira	TX geblokkeerd: rotor draait
+Altre zone…	Meer zones…
+lungo	long path
+cerco {0} nel CALL3.TXT…	{0} zoeken in CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Vul je locator in bij Instellingen › Station
+Sole	Zon
+Luna	Maan
+Scollega	Verbreken
+rotore scollegato	rotor niet verbonden
+nessun TLE: premi TLE	geen TLE: druk op TLE
+mondo	wereld
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	hoogte niet gelezen ({0}): je kunt de hoogte boven zee met de hand invullen
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Vul een geldige locator in (4, 6, 8 of 10 tekens)
+{0:0} m sul livello del mare	{0:0} m boven zeeniveau
+lettura…	lezen…
+scrivi un locatore valido	vul een geldige locator in
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antenne op {0:0} m boven zeeniveau (voor Maan en satellieten)
+Non giro verso {0}° con {1}	Ik draai niet naar {0}° met {1}
+Rotore non collegato: premi Collega	Rotor niet verbonden: druk op Verbinden
+Non giro verso {0}°	Ik draai niet naar {0}°
+Scrivi un azimut da 0 a 360	Vul een azimut van 0 tot 360 in
+Imposta il tuo locatore nelle impostazioni	Vul je locator in bij de instellingen
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Om op te slaan typ «ROEPNAAM LOCATOR», bijvoorbeeld «IK0ABC JN61FW»
+CALL3.TXT non scritto	CALL3.TXT niet geschreven
+il controllore non risponde	de besturing antwoordt niet
+{0:0}° è dentro un settore vietato	{0:0}° ligt in een verboden sector
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° ligt buiten het draaibereik ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	om {0:0}° te bereiken zou de antenne door een verboden sector moeten draaien
+rotore non collegato	rotor niet verbonden
+rotore	rotor
+comandato	opgedragen
+escursione	draaibereik
+senza lettura	zonder terugmelding
+Nessuno	Geen
+Satellite	Satelliet
+Radiosorgente	Radiobron
+Orizz.	Horiz.
+Verticale	Verticaal
+Nome	Naam
+Settore (°)	Sector (°)
+Bande (MHz)	Banden (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Sleep om de maat te wijzigen; dubbelklik voor de standaardmaat
+Misure di serie della striscia	Standaardmaat van de balk
+Chiudi YA-ROT	YA-ROT sluiten
+Striscia orizzontale: altezza e larghezza (px)	Horizontale balk: hoogte en breedte (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Hoogte 80 tot 260 px; breedte 0 = hele scherm. Ook in te stellen door de randen te slepen (dubbelklik op een rand = standaardmaat); de balk verplaats je door hem te slepen

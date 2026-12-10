@@ -74,3 +74,128 @@ Mappa	Mapa
 Apre la finestra con la mappa grande	Binubuksan ang window na may malaking mapa
 Chiude YA-ROT	Isinasara ang YA-ROT
 TX bloccata: il rotore gira	Naka-block ang TX: umiikot ang rotator
+manuale	gabay
+Antenne sul rotore	Mga antena sa rotator
+mostra	ipakita
+Lungo	Mahaba
+Accetta i comandi (UDP, AirScout, FT8)	Tanggapin ang mga utos (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Iikot sa istasyong pinili sa mga FT8 program
+Ovale aurorale NOAA (OVATION)	NOAA auroral oval (OVATION)
+linea grigia	gray line
+Sole/Luna	Araw/Buwan
+percorso lungo	mahabang daan
+Percorso lungo: azimut opposto	Mahabang daan: kabaligtarang azimuth
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	I-save ang callsign at locator sa CALL3.TXT (manwal na entry)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	I-download muli ang mga Keplerian element (CelesTrak) at frequency (SatNOGS)
+Antenna s.l.m. a mano (m)	Antena sa ibabaw ng dagat, manwal (m)
+Frequenza di lavoro (MHz)	Frequency ng operasyon (MHz)
+Scrivi la distanza in km nell'orologio	Isulat ang layo sa km sa orasan
+Vista all'avvio	View sa pagsisimula
+Striscia orizzontale sul bordo	Pahalang na strip sa gilid
+Striscia verticale sul bordo	Patayong strip sa gilid
+Orologio: raggio della mappa (km)	Orasan: radius ng mapa (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Mga satellite (CelesTrak TLE, SatNOGS frequency)
+Luna, Sole e radiosorgenti	Buwan, Araw at mga radio source
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Propagasyon: MUF/foF2 ng KC2G at NOAA auroral oval
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Mga UDP command at FT8 program (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Scheda relè (KMTronic, Modbus)	Relay board (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Mga module (ang naka-off ay hindi lumalabas at walang dina-download)
+Opacità della propagazione (%)	Opacity ng propagasyon (%)
+bidir.	bidir.
+lobo°	lobe°
+Il rotore ha anche l'elevazione	May elevation din ang rotator
+Prosistel: ID azimut / elev.	Prosistel: ID azimuth / elev.
+Prosistel: moltiplicatore	Prosistel: multiplier
+Prosistel: valore di STOP	Prosistel: halaga ng STOP
+rotctld: indirizzo e porta	rotctld: address at port
+Velocità	Bilis
+Lettura posizione (ms)	Pagbasa ng posisyon (ms)
+Correzione azimut (°)	Pagwawasto ng azimuth (°)
+Posizione di parcheggio (°)	Posisyon ng pag-park (°)
+Scarto per inseguire az / el (°)	Threshold ng pagsubaybay az / el (°)
+Scritte dei locatori	Mga label ng locator
+Confini di stato	Mga hangganan ng bansa
+Meridiani e paralleli ogni 10°	Mga meridian at parallel bawat 10°
+Raggio (km)	Radius (km)
+Cerchi di distanza ogni (km)	Mga bilog ng layo bawat (km)
+Griglia dei locatori	Grid ng locator
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Gamitin ang overlap: lampas 360° pinipili ang pinakamaikling ikot
+Escursione del rotore	Saklaw ng rotator
+Azimut minimo / massimo (°)	Azimuth minimum / maximum (°)
+Elevazione min / max (°)	Elevation min / max (°)
+Mostra i settori sulla mappa	Ipakita ang mga sektor sa mapa
+Settori vietati (l'antenna non ci punta e non ci passa)	Mga bawal na sektor (hindi tumuturo o dumadaan doon ang antena)
+Mostra sulla mappa dove l'orizzonte è chiuso	Ipakita sa mapa kung saan sarado ang abot-tanaw
+Calcola dal terreno	Kalkulahin mula sa lupain
+Orizzonte dal terreno (facoltativo, solo informativo)	Abot-tanaw mula sa lupain (opsyonal, impormasyon lang)
+Chiuso oltre (° di elevazione)	Sarado lampas (° elevation)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotator)
+Comandi dai programmi (porte UDP)	Mga utos mula sa mga program (UDP port)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Makinig sa WSJT-X / JTDX / MSHV sa UDP
+Ripeti i pacchetti verso	Ipasa ang mga packet sa
+Leggi i file di stato dei programmi FT8	Basahin ang mga status file ng FT8 program
+Gira verso la stazione scelta (doppio clic su una decodifica)	Iikot sa napiling istasyon (double click sa decode)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Mga FT8 program (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: address at port
+canali	channel
+Indirizzo IP e porta	IP address at port
+Utente e password	User at password
+Porta seriale e baud	Serial port at baud
+Indirizzo Modbus	Modbus address
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX block: naka-on habang umiikot ang rotator (ikabit sa PTT-inhibit ng amplifier)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Interlock: isang relay lang ng antena o sektor ang naka-on (patay muna, saka buhay)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Mga nakapirming antena sa sektor kahit walang rotator: ang pagturo ang pumipili ng relay
+Aggiorna CALL3.TXT	I-update ang CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (callsign → locator)
+Percorso (vuoto = Dati/CALL3.TXT)	Path (walang laman = Dati/CALL3.TXT)
+Elementi kepleriani (URL)	Mga Keplerian element (URL)
+Riscarica dopo (ore)	I-download muli pagkatapos ng (oras)
+Inseguimento: ogni (s)	Pagsubaybay: bawat (s)
+Suolo al QTH	Lupa sa QTH
+es. JN70CN83CL	hal. JN70CN83CL
+Striscia orizzontale o verticale	Pahalang o patayong strip
+Altre zone…	Iba pang zone…
+lungo	mahaba
+cerco {0} nel CALL3.TXT…	hinahanap ang {0} sa CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Itakda ang locator mo sa Mga setting › Istasyon
+Sole	Araw
+Luna	Buwan
+Scollega	Idiskonekta
+rotore scollegato	nakadiskonekta ang rotator
+nessun TLE: premi TLE	walang TLE: pindutin ang TLE
+mondo	mundo
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	hindi nabasa ang taas ({0}): maaari mong isulat nang manwal ang taas sa ibabaw ng dagat
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Sumulat ng wastong locator (4, 6, 8 o 10 character)
+{0:0} m sul livello del mare	{0:0} m sa ibabaw ng dagat
+lettura…	binabasa…
+scrivi un locatore valido	sumulat ng wastong locator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antena sa {0:0} m sa ibabaw ng dagat (para sa Buwan at satellite)
+Non giro verso {0}° con {1}	Hindi ako iikot sa {0}° gamit ang {1}
+Rotore non collegato: premi Collega	Hindi nakakonekta ang rotator: pindutin ang Ikonekta
+Non giro verso {0}°	Hindi ako iikot sa {0}°
+Scrivi un azimut da 0 a 360	Sumulat ng azimuth mula 0 hanggang 360
+Imposta il tuo locatore nelle impostazioni	Itakda ang locator mo sa mga setting
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Para i-save, isulat ang «CALLSIGN LOCATOR», halimbawa «IK0ABC JN61FW»
+CALL3.TXT non scritto	Hindi naisulat ang CALL3.TXT
+il controllore non risponde	hindi sumasagot ang controller
+{0:0}° è dentro un settore vietato	nasa bawal na sektor ang {0:0}°
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	labas sa saklaw ng rotator ang {0:0}° ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	para maabot ang {0:0}° dadaan ang antena sa bawal na sektor
+rotore non collegato	hindi nakakonekta ang rotator
+rotore	rotator
+comandato	iniutos
+escursione	saklaw
+senza lettura	walang pagbasa
+Nessuno	Wala
+Satellite	Satellite
+Radiosorgente	Radio source
+Orizz.	Pahalang
+Verticale	Patayo
+Nome	Pangalan
+Settore (°)	Sektor (°)
+Bande (MHz)	Mga band (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	I-drag para baguhin ang laki; double click para sa default na laki
+Misure di serie della striscia	Default na laki ng strip
+Chiudi YA-ROT	Isara ang YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Pahalang na strip: taas at lapad (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Taas mula 80 hanggang 260 px; lapad 0 = buong screen. Maaari ring i-drag ang mga gilid ng strip (double click sa gilid = default); ang strip ay inililipat sa pag-drag

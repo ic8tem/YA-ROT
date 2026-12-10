@@ -41,6 +41,7 @@ jobs:
             exit 0
           fi
           cp wiki/*.md wikirepo/
+          python3 tools/wiki_lingue.py wikirepo
           rm -rf wikirepo/immagini && mkdir -p wikirepo/immagini
           cp pub/YA-ROT/Dati/schermate/*.png wikirepo/immagini/ 2>/dev/null || true
           cp assets/ya-rot-256.png wikirepo/immagini/ya-rot.png
