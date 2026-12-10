@@ -40,3 +40,9 @@ Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno n
 - Quote: Copernicus DEM GLO-90 (© DLR e Airbus, fornito nell'ambito di Copernicus) tramite [Open-Meteo](https://open-meteo.com).
 - Messaggi Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) di DL2ALF.
 - Luna, Sole e radiosorgenti: YAEC di IC8TEM.
+
+## Ringraziamenti
+
+- IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
+- IK7FPV Pino e IK7IMK Nicola per i primi test.
+- IU5HIU Simona per le prove su Linux.

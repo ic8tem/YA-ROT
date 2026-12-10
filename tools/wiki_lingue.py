@@ -2,6 +2,7 @@
 # YA-ROT - pagine del wiki nelle altre lingue: dai capitoli dell'aiuto (help/<lingua>/*.md) crea <Pagina>-<lingua>.md e
 # Home-<lingua>.md nella cartella del wiki, con le stesse immagini delle pagine italiane. Uso: wiki_lingue.py <cartella del wiki>
 import os, re, sys, glob
+THANKS = {'en': '\n## Thanks\n\n- IU6PPX Cristian and IC8FAX Giacobbe for the idea and for asking for the program.\n- IK7FPV Pino and IK7IMK Nicola for the very first tests.\n- IU5HIU Simona for testing on Linux.\n', 'de': '\n## Dank\n\n- IU6PPX Cristian und IC8FAX Giacobbe für die Idee und den Wunsch nach dem Programm.\n- IK7FPV Pino und IK7IMK Nicola für die allerersten Tests.\n- IU5HIU Simona für die Tests unter Linux.\n', 'fr': "\n## Remerciements\n\n- IU6PPX Cristian et IC8FAX Giacobbe pour l'idée et la demande du programme.\n- IK7FPV Pino et IK7IMK Nicola pour les tout premiers tests.\n- IU5HIU Simona pour les essais sous Linux.\n", 'es': '\n## Agradecimientos\n\n- IU6PPX Cristian y IC8FAX Giacobbe por la idea y la petición del programa.\n- IK7FPV Pino y IK7IMK Nicola por las primeras pruebas.\n- IU5HIU Simona por las pruebas en Linux.\n'}   # ringraziamenti (0.7.1)
 dst = sys.argv[1]
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = ["Primo-avvio", "Strisce", "Mappa", "Zone", "Antenne", "Rotori", "Limiti-e-overlap", "Inseguimento", "Propagazione",
@@ -38,6 +39,7 @@ for lang in langs:
     home = [f"# YA-ROT ({NAMES.get(lang, lang)})", "", '<img src="immagini/ya-rot.png" width="64" align="right">', "", INTRO.get(lang, INTRO["en"]), "",
             "![](immagini/06-striscia-orizzontale.png)", "", "![](immagini/01-mappa-continentale.png)", ""]
     home += [f"{i + 1}. [[{t}|{p}-{lang}]]" for i, (p, t) in enumerate(titles)]
+    home += THANKS.get(lang, THANKS["en"]).split("\n")
     home += ["", f"⬇️ [{DL.get(lang, DL['en'])}](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]"]
     open(os.path.join(dst, f"Home-{lang}.md"), "w", encoding="utf-8").write("\n".join(home) + "\n")
 print("lingue del wiki:", ", ".join(langs))

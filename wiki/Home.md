@@ -34,4 +34,10 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 - [[La mappa|Mappa]] · [[Zone]] · [[Antenne]] · [[Rotori]] · [[Limiti, overlap e orizzonte|Limiti-e-overlap]]
 - [[Inseguimento]] · [[Propagazione]] · [[Altri programmi|Altri-programmi]] · [[Scheda relè|Rele]] · [[Aiuto e manuale PDF|Aiuto]] · [[CALL3.TXT]] · [[Dati e file|Dati-e-file]]
 
+## Ringraziamenti
+
+- IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
+- IK7FPV Pino e IK7IMK Nicola per i primi test.
+- IU5HIU Simona per le prove su Linux.
+
 <sub>Le immagini sono schermate vere di YA-ROT, compilato e avviato su Linux da GitHub a ogni modifica.</sub>
