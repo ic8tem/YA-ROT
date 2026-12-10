@@ -197,7 +197,10 @@ namespace YaRot
                 U.Field("Elenco", set),
                 U.Field("Il mio continente", cont, "Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore"),
                 U.Lbl("Riconosciuto: " + (Zones.ContNames.TryGetValue(auto, out var an) ? an : auto) + ". Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».", 11.5, false, Pal.Muted)));
-            var shown = S.ZonesShown.Count > 0 ? S.ZonesShown : Zones.Defaults(S.Continent != "" ? S.Continent : auto);
+            // le spunte mostrano l'elenco in uso: tutte con l'elenco completo, quelle scelte con «le mie», altrimenti quelle di serie
+            var shown = S.ZoneSet == "completo" ? Zones.All.Select(Zones.Key).ToList()
+                      : S.ZoneSet == "mio" && S.ZonesShown.Count > 0 ? S.ZonesShown : Zones.Defaults(S.Continent != "" ? S.Continent : auto);
+            var initial = new HashSet<string>(shown);
             var checks = new List<(Zone z, CheckBox c)>();
             foreach (var g in Zones.All.GroupBy(z => z.Cont))
             {
@@ -214,9 +217,11 @@ namespace YaRot
                 S.ZoneSet = set.SelectedIndex == 1 ? "completo" : set.SelectedIndex == 2 ? "mio" : "popolose";
                 S.Continent = cont.SelectedIndex <= 0 ? "" : (cont.SelectedItem as string ?? "").Substring(0, 2);
                 var mine = checks.Where(x => x.c.IsChecked == true).Select(x => Zones.Key(x.z)).ToList();
-                var def = Zones.Defaults(S.Continent != "" ? S.Continent : auto);
-                S.ZonesShown = mine.OrderBy(x => x).SequenceEqual(def.OrderBy(x => x)) ? new List<string>() : mine;
-                if (S.ZonesShown.Count > 0 && S.ZoneSet == "popolose") S.ZoneSet = "mio";
+                // se hai cambiato le spunte valgono le tue, qualunque elenco fosse scelto (prima con «completo» venivano ignorate)
+                bool changed = !new HashSet<string>(mine).SetEquals(initial);
+                if (changed) { S.ZoneSet = "mio"; S.ZonesShown = mine; }
+                else if (S.ZoneSet == "mio") S.ZonesShown = mine;
+                DiagLog.Write("zone", $"elenco {S.ZoneSet} · {S.ZonesShown.Count} zone scelte");
             });
             return sp;
         }
