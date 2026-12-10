@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- Windows 7 SP1, 8 e 8.1: .NET 6 (come YA-NEC e YA-MS). compila_win7.bat: dotnet publish -p:Windows7=true -->
+    <TargetFramework Condition="'$(Windows7)' == 'true'">net6.0</TargetFramework>
+    <DefineConstants Condition="'$(Windows7)' == 'true'">$(DefineConstants);WINDOWS7</DefineConstants>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>YaRot</RootNamespace>
+    <AssemblyName>YA-ROT</AssemblyName>
+    <Version Condition="'$(Version)' == ''">$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/VERSION').Trim())</Version>
+    <Product>YA-ROT</Product>
+    <Authors>Costantino Cerrotta IC8TEM</Authors>
+    <Description>YA-ROT - controllo rotore d'antenna con mappa azimutale, Luna, Sole, satelliti e radiosorgenti</Description>
+    <Copyright>Copyright (C) 2026 Costantino Cerrotta IC8TEM - GPL-3.0-or-later</Copyright>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <SatelliteResourceLanguages>it;en</SatelliteResourceLanguages>
+    <PublishSingleFile Condition="'$(RuntimeIdentifier)' != ''">true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>embedded</DebugType>
+    <NoWarn>$(NoWarn);CS0618;CS0168;CS0219;CS0414;CS0649;CS0169;CA1416;NU1603</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.2.3" />
+    <PackageReference Include="System.IO.Ports" Version="8.0.0" />
+    <!-- SGP4 per i satelliti (MIT, parzivail/SGP.NET, usato anche da SkyRoof di VE3NEA) -->
+    <PackageReference Include="SGP.NET" Version="1.4.0" />
+  </ItemGroup>
+</Project>

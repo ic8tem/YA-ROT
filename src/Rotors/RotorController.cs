@@ -1,0 +1,197 @@
+// YA-ROT - il rotore in un thread a parte: comandi in coda, lettura periodica della posizione, escursione e overlap,
+// settori vietati. Le coordinate "rotore" possono andare oltre 0-360 (overlap); quelle "geografiche" sono sempre 0-360.
+using System.Collections.Concurrent;
+
+namespace YaRot
+{
+    public sealed class RotorController : IDisposable
+    {
+        readonly AppSettings _s;
+        Rotor _r;
+        Thread _t;
+        volatile bool _run;
+        readonly BlockingCollection<Action> _q = new BlockingCollection<Action>();
+
+        public bool Connected { get; private set; }
+        public string Error { get; private set; } = "";
+        public string RotorName => _r?.Name ?? "";
+        /// <summary>Posizione letta in coordinate del rotore (può essere oltre 360 o sotto 0).</summary>
+        public double? RotorAz { get; private set; }
+        public double? El { get; private set; }
+        /// <summary>Ultimo azimut comandato (coordinate del rotore): per i rotori che non leggono la posizione.</summary>
+        public double? CommandedRotorAz { get; private set; }
+        public double? CommandedEl { get; private set; }
+        public bool CanRead => _r?.CanRead ?? false;
+        public bool HasElevation => _r?.HasElevation ?? _s.Rotor.HasElevation;
+        public DateTime LastRead { get; private set; }
+
+        public event Action Changed;
+        public event Action<string> Trace;
+
+        public RotorController(AppSettings s) { _s = s; }
+
+        // ------------------------------------------------------------ escursione
+
+        public (double minAz, double maxAz, double minEl, double maxEl) Range
+        {
+            get
+            {
+                var rs = _s.Rotor;
+                if (!rs.RangeAuto) return (rs.MinAz, rs.MaxAz, rs.MinEl, rs.MaxEl);
+                var r = _r?.Range ?? Rotor.Create(rs).Range;
+                return (r.Item1, r.Item2, Math.Max(r.Item3, rs.MinEl), Math.Min(r.Item4, rs.MaxEl));
+            }
+        }
+
+        /// <summary>Azimut geografico (0-360) attuale: letto, o l'ultimo comandato se il rotore non legge.</summary>
+        public double? GeoAz
+        {
+            get
+            {
+                double? r = RotorAz ?? (CanRead ? null : CommandedRotorAz);
+                return r.HasValue ? Geo.Norm360(r.Value + _s.Rotor.AzOffset) : null;
+            }
+        }
+
+        /// <summary>Il rotore è nella zona di sovrapposizione (oltre 360° o sotto 0°).</summary>
+        public bool InOverlap
+        {
+            get
+            {
+                double? r = RotorAz ?? (CanRead ? null : CommandedRotorAz);
+                return r.HasValue && (r.Value > 360.5 || r.Value < -0.5);
+            }
+        }
+
+        public bool BlockedGeo(double geoAz) => _s.Sectors.Any(x => x.Contains(geoAz));
+
+        /// <summary>
+        /// Sceglie l'angolo da comandare al rotore per l'azimut geografico voluto: tra le soluzioni dentro l'escursione
+        /// (az, az±360…) quella più vicina alla posizione attuale che non attraversa un settore vietato.
+        /// </summary>
+        public double? Plan(double geoTarget, out string why)
+        {
+            why = "";
+            geoTarget = Geo.Norm360(geoTarget);
+            if (BlockedGeo(geoTarget)) { why = $"{geoTarget:0}° è dentro un settore vietato"; return null; }
+            var (min, max, _, _) = Range;
+            double off = _s.Rotor.AzOffset;
+            double baseRot = geoTarget - off;                      // in coordinate del rotore
+            double cur = RotorAz ?? CommandedRotorAz ?? (_s.Rotor.ParkAz - off);
+            var cand = new List<double>();
+            for (int k = -2; k <= 2; k++)
+            {
+                double c = baseRot + 360 * k;
+                if (c >= min - 0.01 && c <= max + 0.01) cand.Add(Math.Max(min, Math.Min(max, c)));
+            }
+            if (!_s.Rotor.UseOverlap)
+            {
+                var plain = cand.Where(c => c >= 0 && c < 360).ToList();
+                if (plain.Count > 0) cand = plain;
+            }
+            if (cand.Count == 0) { why = $"{geoTarget:0}° è fuori dall'escursione del rotore ({min:0}…{max:0}°)"; return null; }
+            var ok = cand.Where(c => !CrossesSector(cur, c, off)).OrderBy(c => Math.Abs(c - cur)).ToList();
+            if (ok.Count == 0) { why = $"per arrivare a {geoTarget:0}° l'antenna dovrebbe passare in un settore vietato"; return null; }
+            return ok[0];
+        }
+
+        bool CrossesSector(double fromRot, double toRot, double off)
+        {
+            if (_s.Sectors.Count == 0) return false;
+            double a = Math.Min(fromRot, toRot), b = Math.Max(fromRot, toRot);
+            for (double x = a; x <= b; x += 1) if (BlockedGeo(Geo.Norm360(x + off))) return true;
+            return BlockedGeo(Geo.Norm360(b + off));
+        }
+
+        // ------------------------------------------------------------ collegamento
+
+        public void Connect()
+        {
+            Disconnect();
+            _run = true;
+            _t = new Thread(Loop) { IsBackground = true, Name = "rotore" };
+            _t.Start();
+        }
+
+        public void Disconnect()
+        {
+            _run = false;
+            try { _t?.Join(3000); } catch { }
+            _t = null;
+            try { _r?.Dispose(); } catch { }
+            _r = null;
+            if (Connected) { Connected = false; RotorAz = null; El = null; Changed?.Invoke(); }
+        }
+
+        void Loop()
+        {
+            try
+            {
+                _r = Rotor.Create(_s.Rotor);
+                _r.Trace = t => Trace?.Invoke(t);
+                _r.Open();
+                Connected = true; Error = "";
+                Trace?.Invoke("collegato: " + _r.Name);
+                Changed?.Invoke();
+            }
+            catch (Exception ex)
+            {
+                Error = ex.Message; Connected = false;
+                try { _r?.Dispose(); } catch { }
+                _r = null;
+                Changed?.Invoke();
+                return;
+            }
+            var next = DateTime.UtcNow;
+            int fails = 0;
+            while (_run)
+            {
+                try
+                {
+                    if (_q.TryTake(out var cmd, 50)) { cmd(); continue; }
+                    if (DateTime.UtcNow < next) continue;
+                    next = DateTime.UtcNow.AddMilliseconds(Math.Max(200, _s.Rotor.PollMs));
+                    if (!_r.CanRead) continue;
+                    var p = _r.Read();
+                    if (p.HasValue)
+                    {
+                        RotorAz = p.Value.Az; El = p.Value.El; LastRead = DateTime.UtcNow; fails = 0;
+                        if (Error != "") Error = "";
+                        Changed?.Invoke();
+                    }
+                    else if (++fails >= 3) { Error = "il controllore non risponde"; Changed?.Invoke(); }
+                }
+                catch (Exception ex)
+                {
+                    Error = ex.Message; Changed?.Invoke();
+                    Trace?.Invoke("errore: " + ex.Message);
+                    Thread.Sleep(500);
+                }
+            }
+        }
+
+        void Enqueue(Action a) { if (Connected) _q.Add(a); }
+
+        /// <summary>Gira verso un azimut geografico (ed elevazione, se il rotore ce l'ha). Restituisce il motivo se non si può.</summary>
+        public string GoTo(double geoAz, double? el = null)
+        {
+            if (!Connected) return "rotore non collegato";
+            double? rot = Plan(geoAz, out string why);
+            if (rot == null) return why;
+            var (_, _, minEl, maxEl) = Range;
+            double? e = HasElevation && el.HasValue ? Math.Max(minEl, Math.Min(maxEl, el.Value)) : null;
+            CommandedRotorAz = rot; CommandedEl = e;
+            Enqueue(() => { _r.Set(rot.Value, e); Trace?.Invoke($"comando: az {rot.Value:0.0}° (rotore){(e.HasValue ? $", el {e.Value:0.0}°" : "")}"); });
+            Changed?.Invoke();
+            return "";
+        }
+
+        public void Stop()
+        {
+            CommandedRotorAz = RotorAz ?? CommandedRotorAz;
+            Enqueue(() => { _r.Stop(); Trace?.Invoke("STOP"); });
+        }
+
+        public void Dispose() { Disconnect(); }
+    }
+}

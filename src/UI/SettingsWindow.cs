@@ -1,0 +1,354 @@
+// YA-ROT - impostazioni: stazione, rotore, mappe (continentale e mondiale), limiti e orizzonte, UDP e programmi FT8, dati.
+using System.Globalization;
+using System.IO.Ports;
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Layout;
+using Avalonia.Media;
+using Avalonia.Threading;
+
+namespace YaRot
+{
+    public sealed class SettingsWindow : Window
+    {
+        readonly AppSettings S;
+        readonly HttpClient Http;
+        readonly RotorController Rot;
+        readonly List<Action> _save = new List<Action>();
+        public bool Saved, RotorChanged;
+        public Horizon Horizon;
+        CancellationTokenSource _hzCts;
+
+        public SettingsWindow(AppSettings s, HttpClient http, RotorController rot, Horizon hz, List<string> log)
+        {
+            S = s; Http = http; Rot = rot;
+            Title = "YA-ROT – impostazioni";
+            Width = 640; Height = 560; MinWidth = 560; MinHeight = 420;
+            Background = Pal.B(Pal.Back);
+            WindowStartupLocation = WindowStartupLocation.CenterOwner;
+
+            var tabs = new TabControl { Padding = new Thickness(4) };
+            tabs.ItemsSource = new[]
+            {
+                Tab("Stazione", Station()),
+                Tab("Rotore", RotorTab()),
+                Tab("Mappe", Maps()),
+                Tab("Limiti e orizzonte", Limits(hz)),
+                Tab("UDP e FT8", UdpTab()),
+                Tab("Dati", DataTab()),
+                Tab("Registro", LogTab(log)),
+            };
+            var ok = U.Pill("Salva", () => { foreach (var a in _save) a(); Saved = true; Close(); }, true);
+            var cancel = U.Pill("Annulla", () => Close());
+            var bottom = U.Row(ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
+            var dp = new DockPanel();
+            DockPanel.SetDock(bottom, Dock.Bottom); dp.Children.Add(bottom);
+            dp.Children.Add(tabs);
+            Content = dp;
+            Closing += (_, _) => { try { _hzCts?.Cancel(); } catch { } };
+        }
+
+        static TabItem Tab(string name, Control content) => new TabItem
+        {
+            Header = new TextBlock { Text = name, FontSize = 13 },
+            Content = new ScrollViewer { Content = new Border { Padding = new Thickness(10, 6), Child = content } }
+        };
+
+        TextBox Text(string v, double w = 200) => U.Box(v, w);
+        static string N(double v) => v.ToString("0.###", CultureInfo.InvariantCulture);
+        static double D(TextBox t, double def) => U.Num(t.Text) ?? def;
+
+        // ------------------------------------------------------------ stazione
+
+        Control Station()
+        {
+            var sp = new StackPanel { Spacing = 4 };
+            var loc = Text(S.Locator, 140); var call = Text(S.Call, 140); var h = Text(N(S.HeightM), 80);
+            var agl = Text(N(S.AntennaAglM), 80); var f = Text(N(S.FreqMHz), 100);
+            var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, S.Schema))], 220);
+            var auto = U.Check("Collega il rotore all'avvio", S.AutoConnect);
+            sp.Children.Add(U.Field("Nominativo", call));
+            sp.Children.Add(U.Field("Locatore (4-10 caratteri)", loc, "Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti"));
+            sp.Children.Add(U.Field("Quota antenna s.l.m. (m)", h, "Per Luna e satelliti (correzione topocentrica)"));
+            sp.Children.Add(U.Field("Antenna sul suolo (m)", agl, "Per il calcolo dell'orizzonte dal terreno"));
+            sp.Children.Add(U.Field("Frequenza di lavoro (MHz)", f, "Per i flussi indicativi delle radiosorgenti"));
+            sp.Children.Add(U.Field("Tema", theme));
+            sp.Children.Add(auto);
+            _save.Add(() =>
+            {
+                string l = (loc.Text ?? "").Trim().ToUpperInvariant();
+                if (Locator.IsValid(l)) S.Locator = l;
+                S.Call = (call.Text ?? "").Trim().ToUpperInvariant();
+                S.HeightM = D(h, S.HeightM); S.AntennaAglM = D(agl, S.AntennaAglM); S.FreqMHz = D(f, S.FreqMHz);
+                S.Schema = Math.Max(0, theme.SelectedIndex); S.AutoConnect = auto.IsChecked == true;
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ rotore
+
+        Control RotorTab()
+        {
+            var r = S.Rotor;
+            var sp = new StackPanel { Spacing = 4 };
+            var type = U.Combo(Rotor.Types, Rotor.Types.FirstOrDefault(t => t == r.Type || (r.Type.StartsWith("rotctld") && t.StartsWith("rotctld"))) ?? Rotor.Types[0], 240);
+            var ports = SerialPort.GetPortNames().Distinct().OrderBy(p => p).ToList();
+            if (!ports.Contains(r.Port)) ports.Insert(0, r.Port);
+            var port = new ComboBox { ItemsSource = ports, SelectedItem = r.Port, Width = 120, FontSize = 12.5 };
+            var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, r.Baud.ToString(), 100);
+            var dtr = U.Check("DTR", r.Dtr); var rts = U.Check("RTS", r.Rts);
+            var el = U.Check("Il rotore ha anche l'elevazione", r.HasElevation);
+            var idAz = Text(r.ProsistelIdAz, 40); var idEl = Text(r.ProsistelIdEl, 40);
+            var mult = U.Combo(new[] { "1", "10" }, N(r.ProsistelMult), 70);
+            var stop = U.Combo(new[] { "997", "977", "999", "9777", "9999" }, r.ProsistelStop.ToString(), 90);
+            var host = Text(r.Host, 160); var tcp = Text(r.TcpPort.ToString(), 70);
+            var poll = Text(r.PollMs.ToString(), 70);
+            var off = Text(N(r.AzOffset), 70);
+            var park = Text(N(r.ParkAz), 70);
+            var stAz = Text(N(r.TrackStepAz), 60); var stEl = Text(N(r.TrackStepEl), 60);
+            var pros = new StackPanel { Spacing = 4 };
+            pros.Children.Add(U.Field("Prosistel: ID azimut / elev.", U.Row(idAz, idEl), "A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)"));
+            pros.Children.Add(U.Field("Prosistel: moltiplicatore", mult, "1 per i modelli D, 10 per il Combi-Track (decimi di grado)"));
+            pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore"));
+            var net = new StackPanel { Spacing = 4 };
+            net.Children.Add(U.Field("rotctld: indirizzo e porta", U.Row(host, tcp)));
+            var ser = new StackPanel { Spacing = 4 };
+            ser.Children.Add(U.Field("Porta seriale", U.Row(port, U.Pill("Aggiorna", () => { var l = SerialPort.GetPortNames().Distinct().OrderBy(p => p).ToList(); port.ItemsSource = l; }))));
+            ser.Children.Add(U.Field("Velocità", U.Row(baud, dtr, rts)));
+            void Vis()
+            {
+                string t = type.SelectedItem as string ?? "";
+                pros.IsVisible = t == "Prosistel"; net.IsVisible = t.StartsWith("rotctld"); ser.IsVisible = !t.StartsWith("rotctld");
+            }
+            type.SelectionChanged += (_, _) =>
+            {
+                Vis();
+                string t = type.SelectedItem as string ?? "";
+                baud.SelectedItem = Rotor.DefaultBaud(t).ToString();
+            };
+            Vis();
+            sp.Children.Add(U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"));
+            sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros);
+            sp.Children.Add(el);
+            sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
+            sp.Children.Add(U.Field("Correzione azimut (°)", off, "Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)"));
+            sp.Children.Add(U.Field("Posizione di parcheggio (°)", park));
+            sp.Children.Add(U.Field("Scarto per inseguire az / el (°)", U.Row(stAz, stEl), "In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori"));
+            _save.Add(() =>
+            {
+                string before = $"{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
+                r.Type = type.SelectedItem as string ?? r.Type;
+                r.Port = port.SelectedItem as string ?? r.Port;
+                r.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : r.Baud;
+                r.Dtr = dtr.IsChecked == true; r.Rts = rts.IsChecked == true; r.HasElevation = el.IsChecked == true;
+                r.ProsistelIdAz = (idAz.Text ?? "A").Trim().ToUpperInvariant(); r.ProsistelIdEl = (idEl.Text ?? "B").Trim().ToUpperInvariant();
+                r.ProsistelMult = U.Num(mult.SelectedItem as string) ?? 1; r.ProsistelStop = int.TryParse(stop.SelectedItem as string, out int st) ? st : 997;
+                r.Host = (host.Text ?? "").Trim(); r.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
+                r.PollMs = int.TryParse(poll.Text, out int pm) ? Math.Max(200, pm) : 1000;
+                r.AzOffset = D(off, 0); r.ParkAz = Geo.Norm360(D(park, 0));
+                r.TrackStepAz = Math.Max(0.5, D(stAz, 3)); r.TrackStepEl = Math.Max(0.5, D(stEl, 3));
+                string after = $"{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
+                RotorChanged = before != after;
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ mappe
+
+        Control Maps()
+        {
+            var sp = new StackPanel { Spacing = 6 };
+            sp.Children.Add(U.Lbl("Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.", 12, false, Pal.Muted));
+            sp.Children.Add(Profile("Mappa continentale", S.Continental, false));
+            sp.Children.Add(Profile("Mappa mondiale", S.World, true));
+            return sp;
+        }
+
+        Control Profile(string title, MapProfile m, bool world)
+        {
+            var radius = Text(N(m.RadiusKm), 90); var ring = Text(N(m.RingKm), 90);
+            var grid = U.Combo(new[] { "nessuna", "campi", "quadrati" }, m.Grid, 120);
+            var labels = U.Check("Scritte dei locatori", m.GridLabels);
+            var borders = U.Check("Confini di stato", m.Borders);
+            var high = U.Check("Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)", m.HighDetail);
+            var grat = U.Check("Meridiani e paralleli ogni 10°", m.Graticule);
+            _save.Add(() =>
+            {
+                m.RadiusKm = world ? 20015 : Math.Max(150, Math.Min(20015, D(radius, m.RadiusKm)));
+                m.RingKm = Math.Max(50, D(ring, m.RingKm));
+                m.Grid = grid.SelectedItem as string ?? m.Grid; m.GridLabels = labels.IsChecked == true;
+                m.Borders = borders.IsChecked == true; m.HighDetail = high.IsChecked == true; m.Graticule = grat.IsChecked == true;
+            });
+            var items = new List<Control>();
+            if (!world) items.Add(U.Field("Raggio (km)", radius, "Distanza dal centro al bordo della mappa"));
+            items.Add(U.Field("Cerchi di distanza ogni (km)", ring));
+            items.Add(U.Field("Griglia dei locatori", grid, "Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio"));
+            items.Add(labels); items.Add(borders); items.Add(high); items.Add(grat);
+            return U.Card(title, items.ToArray());
+        }
+
+        // ------------------------------------------------------------ limiti e orizzonte
+
+        Control Limits(Horizon hz)
+        {
+            var r = S.Rotor;
+            var sp = new StackPanel { Spacing = 6 };
+            var auto = U.Check("Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)", r.RangeAuto);
+            var minAz = Text(N(r.MinAz), 70); var maxAz = Text(N(r.MaxAz), 70);
+            var minEl = Text(N(r.MinEl), 70); var maxEl = Text(N(r.MaxEl), 70);
+            var overlap = U.Check("Usa l'overlap: con escursione oltre 360° sceglie il giro più corto", r.UseOverlap);
+            var range = Rot.Range;
+            var info = U.Lbl($"Escursione attuale: azimut {range.minAz:0}…{range.maxAz:0}°, elevazione {range.minEl:0}…{range.maxEl:0}°. Predefiniti dei driver: Prosistel, EasyComm, DCU-1 0…360°; Yaesu GS-232 0…450°; SPID −180…540°. Se il tuo rotore ha 450°, 500° o 540° scrivili qui togliendo la spunta.", 11.5, false, Pal.Muted);
+            sp.Children.Add(U.Card("Escursione del rotore", auto,
+                U.Field("Azimut minimo / massimo (°)", U.Row(minAz, maxAz)),
+                U.Field("Elevazione min / max (°)", U.Row(minEl, maxEl)), overlap, info));
+
+            var secText = new TextBox
+            {
+                AcceptsReturn = true, Height = 90, FontSize = 12.5,
+                Text = string.Join("\n", S.Sectors.Select(x => N(x.From) + "-" + N(x.To) + (x.Note != "" ? " " + x.Note : ""))),
+                Watermark = "una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo"
+            };
+            var showSec = U.Check("Mostra i settori sulla mappa", S.ShowSectors);
+            sp.Children.Add(U.Card("Settori vietati (l'antenna non ci punta e non ci passa)", secText, showSec,
+                U.Lbl("Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.", 11.5, false, Pal.Muted)));
+
+            var thr = Text(N(S.HorizonClosedDeg), 60);
+            var showHz = U.Check("Mostra sulla mappa dove l'orizzonte è chiuso", S.ShowHorizon);
+            var hzInfo = U.Lbl(hz != null && hz.Valid ? $"Orizzonte calcolato il {hz.When:dd/MM/yyyy} per {hz.Locator} (suolo {hz.GroundM:0} m, antenna {hz.AntennaM:0} m)." : "Orizzonte non ancora calcolato.", 12);
+            Button calc = null;
+            calc = U.Pill("Calcola dal terreno", async () =>
+            {
+                if (!Locator.TryParse(S.Locator, out var me)) { hzInfo.Text = "Imposta prima il locatore"; return; }
+                calc.IsEnabled = false;
+                _hzCts = new CancellationTokenSource();
+                try
+                {
+                    var res = await Horizon.ComputeAsync(Http, S.Locator, me, S.AntennaAglM, t => Dispatcher.UIThread.Post(() => hzInfo.Text = t), _hzCts.Token);
+                    Horizon = res;
+                    int closed = res.El.Count(e => e >= S.HorizonClosedDeg);
+                    hzInfo.Text = $"Fatto: suolo {res.GroundM:0} m, massimo {res.El.Max():0.0}°, chiuso oltre la soglia su {closed * Horizon.Step:0}° di azimut. Salva per vederlo sulla mappa.";
+                }
+                catch (Exception ex) { hzInfo.Text = "Orizzonte non calcolato: " + ex.Message; }
+                calc.IsEnabled = true;
+            }, true);
+            sp.Children.Add(U.Card("Orizzonte dal terreno (facoltativo, solo informativo)",
+                U.Lbl("Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.", 11.5, false, Pal.Muted),
+                U.Field("Chiuso oltre (° di elevazione)", thr), showHz, U.Row(calc), hzInfo));
+
+            _save.Add(() =>
+            {
+                r.RangeAuto = auto.IsChecked == true;
+                r.MinAz = D(minAz, 0); r.MaxAz = D(maxAz, 360); r.MinEl = D(minEl, 0); r.MaxEl = D(maxEl, 90);
+                if (r.MaxAz <= r.MinAz) r.MaxAz = r.MinAz + 360;
+                r.UseOverlap = overlap.IsChecked == true;
+                var list = new List<Sector>();
+                foreach (var line in (secText.Text ?? "").Split('\n'))
+                {
+                    var t = line.Trim(); if (t == "") continue;
+                    int sp2 = t.IndexOf(' ');
+                    string range2 = sp2 > 0 ? t.Substring(0, sp2) : t, note = sp2 > 0 ? t.Substring(sp2 + 1).Trim() : "";
+                    var p = range2.Split('-');
+                    if (p.Length == 2 && U.Num(p[0]).HasValue && U.Num(p[1]).HasValue)
+                        list.Add(new Sector { From = Geo.Norm360(U.Num(p[0]).Value), To = Geo.Norm360(U.Num(p[1]).Value), Note = note });
+                }
+                S.Sectors = list; S.ShowSectors = showSec.IsChecked == true;
+                S.HorizonClosedDeg = D(thr, 1); S.ShowHorizon = showHz.IsChecked == true;
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ UDP e FT8
+
+        Control UdpTab()
+        {
+            var u = S.Udp;
+            var sp = new StackPanel { Spacing = 6 };
+            var pst = U.Check("PstRotator (UDP)", u.PstEnabled); var pstP = Text(u.PstPort.ToString(), 70);
+            var n1 = U.Check("N1MM Logger+ (rotore)", u.N1mmEnabled); var n1P = Text(u.N1mmPort.ToString(), 70);
+            var wt = U.Check("Win-Test", u.WinTestEnabled); var wtP = Text(u.WinTestPort.ToString(), 70);
+            var air = U.Check("AirScout", u.AirScoutEnabled); var airP = Text(u.AirScoutPort.ToString(), 70);
+            sp.Children.Add(U.Card("Comandi dai programmi (porte UDP)",
+                U.Field("PstRotator", U.Row(pst, pstP), "Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump"),
+                U.Field("N1MM Logger+", U.Row(n1, n1P)),
+                U.Field("Win-Test", U.Row(wt, wtP)),
+                U.Field("AirScout", U.Row(air, airP), "In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione"),
+                U.Lbl("AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.", 11.5, false, Pal.Muted)));
+
+            var ws = U.Check("Ascolta WSJT-X / JTDX / MSHV in UDP", u.WsjtEnabled);
+            var wsA = Text(u.WsjtAddress, 130); var wsP = Text(u.WsjtPort.ToString(), 70);
+            var fw = U.Check("Ripeti i pacchetti verso", u.WsjtForward); var fwA = Text(u.WsjtForwardAddress, 130); var fwP = Text(u.WsjtForwardPort.ToString(), 70);
+            var sf = U.Check("Leggi i file di stato dei programmi FT8", u.StatusFilesEnabled);
+            var follow = U.Check("Gira verso la stazione scelta (doppio clic su una decodifica)", u.FollowStatusFiles);
+            var files = new TextBox { AcceptsReturn = true, Height = 70, FontSize = 12, Text = string.Join("\n", u.StatusFiles), Watermark = "percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)" };
+            var found = U.Lbl("Trovati: " + string.Join(", ", StatusFileWatcher.DefaultCandidates().Concat(u.StatusFiles).Where(File.Exists).DefaultIfEmpty("nessuno per ora")), 11.5, false, Pal.Muted);
+            sp.Children.Add(U.Card("Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)",
+                U.Field("UDP: indirizzo e porta", U.Row(ws, wsA, wsP), "Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1"),
+                U.Field("", U.Row(fw, fwA, fwP)),
+                sf, follow,
+                U.Lbl("I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.", 11.5, false, Pal.Muted),
+                files, found));
+
+            _save.Add(() =>
+            {
+                int P(TextBox t, int d) => int.TryParse(t.Text, out int v) && v > 0 && v < 65536 ? v : d;
+                u.PstEnabled = pst.IsChecked == true; u.PstPort = P(pstP, 12000);
+                u.N1mmEnabled = n1.IsChecked == true; u.N1mmPort = P(n1P, 12040);
+                u.WinTestEnabled = wt.IsChecked == true; u.WinTestPort = P(wtP, 9871);
+                u.AirScoutEnabled = air.IsChecked == true; u.AirScoutPort = P(airP, 9872);
+                u.WsjtEnabled = ws.IsChecked == true; u.WsjtAddress = (wsA.Text ?? "127.0.0.1").Trim(); u.WsjtPort = P(wsP, 2237);
+                u.WsjtForward = fw.IsChecked == true; u.WsjtForwardAddress = (fwA.Text ?? "127.0.0.1").Trim(); u.WsjtForwardPort = P(fwP, 2238);
+                u.StatusFilesEnabled = sf.IsChecked == true; u.FollowStatusFiles = follow.IsChecked == true; u.FollowWsjtDx = u.FollowStatusFiles;
+                u.StatusFiles = (files.Text ?? "").Split('\n').Select(x => x.Trim().Trim('"')).Where(x => x != "")
+                    .Select(x => Directory.Exists(x) ? Path.Combine(x, File.Exists(Path.Combine(x, "mshv_status.txt")) ? "mshv_status.txt" : "wsjtx_status.txt") : x).ToList();
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ dati
+
+        Control DataTab()
+        {
+            var sp = new StackPanel { Spacing = 6 };
+            var path = Text(S.Call3Path, 360);
+            var info = U.Lbl(File.Exists(S.Call3File) ? $"In uso: {S.Call3File} ({new FileInfo(S.Call3File).Length / 1e6:0.0} MB, {File.GetLastWriteTime(S.Call3File):dd/MM/yyyy})" : "CALL3.TXT non ancora presente: premi Aggiorna.", 12);
+            Button upd = null;
+            upd = U.Pill("Aggiorna CALL3.TXT", async () =>
+            {
+                upd.IsEnabled = false;
+                string p = string.IsNullOrWhiteSpace(path.Text) ? Path.Combine(AppSettings.DataDir, "CALL3.TXT") : path.Text.Trim();
+                try { info.Text = await Call3.UpdateAsync(Http, p, t => Dispatcher.UIThread.Post(() => info.Text = t)); }
+                catch (Exception ex) { info.Text = "Aggiornamento non riuscito: " + ex.Message; }
+                upd.IsEnabled = true;
+            }, true);
+            sp.Children.Add(U.Card("CALL3.TXT (nominativo → locatore)",
+                U.Lbl("Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.", 11.5, false, Pal.Muted),
+                U.Field("Percorso (vuoto = Dati/CALL3.TXT)", path), U.Row(upd), info));
+
+            var tle = Text(S.TleUrl, 380); var age = Text(N(S.TleMaxAgeH), 60); var iv = Text(S.TrackIntervalS.ToString(), 60);
+            sp.Children.Add(U.Card("Satelliti",
+                U.Field("Elementi kepleriani (URL)", tle, "Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB"),
+                U.Field("Riscarica dopo (ore)", age),
+                U.Field("Inseguimento: ogni (s)", iv)));
+            sp.Children.Add(U.Lbl("Tutti i file stanno in " + AppSettings.DataDir + " (mai in AppData).", 11.5, false, Pal.Muted));
+            _save.Add(() =>
+            {
+                S.Call3Path = (path.Text ?? "").Trim().Trim('"');
+                if (!string.IsNullOrWhiteSpace(tle.Text)) S.TleUrl = tle.Text.Trim();
+                S.TleMaxAgeH = Math.Max(1, D(age, 12));
+                S.TrackIntervalS = int.TryParse(iv.Text, out int v) ? Math.Max(1, v) : 2;
+            });
+            return sp;
+        }
+
+        Control LogTab(List<string> log)
+        {
+            var tb = new TextBox
+            {
+                IsReadOnly = true, AcceptsReturn = true, FontFamily = Pal.Mono, FontSize = 11.5, Height = 400,
+                Text = string.Join("\n", log.AsEnumerable().Reverse().Take(300))
+            };
+            return new StackPanel { Spacing = 4, Children = { U.Lbl("Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.", 11.5, false, Pal.Muted), tb } };
+        }
+    }
+}

@@ -1,0 +1,181 @@
+// YA-ROT - impostazioni in Dati/YA-ROT.json accanto al programma (mai AppData).
+using System.Text.Json;
+using System.Text.Json.Serialization;
+
+namespace YaRot
+{
+    /// <summary>Una delle due configurazioni generali della mappa (continentale o mondiale).</summary>
+    public sealed class MapProfile
+    {
+        public double RadiusKm = 3500;      // raggio della mappa: km dal centro al bordo
+        public double RingKm = 500;         // passo dei cerchi di distanza
+        public string Grid = "quadrati";    // nessuna | campi | quadrati
+        public bool GridLabels = true;
+        public bool Borders = true;
+        public bool HighDetail = true;      // Natural Earth 1:10M invece di 1:50M
+        public bool Graticule = false;      // meridiani e paralleli ogni 10°
+    }
+
+    /// <summary>Settore in cui l'antenna non deve puntare né passare (ostacoli, cavi, tetto…). Gradi geografici.</summary>
+    public sealed class Sector
+    {
+        public double From, To;             // da From a To in senso orario
+        public string Note = "";
+        public bool Contains(double az)
+        {
+            az = Geo.Norm360(az); double f = Geo.Norm360(From), t = Geo.Norm360(To);
+            return f <= t ? az >= f && az <= t : az >= f || az <= t;
+        }
+    }
+
+    public sealed class RotorSettings
+    {
+        public string Type = "Prosistel";   // Prosistel | GS-232A | GS-232B | SPID Rot2Prog | SPID Rot1Prog | EasyComm I | EasyComm II | DCU-1 | rotctld
+        public string Port = "COM3";
+        public int Baud = 9600;
+        public bool Dtr = true, Rts = true;
+        public bool HasElevation = false;
+        // Prosistel
+        public string ProsistelIdAz = "A", ProsistelIdEl = "B";
+        public double ProsistelMult = 1;    // 1 modelli D, 10 Combi-Track
+        public int ProsistelStop = 997;
+        // rotctld (Hamlib in rete)
+        public string Host = "127.0.0.1";
+        public int TcpPort = 4533;
+        public int PollMs = 1000;
+        // escursione: se Auto, dai dati del driver (come Hamlib) o da rotctld; altrimenti quella scritta qui
+        public bool RangeAuto = true;
+        public double MinAz = 0, MaxAz = 360;
+        public bool UseOverlap = true;      // con escursione oltre 360° sceglie il giro più corto dentro i limiti
+        public double MinEl = 0, MaxEl = 90;
+        public double AzOffset = 0;         // correzione: azimut vero = letto + offset
+        public double TrackStepAz = 3, TrackStepEl = 3;  // in inseguimento si muove solo oltre questi scarti
+        public double ParkAz = 0;
+    }
+
+    public sealed class UdpSettings
+    {
+        public bool PstEnabled = true; public int PstPort = 12000;            // compatibile PstRotator (<PST>…</PST>), risposta su porta+1
+        public bool N1mmEnabled = true; public int N1mmPort = 12040;          // N1MM Logger+ rotor
+        public bool WinTestEnabled = true; public int WinTestPort = 9871;     // Win-Test / AirScout (SETAZIMUTH)
+        public bool AirScoutEnabled = true; public int AirScoutPort = 9872;   // AirScout (SETAZIMUTH, SETELEVATION, SETAZEL)
+        public bool WsjtEnabled = false; public string WsjtAddress = "127.0.0.1"; public int WsjtPort = 2237;   // WSJT-X / JTDX / MSHV
+        public bool WsjtForward = false; public string WsjtForwardAddress = "127.0.0.1"; public int WsjtForwardPort = 2238;
+        public bool FollowWsjtDx = false;   // ruota da solo verso il DX scelto in WSJT-X
+        public bool AcceptRemote = true;    // i comandi da UDP e dai file di stato muovono il rotore
+        // file di stato dei programmi FT8 (wsjtx_status.txt di WSJT-X, JTDX, NBMODES-IC8TEM; mshv_status.txt di MSHV)
+        public bool StatusFilesEnabled = true;
+        public List<string> StatusFiles = new List<string>();
+        public bool FollowStatusFiles = true;   // quando nel programma FT8 si sceglie una stazione, l'antenna gira verso di lei
+    }
+
+    public sealed class Preset { public string Name = ""; public double Az; }
+
+    public sealed class AppSettings
+    {
+        public string Locator = "JN70CN";
+        public double HeightM = 10;
+        public string Call = "";
+        public int Schema = 0;
+        public string MapMode = "continentale";   // continentale | mondiale
+        public MapProfile Continental = new MapProfile();
+        public MapProfile World = new MapProfile { RadiusKm = 20015, RingKm = 2500, Grid = "campi", HighDetail = false, Graticule = false };
+        public bool ShowGrayline = true, ShowSunMoon = true, ShowLobe = true, ShowSectors = true, ShowSources = false;
+        public double BeamWidth = 32;              // apertura del lobo a −3 dB (gradi)
+        public double AntennaAglM = 8;             // altezza dell'antenna sul suolo (orizzonte dal terreno)
+        public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
+        public double HorizonClosedDeg = 1.0;      // oltre questa elevazione l'orizzonte si considera chiuso
+        public List<Sector> Sectors = new List<Sector>();
+        public RotorSettings Rotor = new RotorSettings();
+        public UdpSettings Udp = new UdpSettings();
+        public string Call3Path = "";              // vuoto = Dati/CALL3.TXT accanto al programma
+        public List<Preset> Presets = new List<Preset>
+        {
+            new Preset { Name = "N", Az = 0 }, new Preset { Name = "NE", Az = 45 }, new Preset { Name = "E", Az = 90 }, new Preset { Name = "SE", Az = 135 },
+            new Preset { Name = "S", Az = 180 }, new Preset { Name = "SO", Az = 225 }, new Preset { Name = "O", Az = 270 }, new Preset { Name = "NO", Az = 315 },
+        };
+        public double FreqMHz = 144.300;           // frequenza di lavoro (flussi delle radiosorgenti)
+        public int TrackIntervalS = 2;
+        public string TleUrl = "https://celestrak.org/NORAD/elements/gp.php?GROUP=amateur&FORMAT=tle";
+        public double TleMaxAgeH = 12;
+        public string LastSatellite = "";
+        public string LastSource = "Cas A";
+        public double WinW = 900, WinH = 600;
+        public bool AutoConnect = false;
+
+        [JsonIgnore] public MapProfile Map => MapMode == "mondiale" ? World : Continental;
+
+        // ------------------------------------------------------------ percorsi
+
+        public static string AppDir
+        {
+            get
+            {
+                try { return AppContext.BaseDirectory.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar); }
+                catch { return "."; }
+            }
+        }
+
+        static string _dataDir;
+        /// <summary>Dati/ accanto al programma; se non è scrivibile (per es. dentro un pacchetto Mac) la cartella YA-ROT nella home.</summary>
+        public static string DataDir
+        {
+            get
+            {
+                if (_dataDir != null) return _dataDir;
+                string d = Path.Combine(AppDir, "Dati");
+                try
+                {
+                    Directory.CreateDirectory(d);
+                    string probe = Path.Combine(d, ".prova");
+                    File.WriteAllText(probe, "ok"); File.Delete(probe);
+                }
+                catch
+                {
+                    d = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "YA-ROT");
+                    try { Directory.CreateDirectory(d); } catch { }
+                }
+                return _dataDir = d;
+            }
+        }
+
+        public string Call3File => string.IsNullOrWhiteSpace(Call3Path) ? Path.Combine(DataDir, "CALL3.TXT") : Call3Path;
+
+        static readonly JsonSerializerOptions Opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true };
+        static string FilePath => Path.Combine(DataDir, "YA-ROT.json");
+
+        public static AppSettings Load()
+        {
+            try
+            {
+                if (File.Exists(FilePath))
+                {
+                    var s = JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(FilePath), Opt);
+                    if (s != null) { s.Fix(); return s; }
+                }
+            }
+            catch (Exception ex) { ErrorLog.Write("lettura impostazioni", ex); }
+            var n = new AppSettings(); n.Fix(); return n;
+        }
+
+        void Fix()
+        {
+            Continental ??= new MapProfile(); World ??= new MapProfile { RadiusKm = 20015, RingKm = 2500, Grid = "campi", HighDetail = false };
+            Rotor ??= new RotorSettings(); Udp ??= new UdpSettings(); Sectors ??= new List<Sector>(); Presets ??= new List<Preset>();
+            World.RadiusKm = Math.Max(1000, Math.Min(20015, World.RadiusKm));
+            Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
+            BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
+        }
+
+        public void Save()
+        {
+            try
+            {
+                string tmp = FilePath + ".tmp";
+                File.WriteAllText(tmp, JsonSerializer.Serialize(this, Opt));
+                File.Copy(tmp, FilePath, true); File.Delete(tmp);
+            }
+            catch (Exception ex) { ErrorLog.Write("salvataggio impostazioni", ex); }
+        }
+    }
+}

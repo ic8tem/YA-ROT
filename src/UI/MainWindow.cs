@@ -1,0 +1,552 @@
+// YA-ROT - finestra principale: mappa azimutale a sinistra, comandi a destra, fascia scura in alto e barra di stato in basso.
+using System.Globalization;
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Layout;
+using Avalonia.Media;
+using Avalonia.Threading;
+
+namespace YaRot
+{
+    public sealed class MainWindow : Window
+    {
+        public static readonly string Version = typeof(MainWindow).Assembly.GetName().Version?.ToString(3) ?? "0.1.0";
+
+        readonly AppSettings S;
+        readonly RotorController Rot;
+        readonly Listeners Udp = new Listeners();
+        readonly StatusFileWatcher StatusFiles = new StatusFileWatcher();
+        readonly MapData Data = new MapData();
+        readonly Satellites Sats = new Satellites();
+        Horizon Hz = Horizon.Load();
+        static readonly HttpClient Http = MakeHttp();
+
+        AzMap Map;
+        TextBlock lblAz, lblEl, lblTarget, lblAlert, lblStatus, lblRotor, lblSearch, lblTrack, lblRemote, lblSky;
+        Border alertBox;
+        TextBox txtAz, txtEl, txtSearch;
+        Button btnConnect, btnCont, btnWorld;
+        ComboBox cbMode, cbObject, cbBeam;
+        CheckBox chkTrack;
+        StackPanel elRow;
+        readonly List<string> _log = new List<string>();
+
+        // ricerca / punto scelto
+        LatLon? _pt; string _ptCall = "", _ptGrid = "";
+        double _ptAz, _ptKm;
+        // inseguimento
+        DateTime _lastTrackCmd = DateTime.MinValue, _lastTrackCalc = DateTime.MinValue, _lastPassCalc = DateTime.MinValue;
+        SatPass? _pass;
+        string _alert = "";
+        DateTime _alertTime;
+        double? _lastRemoteAz;
+
+        static HttpClient MakeHttp()
+        {
+            var h = new HttpClient { Timeout = TimeSpan.FromMinutes(5) };   // tempi lunghi, come LIVETROPOVHF
+            h.DefaultRequestHeaders.UserAgent.ParseAdd("YA-ROT/" + Version + " (IC8TEM)");
+            return h;
+        }
+
+        public MainWindow(AppSettings s)
+        {
+            S = s;
+            Rot = new RotorController(S);
+            Title = "YA-ROT " + Version + " – controllo rotore e mappa azimutale";
+            Width = S.WinW; Height = S.WinH; MinWidth = 680; MinHeight = 460;
+            BuildUi();
+
+            Rot.Changed += () => Dispatcher.UIThread.Post(UpdateRotor);
+            Rot.Trace += t => Dispatcher.UIThread.Post(() => Log("rotore: " + t, false));
+            Udp.Position = () => (Rot.GeoAz, Rot.El);
+            Udp.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
+            Udp.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
+            StatusFiles.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
+            Data.Changed += () => Dispatcher.UIThread.Post(() => Map?.Rebuild());
+            Sats.Changed += () => Dispatcher.UIThread.Post(FillObjects);
+
+            Opened += async (_, _) =>
+            {
+                Udp.Start(S.Udp);
+                if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
+                if (S.AutoConnect) Rot.Connect();
+                var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+                timer.Tick += (_, _) => Tick();
+                timer.Start();
+                await Data.LoadAsync(Http, S.Map.HighDetail);
+                _ = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, false);
+            };
+            Closing += (_, _) =>
+            {
+                S.WinW = Width; S.WinH = Height;
+                S.Save();
+                Udp.Stop();
+                Rot.Dispose();
+            };
+        }
+
+        // ============================================================ interfaccia
+
+        void BuildUi()
+        {
+            Background = Pal.B(Pal.Back);
+            var root = new DockPanel();
+
+            // fascia in alto
+            var top = new Border { Background = Pal.B(Pal.Track), Padding = new Thickness(12, 6) };
+            var tl = new DockPanel();
+            var title = new TextBlock { Text = "YA-ROT", FontSize = 19, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.BarFore), VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 12, 0) };
+            DockPanel.SetDock(title, Dock.Left); tl.Children.Add(title);
+            var right = U.Row(
+                btnCont = U.Pill("Continentale", () => SetMode("continentale")),
+                btnWorld = U.Pill("Mondiale", () => SetMode("mondiale")),
+                btnConnect = U.Pill("Collega", ToggleConnect, true),
+                U.Pill("Impostazioni", OpenSettings));
+            DockPanel.SetDock(right, Dock.Right); tl.Children.Add(right);
+            lblRotor = new TextBlock { FontSize = 12.5, Foreground = Pal.B(Pal.BarMuted), VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis };
+            tl.Children.Add(lblRotor);
+            top.Child = tl;
+            DockPanel.SetDock(top, Dock.Top); root.Children.Add(top);
+
+            // barra di stato
+            var st = new Border { Background = Pal.B(Pal.Track), Padding = new Thickness(10, 3) };
+            lblStatus = new TextBlock { FontSize = 12, Foreground = Pal.B(Pal.BarFore), TextTrimming = TextTrimming.CharacterEllipsis };
+            st.Child = lblStatus;
+            DockPanel.SetDock(st, Dock.Bottom); root.Children.Add(st);
+
+            // colonna destra
+            var side = new StackPanel { Width = 262, Margin = new Thickness(0, 8, 8, 8) };
+            var sv = new ScrollViewer { Content = side, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled };
+            DockPanel.SetDock(sv, Dock.Right); root.Children.Add(sv);
+
+            // antenna
+            lblAz = new TextBlock { Text = "---°", FontSize = 34, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Accent) };
+            lblEl = U.Lbl("", 13, true, Pal.Muted);
+            lblTarget = U.Lbl("", 12, false, Pal.Muted);
+            lblAlert = new TextBlock { FontSize = 12.5, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextWrapping = TextWrapping.Wrap };
+            alertBox = new Border { Background = Pal.B(Pal.Orange), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 4), Child = lblAlert, IsVisible = false };
+            txtAz = U.Box("", 62, "az°"); txtEl = U.Box("", 52, "el°");
+            txtAz.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter) GoTyped(); };
+            txtEl.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter) GoTyped(); };
+            elRow = U.Row(U.Lbl("El", 12.5), txtEl);
+            var goRow = U.Row(U.Lbl("Az", 12.5), txtAz, elRow, U.Pill("Vai", GoTyped, true));
+            var stopRow = U.Row(
+                U.Pill("STOP", () => { Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
+                U.Pill("−10", () => Nudge(-10)), U.Pill("+10", () => Nudge(10)),
+                U.Pill("Park", () => Go(S.Rotor.ParkAz, null, "park")));
+            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, goRow, stopRow));
+
+            // lobo
+            var beams = new[] { 6, 8, 10, 12, 15, 18, 20, 25, 30, 32, 35, 40, 45, 50, 60, 70, 90, 120 }.Select(b => b + "°").ToList();
+            string cur = U.F(Math.Round(S.BeamWidth)) + "°";
+            if (!beams.Contains(cur)) beams.Insert(0, cur);
+            cbBeam = U.Combo(beams, cur, 80);
+            cbBeam.SelectionChanged += (_, _) => { var v = U.Num((cbBeam.SelectedItem as string ?? "").TrimEnd('°')); if (v.HasValue) { S.BeamWidth = v.Value; Map.Refresh(); } };
+            side.Children.Add(U.Card("Lobo dell'antenna (−3 dB)", U.Row(cbBeam, U.Check("mostra", S.ShowLobe, v => { S.ShowLobe = v; Map.Refresh(); }))));
+
+            // ricerca
+            txtSearch = U.Box("", 150, "nominativo o locatore");
+            txtSearch.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter) Search(); };
+            lblSearch = U.Lbl("", 12, false, Pal.Fore);
+            side.Children.Add(U.Card("Cerca una stazione",
+                U.Row(txtSearch, U.Pill("Cerca", Search)), lblSearch,
+                U.Row(U.Pill("Ruota", () => { if (_pt.HasValue) Go(_ptAz, null, _ptCall != "" ? _ptCall : _ptGrid); }, true),
+                      U.Pill("Lungo", () => { if (_pt.HasValue) Go(Geo.Norm360(_ptAz + 180), null, "percorso lungo"); }, false, null, "Percorso lungo: azimut opposto"),
+                      U.Pill("Salva", SaveManual, false, null, "Salva nominativo e locatore nel CALL3.TXT (voci a mano)"))));
+
+            // inseguimento
+            cbMode = U.Combo(new[] { "Nessuno", "Luna", "Sole", "Satellite", "Radiosorgente" }, "Nessuno", 130);
+            cbObject = new ComboBox { Width = 230, FontSize = 12.5, IsVisible = false, MaxDropDownHeight = 420 };
+            cbMode.SelectionChanged += (_, _) => { FillObjects(); _lastTrackCalc = DateTime.MinValue; };
+            cbObject.SelectionChanged += (_, _) => { _pass = null; _lastPassCalc = DateTime.MinValue; RememberObject(); };
+            chkTrack = U.Check("Insegui con il rotore", false, v => { if (!v) _lastTrackCmd = DateTime.MinValue; });
+            lblTrack = U.Lbl("", 12, false, Pal.Fore);
+            side.Children.Add(U.Card("Inseguimento",
+                U.Row(cbMode, U.Pill("TLE", () => _ = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, true), false, null, "Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)")),
+                cbObject, chkTrack, lblTrack));
+
+            // comandi da altri programmi
+            lblRemote = U.Lbl("", 11.5, false, Pal.Muted);
+            side.Children.Add(U.Card("Da altri programmi",
+                U.Check("Accetta i comandi (UDP, AirScout, FT8)", S.Udp.AcceptRemote, v => S.Udp.AcceptRemote = v),
+                U.Check("Gira verso la stazione scelta nei programmi FT8", S.Udp.FollowStatusFiles, v => { S.Udp.FollowStatusFiles = v; S.Udp.FollowWsjtDx = v; }),
+                lblRemote));
+
+            // preset
+            var wp = new WrapPanel();
+            foreach (var p in S.Presets)
+            {
+                var pp = p;
+                var b = U.Pill(pp.Name, () => Go(pp.Az, null, "preset " + pp.Name), false, null, U.F(pp.Az) + "°");
+                b.Margin = new Thickness(0, 0, 4, 4); b.MinWidth = 44;
+                wp.Children.Add(b);
+            }
+            side.Children.Add(U.Card("Preset", wp));
+
+            // cielo
+            lblSky = U.Lbl("", 11.5, false, Pal.Muted);
+            side.Children.Add(U.Card("Sole e Luna", lblSky, U.Row(
+                U.Check("linea grigia", S.ShowGrayline, v => { S.ShowGrayline = v; Map.Rebuild(); }),
+                U.Check("Sole/Luna", S.ShowSunMoon, v => { S.ShowSunMoon = v; Map.Refresh(); }))));
+
+            // mappa
+            Map = new AzMap { S = S, Data = Data, Hz = Hz, Margin = new Thickness(6) };
+            Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 6));
+            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 6)); Go(az, null, "mappa"); };
+            Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
+            root.Children.Add(Map);
+
+            Content = root;
+            UpdateModeButtons();
+            FillObjects();
+            UpdateRotor();
+        }
+
+        void UpdateModeButtons()
+        {
+            void Set(Button b, bool on)
+            {
+                b.Background = Pal.B(on ? Pal.Accent : Pal.Pill);
+                b.Foreground = Pal.B(on ? Pal.AccentFore : Pal.PillFore);
+                b.BorderBrush = Pal.B(on ? Pal.Accent : Pal.PillBorder);
+            }
+            Set(btnCont, S.MapMode != "mondiale"); Set(btnWorld, S.MapMode == "mondiale");
+        }
+
+        void SetMode(string m)
+        {
+            S.MapMode = m; UpdateModeButtons(); Map.Rebuild();
+            if (S.Map.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http);
+        }
+
+        // ============================================================ rotore
+
+        void ToggleConnect()
+        {
+            if (Rot.Connected) { Rot.Disconnect(); Log("rotore scollegato", true); }
+            else { Log("collego " + S.Rotor.Type + "…", true); Rot.Connect(); }
+            UpdateRotor();
+        }
+
+        void UpdateRotor()
+        {
+            if (lblAz == null) return;
+            var az = Rot.GeoAz;
+            lblAz.Text = az.HasValue ? $"{az.Value:0}°" : "---°";
+            bool hasEl = Rot.HasElevation;
+            lblEl.Text = hasEl ? (Rot.El.HasValue ? $"el {Rot.El.Value:0}°" : "el --") : "";
+            elRow.IsVisible = hasEl;
+            var (min, max, _, _) = Rot.Range;
+            string raw = Rot.RotorAz.HasValue && Math.Abs(Geo.Norm360(Rot.RotorAz.Value + S.Rotor.AzOffset) - Rot.RotorAz.Value) > 0.5 ? $" · rotore {Rot.RotorAz.Value:0}°" : "";
+            lblTarget.Text = (Rot.CommandedRotorAz.HasValue ? $"comandato {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · escursione {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · senza lettura");
+            btnConnect.Content = Rot.Connected ? "Scollega" : "Collega";
+            lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
+                                          : "rotore scollegato" + (Rot.Error != "" ? " · " + Rot.Error : "");
+            lblRotor.Foreground = Pal.B(Rot.Error != "" ? Pal.Rgb(255, 150, 120) : Rot.Connected ? Pal.Rgb(140, 230, 160) : Pal.BarMuted);
+            Map.AntennaAz = az;
+            Map.TargetAz = Rot.CommandedRotorAz.HasValue ? Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset) : null;
+            Map.Overlap = Rot.InOverlap;
+            UpdateAlert();
+            Map.Refresh();
+        }
+
+        void UpdateAlert()
+        {
+            string a = "";
+            if (Rot.InOverlap)
+            {
+                double r = Rot.RotorAz ?? Rot.CommandedRotorAz ?? 0;
+                a = $"In overlap: il rotore è a {r:0}° (oltre il giro di 360°). Al prossimo spostamento lungo scegli la direzione giusta.";
+            }
+            if (_alert != "" && (DateTime.UtcNow - _alertTime).TotalSeconds < 20) a = a == "" ? _alert : a + "\n" + _alert;
+            lblAlert.Text = a;
+            alertBox.IsVisible = a != "";
+            alertBox.Background = Pal.B(Rot.InOverlap && _alert == "" ? Pal.Orange : Pal.Red);
+        }
+
+        void Alert(string s) { _alert = s; _alertTime = DateTime.UtcNow; Log("⚠ " + s, true); UpdateAlert(); }
+
+        /// <summary>Gira l'antenna verso un azimut geografico. Settori vietati ed escursione bloccano; l'orizzonte chiuso avvisa e basta.</summary>
+        bool Go(double az, double? el, string why)
+        {
+            az = Geo.Norm360(az);
+            if (!Rot.Connected) { Alert("Rotore non collegato: premi Collega"); return false; }
+            string r = Rot.GoTo(az, el);
+            if (r != "") { Alert("Non giro verso " + U.F(az, "0") + "°: " + r); return false; }
+            _alert = "";
+            string info = $"→ {az:0}°" + (el.HasValue && Rot.HasElevation ? $" el {el.Value:0}°" : "") + $" ({why})";
+            if (S.ShowHorizon && Hz.Valid && Hz.At(az) >= S.HorizonClosedDeg)
+                info += $" · attenzione: orizzonte chiuso a {Hz.At(az):0.0}° in quella direzione";
+            Log(info, true);
+            UpdateRotor();
+            return true;
+        }
+
+        void GoTyped()
+        {
+            var a = U.Num(txtAz.Text);
+            if (!a.HasValue) { Alert("Scrivi un azimut da 0 a 360"); return; }
+            Go(a.Value, Rot.HasElevation ? U.Num(txtEl.Text) : null, "a mano");
+        }
+
+        void Nudge(double d)
+        {
+            var cur = Rot.GeoAz ?? 0;
+            Go(cur + d, null, (d > 0 ? "+" : "") + d + "°");
+        }
+
+        // ============================================================ ricerca
+
+        void SetPoint(LatLon p, double az, double km, string call, string grid)
+        {
+            _pt = p; _ptAz = az; _ptKm = km; _ptCall = call; _ptGrid = grid;
+            Map.Marker = p; Map.MarkerLabel = call != "" ? call : grid;
+            string hz = Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "";
+            string blocked = Rot.BlockedGeo(az) ? " · DENTRO UN SETTORE VIETATO" : "";
+            lblSearch.Text = $"{(call != "" ? call + " · " : "")}{grid}\n{km:0} km · az {az:0}° (lungo {Geo.Norm360(az + 180):0}°){hz}{blocked}";
+            Map.Refresh();
+        }
+
+        async void Search()
+        {
+            string q = (txtSearch.Text ?? "").Trim().ToUpperInvariant();
+            if (q == "") return;
+            if (!Locator.TryParse(S.Locator, out var me)) { Alert("Imposta il tuo locatore nelle impostazioni"); return; }
+            if ((Locator.IsValid(q) || q.Contains(',')) && Locator.TryParseAny(q, out var p))
+            {
+                SetPoint(p, Geo.Azimuth(me, p), Geo.DistKm(me, p), "", Locator.IsValid(q) ? q : Locator.FromLatLon(p.Lat, p.Lon, 6));
+                return;
+            }
+            lblSearch.Text = "cerco " + q + " nel CALL3.TXT…";
+            string path = S.Call3File;
+            string grid = await Task.Run(() => Call3.Lookup(path, q, out _));
+            if (grid == null)
+            {
+                lblSearch.Text = File.Exists(path) ? $"{q}: non trovato nel CALL3.TXT. Scrivi il locatore e premi Salva per aggiungerlo."
+                                                   : "CALL3.TXT mancante: aggiornalo da Impostazioni › Dati.";
+                _ptCall = q; _pt = null;
+                return;
+            }
+            Locator.TryParse(grid, out var pg);
+            SetPoint(pg, Geo.Azimuth(me, pg), Geo.DistKm(me, pg), q, grid);
+        }
+
+        async void SaveManual()
+        {
+            // "Salva": nominativo cercato (o scritto come "NOMINATIVO LOCATORE") e locatore
+            string t = (txtSearch.Text ?? "").Trim().ToUpperInvariant();
+            var parts = t.Split(new[] { ' ', ',', ';' }, StringSplitOptions.RemoveEmptyEntries);
+            string call = _ptCall, grid = _ptGrid;
+            if (parts.Length == 2 && Locator.IsValid(parts[1])) { call = parts[0]; grid = parts[1]; }
+            if (call == "" || !Locator.IsValid(grid)) { Alert("Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»"); return; }
+            try
+            {
+                string path = S.Call3File;
+                await Task.Run(() => Call3.SaveManual(path, call, grid));
+                Log($"CALL3.TXT: {call} = {grid} (voce a mano)", true);
+                if (Locator.TryParse(S.Locator, out var me) && Locator.TryParse(grid, out var p)) SetPoint(p, Geo.Azimuth(me, p), Geo.DistKm(me, p), call, grid);
+            }
+            catch (Exception ex) { Alert("CALL3.TXT non scritto: " + ex.Message); }
+        }
+
+        // ============================================================ inseguimento
+
+        string ModeName => cbMode.SelectedItem as string ?? "Nessuno";
+
+        void FillObjects()
+        {
+            if (cbObject == null) return;
+            string m = ModeName;
+            if (m == "Satellite")
+            {
+                cbObject.ItemsSource = Sats.All;
+                var sel = Sats.All.FirstOrDefault(x => x.Name == S.LastSatellite) ?? Sats.All.FirstOrDefault(x => x.Name.Contains("ISS"));
+                cbObject.SelectedItem = sel;
+                cbObject.IsVisible = true;
+            }
+            else if (m == "Radiosorgente")
+            {
+                cbObject.ItemsSource = Sky.Sources.Select(x => x.Name).ToList();
+                cbObject.SelectedItem = Sky.Sources.Any(x => x.Name == S.LastSource) ? S.LastSource : "Cas A";
+                cbObject.IsVisible = true;
+            }
+            else cbObject.IsVisible = false;
+            if (Sats.Status != "") Log(Sats.Status, false);
+        }
+
+        void RememberObject()
+        {
+            if (cbObject.SelectedItem is SatInfo si) S.LastSatellite = si.Name;
+            else if (cbObject.SelectedItem is string s) S.LastSource = s;
+        }
+
+        /// <summary>Posizione dell'oggetto inseguito vista dal QTH.</summary>
+        (SkyPos pos, string name) TrackTarget(DateTime now, LatLon me)
+        {
+            switch (ModeName)
+            {
+                case "Luna": return (Sky.MoonAt(now, me, S.HeightM), "Luna");
+                case "Sole": return (Sky.SunAt(now, me), "Sole");
+                case "Satellite":
+                    if (cbObject.SelectedItem is SatInfo si)
+                    {
+                        var l = Satellites.Look(si, me, S.HeightM, now);
+                        return (new SkyPos { Az = l.Az, El = l.El, Valid = l.Valid }, si.Name);
+                    }
+                    break;
+                case "Radiosorgente":
+                    var src = Sky.Sources.FirstOrDefault(x => x.Name == cbObject.SelectedItem as string);
+                    if (src != null) return (Sky.Source(src, now, me), src.Name);
+                    break;
+            }
+            return (default, "");
+        }
+
+        void TrackTick(DateTime now, LatLon me)
+        {
+            var (pos, name) = TrackTarget(now, me);
+            Map.SatSky = null; Map.SourceSky = null; Map.SatSub = null; Map.SatName = "";
+            if (!pos.Valid) { lblTrack.Text = ModeName == "Satellite" && Sats.All.Count == 0 ? "nessun TLE: premi TLE" + (Sats.Status != "" ? " · " + Sats.Status : "") : ""; if (ModeName != "Satellite") Map.SatTrack = null; return; }
+            var sb = new System.Text.StringBuilder();
+            sb.Append($"{name}: az {pos.Az:0.0}° · el {pos.El:0.0}°");
+            if (S.ShowHorizon && Hz.Valid) sb.Append($" · orizzonte {Hz.At(pos.Az):0.0}°");
+            if (ModeName == "Satellite" && cbObject.SelectedItem is SatInfo si)
+            {
+                var l = Satellites.Look(si, me, S.HeightM, now);
+                Map.SatSky = pos; Map.SatSub = l.Sub; Map.SatName = si.Name;
+                sb.Append($"\ndistanza {l.RangeKm:0} km · {l.RangeRateKmS:+0.00;-0.00} km/s");
+                if ((now - _lastPassCalc).TotalSeconds > 60)
+                {
+                    _lastPassCalc = now;
+                    Task.Run(() => Satellites.NextPass(si, me, S.HeightM, now)).ContinueWith(t => Dispatcher.UIThread.Post(() => _pass = t.Result));
+                    var track = new List<LatLon>();
+                    for (int m = -10; m <= 100; m += 1) { var sp = Satellites.SubPoint(si, now.AddMinutes(m)); if (sp.HasValue) track.Add(sp.Value); }
+                    Map.SatTrack = track;
+                }
+                if (_pass.HasValue)
+                {
+                    var p = _pass.Value;
+                    sb.Append(p.Aos <= now ? $"\nin vista fino alle {p.Los:HH:mm:ss} UTC · max {p.MaxEl:0}°"
+                                           : $"\nprossimo passaggio {p.Aos:HH:mm} UTC (az {p.AosAz:0}°) · max {p.MaxEl:0}° · fine {p.Los:HH:mm}");
+                }
+                foreach (var t in Sats.TransmittersOf(si).Take(5))
+                {
+                    sb.Append("\n" + t.Description + (t.Mode != "" ? " " + t.Mode : ""));
+                    if (t.DownlinkLow.HasValue) sb.Append($"  ↓ {Satellites.Doppler(t.DownlinkLow.Value, l.RangeRateKmS) / 1e6:0.000000}");
+                    if (t.UplinkLow.HasValue) sb.Append($"  ↑ {t.UplinkLow.Value * (1 + l.RangeRateKmS / 299792.458) / 1e6:0.000000}");
+                }
+            }
+            else Map.SatTrack = null;
+            if (ModeName == "Radiosorgente")
+            {
+                Map.SourceSky = pos; Map.SourceName = name;
+                var src = Sky.Sources.First(x => x.Name == name);
+                sb.Append($"\n{src.Kind} · {src.Flux(S.FreqMHz):0} Jy a {S.FreqMHz:0} MHz (indicativo)");
+            }
+            if (!Rot.HasElevation) sb.Append("\nrotore senza elevazione: inseguo solo in azimut");
+
+            if (chkTrack.IsChecked == true)
+            {
+                var (_, _, minEl, _) = Rot.Range;
+                if (pos.El < Math.Max(-1, minEl - 1)) sb.Append("\nsotto l'orizzonte: aspetto");
+                else if ((now - _lastTrackCmd).TotalSeconds >= Math.Max(1, S.TrackIntervalS))
+                {
+                    var cur = Rot.GeoAz;
+                    double dAz = cur.HasValue ? Math.Abs(((pos.Az - cur.Value + 540) % 360) - 180) : 999;
+                    double dEl = Rot.HasElevation && Rot.El.HasValue ? Math.Abs(pos.El - Rot.El.Value) : 0;
+                    if (dAz >= S.Rotor.TrackStepAz || dEl >= S.Rotor.TrackStepEl)
+                    {
+                        _lastTrackCmd = now;
+                        Go(pos.Az, Math.Max(0, pos.El), "inseguo " + name);
+                    }
+                }
+            }
+            lblTrack.Text = sb.ToString();
+        }
+
+        // ============================================================ comandi da altri programmi
+
+        async void OnRemote(RemoteCommand c)
+        {
+            string what = c.Stop ? "STOP" : c.Park ? "park" : c.Az.HasValue ? $"az {c.Az.Value:0}°" + (c.El.HasValue ? $" el {c.El.Value:0}°" : "") : (c.Call + " " + c.Grid).Trim();
+            lblRemote.Text = $"{DateTime.UtcNow:HH:mm:ss} {c.Source}: {what}";
+            if (!Locator.TryParse(S.Locator, out var me)) return;
+
+            // stazione scelta in un programma FT8: si mostra sempre; si gira solo se richiesto
+            if (c.Call != "" || (c.Grid != "" && !c.Az.HasValue))
+            {
+                string grid = Locator.IsValid(c.Grid) ? c.Grid : null;
+                if (grid == null && c.Call != "") { string path = S.Call3File; grid = await Task.Run(() => Call3.Lookup(path, c.Call, out _)); }
+                if (grid == null) { lblRemote.Text += " · locatore sconosciuto"; return; }
+                Locator.TryParse(grid, out var p);
+                double az = Geo.Azimuth(me, p), km = Geo.DistKm(me, p);
+                Map.Dx = p; Map.DxLabel = c.Call != "" ? c.Call : grid;
+                SetPoint(p, az, km, c.Call, grid);
+                lblRemote.Text += $" → {az:0}° {km:0} km";
+                bool follow = c.Source == "PstRotator" || S.Udp.FollowStatusFiles;   // QRA da PstRotator-UDP: si gira sempre
+                if (S.Udp.AcceptRemote && follow && Rot.Connected) Go(az, null, c.Source + " " + Map.DxLabel);
+                return;
+            }
+            if (!S.Udp.AcceptRemote) { lblRemote.Text += " (ignorato: comandi non accettati)"; return; }
+            if (c.Stop) { Rot.Stop(); Log("STOP da " + c.Source, true); return; }
+            if (c.Park) { Go(S.Rotor.ParkAz, null, "park da " + c.Source); return; }
+            if (c.Az.HasValue)
+            {
+                // flussi continui (AirScout, tracker): si muove solo oltre lo scarto d'inseguimento
+                double az = Geo.Norm360(c.Az.Value);
+                if (_lastRemoteAz.HasValue && Math.Abs(((az - _lastRemoteAz.Value + 540) % 360) - 180) < S.Rotor.TrackStepAz && !c.El.HasValue) return;
+                _lastRemoteAz = az;
+                Go(az, c.El, c.Source);
+            }
+            else if (c.El.HasValue && Rot.HasElevation && Rot.GeoAz.HasValue) Go(Rot.GeoAz.Value, c.El, c.Source);
+        }
+
+        // ============================================================ ogni secondo
+
+        void Tick()
+        {
+            var now = DateTime.UtcNow;
+            if (!Locator.TryParse(S.Locator, out var me)) { lblStatus.Text = "Imposta il tuo locatore in Impostazioni › Stazione"; return; }
+            var sun = Sky.SunAt(now, me);
+            var moon = Sky.MoonAt(now, me, S.HeightM);
+            Map.Sun = sun; Map.MoonSky = moon;
+            if (now.Second % 20 == 0 || !Map.SunSub.HasValue) { Map.SunSub = Sky.SubSolar(now); Map.MoonSub = Sky.SubLunar(now); }
+            lblSky.Text = $"Sole az {sun.Az:0}° el {sun.El:0}° · Luna az {moon.Az:0}° el {moon.El:0}°";
+            TrackTick(now, me);
+            if (S.Udp.StatusFilesEnabled) StatusFiles.Poll(S.Udp.StatusFiles.Concat(StatusFileWatcher.DefaultCandidates()));
+            UpdateAlert();
+            string udp = Udp.Active.Count > 0 ? "UDP: " + string.Join(", ", Udp.Active) : "UDP spento";
+            lblStatus.Text = $"{now:HH:mm:ss} UTC · {S.Locator} · {udp}" + (_log.Count > 0 ? " · " + _log[^1] : "");
+            Map.Refresh();
+        }
+
+        void Log(string s, bool status)
+        {
+            string line = $"{DateTime.UtcNow:HH:mm:ss} {s}";
+            _log.Add(line); if (_log.Count > 500) _log.RemoveAt(0);
+            if (status && lblStatus != null) lblStatus.Text = line;
+            try { File.AppendAllText(Path.Combine(AppSettings.DataDir, "registro.txt"), line + "\n"); } catch { }
+        }
+
+        // ============================================================ impostazioni
+
+        async void OpenSettings()
+        {
+            var w = new SettingsWindow(S, Http, Rot, Hz, _log);
+            await w.ShowDialog(this);
+            if (!w.Saved) return;
+            S.Save();
+            if (w.Horizon != null) Hz = w.Horizon;
+            Pal.Load(S.Schema);
+            bool wasConnected = Rot.Connected;
+            if (w.RotorChanged && wasConnected) { Rot.Disconnect(); Rot.Connect(); }
+            Udp.Start(S.Udp);
+            if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
+            BuildUi();
+            Map.Hz = Hz;
+            Map.Rebuild();
+            if (S.Map.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http);
+            _ = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, false);
+        }
+    }
+}

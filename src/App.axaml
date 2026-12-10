@@ -1,0 +1,31 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="YaRot.App"
+             Name="YA-ROT"
+             RequestedThemeVariant="Light">
+  <Application.Styles>
+    <FluentTheme />
+    <Style Selector="Button.pill">
+      <Setter Property="CornerRadius" Value="14"/>
+      <Setter Property="Padding" Value="12,3"/>
+    </Style>
+    <Style Selector="Button.accento:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="{TemplateBinding Background}"/>
+      <Setter Property="Foreground" Value="{TemplateBinding Foreground}"/>
+      <Setter Property="Opacity" Value="0.86"/>
+    </Style>
+    <Style Selector="Button.accento:pressed /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="{TemplateBinding Background}"/>
+      <Setter Property="Foreground" Value="{TemplateBinding Foreground}"/>
+      <Setter Property="Opacity" Value="0.72"/>
+    </Style>
+    <Style Selector="TextBox">
+      <Setter Property="MinHeight" Value="26"/>
+      <Setter Property="Padding" Value="6,3"/>
+    </Style>
+    <Style Selector="ComboBox">
+      <Setter Property="MinHeight" Value="26"/>
+      <Setter Property="Padding" Value="8,2"/>
+    </Style>
+  </Application.Styles>
+</Application>

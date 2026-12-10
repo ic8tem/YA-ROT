@@ -1,0 +1,502 @@
+// YA-ROT - mappa azimutale equidistante centrata sul QTH: terre, coste, confini, griglia dei locatori, cerchi di distanza,
+// linea grigia, lobo dell'antenna, settori vietati, orizzonte chiuso, Sole, Luna, satelliti, radiosorgenti e stazioni.
+using System.Globalization;
+using System.Runtime.InteropServices;
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Input;
+using Avalonia.Media;
+using Avalonia.Media.Imaging;
+using Avalonia.Platform;
+using Avalonia.Rendering;
+
+namespace YaRot
+{
+    public sealed class AzMap : Control, ICustomHitTest
+    {
+        public AppSettings S;
+        public MapData Data;
+        public Horizon Hz;
+
+        // stato da disegnare (lo aggiorna la finestra principale)
+        public double? AntennaAz, TargetAz;
+        public bool Overlap;
+        public LatLon? Marker; public string MarkerLabel = "";
+        public LatLon? Dx; public string DxLabel = "";
+        public LatLon? SunSub, MoonSub;
+        public SkyPos Sun, MoonSky;
+        public LatLon? SatSub; public List<LatLon> SatTrack; public string SatName = ""; public SkyPos? SatSky;
+        public SkyPos? SourceSky; public string SourceName = "";
+
+        public event Action<double, LatLon, double> Clicked;        // azimut, punto, km
+        public event Action<double, LatLon, double> DoubleClicked;
+        public event Action ZoomChanged;
+
+        AzProjection _proj;
+        string _key = "";
+        StreamGeometry _land, _coast, _borders, _grid, _graticule;
+        readonly List<(Point p, string t)> _gridLabels = new List<(Point, string)>();
+        WriteableBitmap _night;
+        DateTime _nightTime;
+        string _nightKey = "";
+        double _cx, _cy, _R;
+        string _hover = "";
+
+        public bool HitTest(Point point) => true;
+
+        public void Refresh() => InvalidateVisual();
+        public void Rebuild() { _key = ""; _nightKey = ""; InvalidateVisual(); }
+
+        public LatLon Center => Locator.TryParse(S?.Locator ?? "", out var p) ? p : new LatLon(41, 14);
+
+        // ------------------------------------------------------------ colori (dalla tavolozza di YA-NEC)
+
+        static Color Mix(Color a, Color b, double t) =>
+            Color.FromRgb((byte)(a.R + (b.R - a.R) * t), (byte)(a.G + (b.G - a.G) * t), (byte)(a.B + (b.B - a.B) * t));
+        static Color Ocean => Pal.Dark ? Mix(Pal.ChartBg, Pal.Accent, 0.14) : Mix(Pal.ChartBg, Pal.Accent, 0.16);
+        static Color LandC => Pal.Dark ? Mix(Pal.Panel3, Pal.Green, 0.12) : Mix(Pal.Panel, Pal.Green, 0.14);
+        static Color CoastC => Pal.Dark ? Mix(Pal.Muted, Pal.Fore, 0.2) : Mix(Pal.Muted, Pal.Fore, 0.25);
+
+        // ------------------------------------------------------------ geometria
+
+        void Layout(Size sz)
+        {
+            double m = 22;
+            _R = Math.Max(20, Math.Min(sz.Width, sz.Height) / 2 - m);
+            _cx = sz.Width / 2; _cy = sz.Height / 2;
+        }
+
+        Point Px(double ux, double uy) => new Point(_cx + ux * _R, _cy + uy * _R);
+
+        Point PolarPx(double az, double r) => new Point(_cx + r * Math.Sin(az * Geo.Deg), _cy - r * Math.Cos(az * Geo.Deg));
+
+        void EnsureGeometry()
+        {
+            if (S == null || Data == null) return;
+            var mp = S.Map;
+            bool world = S.MapMode == "mondiale";
+            var set = mp.HighDetail && Data.High.Loaded ? Data.High : Data.Low;
+            string key = $"{S.Locator}|{mp.RadiusKm}|{Bounds.Width}x{Bounds.Height}|{(set == Data.High ? 10 : 50)}|{set.Loaded}|{mp.Grid}|{mp.Borders}|{mp.Graticule}|{mp.GridLabels}";
+            if (key == _key) return;
+            _key = key;
+            _proj = new AzProjection(Center, world ? 20015 : mp.RadiusKm);
+            double jump = _R * (world ? 0.35 : 0.6);
+            double keepAngle = _proj.MaxAngle * 1.25;
+            _land = Polys(set.Land, true, jump, keepAngle);
+            _coast = Polys(set.Coast, false, jump, keepAngle);
+            _borders = mp.Borders ? Polys(set.Borders, false, jump, keepAngle) : null;
+            BuildGrid(mp, jump);
+            _graticule = mp.Graticule ? Graticule(10, 10, jump) : null;
+        }
+
+        StreamGeometry Polys(List<Shape> shapes, bool fill, double jump, double keepAngle)
+        {
+            var g = new StreamGeometry();
+            using (var c = g.Open())
+            {
+                c.SetFillRule(FillRule.NonZero);
+                var pts = new List<Point>();
+                foreach (var sh in shapes)
+                {
+                    int n = sh.Lat.Length;
+                    pts.Clear();
+                    bool any = false, broken = false;
+                    double lastX = 0, lastY = 0;
+                    for (int i = 0; i < n; i++)
+                    {
+                        double cang = _proj.Project(sh.Lat[i], sh.Lon[i], out double x, out double y);
+                        var p = Px(x, y);
+                        if (cang <= keepAngle) any = true;
+                        if (i > 0 && (Math.Abs(p.X - lastX) + Math.Abs(p.Y - lastY)) > jump) broken = true;
+                        pts.Add(p); lastX = p.X; lastY = p.Y;
+                    }
+                    if (!any) continue;
+                    if (fill)
+                    {
+                        if (broken || pts.Count < 3) continue;   // anello che attraversa l'antipodo: niente riempimento (restano le coste)
+                        c.BeginFigure(pts[0], true);
+                        for (int i = 1; i < pts.Count; i++) c.LineTo(pts[i]);
+                        c.EndFigure(true);
+                    }
+                    else
+                    {
+                        bool open = false;
+                        for (int i = 0; i < pts.Count; i++)
+                        {
+                            if (i > 0 && (Math.Abs(pts[i].X - pts[i - 1].X) + Math.Abs(pts[i].Y - pts[i - 1].Y)) > jump)
+                            { if (open) c.EndFigure(false); open = false; }
+                            if (!open) { c.BeginFigure(pts[i], false); open = true; }
+                            else c.LineTo(pts[i]);
+                        }
+                        if (open) c.EndFigure(false);
+                    }
+                }
+            }
+            return g;
+        }
+
+        StreamGeometry Lines(IEnumerable<List<(double lat, double lon)>> lines, double jump)
+        {
+            var g = new StreamGeometry();
+            using (var c = g.Open())
+            {
+                foreach (var l in lines)
+                {
+                    bool open = false; Point last = default;
+                    foreach (var (la, lo) in l)
+                    {
+                        double ang = _proj.Project(la, lo, out double x, out double y);
+                        var p = Px(x, y);
+                        bool vis = ang <= _proj.MaxAngle * 1.1;
+                        if (!vis || (open && (Math.Abs(p.X - last.X) + Math.Abs(p.Y - last.Y)) > jump))
+                        { if (open) c.EndFigure(false); open = false; if (!vis) continue; }
+                        if (!open) { c.BeginFigure(p, false); open = true; } else c.LineTo(p);
+                        last = p;
+                    }
+                    if (open) c.EndFigure(false);
+                }
+            }
+            return g;
+        }
+
+        StreamGeometry Graticule(double dLat, double dLon, double jump)
+        {
+            var lines = new List<List<(double, double)>>();
+            for (double lo = -180; lo < 180; lo += dLon) { var l = new List<(double, double)>(); for (double la = -90; la <= 90; la += 1) l.Add((la, lo)); lines.Add(l); }
+            for (double la = -80; la <= 80; la += dLat) { var l = new List<(double, double)>(); for (double lo = -180; lo <= 180; lo += 1) l.Add((la, lo)); lines.Add(l); }
+            return Lines(lines, jump);
+        }
+
+        void BuildGrid(MapProfile mp, double jump)
+        {
+            _gridLabels.Clear();
+            _grid = null;
+            if (mp.Grid == "nessuna") return;
+            bool squares = mp.Grid == "quadrati" && _proj.MaxAngle * Geo.R <= 7000;
+            double dLon = squares ? 2 : 20, dLat = squares ? 1 : 10, sampleStep = squares ? 0.25 : 1;
+            double la0 = -90, la1 = 90, lo0 = -180, lo1 = 180;
+            if (squares)
+            {
+                double spanLat = _proj.MaxAngle / Geo.Deg + 2;
+                la0 = Math.Max(-90, Math.Floor((Center.Lat - spanLat) / dLat) * dLat);
+                la1 = Math.Min(90, Math.Ceiling((Center.Lat + spanLat) / dLat) * dLat);
+                double cosl = Math.Cos(Math.Min(85, Math.Max(Math.Abs(la0), Math.Abs(la1))) * Geo.Deg);
+                double spanLon = Math.Min(180, spanLat / Math.Max(0.05, cosl));
+                if (spanLon < 180)
+                {
+                    lo0 = Math.Floor((Center.Lon - spanLon) / dLon) * dLon;
+                    lo1 = Math.Ceiling((Center.Lon + spanLon) / dLon) * dLon;
+                }
+            }
+            var lines = new List<List<(double, double)>>();
+            for (double lo = lo0; lo <= lo1 + 1e-9; lo += dLon)
+            { var l = new List<(double, double)>(); for (double la = la0; la <= la1 + 1e-9; la += sampleStep) l.Add((la, Wrap(lo))); lines.Add(l); }
+            for (double la = la0; la <= la1 + 1e-9; la += dLat)
+            { var l = new List<(double, double)>(); for (double lo = lo0; lo <= lo1 + 1e-9; lo += sampleStep) l.Add((la, Wrap(lo))); lines.Add(l); }
+            _grid = Lines(lines, jump);
+            if (!mp.GridLabels) return;
+            // etichette al centro delle celle abbastanza grandi
+            for (double la = la0; la < la1; la += dLat)
+                for (double lo = lo0; lo < lo1; lo += dLon)
+                {
+                    double cla = la + dLat / 2, clo = Wrap(lo + dLon / 2);
+                    double ang = _proj.Project(cla, clo, out double x, out double y);
+                    if (ang > _proj.MaxAngle * 0.97) continue;
+                    _proj.Project(la + dLat / 2, Wrap(lo + dLon), out double x2, out double y2);
+                    double w = Math.Abs(x2 - x) * _R * 2;
+                    if (w < (squares ? 30 : 22)) continue;
+                    string t = Locator.FromLatLon(cla, clo, squares ? 4 : 2);
+                    _gridLabels.Add((Px(x, y), t));
+                }
+        }
+
+        static double Wrap(double lo) => ((lo + 540) % 360) - 180;
+
+        // ------------------------------------------------------------ linea grigia
+
+        void EnsureNight()
+        {
+            if (!S.ShowGrayline || _proj == null) { _night = null; return; }
+            var now = DateTime.UtcNow;
+            string k = _key;
+            if (_night != null && k == _nightKey && (now - _nightTime).TotalSeconds < 60) return;
+            _nightKey = k; _nightTime = now;
+            const int N = 220;
+            var sub = Sky.SubSolar(now);
+            var px = new int[N * N];
+            for (int j = 0; j < N; j++)
+                for (int i = 0; i < N; i++)
+                {
+                    double ux = (i + 0.5) / N * 2 - 1, uy = (j + 0.5) / N * 2 - 1;
+                    if (ux * ux + uy * uy > 1.0) continue;
+                    _proj.Inverse(ux, uy, out var p, out _, out _);
+                    double e = Sky.SunElevationAt(sub, p.Lat, p.Lon);
+                    double a = e >= 0 ? 0 : e <= -12 ? 0.40 : 0.40 * (-e / 12.0);
+                    if (a <= 0) continue;
+                    byte A = (byte)(a * 255);
+                    byte r = (byte)(8 * a), g = (byte)(14 * a), b = (byte)(42 * a);   // premoltiplicato
+                    px[j * N + i] = (A << 24) | (r << 16) | (g << 8) | b;
+                }
+            var bmp = new WriteableBitmap(new PixelSize(N, N), new Vector(96, 96), PixelFormat.Bgra8888, AlphaFormat.Premul);
+            using (var fb = bmp.Lock())
+                for (int j = 0; j < N; j++) Marshal.Copy(px, j * N, fb.Address + j * fb.RowBytes, N);
+            _night = bmp;
+        }
+
+        // ------------------------------------------------------------ disegno
+
+        static FormattedText Txt(string s, double size, Color c, bool bold = false) =>
+            new FormattedText(s, CultureInfo.CurrentCulture, FlowDirection.LeftToRight,
+                new Typeface(FontFamily.Default, FontStyle.Normal, bold ? FontWeight.Bold : FontWeight.Normal), size, Pal.B(c));
+
+        static void DrawCentered(DrawingContext ctx, FormattedText t, Point p) =>
+            ctx.DrawText(t, new Point(p.X - t.Width / 2, p.Y - t.Height / 2));
+
+        Geometry Wedge(double az1, double az2, double r0, double r1)
+        {
+            var g = new StreamGeometry();
+            double span = Geo.Norm360(az2 - az1); if (span == 0) span = 360;
+            using (var c = g.Open())
+            {
+                if (span >= 359.9)
+                {
+                    c.BeginFigure(PolarPx(0, r1), true);
+                    c.ArcTo(PolarPx(180, r1), new Size(r1, r1), 0, false, SweepDirection.Clockwise);
+                    c.ArcTo(PolarPx(0, r1), new Size(r1, r1), 0, false, SweepDirection.Clockwise);
+                    c.EndFigure(true);
+                    return g;
+                }
+                bool large = span > 180;
+                if (r0 <= 0)
+                {
+                    c.BeginFigure(new Point(_cx, _cy), true);
+                    c.LineTo(PolarPx(az1, r1));
+                    c.ArcTo(PolarPx(az1 + span, r1), new Size(r1, r1), 0, large, SweepDirection.Clockwise);
+                }
+                else
+                {
+                    c.BeginFigure(PolarPx(az1, r0), true);
+                    c.LineTo(PolarPx(az1, r1));
+                    c.ArcTo(PolarPx(az1 + span, r1), new Size(r1, r1), 0, large, SweepDirection.Clockwise);
+                    c.LineTo(PolarPx(az1 + span, r0));
+                    c.ArcTo(PolarPx(az1, r0), new Size(r0, r0), 0, large, SweepDirection.CounterClockwise);
+                }
+                c.EndFigure(true);
+            }
+            return g;
+        }
+
+        Point? ProjPx(LatLon p, out bool inside)
+        {
+            inside = false;
+            if (_proj == null) return null;
+            double ang = _proj.Project(p.Lat, p.Lon, out double x, out double y);
+            inside = ang <= _proj.MaxAngle;
+            return Px(x, y);
+        }
+
+        public override void Render(DrawingContext ctx)
+        {
+            if (S == null) return;
+            Layout(Bounds.Size);
+            EnsureGeometry();
+            EnsureNight();
+            var disk = new EllipseGeometry(new Rect(_cx - _R, _cy - _R, 2 * _R, 2 * _R));
+            ctx.DrawGeometry(Pal.B(Ocean), null, disk);
+
+            using (ctx.PushGeometryClip(disk))
+            {
+                if (_land != null) ctx.DrawGeometry(Pal.B(LandC), null, _land);
+                if (_night != null) ctx.DrawImage(_night, new Rect(0, 0, _night.PixelSize.Width, _night.PixelSize.Height), new Rect(_cx - _R, _cy - _R, 2 * _R, 2 * _R));
+                if (_graticule != null) ctx.DrawGeometry(null, Pal.P(Pal.A(70, Pal.Muted), 0.6), _graticule);
+                if (_grid != null) ctx.DrawGeometry(null, Pal.P(Pal.A(110, Pal.Accent), 0.7), _grid);
+                if (_borders != null) ctx.DrawGeometry(null, Pal.P(Pal.A(150, Pal.Muted), 0.7, Pal.Dash), _borders);
+                if (_coast != null) ctx.DrawGeometry(null, Pal.P(CoastC, 0.9), _coast);
+                foreach (var (p, t) in _gridLabels) DrawCentered(ctx, Txt(t, 10, Pal.A(170, Pal.Accent)), p);
+
+                DrawRings(ctx);
+                DrawHorizon(ctx);
+                DrawSectors(ctx);
+                DrawLobe(ctx);
+                DrawObjects(ctx);
+            }
+
+            ctx.DrawGeometry(null, Pal.P(Pal.Border, 1.5), disk);
+            DrawRim(ctx);
+
+            // scritte in alto e in basso
+            string mode = S.MapMode == "mondiale" ? "Mondiale" : $"Continentale · {S.Map.RadiusKm:0} km";
+            ctx.DrawText(Txt(mode, 11, Pal.Muted), new Point(4, 2));
+            if (Data != null && Data.Status != "") ctx.DrawText(Txt(Data.Status, 10.5, Pal.Orange), new Point(4, 16));
+            if (_hover != "") ctx.DrawText(Txt(_hover, 11, Pal.Fore), new Point(4, Bounds.Height - 18));
+            if (Overlap)
+            {
+                var t = Txt("OVERLAP", 12, Pal.Rgb(255, 255, 255), true);
+                var r = new Rect(Bounds.Width - t.Width - 18, 4, t.Width + 12, t.Height + 4);
+                ctx.DrawRectangle(Pal.B(Pal.Orange), null, r, 6, 6);
+                ctx.DrawText(t, new Point(r.X + 6, r.Y + 2));
+            }
+        }
+
+        void DrawRings(DrawingContext ctx)
+        {
+            double maxKm = _proj.MaxAngle * Geo.R, step = Math.Max(50, S.Map.RingKm);
+            var pen = Pal.P(Pal.A(90, Pal.Muted), 0.7, Pal.Dot);
+            for (double km = step; km < maxKm - step * 0.3; km += step)
+            {
+                double r = km / maxKm * _R;
+                ctx.DrawEllipse(null, pen, new Point(_cx, _cy), r, r);
+                var t = Txt(km >= 1000 ? (km / 1000).ToString("0.#", CultureInfo.InvariantCulture) + "k" : km.ToString("0"), 9.5, Pal.A(200, Pal.Muted));
+                ctx.DrawText(t, new Point(_cx + 2, _cy - r - t.Height));
+            }
+        }
+
+        void DrawHorizon(DrawingContext ctx)
+        {
+            if (!S.ShowHorizon || Hz == null || !Hz.Valid) return;
+            int n = Hz.El.Length;
+            for (int i = 0; i < n; i++)
+            {
+                double el = Hz.El[i];
+                if (el < S.HorizonClosedDeg) continue;
+                double a = Math.Min(1, (el - S.HorizonClosedDeg) / 6 + 0.35);
+                ctx.DrawGeometry(Pal.B(Pal.A((int)(a * 170), Pal.Orange)), null, Wedge(i * Horizon.Step - Horizon.Step / 2, i * Horizon.Step + Horizon.Step / 2, _R * 0.93, _R));
+            }
+        }
+
+        void DrawSectors(DrawingContext ctx)
+        {
+            if (!S.ShowSectors) return;
+            foreach (var s in S.Sectors)
+            {
+                var g = Wedge(s.From, s.To, 0, _R);
+                ctx.DrawGeometry(Pal.B(Pal.A(48, Pal.Red)), Pal.P(Pal.A(160, Pal.Red), 1), g);
+            }
+        }
+
+        void DrawLobe(DrawingContext ctx)
+        {
+            if (TargetAz.HasValue)
+                ctx.DrawLine(Pal.P(Pal.Orange, 1.6, Pal.Dash), new Point(_cx, _cy), PolarPx(TargetAz.Value, _R));
+            if (!AntennaAz.HasValue) return;
+            double az = AntennaAz.Value;
+            if (S.ShowLobe)
+            {
+                double bw = S.BeamWidth;
+                ctx.DrawGeometry(Pal.B(Pal.A(52, Pal.Accent)), Pal.P(Pal.A(120, Pal.Accent), 1), Wedge(az - bw / 2, az + bw / 2, 0, _R));
+            }
+            var col = Overlap ? Pal.Orange : Pal.Accent;
+            ctx.DrawLine(Pal.P(col, 2.4), new Point(_cx, _cy), PolarPx(az, _R));
+            ctx.DrawEllipse(Pal.B(col), null, new Point(_cx, _cy), 4, 4);
+        }
+
+        void Dot(DrawingContext ctx, LatLon p, Color c, double r, string label)
+        {
+            var px = ProjPx(p, out bool inside);
+            if (px == null || !inside) return;
+            ctx.DrawEllipse(Pal.B(c), Pal.P(Pal.Dark ? Pal.Rgb(0, 0, 0) : Pal.Rgb(255, 255, 255), 1), px.Value, r, r);
+            if (!string.IsNullOrEmpty(label)) ctx.DrawText(Txt(label, 10.5, Pal.Fore, true), new Point(px.Value.X + r + 2, px.Value.Y - 7));
+        }
+
+        void DrawObjects(DrawingContext ctx)
+        {
+            if (S.ShowSunMoon)
+            {
+                if (SunSub.HasValue) Dot(ctx, SunSub.Value, Pal.Rgb(255, 196, 0), 6, "Sole");
+                if (MoonSub.HasValue) Dot(ctx, MoonSub.Value, Pal.Rgb(200, 200, 210), 5, "Luna");
+            }
+            if (SatTrack != null && SatTrack.Count > 1)
+            {
+                var pts = SatTrack.Select(p => ProjPx(p, out bool inside)).ToList();
+                var pen = Pal.P(Pal.A(200, Pal.Violet), 1.3);
+                for (int i = 1; i < pts.Count; i++)
+                    if (pts[i - 1].HasValue && pts[i].HasValue &&
+                        Math.Abs(pts[i].Value.X - pts[i - 1].Value.X) + Math.Abs(pts[i].Value.Y - pts[i - 1].Value.Y) < _R * 0.3)
+                        ctx.DrawLine(pen, pts[i - 1].Value, pts[i].Value);
+            }
+            if (SatSub.HasValue) Dot(ctx, SatSub.Value, Pal.Violet, 5, SatName);
+            if (Dx.HasValue)
+            {
+                var px = ProjPx(Dx.Value, out bool inside);
+                if (px != null && inside) ctx.DrawLine(Pal.P(Pal.A(150, Pal.Green), 1.2), new Point(_cx, _cy), px.Value);
+                Dot(ctx, Dx.Value, Pal.Green, 5, DxLabel);
+            }
+            if (Marker.HasValue)
+            {
+                var px = ProjPx(Marker.Value, out bool inside);
+                if (px != null && inside) ctx.DrawLine(Pal.P(Pal.A(170, Pal.Red), 1.2), new Point(_cx, _cy), px.Value);
+                Dot(ctx, Marker.Value, Pal.Red, 5, MarkerLabel);
+            }
+        }
+
+        void Tick(DrawingContext ctx, double az, Color c, string label)
+        {
+            ctx.DrawLine(Pal.P(c, 3), PolarPx(az, _R - 8), PolarPx(az, _R + 6));
+            var t = Txt(label, 9.5, c, true);
+            DrawCentered(ctx, t, PolarPx(az, _R - 16));
+        }
+
+        void DrawRim(DrawingContext ctx)
+        {
+            var pen = Pal.P(Pal.Muted, 1);
+            for (int a = 0; a < 360; a += 10)
+            {
+                bool major = a % 30 == 0;
+                ctx.DrawLine(pen, PolarPx(a, _R), PolarPx(a, _R + (major ? 6 : 3)));
+                if (major)
+                {
+                    string s = a == 0 ? "N" : a == 90 ? "E" : a == 180 ? "S" : a == 270 ? "O" : a.ToString();
+                    DrawCentered(ctx, Txt(s, 10.5, a % 90 == 0 ? Pal.Fore : Pal.Muted, a % 90 == 0), PolarPx(a, _R + 14));
+                }
+            }
+            if (S.ShowSunMoon)
+            {
+                if (Sun.Valid && Sun.El > -1) Tick(ctx, Sun.Az, Pal.Rgb(230, 170, 0), "☀");
+                if (MoonSky.Valid && MoonSky.El > -1) Tick(ctx, MoonSky.Az, Pal.Rgb(150, 150, 170), "☾");
+            }
+            if (SatSky.HasValue && SatSky.Value.El > -1) Tick(ctx, SatSky.Value.Az, Pal.Violet, "▲");
+            if (SourceSky.HasValue && SourceSky.Value.El > -1) Tick(ctx, SourceSky.Value.Az, Pal.Cyan, "✦");
+        }
+
+        // ------------------------------------------------------------ mouse
+
+        bool At(Point p, out double az, out LatLon geo, out double km)
+        {
+            az = 0; geo = default; km = 0;
+            if (_proj == null) return false;
+            double ux = (p.X - _cx) / _R, uy = (p.Y - _cy) / _R;
+            return _proj.Inverse(ux, uy, out geo, out az, out km);
+        }
+
+        protected override void OnPointerMoved(PointerEventArgs e)
+        {
+            base.OnPointerMoved(e);
+            if (At(e.GetPosition(this), out double az, out var g, out double km))
+                _hover = $"{Locator.FromLatLon(g.Lat, g.Lon, 6)} · {km:0} km · {az:0}°" + (Hz != null && Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "");
+            else _hover = "";
+            InvalidateVisual();
+        }
+
+        protected override void OnPointerExited(PointerEventArgs e) { base.OnPointerExited(e); _hover = ""; InvalidateVisual(); }
+
+        protected override void OnPointerPressed(PointerPressedEventArgs e)
+        {
+            base.OnPointerPressed(e);
+            if (!e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) return;
+            if (!At(e.GetPosition(this), out double az, out var g, out double km)) return;
+            if (e.ClickCount >= 2) DoubleClicked?.Invoke(az, g, km);
+            else Clicked?.Invoke(az, g, km);
+        }
+
+        protected override void OnPointerWheelChanged(PointerWheelEventArgs e)
+        {
+            base.OnPointerWheelChanged(e);
+            if (S == null || S.MapMode == "mondiale") return;
+            double f = e.Delta.Y > 0 ? 1 / 1.2 : 1.2;
+            S.Continental.RadiusKm = Math.Max(150, Math.Min(20015, Math.Round(S.Continental.RadiusKm * f / 50) * 50));
+            ZoomChanged?.Invoke();
+            InvalidateVisual();
+            e.Handled = true;
+        }
+    }
+}

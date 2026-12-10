@@ -1,0 +1,36 @@
+using System.Globalization;
+using Avalonia;
+
+namespace YaRot
+{
+    internal static class Program
+    {
+        [STAThread]
+        public static void Main(string[] args)
+        {
+            CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
+            AppDomain.CurrentDomain.UnhandledException += (s, e) => ErrorLog.Write("eccezione non gestita", e.ExceptionObject as Exception);
+            TaskScheduler.UnobservedTaskException += (s, e) => { ErrorLog.Write("task", e.Exception); e.SetObserved(); };
+            BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
+        }
+
+        public static AppBuilder BuildAvaloniaApp() =>
+            AppBuilder.Configure<App>().UsePlatformDetect().WithInterFont().LogToTrace();
+    }
+
+    /// <summary>Registro degli errori in Dati/errori.txt accanto al programma (mai in AppData).</summary>
+    public static class ErrorLog
+    {
+        static readonly object L = new object();
+        public static void Write(string where, Exception ex)
+        {
+            try
+            {
+                lock (L)
+                    File.AppendAllText(Path.Combine(AppSettings.DataDir, "errori.txt"),
+                        $"{DateTime.UtcNow:yyyy-MM-dd HH:mm:ss} UTC  {where}: {ex}\n\n");
+            }
+            catch { }
+        }
+    }
+}
