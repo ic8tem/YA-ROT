@@ -132,7 +132,11 @@ namespace YaRot
             {
                 if (!seen.Add(u) || seen.Count > 25) return;
                 using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(60));
-                var t = await http.GetStringAsync(u, cts.Token);
+                using var rs = await http.GetAsync(u, cts.Token);
+                // se il sito non accetta lo scaricamento da programma, si spiega come importare la pagina salvata dal browser
+                if (!rs.IsSuccessStatusCode)
+                    throw new HttpRequestException(L.F("il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»", (int)rs.StatusCode));
+                var t = await rs.Content.ReadAsStringAsync(cts.Token);
                 sb.AppendLine(t);
                 if (seen.Count > 1) return;
                 // pagine collegate che parlano di beacon, bande o liste (stesso sito)

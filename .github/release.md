@@ -1,5 +1,16 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.6.0**:
+- **beacon da 50 MHz a 47 GHz**, soprattutto dai 1296 MHz in su (elenco IARU Regione 1): finestra con mappa e filtri per banda, pallino pieno se raggiungibile e vuoto se dietro l'orizzonte del terreno o oltre la portata, un clic punta; nelle strisce i pulsanti **Zone / Beacon**; beacon personali e importazione da file (anche dalla pagina IARU salvata dal browser);
+- **rotore nord passante o sud passante** (fine corsa a Sud o a Nord): con il fine corsa a Sud da 283° a 87° si passa per il Nord, anche con i settori vietati; si sceglie nel primo avvio e in Impostazioni › Rotore;
+- **primo avvio completo**: nominativo, lingua, locatore con la quota del suolo, altezza dell'antenna, rotore (protocollo, porta, velocità, fine corsa, collegamento all'avvio), vista e tema;
+- **memorie di puntamento** personali (★, tasti 1…9), **parcheggio automatico** dopo N minuti e alla chiusura, **taratura guidata** del nord vero, dei fondi corsa e del parcheggio;
+- **N1MM Logger+ in tutte e due le direzioni**: YA-ROT rimanda la posizione dell'antenna (porta 13010);
+- **scorciatoie da tastiera** (Esc/Spazio STOP, ←/→, P, A, 1…9, B, T, M, F1), **temi notturni** «Notte rossa» e «Notte attenuata», scritte della mappa che crescono sui monitor 4K;
+- **strisce**: la verticale si regola in larghezza, altezza e posizione come l'orizzontale; ridimensionamento senza la cornice di Windows e posizione calcolata con la scala della finestra, così la striscia resta dentro l'area utile e non finisce sotto la barra delle applicazioni; zone su due colonne e orologio sempre visibile;
+- **zone**: le spunte nelle impostazioni ora valgono anche se prima era scelto l'elenco completo;
+- **file di log** in Dati/log (uno al giorno): avvio, schermi e scala, posizione delle strisce, clic, puntamenti, impostazioni, errori; si apre dal tasto destro della striscia o da Impostazioni › Registro.
+
 **Novità della 0.5.0**:
 - **aggiornamento automatico con avviso**: YA-ROT controlla da solo su GitHub se c'è una versione nuova. Su Windows scarica il setup, lo controlla con l'impronta SHA-256 e la **firma digitale** (ECDSA P-256) e chiede «Installa adesso / Più tardi»: il setup aggiorna in silenzio e riapre il programma; impostazioni e dati restano. Su Linux (archivio tar.gz) sostituisce i file e la versione nuova parte al prossimo avvio; su Mac e con i pacchetti di sistema avvisa con il collegamento ai download. Si spegne in Impostazioni › Dati, dove c'è anche «Controlla adesso».
 - **corretto il clic su «Mappa» dalla striscia che chiudeva il programma** (segnalato con un video su Windows 10 4K): la procedura di avvio ripartiva quando la finestra con la mappa tornava visibile. Ora il programma si chiude solo con «Chiudi YA-ROT», × o chiudendo la finestra principale; una prova automatica (avvio con la striscia, clic su Mappa) gira a ogni compilazione.
