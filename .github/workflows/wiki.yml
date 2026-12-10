@@ -30,6 +30,11 @@ jobs:
           ls -la pub/YA-ROT/Dati/schermate || true
           cat pub/YA-ROT/Dati/schermate/errore.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
+          # prova: avvio normale con la striscia e clic su Mappa (segnalazione di un utente)
+          rm -f pub/YA-ROT/Dati/YA-ROT.json pub/YA-ROT/Dati/errori.txt
+          timeout 120 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-mappa; echo "uscita: $?"
+          cat pub/YA-ROT/Dati/prova-mappa.txt 2>/dev/null || echo "prova-mappa.txt mancante"
+          cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || echo "nessun errore"
       - uses: actions/upload-artifact@v4
         with:
           name: schermate

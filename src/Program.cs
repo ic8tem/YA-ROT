@@ -12,7 +12,8 @@ namespace YaRot
             AppDomain.CurrentDomain.UnhandledException += (s, e) => ErrorLog.Write("eccezione non gestita", e.ExceptionObject as Exception);
             TaskScheduler.UnobservedTaskException += (s, e) => { ErrorLog.Write("task", e.Exception); e.SetObserved(); };
             MainWindow.Screenshots = args.Contains("--schermate");   // immagini per README e wiki (Dati/schermate), poi si chiude
-            Instance.Init(args, MainWindow.Screenshots);             // più istanze sullo stesso PC
+            MainWindow.TestMapSwitch = args.Contains("--prova-mappa");
+            Instance.Init(args, MainWindow.Screenshots || MainWindow.TestMapSwitch);             // più istanze sullo stesso PC
             BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
         }
 

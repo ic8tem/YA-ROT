@@ -92,7 +92,17 @@ namespace YaRot
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
+                if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
                 if (!Screenshots && S.View != "mappa") ShowStrip();
+                if (TestMapSwitch)
+                {
+                    await Task.Delay(4000);
+                    File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), "striscia aperta, clic su Mappa\n");
+                    ShowMapWindow(false);
+                    await Task.Delay(4000);
+                    File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), $"dopo 4 s: finestra visibile={IsVisible}, larghezza={Bounds.Width}\n");
+                    (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
+                }
                 var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
                 timer.Tick += (_, _) => Tick();
                 timer.Start();
@@ -859,6 +869,7 @@ namespace YaRot
         // ============================================================ immagini per README e wiki (--schermate)
 
         public static bool Screenshots;
+        public static bool TestMapSwitch;   // --prova-mappa: avvio normale con la striscia, poi clic su Mappa (prova automatica)
 
         static async Task Shot(Visual v, string dir, string name)
         {
