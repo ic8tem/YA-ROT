@@ -63,6 +63,21 @@ namespace YaRot
             }
         }
 
+        /// <summary>
+        /// Prosistel con overlap: il controllore dice sempre 0…359; YA-ROT ricostruisce il giro dalle letture successive
+        /// (passando per lo 0 verso destra si entra nell'overlap, 360…360+overlap). Al collegamento si parte dal primo giro.
+        /// </summary>
+        double Unwrap(double raw)
+        {
+            int ov = _s.Rotor.ProsistelOverlap;
+            if (!_s.Rotor.Type.StartsWith("Prosistel") || ov <= 0 || raw < 0 || raw > 360.5) return raw;
+            if (!RotorAz.HasValue) return raw;
+            double prev = RotorAz.Value, d = ((raw - Geo.Norm360(prev)) % 360 + 540) % 360 - 180;   // passo più breve
+            double u = prev + d;
+            if (u < -0.5 || u > 360 + ov + 2) u = raw;   // fuori escursione: la lettura del controllore ha ragione
+            return u;
+        }
+
         public bool BlockedGeo(double geoAz) => _s.Sectors.Any(x => x.Contains(geoAz));
 
         /// <summary>
@@ -164,7 +179,7 @@ namespace YaRot
                     var p = _r.Read();
                     if (p.HasValue)
                     {
-                        RotorAz = p.Value.Az; El = p.Value.El; LastRead = DateTime.UtcNow; fails = 0;
+                        RotorAz = Unwrap(p.Value.Az); El = p.Value.El; LastRead = DateTime.UtcNow; fails = 0;
                         if (Error != "") Error = "";
                         Changed?.Invoke();
                     }

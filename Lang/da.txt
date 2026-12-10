@@ -199,3 +199,262 @@ Misure di serie della striscia	Bjælkens standardstørrelse
 Chiudi YA-ROT	Luk YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Vandret bjælke: højde og bredde (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Højde 80 til 260 px; bredde 0 = hele skærmen. Kan også ændres ved at trække i kanterne (dobbeltklik på en kant = standardstørrelse); bjælken flyttes ved at trække den
+personali	personlige
+nessun beacon: premi «Aggiorna elenco»	ingen fyr: tryk på «Opdater listen»
+{0} beacon	{0} fyr
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	webstedet svarede {0}: åbn siden i browseren, gem den og brug «Importér fil…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	ingen fyr genkendt på siden: angiv en anden adresse eller importér en fil
+{0} beacon scaricati	{0} fyr hentet
+Scarico l'elenco delle città (Natural Earth)…	Henter listen over byer (Natural Earth)…
+Elenco delle città non disponibile: {0}	Listen over byer er ikke tilgængelig: {0}
+rotctld: collegato {0}	rotctld: forbundet {0}
+rotctld: scollegato {0}	rotctld: afbrudt {0}
+spento durante le prove automatiche	slået fra under automatiske tests
+lo controlla la prima istanza di YA-ROT	kontrolleres af den første forekomst af YA-ROT
+aggiornamento automatico spento nelle impostazioni	automatisk opdatering slået fra i indstillingerne
+hai già l'ultima versione ({0})	du har allerede den nyeste version ({0})
+aggiornato: l'ultima versione è la {0} ({1})	opdateret: den nyeste version er {0} ({1})
+versione {0} disponibile su {1}	version {0} tilgængelig på {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	version {0}: pakkens kontrolsum eller signatur mangler, installeres ikke
+scarico la versione {0} ({1})	henter version {0} ({1})
+pacchetto troppo grande, non si scarica	pakken er for stor, hentes ikke
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	version {0}: SHA-256-kontrolsummen afviger, pakken kasseret
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	version {0}: UGYLDIG SIGNATUR, pakken kasseret
+versione {0} scaricata e controllata (firma valida): pronta da installare	version {0} hentet og kontrolleret (gyldig signatur): klar til installation
+controllo non riuscito: {0}	kontrollen mislykkedes: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub svarer ikke ({0}): prøver igen kl. {1}
+il setup scaricato è cambiato: scartato	den hentede installation er ændret: kasseret
+aggiornato da {0} a {1} il {2}	opdateret fra {0} til {1} den {2}
+installazione avviata: {0}	installation startet: {0}
+il setup non è partito: {0}	installationen startede ikke: {0}
+riavvio non riuscito: {0}	genstart mislykkedes: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	version {0} installeret: YA-ROT lukkes og åbnes igen
+installazione della {0} non riuscita, rimessa la {1}: {2}	installation af {0} mislykkedes, {1} gendannet: {2}
+Europa	Europa
+Nord America	Nordamerika
+Sud America	Sydamerika
+Africa	Afrika
+Asia	Asien
+Oceania	Oceanien
+nord passante	gennem nord
+Raggio {0} km (rotellina)	Radius {0} km (musehjul)
+Beacon	Fyr
+Cerca nominativo o locatore	Søg kaldesignal eller lokator
+solo raggiungibili	kun rækkevidde
+entro	inden for
+Aggiorna elenco	Opdater listen
+scarico l'elenco…	henter listen…
+elenco non scaricato	listen ikke hentet
+Importa file…	Importér fil…
+Importa beacon (CSV, testo o pagina HTML)	Importér fyr (CSV, tekst eller HTML-side)
+{0} beacon importati nei personali	{0} fyr importeret til den personlige liste
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU Region 1-liste, 50 MHz … 47 GHz
+Bande	Bånd
+Punta	Peg
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Tom liste: tryk på «Opdater listen» eller importér en fil.
+Nessun beacon con questi filtri.	Ingen fyr med disse filtre.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klik på et fyr på kortet eller i listen; «Peg» drejer antennen.
+orizzonte	horisont
+dietro l'orizzonte o oltre la portata tipica	bag horisonten eller uden for normal rækkevidde
+Locatore	Lokator
+Oriz.	Hor.
+taratura del rotore	kalibrering af rotoren
+Calcola	Beregn
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotoren læser ikke sin position: forbind den (der skal være en styreenhed, der svarer).
+Il Sole è sotto l'orizzonte	Solen er under horisonten
+La Luna è sotto l'orizzonte	Månen er under horisonten
+Scrivi il riferimento (locatore o azimut)	Indtast referencen (lokator eller azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Reference {0:0.0}° · læst {1:0.0}° · foreslået korrektion {2:+0.0;-0.0;0.0}° (nu {3:+0.0;-0.0;0.0}°)
+Applica	Anvend
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimutkorrektion gemt: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Geografisk nord
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Peg antennen præcist mod referencen (signalmaksimum for et fyr, skygge eller solstøj for solen), og tryk så på «Beregn».
+Riferimento	Reference
+Escursione in uso: {0:0}…{1:0}°	Drejeområde i brug: {0:0}…{1:0}°
+2. Fondi corsa	2. Endestop
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Kør rotoren til et endestop med styreenhedens knapper og aflæs azimutten ovenfor; er det virkelige område anderledes, så skriv det i Indstillinger › Grænser og horisont og fjern fluebenet ved «Drejeområde fra driveren».
+Apri i limiti	Åbn grænserne
+Parcheggio attuale: {0:0.0}°	Nuværende parkeringsposition: {0:0.0}°
+3. Parcheggio	3. Parkering
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Positionen antennen står i, når du ikke bruger den (vind, nat, når programmet lukkes).
+Usa la posizione attuale	Brug den nuværende position
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: læst {0:0.0}° · med korrektion {1:0.0}°
+Rotore: posizione non letta	Rotor: position ikke læst
+Azimut scritto	Indtastet azimut
+Rotori	Rotorer
+Memorie	Hukommelser
+È disponibile YA-ROT {0}	YA-ROT {0} er tilgængelig
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Hentet og kontrolleret (gyldig signatur). Installationen lukker YA-ROT og åbner det opdateret igen; indstillinger og data bevares.
+Installa adesso	Installér nu
+YA-ROT {0} installato	YA-ROT {0} installeret
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT lukkes og åbnes opdateret igen; indstillinger og data bevares.
+Riavvia adesso	Genstart nu
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	På dette system opdateres manuelt: åbn downloadsiden.
+Apri la pagina	Åbn siden
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Ny hukommelse: punktet valgt på kortet eller antennens nuværende azimut (højreklik på en hukommelse for at fjerne den)
+Beacon…	Fyr…
+Beacon 50 MHz … 47 GHz (B)	Fyr 50 MHz … 47 GHz (B)
+Taratura…	Kalibrering…
+Taratura guidata del rotore (T)	Guidet kalibrering af rotoren (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld lytter på TCP-port {0}
+(la 4533 la usa il rotore)	(4533 bruges af rotoren)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Kan flyttes rundt på skærmen (samme størrelse, uden at hægte sig fast til kanterne)
+Vuoi anche la finestra ancorata a lato dello schermo?	Vil du også have vinduet forankret i siden af skærmen?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	En kompakt bjælke altid øverst med azimut, zoner og hukommelser; kortet forbliver hovedvinduet.
+Sì, verticale	Ja, lodret
+Sì, orizzontale	Ja, vandret
+No, solo la mappa	Nej, kun kortet
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	For at oprette en hukommelse skal du vælge et punkt på kortet eller forbinde rotoren
+memoria aggiunta: ★ {0} ({1})	hukommelse tilføjet: ★ {0} ({1})
+memoria tolta: ★ {0}	hukommelse fjernet: ★ {0}
+tasto destro: togli	højreklik: fjern
+Togli la memoria «{0}»	Fjern hukommelsen «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Hukommelse «{0}»: indtast en azimut eller en lokator
+parcheggio dopo {0} minuti di fermo	parkering efter {0} minutters stilstand
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipol 20 m
+Verticale nord	Vertikal nord
+Verticale sud	Vertikal syd
+Blocco TX	TX-spærre
+Preamp 144	Forforstærker 144
+Memorie e altro	Hukommelser og mere
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Hvis du indtaster den, gælder denne værdi, også selv om terrænhøjden er kendt; tom = terræn (Copernicus) + antenne over jorden
+Per i flussi indicativi delle radiosorgenti	Til radiokildernes vejledende flux
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Sidevinduet flyttes frit rundt på skærmen (samme størrelse, uden at hægte sig fast til kanterne)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Bjælkerne fylder under 15% af en 1366×768-skærm og ligger altid øverst
+Con la mappa, anche la finestra a lato	Med kortet også sidevinduet
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Kun med visningen «Vindue med kortet»: bjælken forbliver åben ved siden af kortet
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = hele verden; ændres også med musehjulet på skiven
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikon med azimutten i meddelelsesområdet (Windows), statusområdet (Linux) eller menulinjen (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Op til 4 antenner på samme rotor. Forskydningen er vinklen, som antennen er drejet i forhold til rotorens retning (0…359°): en dipol monteret 120° fra yagien har forskydning 120. «Peg med» vælger antennen, der peges med.
+Antenna 1 (riferimento del rotore)	Antenne 1 (rotorens reference)
+Antenna {0}	Antenne {0}
+offset°	forskydning°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Fra cty.dat (AD1C) efter kaldesignal; uden kaldesignal fra lokatorens position
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Genkendt: {0}. Zonerne på dit kontinent kommer i den regionale række, de andre blandt DX; resten i «Andre zoner…».
+Mostra le città della mia nazione come pillole	Vis byerne i mit land som knapper
+Automatica (dal locatore)	Automatisk (fra lokatoren)
+Città della mia nazione	Byer i mit land
+Quante (le più popolose)	Hvor mange (de mest folkerige)
+Nazione	Land
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Listen over byer (Natural Earth) hentes ved første brug.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Genkendt fra lokatoren: {0}. Byer nærmere end 25 km fra stationen vises ikke.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; til elevation B (Combi-Track) eller E (separat D-enhed)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 for D-modellerne, 10 for Combi-Track (tiendedele grader)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib bruger 997; driverens kommentarer nævner 977 (blødt stop) og 999 (hurtigt): tjek i styreenhedens manual
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokoller omskrevet fra Hamlib-driverne; med «rotctld» kan enhver rotor, som Hamlib understøtter, bruges
+Fine corsa	Endestop
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Rotorer med én omdrejning (360°): med endestop i nord går vejen fra 283° til 87° via syd; med endestop i syd («gennem nord») via nord. Det gælder for forbudte sektorer og den valgte vej
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Sand azimut = læst + korrektion (skævt monteret antenne, rotorens nord forskudt)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Under følgning (månen, satellitter, AirScout…) bevæger rotoren sig kun, når afvigelsen overstiger disse værdier
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	To generelle opsætninger af azimutkortet, valgt med knapperne øverst. Med musehjulet ændres radius for det kontinentale.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Høj detalje (Natural Earth 1:10M, ca. 25 MB, hentes én gang)
+Distanza dal centro al bordo della mappa	Afstand fra midten til kortets kant
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Felter (JN) eller kvadrater (JN70); kvadrater tegnes op til ca. 7000 km radius
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Drejeområde fra rotordriveren (som Hamlib; med rotctld angiver den konfigurerede rotor det)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geografiske grader fra…til med uret. En kommando mod en forbudt sektor, eller som skulle krydse den, afvises med en advarsel.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Højder fra Copernicus DEM GLO-90 (ESA) via Open-Meteo, inden for 50 km, standardrefraktion. Programmet advarer, når du peger mod en lukket horisont, men forhindrer dig ikke i at dreje.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Meddelelser <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, forespørgsler AZ? og EL? (svar på port+1): bruges af mange logprogrammer, trackere og SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	I AirScout: Options › Track › UDP «AirScout» (port 9872) eller «Win-Test» (9871). YA-ROT følger fly også uden elevationsrotor
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: vælg under Options › Track UDP-udgangen «AirScout» eller «Win-Test» og slå tracking til: YA-ROT drejer i azimut også uden elevationsmodul.
+Server rotctld (Hamlib)	rotctld-server (Hamlib)
+Accetta anche dagli altri PC della rete	Acceptér også fra andre pc'er på netværket
+Controllo esterno rotctld (TCP)	Ekstern styring via rotctld (TCP)
+Porta TCP	TCP-port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG og andre Hamlib-programmer ser YA-ROT som en rotctld-rotor: de læser positionen og styrer den
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	I Gpredict: Edit › Preferences › Interfaces › Rotators, vært localhost (eller denne pc's adresse), port 4533. I andre programmer vælges Hamlib-rotoren «NET rotctl» (model 2).
+Trovati: {0}	Fundet: {0}
+nessuno per ora	ingen endnu
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	For at dele porten med andre programmer bruges en multicast-adresse, for eksempel 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Filerne wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) findes automatisk i den midlertidige mappe; for MSHV tilføjes stien til dens mshv_status.txt her.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (netværk, som i PstRotator), UDP port 12345, USB 9600 baud; Modbus til generiske RTU/TCP-kort
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) eller 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Dem fra kortets webside (fra fabrikken admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenne: relæet slår til, når du peger med den antenne. Sektor: det slår til, når azimutten ligger i sektoren. Bånd: det slår til med frekvensen læst fra FT8-programmerne. TX: sendespærre, mens rotoren drejer.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	én pr. linje: navn ; azimut eller lokator\nM. Faito-broen ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Retningshukommelser
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★-knapper på kortet og i bjælkerne, før zonerne; tasterne 1…9 henter de ni første. Målet er en azimut i grader eller en lokator (op til 10 tegn).
+Parcheggia alla chiusura di YA-ROT	Parkér når YA-ROT lukkes
+Parcheggio automatico	Automatisk parkering
+Dopo minuti di fermo (0 = mai)	Efter minutters stilstand (0 = aldrig)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Ikke under følgning; parkeringspositionen vælges under Rotor eller i den guidede kalibrering
+Taratura guidata…	Guidet kalibrering…
+Invia la posizione dell'antenna a N1MM Logger+	Send antennens position til N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ i begge retninger
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM styrer YA-ROT på porten i Indstillinger › UDP og FT8; her sender YA-ROT hvert sekund den læste azimut tilbage, som rotorserveren i N1MM (standardport 13010).
+Indirizzo e porta	Adresse og port
+Nome del rotore in N1MM	Rotorens navn i N1MM
+Mappa grande e monitor 4K	Stort kort og 4K-skærme
+Grandezza delle scritte (×)	Tekststørrelse (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automatisk; teksten vokser allerede med vinduet, her tilføjes en faktor fra 0.7 til 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Listens adresse (tom = IARU Region 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Personlige fyr tilføjes i Dati/beacon-personali.csv (kaldesignal;MHz;lokator;noter) eller med «Importér fil…» i fyrvinduet.
+Apri la finestra dei beacon	Åbn fyrvinduet
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Samme kilder som LIVETROPOVHF og MSHV-IC8TEM: WSJT-X Improved, EME-CALL3 fra W7GJ, grid_data.bin fra JTDX, plus linjerne fra den tidligere fil. Manuelle linjer og blokkene fra LIVETROPOVHF/NBMODES bliver øverst. Du kan bruge CALL3.TXT fra LIVETROPOVHF ved at angive stien her.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Standard: CelesTraks gruppe «amateur»; frekvenserne kommer fra SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Søg selv efter nye versioner og giv mig besked
+Aggiornamento	Opdatering
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Installeret version: {0}. I Windows hentes den nye installation, kontrolleres med kontrolsum og digital signatur og installeres efter din bekræftelse; indstillinger og data bevares.
+Controlla adesso	Tjek nu
+Pagina dei download	Downloadside
+Tutti i file stanno in {0} (mai in AppData).	Alle filer ligger i {0} (aldrig i AppData).
+Apri il file di log	Åbn logfilen
+Dati/log, un file al giorno	Dati/log, én fil pr. dag
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Seneste meddelelser (nyeste øverst); hele loggen ligger i Dati/registro.txt.
+Striscia orizzontale	Vandret bjælke
+Striscia verticale	Lodret bjælke
+Finestra con la mappa	Vindue med kortet
+Nessuna	Ingen
+Orizzontale	Vandret
+Le più popolose (di serie)	De mest folkerige (standard)
+Elenco completo di capitali e città (per es. 50 MHz)	Fuldstændig liste over hovedstæder og byer (f.eks. 50 MHz)
+Le mie zone (spunta qui sotto)	Mine zoner (sæt flueben nedenfor)
+Sud passante (fine corsa a Nord, di serie)	Gennem syd (endestop i nord, standard)
+Nord passante (fine corsa a Sud)	Gennem nord (endestop i syd)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Kortets midte og punktet, som azimut, månen, solen og satellitter beregnes fra. Med 10 tegn er positionen præcis til ca. 20 m: nyttigt til at pege med parabolantenner
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Terrænhøjde fra Copernicus DEM GLO-90 (ESA, 90 m) via Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Antennens højde (elektrisk centrum) over terrænet
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenne i {0:0} m over havet, indtastet manuelt: denne værdi gælder (for månen og satellitter)
+Posizione e antenna	Position og antenne
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Indtast din lokator: programmet læser terrænhøjden ved dit QTH fra Copernicus DEM. Angiv derefter, hvor højt over jorden antennen sidder.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Rotorer med én omdrejning (360°): med endestop i syd («gennem nord») går vejen fra 283° til 87° via nord
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Øvrige detaljer (ID, elevation, rotctld, grænser) findes i Indstillinger › Rotor.
+Aspetto	Udseende
+Taratura del rotore	Kalibrering af rotoren
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Ingen fyr: åbn «Fyr» for at hente listen eller ændre filtrene
+Nessuna città: attivale in Impostazioni › Zone	Ingen byer: slå dem til i Indstillinger › Zoner
+Città	Byer
+Imp.	Indst.
+Sposta la striscia sull'altro bordo dello schermo	Flyt bjælken til skærmens anden kant
+Finestra dei beacon (B)	Fyrvindue (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Ny hukommelse: punktet valgt på kortet eller den nuværende azimut (højreklik på en hukommelse for at fjerne den)
+Chiaro	Lys
+Notte	Nat
+Nero	Sort
+Pastello azzurro	Pastel himmelblå
+Pastello arancione	Pastel orange
+Pastello acquamarina	Pastel akvamarin
+Pastello verde	Pastel grøn
+Pastello rosa	Pastel lyserød
+Pastello lilla	Pastel lilla
+Pastello indaco	Pastel indigo
+Pastello marrone	Pastel brun
+Scia meteorica	Meteorspor
+Chiaro (IP-TRX-CTRL)	Lys (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Nat (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Sort (IP-TRX-CTRL)
+Blu	Blå
+Viola	Violet
+Verde	Grøn
+Notte rossa (shack)	Rød nat (shack)
+Notte attenuata	Dæmpet nat
+Finestra dei beacon…	Fyrvindue…
+Nascondi la striscia	Skjul bjælken
+Mostra la striscia	Vis bjælken
+Impostazioni…	Indstillinger…
+aggiornamento	opdatering
+nessuno per ora	ingen endnu

@@ -199,3 +199,262 @@ Misure di serie della striscia	Sjálfgefin stærð randar
 Chiudi YA-ROT	Loka YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Lárétt rönd: hæð og breidd (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Hæð 80 til 260 px; breidd 0 = allur skjárinn. Einnig stillt með því að draga brúnir randarinnar (tvísmella á brún = sjálfgefið); röndin er færð með því að draga hana
+personali	persónulegir
+nessun beacon: premi «Aggiorna elenco»	engir vitar: ýttu á «Uppfæra lista»
+{0} beacon	{0} vitar
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	vefurinn svaraði {0}: opnaðu síðuna í vafranum, vistaðu hana og notaðu «Flytja inn skrá…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	engir vitar þekktust á síðunni: gefðu upp annað vistfang eða fluttu inn skrá
+{0} beacon scaricati	{0} vitum hlaðið niður
+Scarico l'elenco delle città (Natural Earth)…	Hleð niður lista yfir borgir (Natural Earth)…
+Elenco delle città non disponibile: {0}	Listi yfir borgir ekki tiltækur: {0}
+rotctld: collegato {0}	rotctld: tengt {0}
+rotctld: scollegato {0}	rotctld: aftengt {0}
+spento durante le prove automatiche	óvirkt í sjálfvirkum prófunum
+lo controlla la prima istanza di YA-ROT	fyrsta tilvik YA-ROT athugar þetta
+aggiornamento automatico spento nelle impostazioni	sjálfvirk uppfærsla slökkt í stillingum
+hai già l'ultima versione ({0})	þú ert nú þegar með nýjustu útgáfuna ({0})
+aggiornato: l'ultima versione è la {0} ({1})	uppfært: nýjasta útgáfan er {0} ({1})
+versione {0} disponibile su {1}	útgáfa {0} fáanleg á {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	útgáfa {0}: gátsumma eða undirskrift pakkans vantar, ekki sett upp
+scarico la versione {0} ({1})	hleð niður útgáfu {0} ({1})
+pacchetto troppo grande, non si scarica	pakkinn er of stór, ekki hlaðið niður
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	útgáfa {0}: SHA-256-gátsumma önnur, pakka hent
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	útgáfa {0}: ÓGILD UNDIRSKRIFT, pakka hent
+versione {0} scaricata e controllata (firma valida): pronta da installare	útgáfa {0} sótt og athuguð (gild undirskrift): tilbúin til uppsetningar
+controllo non riuscito: {0}	athugun mistókst: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub svarar ekki ({0}): reyni aftur kl. {1}
+il setup scaricato è cambiato: scartato	niðurhalaða uppsetningin hefur breyst: hent
+aggiornato da {0} a {1} il {2}	uppfært úr {0} í {1} þann {2}
+installazione avviata: {0}	uppsetning hafin: {0}
+il setup non è partito: {0}	uppsetningin fór ekki í gang: {0}
+riavvio non riuscito: {0}	endurræsing mistókst: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	útgáfa {0} sett upp: YA-ROT lokast og opnast aftur
+installazione della {0} non riuscita, rimessa la {1}: {2}	uppsetning {0} mistókst, {1} endurheimt: {2}
+Europa	Evrópa
+Nord America	Norður-Ameríka
+Sud America	Suður-Ameríka
+Africa	Afríka
+Asia	Asía
+Oceania	Eyjaálfa
+nord passante	um norður
+Raggio {0} km (rotellina)	Radíus {0} km (músarhjól)
+Beacon	Vitar
+Cerca nominativo o locatore	Leita að kallmerki eða reitarnúmeri
+solo raggiungibili	aðeins náanlegir
+entro	innan
+Aggiorna elenco	Uppfæra lista
+scarico l'elenco…	hleð niður listanum…
+elenco non scaricato	listanum ekki hlaðið niður
+Importa file…	Flytja inn skrá…
+Importa beacon (CSV, testo o pagina HTML)	Flytja inn vita (CSV, texti eða HTML-síða)
+{0} beacon importati nei personali	{0} vitar fluttir inn í persónulega listann
+elenco IARU Regione 1, 50 MHz … 47 GHz	listi IARU Svæði 1, 50 MHz … 47 GHz
+Bande	Bönd
+Punta	Beina
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Tómur listi: ýttu á «Uppfæra lista» eða fluttu inn skrá.
+Nessun beacon con questi filtri.	Engir vitar með þessum síum.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Smelltu á vita á kortinu eða í listanum; «Beina» snýr loftnetinu.
+orizzonte	sjóndeildarhringur
+dietro l'orizzonte o oltre la portata tipica	handan sjóndeildarhrings eða utan venjulegrar drægni
+Locatore	Reitarnúmer
+Oriz.	Sjóndh.
+taratura del rotore	kvörðun snúningsins
+Calcola	Reikna
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Snúningurinn les ekki stöðu sína: tengdu hann (stýring sem svarar er nauðsynleg).
+Il Sole è sotto l'orizzonte	Sólin er undir sjóndeildarhring
+La Luna è sotto l'orizzonte	Tunglið er undir sjóndeildarhring
+Scrivi il riferimento (locatore o azimut)	Sláðu inn viðmiðið (reitarnúmer eða stefnuhorn)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Viðmið {0:0.0}° · lesið {1:0.0}° · tillaga að leiðréttingu {2:+0.0;-0.0;0.0}° (nú {3:+0.0;-0.0;0.0}°)
+Applica	Nota
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Leiðrétting stefnuhorns vistuð: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Hánorður
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Beindu loftnetinu nákvæmlega að viðmiðinu (hámarksmerki fyrir vita, skuggi eða sólarsuð fyrir sólina) og ýttu svo á «Reikna».
+Riferimento	Viðmið
+Escursione in uso: {0:0}…{1:0}°	Snúningssvið í notkun: {0:0}…{1:0}°
+2. Fondi corsa	2. Endastopp
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Færðu snúninginn að endastoppi með hnöppum stýringarinnar og lestu stefnuhornið hér að ofan; ef raunverulegt svið er annað, skráðu það í Stillingar › Mörk og sjóndeildarhringur og hakaðu úr «Svið frá reklinum».
+Apri i limiti	Opna mörkin
+Parcheggio attuale: {0:0.0}°	Núverandi hvíldarstaða: {0:0.0}°
+3. Parcheggio	3. Hvíldarstaða
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Staðan sem loftnetið er í þegar þú notar það ekki (vindur, nótt, þegar forritinu er lokað).
+Usa la posizione attuale	Nota núverandi stöðu
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Snúningur: lesið {0:0.0}° · með leiðréttingu {1:0.0}°
+Rotore: posizione non letta	Snúningur: staða ekki lesin
+Azimut scritto	Slegið stefnuhorn
+Rotori	Snúningar
+Memorie	Minni
+È disponibile YA-ROT {0}	YA-ROT {0} er fáanlegt
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Sótt og athugað (gild undirskrift). Uppsetningin lokar YA-ROT og opnar það aftur uppfært; stillingar og gögn haldast.
+Installa adesso	Setja upp núna
+YA-ROT {0} installato	YA-ROT {0} sett upp
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT lokast og opnast aftur uppfært; stillingar og gögn haldast.
+Riavvia adesso	Endurræsa núna
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Á þessu kerfi er uppfært handvirkt: opnaðu niðurhalssíðuna.
+Apri la pagina	Opna síðuna
+az°	stefna°
+el°	hæð°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nýtt minni: punkturinn sem valinn er á kortinu eða núverandi stefnuhorn loftnetsins (hægrismelltu á minni til að fjarlægja það)
+Beacon…	Vitar…
+Beacon 50 MHz … 47 GHz (B)	Vitar 50 MHz … 47 GHz (B)
+Taratura…	Kvörðun…
+Taratura guidata del rotore (T)	Leiðsögð kvörðun snúningsins (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld hlustar á TCP-gátt {0}
+(la 4533 la usa il rotore)	(snúningurinn notar 4533)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Má færa um skjáinn (sama stærð, festist ekki við brúnirnar)
+Vuoi anche la finestra ancorata a lato dello schermo?	Viltu líka gluggann festan við hlið skjásins?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Þétt rönd alltaf efst með stefnuhorni, svæðum og minnum; kortið er áfram aðalglugginn.
+Sì, verticale	Já, lóðrétt
+Sì, orizzontale	Já, lárétt
+No, solo la mappa	Nei, aðeins kortið
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Til að búa til minni skaltu velja punkt á kortinu eða tengja snúninginn
+memoria aggiunta: ★ {0} ({1})	minni bætt við: ★ {0} ({1})
+memoria tolta: ★ {0}	minni fjarlægt: ★ {0}
+tasto destro: togli	hægrismellur: fjarlægja
+Togli la memoria «{0}»	Fjarlægja minnið «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Minni «{0}»: sláðu inn stefnuhorn eða reitarnúmer
+parcheggio dopo {0} minuti di fermo	hvíldarstaða eftir {0} mínútna kyrrstöðu
+Yagi 144	Yagi 144
+Dipolo 20 m	Tvískaut 20 m
+Verticale nord	Lóðrétt norður
+Verticale sud	Lóðrétt suður
+Blocco TX	TX-lás
+Preamp 144	Formagnari 144
+Memorie e altro	Minni og fleira
+auto {0}	sjálfv. {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Ef þú slærð það inn gildir þetta gildi, jafnvel þótt landhæðin sé þekkt; autt = land (Copernicus) + loftnet yfir jörðu
+Per i flussi indicativi delle radiosorgenti	Fyrir áætlað flæði útvarpsuppsprettnanna
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Hliðarglugginn færist frjálst um skjáinn (sama stærð, festist ekki við brúnirnar)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Randirnar taka minna en 15% af 1366×768-skjá og eru alltaf efst
+Con la mappa, anche la finestra a lato	Með kortinu líka hliðarglugginn
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Aðeins með sýninni «Gluggi með kortinu»: röndin er áfram opin við hlið kortsins
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = allur heimurinn; einnig breytt með músarhjólinu á skífunni
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Tákn með stefnuhorninu á tilkynningasvæðinu (Windows), stöðusvæðinu (Linux) eða valmyndastikunni (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Allt að 4 loftnet á sama snúningi. Hliðrunin er hornið sem loftnetinu er snúið miðað við stefnu snúningsins (0…359°): tvískaut sett 120° frá yagi-loftnetinu hefur hliðrun 120. «Beina með» velur loftnetið sem er beint.
+Antenna 1 (riferimento del rotore)	Loftnet 1 (viðmið snúningsins)
+Antenna {0}	Loftnet {0}
+offset°	hliðrun°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Úr cty.dat (AD1C) eftir kallmerki; án kallmerkis eftir staðsetningu reitarnúmersins
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Þekkt: {0}. Svæði heimsálfu þinnar fara í svæðisröðina, hin í DX; afgangurinn í «Önnur svæði…».
+Mostra le città della mia nazione come pillole	Sýna borgir lands míns sem hnappa
+Automatica (dal locatore)	Sjálfvirkt (eftir reitarnúmerinu)
+Città della mia nazione	Borgir lands míns
+Quante (le più popolose)	Hversu margar (fjölmennustu)
+Nazione	Land
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Listi yfir borgir (Natural Earth) er sóttur við fyrstu notkun.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Þekkt eftir reitarnúmerinu: {0}. Borgir nær en 25 km frá stöðinni eru ekki sýndar.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = stefnuhorn; fyrir hæðarhorn B (Combi-Track) eða E (sérstök D-eining)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 fyrir D-gerðirnar, 10 fyrir Combi-Track (tíundu hlutar úr gráðu)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib notar 997; athugasemdir rekilsins nefna 977 (mjúkt stopp) og 999 (hratt): athugaðu í handbók stýringarinnar
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Samskiptareglur endurskrifaðar úr reklum Hamlib; með «rotctld» má nota hvaða snúning sem Hamlib styður
+Fine corsa	Endastopp
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Snúningar með einum hring (360°): með endastopp í norðri fer leiðin frá 283° til 87° um suður; með endastopp í suðri («um norður») um norður. Skiptir máli fyrir bönnuð svið og valda leið
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Raunstefna = lesið + leiðrétting (loftnet skakkt fest, norður snúningsins hliðrað)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Við eftirfylgni (tungl, gervihnettir, AirScout…) hreyfist snúningurinn aðeins þegar frávikið fer yfir þessi gildi
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Tvær almennar stillingar stefnukortsins, valdar með hnöppunum efst. Með músarhjólinu breytist radíus meginlandskortsins.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Mikil smáatriði (Natural Earth 1:10M, um 25 MB, sótt einu sinni)
+Distanza dal centro al bordo della mappa	Fjarlægð frá miðju að brún kortsins
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Reitir (JN) eða ferningar (JN70); ferningar eru teiknaðir upp að um 7000 km radíus
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Snúningssvið frá rekli snúningsins (eins og Hamlib; með rotctld gefur stillti snúningurinn það upp)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Landfræðilegar gráður frá…til réttsælis. Skipun í átt að bönnuðu sviði, eða sem þyrfti að fara yfir það, er hafnað með viðvörun.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Hæðir úr Copernicus DEM GLO-90 (ESA) um Open-Meteo, innan 50 km, stöðluð ljósbrot. Forritið varar þig við þegar þú beinir þangað sem sjóndeildarhringurinn er lokaður, en hindrar þig ekki í að snúa.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Skilaboð <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, fyrirspurnir AZ? og EL? (svar á gátt+1): notað af mörgum dagbókarforritum, rakningarforritum og SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	Í AirScout: Options › Track › UDP «AirScout» (gátt 9872) eða «Win-Test» (9871). YA-ROT fylgir flugvélum líka án hæðarsnúnings
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: veldu í Options › Track UDP-úttakið «AirScout» eða «Win-Test» og kveiktu á tracking: YA-ROT snýr í stefnuhorni líka án hæðareiningar.
+Server rotctld (Hamlib)	rotctld-þjónn (Hamlib)
+Accetta anche dagli altri PC della rete	Taka líka við frá öðrum tölvum á netinu
+Controllo esterno rotctld (TCP)	Ytri stýring um rotctld (TCP)
+Porta TCP	TCP-gátt
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG og önnur Hamlib-forrit sjá YA-ROT sem rotctld-snúning: þau lesa stöðuna og stýra honum
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Í Gpredict: Edit › Preferences › Interfaces › Rotators, hýsill localhost (eða vistfang þessarar tölvu), gátt 4533. Í öðrum forritum veldu Hamlib-snúninginn «NET rotctl» (gerð 2).
+Trovati: {0}	Fundið: {0}
+nessuno per ora	ekkert enn
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Til að deila gáttinni með öðrum forritum notaðu fjölvarpsvistfang, til dæmis 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Skrárnar wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) finnast sjálfkrafa í bráðabirgðamöppunni; fyrir MSHV bættu hér við slóð mshv_status.txt.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (net, eins og í PstRotator), UDP gátt 12345, USB 9600 baud; Modbus fyrir almenn RTU/TCP-kort
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, gátt 80 (WEB) eða 12345 (UDP); Modbus TCP: gátt 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Þau á vefsíðu kortsins (frá framleiðanda admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Loftnet: liðinn kveikir þegar þú beinir með því loftneti. Svið: hann kveikir þegar stefnuhornið fellur innan sviðsins. Bönd: hann kveikir eftir tíðninni sem lesin er úr FT8-forritum. TX: sendilás meðan snúningurinn snýst.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	eitt í línu: nafn ; stefnuhorn eða reitarnúmer\nM. Faito-brúin ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Stefnuminni
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★-hnappar á kortinu og í röndunum, á undan svæðunum; lyklarnir 1…9 kalla fram fyrstu níu. Markmiðið er stefnuhorn í gráðum eða reitarnúmer (allt að 10 stafir).
+Parcheggia alla chiusura di YA-ROT	Setja í hvíldarstöðu þegar YA-ROT lokast
+Parcheggio automatico	Sjálfvirk hvíldarstaða
+Dopo minuti di fermo (0 = mai)	Eftir mínútur í kyrrstöðu (0 = aldrei)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Ekki meðan á eftirfylgni stendur; hvíldarstaðan er valin í Snúningur eða í leiðsögðu kvörðuninni
+Taratura guidata…	Leiðsögð kvörðun…
+Invia la posizione dell'antenna a N1MM Logger+	Senda stöðu loftnetsins til N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ í báðar áttir
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM stýrir YA-ROT á gáttinni í Stillingar › UDP og FT8; hér sendir YA-ROT lesna stefnuhornið til baka á hverri sekúndu, eins og snúningsþjónn N1MM (sjálfgefin gátt 13010).
+Indirizzo e porta	Vistfang og gátt
+Nome del rotore in N1MM	Nafn snúningsins í N1MM
+Mappa grande e monitor 4K	Stórt kort og 4K-skjáir
+Grandezza delle scritte (×)	Leturstærð (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = sjálfvirkt; letrið stækkar nú þegar með glugganum, hér bætist við stuðull frá 0.7 til 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Vistfang listans (autt = IARU Svæði 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Persónulegum vitum er bætt við í Dati/beacon-personali.csv (kallmerki;MHz;reitarnúmer;athugasemdir) eða með «Flytja inn skrá…» í vitaglugganum.
+Apri la finestra dei beacon	Opna vitagluggann
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Sömu heimildir og LIVETROPOVHF og MSHV-IC8TEM: WSJT-X Improved, EME-CALL3 frá W7GJ, grid_data.bin frá JTDX, auk færslna úr fyrri skránni. Handvirkar færslur og blokkir LIVETROPOVHF/NBMODES haldast efst. Þú getur notað CALL3.TXT frá LIVETROPOVHF með því að skrá slóð hennar hér.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Sjálfgefið: hópurinn «amateur» hjá CelesTrak; tíðnirnar koma úr SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Leita sjálft að nýjum útgáfum og láta mig vita
+Aggiornamento	Uppfærsla
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Uppsett útgáfa: {0}. Á Windows er nýja uppsetningin sótt, athuguð með gátsummu og stafrænni undirskrift og sett upp eftir staðfestingu þína; stillingar og gögn haldast.
+Controlla adesso	Athuga núna
+Pagina dei download	Niðurhalssíða
+Tutti i file stanno in {0} (mai in AppData).	Allar skrár eru í {0} (aldrei í AppData).
+Apri il file di log	Opna annálsskrána
+Dati/log, un file al giorno	Dati/log, ein skrá á dag
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Nýjustu skilaboð (nýjust efst); allur annállinn er í Dati/registro.txt.
+Striscia orizzontale	Lárétt rönd
+Striscia verticale	Lóðrétt rönd
+Finestra con la mappa	Gluggi með kortinu
+Nessuna	Engin
+Orizzontale	Lárétt
+Le più popolose (di serie)	Fjölmennustu (sjálfgefið)
+Elenco completo di capitali e città (per es. 50 MHz)	Heildarlisti yfir höfuðborgir og borgir (t.d. 50 MHz)
+Le mie zone (spunta qui sotto)	Mín svæði (hakaðu við hér að neðan)
+Sud passante (fine corsa a Nord, di serie)	Um suður (endastopp í norðri, sjálfgefið)
+Nord passante (fine corsa a Sud)	Um norður (endastopp í suðri)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Miðja kortsins og punkturinn sem stefnuhorn, tungl, sól og gervihnettir eru reiknuð frá. Með 10 stöfum er staðsetningin nákvæm upp á um 20 m: gagnlegt til að beina diskum
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Landhæð úr Copernicus DEM GLO-90 (ESA, 90 m) um Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Hæð loftnetsins (rafmagnsmiðja) yfir jörðu
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	loftnet í {0:0} m yfir sjávarmáli, slegið inn handvirkt: þetta gildi gildir (fyrir tungl og gervihnetti)
+Posizione e antenna	Staðsetning og loftnet
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Sláðu inn reitarnúmerið þitt: forritið les landhæðina við QTH-ið þitt úr Copernicus DEM. Tilgreindu svo hversu hátt yfir jörðu loftnetið er.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Snúningar með einum hring (360°): með endastopp í suðri («um norður») fer leiðin frá 283° til 87° um norður
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Aðrar upplýsingar (ID, hæðarhorn, rotctld, mörk) eru í Stillingar › Snúningur.
+Aspetto	Útlit
+Taratura del rotore	Kvörðun snúningsins
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Engir vitar: opnaðu «Vitar» til að sækja listann eða breyta síunum
+Nessuna città: attivale in Impostazioni › Zone	Engar borgir: kveiktu á þeim í Stillingar › Svæði
+Città	Borgir
+Imp.	Still.
+Sposta la striscia sull'altro bordo dello schermo	Færa röndina að hinni brún skjásins
+Finestra dei beacon (B)	Vitagluggi (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nýtt minni: punkturinn sem valinn er á kortinu eða núverandi stefnuhorn (hægrismelltu á minni til að fjarlægja það)
+Chiaro	Ljóst
+Notte	Nótt
+Nero	Svart
+Pastello azzurro	Pastel himinblátt
+Pastello arancione	Pastel appelsínugult
+Pastello acquamarina	Pastel blágrænt
+Pastello verde	Pastel grænt
+Pastello rosa	Pastel bleikt
+Pastello lilla	Pastel lillablátt
+Pastello indaco	Pastel indígó
+Pastello marrone	Pastel brúnt
+Scia meteorica	Loftsteinaslóð
+Chiaro (IP-TRX-CTRL)	Ljóst (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Nótt (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Svart (IP-TRX-CTRL)
+Blu	Blátt
+Viola	Fjólublátt
+Verde	Grænt
+Notte rossa (shack)	Rauð nótt (shack)
+Notte attenuata	Dempuð nótt
+Finestra dei beacon…	Vitagluggi…
+Nascondi la striscia	Fela röndina
+Mostra la striscia	Sýna röndina
+Impostazioni…	Stillingar…
+aggiornamento	uppfærsla
+nessuno per ora	ekkert enn

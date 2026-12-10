@@ -65,7 +65,8 @@ namespace YaRot
         const byte STX = 0x02, CR = 0x0D;
         public ProsistelRotor(RotorSettings s) : base(s) { }
         public override string Name => "Prosistel";
-        public override (double, double, double, double) Range => (0, 360, 0, 90);
+        // con l'overlap del controllore l'escursione va da 0 a 360 + overlap (YA-ROT segue il giro dalle letture successive)
+        public override (double, double, double, double) Range => (0, 360 + Math.Max(0, S.ProsistelOverlap), 0, 90);
         char IdAz => string.IsNullOrEmpty(S.ProsistelIdAz) ? 'A' : char.ToUpperInvariant(S.ProsistelIdAz[0]);
         char IdEl => string.IsNullOrEmpty(S.ProsistelIdEl) ? 'B' : char.ToUpperInvariant(S.ProsistelIdEl[0]);
         double Mult => S.ProsistelMult <= 0 ? 1 : S.ProsistelMult;
@@ -106,7 +107,7 @@ namespace YaRot
 
         public override void Set(double az, double? el)
         {
-            Tx(IdAz, "G" + F0(az * Mult));
+            Tx(IdAz, "G" + F0(Geo.Norm360(az) * Mult));   // il controllore vuole 0…359 e gestisce da sé l'overlap
             if (HasElevation && el.HasValue) Tx(IdEl, "G" + F0(el.Value * Mult));
         }
 

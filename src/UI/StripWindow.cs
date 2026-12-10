@@ -540,7 +540,7 @@ namespace YaRot
             var tgt = M.CommandedAntennaAz;
             lblTarget.Text = tgt.HasValue ? $"→ {tgt.Value:0.0}°" + (S.Antenna.Offset != 0 && rot.GeoAz.HasValue ? $" · rotore {rot.GeoAz.Value:0}°" : "") : "";
             var (min, max, _, _) = rot.Range;
-            lblRotor.Text = rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (rot.Error != "" ? " · " + rot.Error : "") : L.T("rotore scollegato") + (rot.Error != "" ? " · " + rot.Error : "");
+            lblRotor.Text = rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (S.Rotor.Type.StartsWith("Prosistel") && S.Rotor.ProsistelOverlap <= 0 ? " · " + L.T("overlap: impostalo in Rotore") : "") + (rot.Error != "" ? " · " + rot.Error : "") : L.T("rotore scollegato") + (rot.Error != "" ? " · " + rot.Error : "");
             lblRotor.Foreground = Pal.B(rot.Error != "" ? Pal.Red : rot.Connected ? Pal.Green : Pal.Muted);
             string alert = M.AlertText;
             overlap.IsVisible = alert != "";

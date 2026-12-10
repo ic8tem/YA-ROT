@@ -41,6 +41,7 @@ namespace YaRot
         public string ProsistelIdAz = "A", ProsistelIdEl = "B";
         public double ProsistelMult = 1;    // 1 modelli D, 10 Combi-Track
         public int ProsistelStop = 997;
+        public int ProsistelOverlap = 0;     // 0.7.0: overlap impostato nel controllore Prosistel (°); il controllore legge e accetta 0…359 e sceglie lui il giro
         // rotctld (Hamlib in rete)
         public string Host = "127.0.0.1";
         public int TcpPort = 4533;
