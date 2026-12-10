@@ -199,3 +199,272 @@ Misure di serie della striscia	الحجم الافتراضي للشريط
 Chiudi YA-ROT	إغلاق YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	الشريط الأفقي: الارتفاع والعرض (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	الارتفاع من 80 إلى 260 px؛ العرض 0 = الشاشة كلها. يمكن أيضًا سحب حواف الشريط (نقر مزدوج على الحافة = الافتراضي)، ويُنقل الشريط بسحبه
+personali	شخصية
+nessun beacon: premi «Aggiorna elenco»	لا توجد منارات: اضغط «تحديث القائمة»
+{0} beacon	{0} منارة
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	ردّ الموقع بـ {0}: افتح الصفحة في المتصفح واحفظها ثم استخدم «استيراد ملف…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	لم يُتعرّف على أي منارة في الصفحة: أدخل عنوانًا آخر أو استورد ملفًا
+{0} beacon scaricati	تم تنزيل {0} منارة
+Scarico l'elenco delle città (Natural Earth)…	جارٍ تنزيل قائمة المدن (Natural Earth)…
+Elenco delle città non disponibile: {0}	قائمة المدن غير متاحة: {0}
+rotctld: collegato {0}	rotctld: متصل {0}
+rotctld: scollegato {0}	rotctld: مفصول {0}
+spento durante le prove automatiche	متوقف أثناء الاختبارات التلقائية
+lo controlla la prima istanza di YA-ROT	تتحقق منه أول نسخة من YA-ROT
+aggiornamento automatico spento nelle impostazioni	التحديث التلقائي متوقف في الإعدادات
+hai già l'ultima versione ({0})	لديك أحدث إصدار بالفعل ({0})
+aggiornato: l'ultima versione è la {0} ({1})	محدَّث: أحدث إصدار هو {0} ({1})
+versione {0} disponibile su {1}	الإصدار {0} متاح على {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	الإصدار {0}: بصمة الحزمة أو توقيعها مفقود، لن يُثبَّت
+scarico la versione {0} ({1})	جارٍ تنزيل الإصدار {0} ({1})
+pacchetto troppo grande, non si scarica	الحزمة كبيرة جدًا، لن تُنزَّل
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	الإصدار {0}: بصمة SHA-256 مختلفة، رُفضت الحزمة
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	الإصدار {0}: توقيع غير صالح، رُفضت الحزمة
+versione {0} scaricata e controllata (firma valida): pronta da installare	تم تنزيل الإصدار {0} والتحقق منه (توقيع صالح): جاهز للتثبيت
+controllo non riuscito: {0}	فشل التحقق: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub لا يستجيب ({0}): إعادة المحاولة عند {1}
+il setup scaricato è cambiato: scartato	تغيّر برنامج الإعداد المنزَّل: رُفض
+aggiornato da {0} a {1} il {2}	تم التحديث من {0} إلى {1} في {2}
+installazione avviata: {0}	بدأ التثبيت: {0}
+il setup non è partito: {0}	لم يبدأ برنامج الإعداد: {0}
+riavvio non riuscito: {0}	فشلت إعادة التشغيل: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	تم تثبيت الإصدار {0}: يُغلق YA-ROT ثم يُفتح من جديد
+installazione della {0} non riuscita, rimessa la {1}: {2}	فشل تثبيت {0}، أُعيد {1}: {2}
+Europa	أوروبا
+Nord America	أمريكا الشمالية
+Sud America	أمريكا الجنوبية
+Africa	أفريقيا
+Asia	آسيا
+Oceania	أوقيانوسيا
+nord passante	مرور عبر الشمال
+Raggio {0} km (rotellina)	نصف القطر {0} كم (عجلة الفأرة)
+Beacon	المنارات
+Cerca nominativo o locatore	ابحث عن نداء أو محدِّد موقع
+solo raggiungibili	القابلة للوصول فقط
+entro	ضمن
+Aggiorna elenco	تحديث القائمة
+scarico l'elenco…	جارٍ تنزيل القائمة…
+elenco non scaricato	لم تُنزَّل القائمة
+Importa file…	استيراد ملف…
+Importa beacon (CSV, testo o pagina HTML)	استيراد منارات (CSV أو نص أو صفحة HTML)
+{0} beacon importati nei personali	تم استيراد {0} منارة إلى القائمة الشخصية
+elenco IARU Regione 1, 50 MHz … 47 GHz	قائمة IARU المنطقة 1، 50 MHz … 47 GHz
+Bande	النطاقات
+Punta	توجيه
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	القائمة فارغة: اضغط «تحديث القائمة» أو استورد ملفًا.
+Nessun beacon con questi filtri.	لا توجد منارات بهذه المرشحات.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	انقر منارة على الخريطة أو في القائمة؛ «توجيه» يدير الهوائي.
+orizzonte	الأفق
+dietro l'orizzonte o oltre la portata tipica	خلف الأفق أو أبعد من المدى المعتاد
+Locatore	محدِّد الموقع
+Oriz.	أفق
+taratura del rotore	معايرة الدوّار
+Calcola	احسب
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	الدوّار لا يقرأ موضعه: صِله (يلزم متحكم يستجيب).
+Il Sole è sotto l'orizzonte	الشمس تحت الأفق
+La Luna è sotto l'orizzonte	القمر تحت الأفق
+Scrivi il riferimento (locatore o azimut)	اكتب المرجع (محدِّد موقع أو سمت)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	المرجع {0:0.0}° · المقروء {1:0.0}° · التصحيح المقترح {2:+0.0;-0.0;0.0}° (الآن {3:+0.0;-0.0;0.0}°)
+Applica	تطبيق
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	حُفظ تصحيح السمت: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. الشمال الحقيقي
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	وجّه الهوائي بدقة نحو المرجع (أقصى إشارة للمنارة، أو الظل أو ضجيج الشمس للشمس)، ثم اضغط «احسب».
+Riferimento	المرجع
+Escursione in uso: {0:0}…{1:0}°	مدى الدوران المستخدم: {0:0}…{1:0}°
+2. Fondi corsa	2. نهايات الحركة
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	أوصل الدوّار إلى نهاية الحركة بأزرار المتحكم واقرأ السمت أعلاه؛ إن كان المدى الحقيقي مختلفًا فاكتبه في الإعدادات › الحدود والأفق بعد إلغاء «المدى من المشغّل».
+Apri i limiti	فتح الحدود
+Parcheggio attuale: {0:0.0}°	موضع الركن الحالي: {0:0.0}°
+3. Parcheggio	3. الركن
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	الموضع الذي يبقى فيه الهوائي حين لا تستخدمه (رياح، ليل، إغلاق البرنامج).
+Usa la posizione attuale	استخدم الموضع الحالي
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	الدوّار: المقروء {0:0.0}° · مع التصحيح {1:0.0}°
+Rotore: posizione non letta	الدوّار: لم يُقرأ الموضع
+Azimut scritto	السمت المكتوب
+Rotori	الدوّارات
+Memorie	الذاكرات
+È disponibile YA-ROT {0}	YA-ROT {0} متاح
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	تم التنزيل والتحقق (توقيع صالح). يُغلق التثبيت YA-ROT ثم يفتحه محدَّثًا؛ تبقى الإعدادات والبيانات.
+Installa adesso	ثبّت الآن
+YA-ROT {0} installato	تم تثبيت YA-ROT {0}
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	يُغلق YA-ROT ثم يُفتح محدَّثًا؛ تبقى الإعدادات والبيانات.
+Riavvia adesso	أعد التشغيل الآن
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	على هذا النظام يكون التحديث يدويًا: افتح صفحة التنزيلات.
+Apri la pagina	افتح الصفحة
+az°	سمت°
+el°	ارتفاع°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	ذاكرة جديدة: النقطة المختارة على الخريطة أو السمت الحالي للهوائي (انقر بزر الفأرة الأيمن على ذاكرة لحذفها)
+Beacon…	المنارات…
+Beacon 50 MHz … 47 GHz (B)	المنارات 50 MHz … 47 GHz (B)
+Taratura…	المعايرة…
+Taratura guidata del rotore (T)	معايرة موجَّهة للدوّار (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld يستمع على منفذ TCP {0}
+(la 4533 la usa il rotore)	(المنفذ 4533 يستخدمه الدوّار)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	يمكن تحريكها على الشاشة (الحجم نفسه، دون التصاق بالحواف)
+Vuoi anche la finestra ancorata a lato dello schermo?	هل تريد أيضًا النافذة المثبتة على جانب الشاشة؟
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	شريط مضغوط دائمًا في المقدمة يعرض السمت والمناطق والذاكرات؛ تبقى الخريطة النافذة الرئيسية.
+Sì, verticale	نعم، عمودي
+Sì, orizzontale	نعم، أفقي
+No, solo la mappa	لا، الخريطة فقط
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	لإنشاء ذاكرة اختر نقطة على الخريطة أو صِل الدوّار
+memoria aggiunta: ★ {0} ({1})	أضيفت ذاكرة: ★ {0} ({1})
+memoria tolta: ★ {0}	حُذفت ذاكرة: ★ {0}
+tasto destro: togli	زر الفأرة الأيمن: حذف
+Togli la memoria «{0}»	احذف الذاكرة «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	الذاكرة «{0}»: اكتب سمتًا أو محدِّد موقع
+parcheggio dopo {0} minuti di fermo	الركن بعد {0} دقيقة من التوقف
+Yagi 144	Yagi 144
+Dipolo 20 m	ثنائي القطب 20 م
+Verticale nord	عمودي شمال
+Verticale sud	عمودي جنوب
+Blocco TX	منع الإرسال TX
+Preamp 144	مضخم أولي 144
+Memorie e altro	الذاكرات وغيرها
+auto {0}	تلقائي {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	إن كتبتها فهذه القيمة هي المعتمدة، حتى لو كان ارتفاع الأرض معروفًا؛ فارغ = الأرض (Copernicus) + الهوائي فوق الأرض
+Per i flussi indicativi delle radiosorgenti	للتدفقات التقريبية للمصادر الراديوية
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	تتحرك النافذة الجانبية بحرية على الشاشة (الحجم نفسه، دون التصاق بالحواف)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	تشغل الأشرطة أقل من 15% من شاشة 1366×768 وتبقى دائمًا في المقدمة
+Con la mappa, anche la finestra a lato	مع الخريطة، النافذة الجانبية أيضًا
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	فقط مع عرض «نافذة مع الخريطة»: يبقى الشريط مفتوحًا بجانب الخريطة
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = العالم كله؛ يتغير أيضًا بعجلة الفأرة على القرص
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	أيقونة بالسمت في منطقة الإشعارات (Windows) أو منطقة الحالة (Linux) أو شريط القوائم (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	حتى 4 هوائيات على الدوّار نفسه. الإزاحة هي الزاوية التي أُدير بها الهوائي بالنسبة لاتجاه الدوّار (0…359°): ثنائي قطب مركّب على 120° من الياغي إزاحته 120. «وجّه بـ» يختار الهوائي الموجَّه.
+Antenna 1 (riferimento del rotore)	الهوائي 1 (مرجع الدوّار)
+Antenna {0}	الهوائي {0}
+offset°	الإزاحة°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	من cty.dat (AD1C) حسب النداء؛ دون نداء حسب موضع محدِّد الموقع
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	تم التعرّف: {0}. تذهب مناطق قارتك إلى الصف الإقليمي، والأخرى إلى DX؛ والباقي في «مناطق أخرى…».
+Mostra le città della mia nazione come pillole	اعرض مدن بلدي كأزرار
+Automatica (dal locatore)	تلقائي (من محدِّد الموقع)
+Città della mia nazione	مدن بلدي
+Quante (le più popolose)	كم عددها (الأكثر سكانًا)
+Nazione	البلد
+L'elenco delle città (Natural Earth) si scarica al primo uso.	تُنزَّل قائمة المدن (Natural Earth) عند أول استخدام.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	تم التعرّف من محدِّد الموقع: {0}. لا تُعرض المدن الأقرب من 25 كم إلى المحطة.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = السمت؛ للارتفاع B (Combi-Track) أو E (وحدة D منفصلة)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 لطُرز D، و10 لـ Combi-Track (أعشار الدرجة)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	يستخدم Hamlib القيمة 997؛ تذكر تعليقات المشغّل 977 (توقف لطيف) و999 (سريع): تحقق من دليل المتحكم
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	بروتوكولات أعيدت كتابتها من مشغّلات Hamlib؛ مع «rotctld» يمكن استخدام أي دوّار يدعمه Hamlib
+Fine corsa	نهاية الحركة
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	دوّارات الدورة الواحدة (360°): مع نهاية الحركة في الشمال يمر الطريق من 283° إلى 87° عبر الجنوب؛ ومع نهاية الحركة في الجنوب («مرور عبر الشمال») عبر الشمال. يهم ذلك للقطاعات الممنوعة والطريق المختار
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	السمت الحقيقي = المقروء + التصحيح (هوائي مركّب مائلًا، شمال الدوّار مُزاح)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	أثناء التتبع (القمر، الأقمار الصناعية، AirScout…) لا يتحرك الدوّار إلا عندما يتجاوز الفرق هذه القيم
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	إعدادان عامان للخريطة السمتية يُختاران بالأزرار في الأعلى. عجلة الفأرة تغيّر نصف قطر الخريطة القارية.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	تفاصيل عالية (Natural Earth 1:10M، نحو 25 ميغابايت تُنزَّل مرة واحدة)
+Distanza dal centro al bordo della mappa	المسافة من المركز إلى حافة الخريطة
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	حقول (JN) أو مربعات (JN70)؛ تُرسم المربعات حتى نصف قطر نحو 7000 كم
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	المدى من مشغّل الدوّار (مثل Hamlib؛ مع rotctld يحدده الدوّار المضبوط)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	درجات جغرافية من…إلى باتجاه عقارب الساعة. يُرفض مع تحذير أي أمر نحو قطاع ممنوع أو يستلزم عبوره.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	ارتفاعات من Copernicus DEM GLO-90 (ESA) عبر Open-Meteo، ضمن 50 كم، انكسار قياسي. ينبهك البرنامج حين توجّه حيث الأفق مغلق، لكنه لا يمنعك من الدوران.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	رسائل <PST><AZIMUTH>…</AZIMUTH></PST>، <ELEVATION>، <STOP>، <QRA>، واستعلامات AZ? وEL? (الرد على المنفذ+1): تستخدمها برامج سجلات ومتتبعات كثيرة وSatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	في AirScout: Options › Track › UDP «AirScout» (المنفذ 9872) أو «Win-Test» (9871). يتبع YA-ROT الطائرات حتى دون دوّار ارتفاع
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: في Options › Track اختر مخرج UDP «AirScout» أو «Win-Test» وفعّل tracking: يدور YA-ROT في السمت حتى دون وحدة ارتفاع.
+Server rotctld (Hamlib)	خادم rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	اقبل أيضًا من الحواسيب الأخرى في الشبكة
+Controllo esterno rotctld (TCP)	تحكم خارجي عبر rotctld (TCP)
+Porta TCP	منفذ TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	ترى Gpredict وrotctl -m 2 وSatDump وLog4OM وCQRLOG وبرامج Hamlib الأخرى YA-ROT دوّارًا من نوع rotctld: تقرأ الموضع وتتحكم فيه
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	في Gpredict: Edit › Preferences › Interfaces › Rotators، المضيف localhost (أو عنوان هذا الحاسوب)، المنفذ 4533. في البرامج الأخرى اختر دوّار Hamlib «NET rotctl» (الطراز 2).
+Trovati: {0}	وُجد: {0}
+nessuno per ora	لا شيء حتى الآن
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	لمشاركة المنفذ مع برامج أخرى استخدم عنوان بث متعدد، مثلًا 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	يُبحث تلقائيًا عن ملفات wsjtx_status.txt (WSJT-X، JTDX، NBMODES-IC8TEM) في المجلد المؤقت؛ لـ MSHV أضف هنا مسار ملف mshv_status.txt الخاص به.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (شبكة، كما في PstRotator)، UDP المنفذ 12345، USB 9600 باود؛ Modbus للوحات RTU/TCP العامة
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199، المنفذ 80 (WEB) أو 12345 (UDP)؛ Modbus TCP: المنفذ 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	بيانات صفحة الويب الخاصة باللوحة (افتراضيًا admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	الهوائي: يعمل المرحّل حين توجّه بذلك الهوائي. القطاع: يعمل حين يقع السمت داخل القطاع. النطاقات: يعمل حسب التردد المقروء من برامج FT8. TX: منع الإرسال أثناء دوران الدوّار.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	واحدة في كل سطر: الاسم ; السمت أو محدِّد الموقع\nجسر M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	ذاكرات التوجيه
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	أزرار ★ على الخريطة والأشرطة قبل المناطق؛ المفاتيح 1…9 تستدعي التسع الأولى. الهدف سمت بالدرجات أو محدِّد موقع (حتى 10 أحرف).
+Parcheggia alla chiusura di YA-ROT	اركن عند إغلاق YA-ROT
+Parcheggio automatico	ركن تلقائي
+Dopo minuti di fermo (0 = mai)	بعد دقائق من التوقف (0 = أبدًا)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	ليس أثناء التتبع؛ يُختار موضع الركن في الدوّار أو في المعايرة الموجَّهة
+Taratura guidata…	المعايرة الموجَّهة…
+Invia la posizione dell'antenna a N1MM Logger+	أرسل موضع الهوائي إلى N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ في الاتجاهين
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	يتحكم N1MM في YA-ROT عبر المنفذ في الإعدادات › UDP وFT8؛ وهنا يعيد YA-ROT كل ثانية السمت المقروء، مثل خادم الدوّارات في N1MM (المنفذ الافتراضي 13010).
+Indirizzo e porta	العنوان والمنفذ
+Nome del rotore in N1MM	اسم الدوّار في N1MM
+Mappa grande e monitor 4K	خريطة كبيرة وشاشات 4K
+Grandezza delle scritte (×)	حجم النص (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = تلقائي؛ يكبر النص أصلًا مع النافذة، وهنا يضاف معامل من 0.7 إلى 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	عنوان القائمة (فارغ = IARU المنطقة 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	تُضاف المنارات الشخصية في Dati/beacon-personali.csv (النداء;MHz;محدِّد الموقع;ملاحظات) أو بـ «استيراد ملف…» في نافذة المنارات.
+Apri la finestra dei beacon	افتح نافذة المنارات
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	المصادر نفسها المستخدمة في LIVETROPOVHF وMSHV-IC8TEM: WSJT-X Improved، وCALL3 الخاص بـ EME من W7GJ، وgrid_data.bin من JTDX، إضافة إلى مدخلات الملف السابق. تبقى المدخلات اليدوية وكتل LIVETROPOVHF/NBMODES في الأعلى. يمكنك استخدام CALL3.TXT الخاص بـ LIVETROPOVHF بكتابة مساره هنا.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	الافتراضي: مجموعة «amateur» من CelesTrak؛ الترددات من SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	ابحث تلقائيًا عن الإصدارات الجديدة وأعلمني
+Aggiornamento	التحديث
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	الإصدار المثبت: {0}. على Windows يُنزَّل برنامج الإعداد الجديد ويُتحقق منه بالبصمة والتوقيع الرقمي ويُثبَّت بعد تأكيدك؛ تبقى الإعدادات والبيانات.
+Controlla adesso	تحقق الآن
+Pagina dei download	صفحة التنزيلات
+Tutti i file stanno in {0} (mai in AppData).	كل الملفات موجودة في {0} (وليس في AppData أبدًا).
+Apri il file di log	افتح ملف السجل
+Dati/log, un file al giorno	Dati/log، ملف واحد لكل يوم
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	آخر الرسائل (الأحدث في الأعلى)؛ السجل الكامل في Dati/registro.txt.
+Striscia orizzontale	شريط أفقي
+Striscia verticale	شريط عمودي
+Finestra con la mappa	نافذة مع الخريطة
+Nessuna	لا شيء
+Orizzontale	أفقي
+Le più popolose (di serie)	الأكثر سكانًا (افتراضي)
+Elenco completo di capitali e città (per es. 50 MHz)	قائمة كاملة بالعواصم والمدن (مثلًا 50 MHz)
+Le mie zone (spunta qui sotto)	مناطقي (ضع علامة أدناه)
+Sud passante (fine corsa a Nord, di serie)	مرور عبر الجنوب (نهاية الحركة في الشمال، افتراضي)
+Nord passante (fine corsa a Sud)	مرور عبر الشمال (نهاية الحركة في الجنوب)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	مركز الخريطة والنقطة التي يُحسب منها السمت والقمر والشمس والأقمار الصناعية. مع 10 أحرف تكون الدقة نحو 20 م: مفيد لتوجيه الصحون
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	ارتفاع الأرض من Copernicus DEM GLO-90 (ESA، 90 م) عبر Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	ارتفاع الهوائي (المركز الكهربائي) فوق الأرض
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	الهوائي على ارتفاع {0:0} م فوق سطح البحر، مكتوب يدويًا: هذه القيمة هي المعتمدة (للقمر والأقمار الصناعية)
+Posizione e antenna	الموضع والهوائي
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	اكتب محدِّد موقعك: يقرأ البرنامج ارتفاع الأرض في موقعك QTH من Copernicus DEM. ثم بيّن ارتفاع الهوائي فوق الأرض.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	دوّارات الدورة الواحدة (360°): مع نهاية الحركة في الجنوب («مرور عبر الشمال») يمر الطريق من 283° إلى 87° عبر الشمال
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 باود. التفاصيل الأخرى (المعرّف، الارتفاع، rotctld، الحدود) في الإعدادات › الدوّار.
+Aspetto	المظهر
+Taratura del rotore	معايرة الدوّار
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	لا توجد منارات: افتح «المنارات» لتنزيل القائمة أو تغيير المرشحات
+Nessuna città: attivale in Impostazioni › Zone	لا توجد مدن: فعّلها في الإعدادات › المناطق
+Città	المدن
+Imp.	إعد.
+Sposta la striscia sull'altro bordo dello schermo	انقل الشريط إلى الحافة الأخرى من الشاشة
+Finestra dei beacon (B)	نافذة المنارات (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	ذاكرة جديدة: النقطة المختارة على الخريطة أو السمت الحالي (انقر بزر الفأرة الأيمن على ذاكرة لحذفها)
+Chiaro	فاتح
+Notte	ليل
+Nero	أسود
+Pastello azzurro	باستيل أزرق سماوي
+Pastello arancione	باستيل برتقالي
+Pastello acquamarina	باستيل زبرجدي
+Pastello verde	باستيل أخضر
+Pastello rosa	باستيل وردي
+Pastello lilla	باستيل ليلكي
+Pastello indaco	باستيل نيلي
+Pastello marrone	باستيل بني
+Scia meteorica	أثر شهاب
+Chiaro (IP-TRX-CTRL)	فاتح (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	ليل (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	أسود (IP-TRX-CTRL)
+Blu	أزرق
+Viola	بنفسجي
+Verde	أخضر
+Notte rossa (shack)	ليل أحمر (shack)
+Notte attenuata	ليل خافت
+Finestra dei beacon…	نافذة المنارات…
+Nascondi la striscia	أخفِ الشريط
+Mostra la striscia	أظهر الشريط
+Impostazioni…	الإعدادات…
+aggiornamento	التحديث
+nessuno per ora	لا شيء حتى الآن
+Puntamenti rapidi	توجيهات سريعة
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	لملء الزر اختر نقطة على الخريطة أو صِل الدوّار
+pulsante {0}: {1} ({2})	الزر {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	زر فارغ: نقرة واحدة تحفظ النقطة المختارة على الخريطة أو السمت الحالي
+tasto destro: salva qui o svuota	زر الفأرة الأيمن: احفظ هنا أو أفرغ
+Salva qui il punto attuale	احفظ النقطة الحالية هنا
+Svuota il pulsante	أفرغ الزر
+Prosistel: overlap del controllore (°)	Prosistel: تداخل المتحكم (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	القيمة المضبوطة في قائمة المتحكم (0 = لا شيء). يقرأ المتحكم 0…359 ويختار الدورة بنفسه؛ يتابع YA-ROT المرور عبر 0 ويعرض OVERLAP
+overlap: impostalo in Rotore	التداخل: اضبطه في الدوّار

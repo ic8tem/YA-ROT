@@ -458,3 +458,13 @@ Mostra la striscia	Näita riba
 Impostazioni…	Seaded…
 aggiornamento	uuendamine
 nessuno per ora	veel mitte ühtegi
+Puntamenti rapidi	Kiirsuunad
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Nupu täitmiseks vali kaardil punkt või ühenda rootor
+pulsante {0}: {1} ({2})	nupp {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Tühi nupp: üks klõps salvestab kaardil valitud punkti või praeguse asimuudi
+tasto destro: salva qui o svuota	paremklõps: salvesta siia või tühjenda
+Salva qui il punto attuale	Salvesta praegune punkt siia
+Svuota il pulsante	Tühjenda nupp
+Prosistel: overlap del controllore (°)	Prosistel: juhtseadme ülekate (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Juhtseadme menüüs määratud (0 = puudub). Juhtseade loeb 0…359 ja valib pöörde ise; YA-ROT jälgib 0 läbimist ja näitab OVERLAP
+overlap: impostalo in Rotore	ülekate: määra jaotises Rootor

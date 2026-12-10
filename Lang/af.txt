@@ -199,3 +199,272 @@ Misure di serie della striscia	Verstekgrootte van die strook
 Chiudi YA-ROT	Sluit YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Horisontale strook: hoogte en breedte (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Hoogte 80 tot 260 px; breedte 0 = hele skerm. Ook verstelbaar deur die rande te sleep (dubbelklik op 'n rand = verstekgrootte); die strook word geskuif deur dit te sleep
+personali	persoonlik
+nessun beacon: premi «Aggiorna elenco»	geen bakens nie: druk «Werk lys by»
+{0} beacon	{0} bakens
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	die webwerf het {0} geantwoord: maak die bladsy in die blaaier oop, stoor dit en gebruik «Voer lêer in…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	geen bakens op die bladsy herken nie: gee 'n ander adres of voer 'n lêer in
+{0} beacon scaricati	{0} bakens afgelaai
+Scarico l'elenco delle città (Natural Earth)…	Laai die lys van stede af (Natural Earth)…
+Elenco delle città non disponibile: {0}	Lys van stede nie beskikbaar nie: {0}
+rotctld: collegato {0}	rotctld: gekoppel {0}
+rotctld: scollegato {0}	rotctld: ontkoppel {0}
+spento durante le prove automatiche	af tydens outomatiese toetse
+lo controlla la prima istanza di YA-ROT	die eerste YA-ROT-instansie gaan dit na
+aggiornamento automatico spento nelle impostazioni	outomatiese bywerking is in die instellings afgeskakel
+hai già l'ultima versione ({0})	jy het reeds die nuutste weergawe ({0})
+aggiornato: l'ultima versione è la {0} ({1})	bygewerk: die nuutste weergawe is {0} ({1})
+versione {0} disponibile su {1}	weergawe {0} beskikbaar op {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	weergawe {0}: pakket se hutswaarde of handtekening ontbreek, word nie geïnstalleer nie
+scarico la versione {0} ({1})	laai weergawe {0} af ({1})
+pacchetto troppo grande, non si scarica	pakket te groot, word nie afgelaai nie
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	weergawe {0}: SHA-256-hutswaarde verskil, pakket verwerp
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	weergawe {0}: ONGELDIGE HANDTEKENING, pakket verwerp
+versione {0} scaricata e controllata (firma valida): pronta da installare	weergawe {0} afgelaai en nagegaan (geldige handtekening): gereed om te installeer
+controllo non riuscito: {0}	nagaan het misluk: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub antwoord nie ({0}): probeer weer om {1}
+il setup scaricato è cambiato: scartato	die afgelaaide opstelling het verander: verwerp
+aggiornato da {0} a {1} il {2}	bygewerk van {0} na {1} op {2}
+installazione avviata: {0}	installering begin: {0}
+il setup non è partito: {0}	die opstelling het nie begin nie: {0}
+riavvio non riuscito: {0}	herbegin het misluk: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	weergawe {0} geïnstalleer: YA-ROT maak toe en weer oop
+installazione della {0} non riuscita, rimessa la {1}: {2}	installering van {0} het misluk, {1} herstel: {2}
+Europa	Europa
+Nord America	Noord-Amerika
+Sud America	Suid-Amerika
+Africa	Afrika
+Asia	Asië
+Oceania	Oseanië
+nord passante	deur noord
+Raggio {0} km (rotellina)	Radius {0} km (muiswiel)
+Beacon	Bakens
+Cerca nominativo o locatore	Soek roepsein of lokaliseerder
+solo raggiungibili	slegs bereikbaar
+entro	binne
+Aggiorna elenco	Werk lys by
+scarico l'elenco…	laai die lys af…
+elenco non scaricato	lys nie afgelaai nie
+Importa file…	Voer lêer in…
+Importa beacon (CSV, testo o pagina HTML)	Voer bakens in (CSV, teks of HTML-bladsy)
+{0} beacon importati nei personali	{0} bakens in die persoonlike lys ingevoer
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU Streek 1-lys, 50 MHz … 47 GHz
+Bande	Bande
+Punta	Rig
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Leë lys: druk «Werk lys by» of voer 'n lêer in.
+Nessun beacon con questi filtri.	Geen bakens met hierdie filters nie.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klik op 'n baken op die kaart of in die lys; «Rig» draai die antenna.
+orizzonte	horison
+dietro l'orizzonte o oltre la portata tipica	agter die horison of buite tipiese bereik
+Locatore	Lokaliseerder
+Oriz.	Hor.
+taratura del rotore	kalibrasie van die rotor
+Calcola	Bereken
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Die rotor lees nie sy posisie nie: koppel dit (’n beheereenheid wat antwoord, is nodig).
+Il Sole è sotto l'orizzonte	Die Son is onder die horison
+La Luna è sotto l'orizzonte	Die Maan is onder die horison
+Scrivi il riferimento (locatore o azimut)	Tik die verwysing (lokaliseerder of asimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Verwysing {0:0.0}° · gelees {1:0.0}° · voorgestelde regstelling {2:+0.0;-0.0;0.0}° (nou {3:+0.0;-0.0;0.0}°)
+Applica	Pas toe
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Asimut-regstelling gestoor: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Ware noord
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Rig die antenna presies op die verwysing (seinpiek vir ’n baken, skaduwee of sonruis vir die Son) en druk dan «Bereken».
+Riferimento	Verwysing
+Escursione in uso: {0:0}…{1:0}°	Draaibereik in gebruik: {0:0}…{1:0}°
+2. Fondi corsa	2. Endstoppe
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Draai die rotor met die beheereenheid se knoppies tot by ’n endstop en lees die asimut hierbo; as die werklike bereik anders is, tik dit in Instellings › Grense en horison en verwyder die merk by «Bereik van die drywer».
+Apri i limiti	Maak die grense oop
+Parcheggio attuale: {0:0.0}°	Huidige parkeerposisie: {0:0.0}°
+3. Parcheggio	3. Parkeer
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Die posisie waarin die antenna bly wanneer jy dit nie gebruik nie (wind, nag, sluit van die program).
+Usa la posizione attuale	Gebruik die huidige posisie
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: gelees {0:0.0}° · met regstelling {1:0.0}°
+Rotore: posizione non letta	Rotor: posisie nie gelees nie
+Azimut scritto	Getikte asimut
+Rotori	Rotors
+Memorie	Geheues
+È disponibile YA-ROT {0}	YA-ROT {0} is beskikbaar
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Afgelaai en nagegaan (geldige handtekening). Die installering sluit YA-ROT en maak dit bygewerk weer oop; instellings en data bly.
+Installa adesso	Installeer nou
+YA-ROT {0} installato	YA-ROT {0} geïnstalleer
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT maak toe en bygewerk weer oop; instellings en data bly.
+Riavvia adesso	Herbegin nou
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Op hierdie stelsel word met die hand bygewerk: maak die aflaaibladsy oop.
+Apri la pagina	Maak die bladsy oop
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nuwe geheue: die punt wat op die kaart gekies is of die antenna se huidige asimut (regsklik op ’n geheue om dit te verwyder)
+Beacon…	Bakens…
+Beacon 50 MHz … 47 GHz (B)	Bakens 50 MHz … 47 GHz (B)
+Taratura…	Kalibrasie…
+Taratura guidata del rotore (T)	Begeleide kalibrasie van die rotor (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld luister op TCP-poort {0}
+(la 4533 la usa il rotore)	(4533 word deur die rotor gebruik)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Kan oor die skerm geskuif word (dieselfde grootte, sonder om aan die rande vas te klou)
+Vuoi anche la finestra ancorata a lato dello schermo?	Wil jy ook die venster aan die kant van die skerm vasgemaak hê?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	’n Kompakte strook altyd bo met asimut, sones en geheues; die kaart bly die hoofvenster.
+Sì, verticale	Ja, vertikaal
+Sì, orizzontale	Ja, horisontaal
+No, solo la mappa	Nee, net die kaart
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Om ’n geheue te skep, kies ’n punt op die kaart of koppel die rotor
+memoria aggiunta: ★ {0} ({1})	geheue bygevoeg: ★ {0} ({1})
+memoria tolta: ★ {0}	geheue verwyder: ★ {0}
+tasto destro: togli	regsklik: verwyder
+Togli la memoria «{0}»	Verwyder geheue «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Geheue «{0}»: tik ’n asimut of ’n lokaliseerder
+parcheggio dopo {0} minuti di fermo	parkeer ná {0} minute stilstand
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipool 20 m
+Verticale nord	Vertikaal noord
+Verticale sud	Vertikaal suid
+Blocco TX	TX-blokkering
+Preamp 144	Voorversterker 144
+Memorie e altro	Geheues en meer
+auto {0}	outo {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	As jy dit intik, geld hierdie waarde, selfs as die grondhoogte bekend is; leeg = grond (Copernicus) + antenna bo die grond
+Per i flussi indicativi delle radiosorgenti	Vir die aanduidende vloed van die radiobronne
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Die syvenster beweeg vrylik oor die skerm (dieselfde grootte, sonder om aan die rande vas te klou)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Die stroke neem minder as 15% van ’n 1366×768-skerm in beslag en bly altyd bo
+Con la mappa, anche la finestra a lato	Saam met die kaart ook die syvenster
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Slegs met die aansig «Venster met die kaart»: die strook bly langs die kaart oop
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = hele wêreld; word ook met die muiswiel op die wyserplaat verander
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikoon met die asimut in die kennisgewingarea (Windows), statusarea (Linux) of kieslysbalk (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Tot 4 antennas op dieselfde rotor. Die afwyking is die hoek waarmee die antenna ten opsigte van die rotor se rigting gedraai is (0…359°): ’n dipool 120° van die yagi gemonteer het afwyking 120. «Rig met» kies die antenna wat gerig word.
+Antenna 1 (riferimento del rotore)	Antenna 1 (rotorverwysing)
+Antenna {0}	Antenna {0}
+offset°	afwyking°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Uit cty.dat (AD1C) volgens roepsein; sonder roepsein uit die lokaliseerder se posisie
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Herken: {0}. Die sones van jou kontinent gaan in die streeksry, die ander tussen die DX; die res in «Ander sones…».
+Mostra le città della mia nazione come pillole	Wys die stede van my land as knoppies
+Automatica (dal locatore)	Outomaties (uit die lokaliseerder)
+Città della mia nazione	Stede van my land
+Quante (le più popolose)	Hoeveel (die digsbevolktes)
+Nazione	Land
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Die lys van stede (Natural Earth) word by eerste gebruik afgelaai.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Uit die lokaliseerder herken: {0}. Stede nader as 25 km aan die stasie word nie gewys nie.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = asimut; vir elevasie B (Combi-Track) of E (aparte D-eenheid)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 vir die D-modelle, 10 vir die Combi-Track (tiendes van ’n graad)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib gebruik 997; die drywer se kommentaar noem 977 (sagte stop) en 999 (vinnig): gaan in die beheereenheid se handleiding na
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokolle herskryf uit die Hamlib-drywers; met «rotctld» kan enige rotor wat Hamlib ondersteun gebruik word
+Fine corsa	Endstop
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Enkeldraai-rotors (360°): met die endstop in die noorde gaan die pad van 283° na 87° deur die suide; met die endstop in die suide («deur noord») deur die noorde. Dit tel vir verbode sektore en die gekose pad
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Ware asimut = gelees + regstelling (antenna skeef gemonteer, rotor se noord verskuif)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Tydens volg (Maan, satelliete, AirScout…) beweeg die rotor slegs wanneer die afwyking hierdie waardes oorskry
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Twee algemene opstellings van die asimutkaart, gekies met die knoppies bo. Met die muiswiel verander jy die radius van die kontinentale een.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Hoë detail (Natural Earth 1:10M, ongeveer 25 MB, een keer afgelaai)
+Distanza dal centro al bordo della mappa	Afstand van die middel tot die rand van die kaart
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Velde (JN) of vierkante (JN70); vierkante word tot ongeveer 7000 km radius geteken
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Bereik van die rotordrywer (soos Hamlib; met rotctld gee die opgestelde rotor dit)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geografiese grade van…tot kloksgewys. ’n Opdrag na ’n verbode sektor, of een wat dit sou moet kruis, word met ’n waarskuwing geweier.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Hoogtes uit die Copernicus DEM GLO-90 (ESA) via Open-Meteo, binne 50 km, standaardrefraksie. Die program waarsku jou wanneer jy rig waar die horison toe is, maar keer jou nie om te draai nie.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Boodskappe <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, navrae AZ? en EL? (antwoord op poort+1): gebruik deur baie logprogramme, volgers en SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	In AirScout: Options › Track › UDP «AirScout» (poort 9872) of «Win-Test» (9871). YA-ROT volg vliegtuie selfs sonder ’n elevasierotor
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: kies in Options › Track die UDP-uitset «AirScout» of «Win-Test» en skakel tracking aan: YA-ROT draai in asimut selfs sonder ’n elevasiemodule.
+Server rotctld (Hamlib)	rotctld-bediener (Hamlib)
+Accetta anche dagli altri PC della rete	Aanvaar ook van ander rekenaars op die netwerk
+Controllo esterno rotctld (TCP)	Eksterne beheer via rotctld (TCP)
+Porta TCP	TCP-poort
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG en ander Hamlib-programme sien YA-ROT as ’n rotctld-rotor: hulle lees die posisie en beheer dit
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	In Gpredict: Edit › Preferences › Interfaces › Rotators, gasheer localhost (of hierdie rekenaar se adres), poort 4533. In ander programme kies die Hamlib-rotor «NET rotctl» (model 2).
+Trovati: {0}	Gevind: {0}
+nessuno per ora	nog geen
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Om die poort met ander programme te deel, gebruik ’n multicast-adres, byvoorbeeld 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Die lêers wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) word outomaties in die tydelike gids gesoek; vir MSHV voeg hier die pad na sy mshv_status.txt by.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (netwerk, soos in PstRotator), UDP-poort 12345, USB 9600 baud; Modbus vir algemene RTU/TCP-borde
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, poort 80 (WEB) of 12345 (UDP); Modbus TCP: poort 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Dié van die bord se webblad (fabriek admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenna: die relê skakel aan wanneer jy met daardie antenna rig. Sektor: dit skakel aan wanneer die asimut in die sektor val. Bande: dit skakel aan volgens die frekwensie wat uit FT8-programme gelees word. TX: uitsaaiblokkering terwyl die rotor draai.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	een per reël: naam ; asimut of lokaliseerder\nM. Faito-brug ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Rigtinggeheues
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★-knoppies op die kaart en in die stroke, voor die sones; sleutels 1…9 roep die eerste nege op. Die teiken is ’n asimut in grade of ’n lokaliseerder (tot 10 karakters).
+Parcheggia alla chiusura di YA-ROT	Parkeer wanneer YA-ROT sluit
+Parcheggio automatico	Outomatiese parkering
+Dopo minuti di fermo (0 = mai)	Ná minute stilstand (0 = nooit)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Nie tydens volg nie; die parkeerposisie word in Rotor of in die begeleide kalibrasie gekies
+Taratura guidata…	Begeleide kalibrasie…
+Invia la posizione dell'antenna a N1MM Logger+	Stuur die antenna se posisie na N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ in albei rigtings
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM beheer YA-ROT op die poort in Instellings › UDP en FT8; hier stuur YA-ROT elke sekonde die geleesde asimut terug, soos N1MM se rotorbediener (verstekpoort 13010).
+Indirizzo e porta	Adres en poort
+Nome del rotore in N1MM	Rotor se naam in N1MM
+Mappa grande e monitor 4K	Groot kaart en 4K-monitors
+Grandezza delle scritte (×)	Teksgrootte (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = outomaties; die teks groei reeds saam met die venster, hier word ’n faktor van 0.7 tot 2.5 bygevoeg
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Lys se adres (leeg = IARU Streek 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Persoonlike bakens word bygevoeg in Dati/beacon-personali.csv (roepsein;MHz;lokaliseerder;notas) of met «Voer lêer in…» in die bakenvenster.
+Apri la finestra dei beacon	Maak die bakenvenster oop
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Dieselfde bronne as LIVETROPOVHF en MSHV-IC8TEM: WSJT-X Improved, W7GJ se EME-CALL3, JTDX se grid_data.bin, plus die inskrywings van die vorige lêer. Handinskrywings en die LIVETROPOVHF/NBMODES-blokke bly bo. Jy kan LIVETROPOVHF se CALL3.TXT gebruik deur die pad hier in te tik.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Verstek: CelesTrak se groep «amateur»; die frekwensies kom uit SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Soek self na nuwe weergawes en laat weet my
+Aggiornamento	Bywerking
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Geïnstalleerde weergawe: {0}. Op Windows word die nuwe opstelling afgelaai, met hutswaarde en digitale handtekening nagegaan en ná jou bevestiging geïnstalleer; instellings en data bly.
+Controlla adesso	Gaan nou na
+Pagina dei download	Aflaaibladsy
+Tutti i file stanno in {0} (mai in AppData).	Al die lêers is in {0} (nooit in AppData nie).
+Apri il file di log	Maak die loglêer oop
+Dati/log, un file al giorno	Dati/log, een lêer per dag
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Jongste boodskappe (nuutste bo); die volledige log is in Dati/registro.txt.
+Striscia orizzontale	Horisontale strook
+Striscia verticale	Vertikale strook
+Finestra con la mappa	Venster met die kaart
+Nessuna	Geen
+Orizzontale	Horisontaal
+Le più popolose (di serie)	Die digsbevolktes (verstek)
+Elenco completo di capitali e città (per es. 50 MHz)	Volledige lys van hoofstede en stede (bv. 50 MHz)
+Le mie zone (spunta qui sotto)	My sones (merk hieronder)
+Sud passante (fine corsa a Nord, di serie)	Deur suid (endstop in die noorde, verstek)
+Nord passante (fine corsa a Sud)	Deur noord (endstop in die suide)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Middel van die kaart en die punt waarvandaan asimut, Maan, Son en satelliete bereken word. Met 10 karakters is die posisie tot ongeveer 20 m akkuraat: nuttig om skottels te rig
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Grondhoogte uit die Copernicus DEM GLO-90 (ESA, 90 m) via Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Hoogte van die antenna (elektriese middel) bo die grond
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenna op {0:0} m bo seevlak, met die hand ingetik: hierdie waarde geld (vir Maan en satelliete)
+Posizione e antenna	Posisie en antenna
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Tik jou lokaliseerder: die program lees die grondhoogte by jou QTH uit die Copernicus DEM. Sê dan hoe hoog bo die grond die antenna is.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Enkeldraai-rotors (360°): met die endstop in die suide («deur noord») gaan die pad van 283° na 87° deur die noorde
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Die ander besonderhede (ID, elevasie, rotctld, grense) is in Instellings › Rotor.
+Aspetto	Voorkoms
+Taratura del rotore	Kalibrasie van die rotor
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Geen bakens nie: maak «Bakens» oop om die lys af te laai of die filters te verander
+Nessuna città: attivale in Impostazioni › Zone	Geen stede nie: skakel hulle aan in Instellings › Sones
+Città	Stede
+Imp.	Inst.
+Sposta la striscia sull'altro bordo dello schermo	Skuif die strook na die ander rand van die skerm
+Finestra dei beacon (B)	Bakenvenster (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nuwe geheue: die punt wat op die kaart gekies is of die huidige asimut (regsklik op ’n geheue om dit te verwyder)
+Chiaro	Lig
+Notte	Nag
+Nero	Swart
+Pastello azzurro	Pastel hemelblou
+Pastello arancione	Pastel oranje
+Pastello acquamarina	Pastel akwamaryn
+Pastello verde	Pastel groen
+Pastello rosa	Pastel pienk
+Pastello lilla	Pastel lila
+Pastello indaco	Pastel indigo
+Pastello marrone	Pastel bruin
+Scia meteorica	Meteoorspoor
+Chiaro (IP-TRX-CTRL)	Lig (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Nag (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Swart (IP-TRX-CTRL)
+Blu	Blou
+Viola	Pers
+Verde	Groen
+Notte rossa (shack)	Rooi nag (shack)
+Notte attenuata	Gedempte nag
+Finestra dei beacon…	Bakenvenster…
+Nascondi la striscia	Versteek die strook
+Mostra la striscia	Wys die strook
+Impostazioni…	Instellings…
+aggiornamento	bywerking
+nessuno per ora	nog geen
+Puntamenti rapidi	Vinnige rigting
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Om die knoppie te vul, kies ’n punt op die kaart of koppel die rotor
+pulsante {0}: {1} ({2})	knoppie {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Leë knoppie: een klik stoor die punt wat op die kaart gekies is of die huidige asimut
+tasto destro: salva qui o svuota	regsklik: stoor hier of maak leeg
+Salva qui il punto attuale	Stoor die huidige punt hier
+Svuota il pulsante	Maak die knoppie leeg
+Prosistel: overlap del controllore (°)	Prosistel: beheereenheid se oorvleueling (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Dié wat in die beheereenheid se kieslys gestel is (0 = geen). Die beheereenheid lees 0…359 en kies self die draai; YA-ROT volg die deurgang deur 0 en wys OVERLAP
+overlap: impostalo in Rotore	oorvleueling: stel dit in Rotor

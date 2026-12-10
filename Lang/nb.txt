@@ -458,3 +458,13 @@ Mostra la striscia	Vis stripen
 Impostazioni…	Innstillinger…
 aggiornamento	oppdatering
 nessuno per ora	ingen ennå
+Puntamenti rapidi	Hurtigretning
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	For å fylle knappen, velg et punkt på kartet eller koble til rotoren
+pulsante {0}: {1} ({2})	knapp {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Tom knapp: ett klikk lagrer punktet valgt på kartet eller nåværende asimut
+tasto destro: salva qui o svuota	høyreklikk: lagre her eller tøm
+Salva qui il punto attuale	Lagre nåværende punkt her
+Svuota il pulsante	Tøm knappen
+Prosistel: overlap del controllore (°)	Prosistel: styreenhetens overlap (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Den som er satt i styreenhetens meny (0 = ingen). Styreenheten leser 0…359 og velger selv omdreiningen; YA-ROT følger passeringen gjennom 0 og viser OVERLAP
+overlap: impostalo in Rotore	overlap: angi under Rotor

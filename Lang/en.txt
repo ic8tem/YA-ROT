@@ -465,3 +465,13 @@ Nascondi la striscia	Hide the strip
 Mostra la striscia	Show the strip
 Impostazioni…	Settings…
 nessuno per ora	none so far
+Puntamenti rapidi	Quick pointing
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	To fill the button choose a point on the map or connect the rotator
+pulsante {0}: {1} ({2})	button {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Empty button: one click stores the point chosen on the map or the current azimuth
+tasto destro: salva qui o svuota	right-click: save here or clear
+Salva qui il punto attuale	Save the current point here
+Svuota il pulsante	Clear the button
+Prosistel: overlap del controllore (°)	Prosistel: controller overlap (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	The one set in the controller menu (0 = none). The controller reads 0…359 and chooses the turn itself; YA-ROT follows the passage through 0 and shows OVERLAP
+overlap: impostalo in Rotore	overlap: set it in Rotator

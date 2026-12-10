@@ -458,3 +458,13 @@ Mostra la striscia	Rādīt joslu
 Impostazioni…	Iestatījumi…
 aggiornamento	atjaunināšana
 nessuno per ora	pagaidām neviena
+Puntamenti rapidi	Ātrā pavēršana
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Lai aizpildītu pogu, izvēlies punktu kartē vai pievieno rotatoru
+pulsante {0}: {1} ({2})	poga {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Tukša poga: viens klikšķis saglabā kartē izvēlēto punktu vai pašreizējo azimutu
+tasto destro: salva qui o svuota	labais klikšķis: saglabāt šeit vai iztukšot
+Salva qui il punto attuale	Saglabāt pašreizējo punktu šeit
+Svuota il pulsante	Iztukšot pogu
+Prosistel: overlap del controllore (°)	Prosistel: vadības bloka pārklāšanās (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Tā, kas iestatīta vadības bloka izvēlnē (0 = nav). Vadības bloks nolasa 0…359 un pats izvēlas apgriezienu; YA-ROT seko pārejai caur 0 un rāda OVERLAP
+overlap: impostalo in Rotore	pārklāšanās: iestati sadaļā Rotators

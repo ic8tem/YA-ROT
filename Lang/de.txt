@@ -464,3 +464,13 @@ Nascondi la striscia	Leiste ausblenden
 Mostra la striscia	Leiste zeigen
 Impostazioni…	Einstellungen…
 nessuno per ora	bisher keine
+Puntamenti rapidi	Schnellausrichtung
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Um die Taste zu belegen, wähle einen Punkt auf der Karte oder verbinde den Rotor
+pulsante {0}: {1} ({2})	Taste {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Leere Taste: ein Klick speichert den auf der Karte gewählten Punkt oder den aktuellen Azimut
+tasto destro: salva qui o svuota	Rechtsklick: hier speichern oder leeren
+Salva qui il punto attuale	Aktuellen Punkt hier speichern
+Svuota il pulsante	Taste leeren
+Prosistel: overlap del controllore (°)	Prosistel: Overlap des Steuergeräts (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Der im Menü des Steuergeräts eingestellte (0 = keiner). Das Steuergerät liest 0…359 und wählt die Umdrehung selbst; YA-ROT verfolgt den Durchgang durch 0 und zeigt OVERLAP
+overlap: impostalo in Rotore	Overlap: unter Rotor einstellen

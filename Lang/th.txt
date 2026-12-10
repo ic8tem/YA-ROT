@@ -199,3 +199,272 @@ Misure di serie della striscia	ขนาดเริ่มต้นของแ�
 Chiudi YA-ROT	ปิด YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	แถบแนวนอน: ความสูงและความกว้าง (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	ความสูง 80–260 px ความกว้าง 0 = ทั้งหน้าจอ ปรับได้ด้วยการลากขอบแถบ (ดับเบิลคลิกที่ขอบ = ค่าเริ่มต้น) และย้ายแถบได้ด้วยการลาก
+personali	ส่วนตัว
+nessun beacon: premi «Aggiorna elenco»	ไม่มีบีคอน: กด «อัปเดตรายการ»
+{0} beacon	บีคอน {0} รายการ
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	เว็บไซต์ตอบ {0}: เปิดหน้าในเบราว์เซอร์ บันทึกไว้ แล้วใช้ «นำเข้าไฟล์…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	ไม่พบบีคอนในหน้านี้: ระบุที่อยู่อื่นหรือนำเข้าไฟล์
+{0} beacon scaricati	ดาวน์โหลดบีคอนแล้ว {0} รายการ
+Scarico l'elenco delle città (Natural Earth)…	กำลังดาวน์โหลดรายชื่อเมือง (Natural Earth)…
+Elenco delle città non disponibile: {0}	ไม่มีรายชื่อเมือง: {0}
+rotctld: collegato {0}	rotctld: เชื่อมต่อแล้ว {0}
+rotctld: scollegato {0}	rotctld: ตัดการเชื่อมต่อ {0}
+spento durante le prove automatiche	ปิดระหว่างการทดสอบอัตโนมัติ
+lo controlla la prima istanza di YA-ROT	อินสแตนซ์แรกของ YA-ROT เป็นผู้ตรวจสอบ
+aggiornamento automatico spento nelle impostazioni	ปิดการอัปเดตอัตโนมัติไว้ในการตั้งค่า
+hai già l'ultima versione ({0})	คุณมีรุ่นล่าสุดอยู่แล้ว ({0})
+aggiornato: l'ultima versione è la {0} ({1})	เป็นปัจจุบัน: รุ่นล่าสุดคือ {0} ({1})
+versione {0} disponibile su {1}	รุ่น {0} มีให้ที่ {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	รุ่น {0}: ไม่มีแฮชหรือลายเซ็นของแพ็กเกจ จะไม่ติดตั้ง
+scarico la versione {0} ({1})	กำลังดาวน์โหลดรุ่น {0} ({1})
+pacchetto troppo grande, non si scarica	แพ็กเกจใหญ่เกินไป จะไม่ดาวน์โหลด
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	รุ่น {0}: แฮช SHA-256 ไม่ตรง ทิ้งแพ็กเกจแล้ว
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	รุ่น {0}: ลายเซ็นไม่ถูกต้อง ทิ้งแพ็กเกจแล้ว
+versione {0} scaricata e controllata (firma valida): pronta da installare	ดาวน์โหลดและตรวจสอบรุ่น {0} แล้ว (ลายเซ็นถูกต้อง): พร้อมติดตั้ง
+controllo non riuscito: {0}	การตรวจสอบล้มเหลว: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub ไม่ตอบ ({0}): ลองใหม่เวลา {1}
+il setup scaricato è cambiato: scartato	ตัวติดตั้งที่ดาวน์โหลดมีการเปลี่ยนแปลง: ทิ้งแล้ว
+aggiornato da {0} a {1} il {2}	อัปเดตจาก {0} เป็น {1} เมื่อ {2}
+installazione avviata: {0}	เริ่มติดตั้งแล้ว: {0}
+il setup non è partito: {0}	ตัวติดตั้งไม่เริ่มทำงาน: {0}
+riavvio non riuscito: {0}	เริ่มใหม่ไม่สำเร็จ: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	ติดตั้งรุ่น {0} แล้ว: YA-ROT จะปิดและเปิดใหม่
+installazione della {0} non riuscita, rimessa la {1}: {2}	ติดตั้ง {0} ไม่สำเร็จ คืนค่าเป็น {1}: {2}
+Europa	ยุโรป
+Nord America	อเมริกาเหนือ
+Sud America	อเมริกาใต้
+Africa	แอฟริกา
+Asia	เอเชีย
+Oceania	โอเชียเนีย
+nord passante	ผ่านทิศเหนือ
+Raggio {0} km (rotellina)	รัศมี {0} กม. (ล้อเมาส์)
+Beacon	บีคอน
+Cerca nominativo o locatore	ค้นหาสัญญาณเรียกขานหรือโลเคเตอร์
+solo raggiungibili	เฉพาะที่ไปถึงได้
+entro	ภายใน
+Aggiorna elenco	อัปเดตรายการ
+scarico l'elenco…	กำลังดาวน์โหลดรายการ…
+elenco non scaricato	ยังไม่ได้ดาวน์โหลดรายการ
+Importa file…	นำเข้าไฟล์…
+Importa beacon (CSV, testo o pagina HTML)	นำเข้าบีคอน (CSV ข้อความ หรือหน้า HTML)
+{0} beacon importati nei personali	นำเข้าบีคอน {0} รายการไปยังรายการส่วนตัวแล้ว
+elenco IARU Regione 1, 50 MHz … 47 GHz	รายการ IARU ภูมิภาค 1, 50 MHz … 47 GHz
+Bande	ย่าน
+Punta	หันไป
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	รายการว่าง: กด «อัปเดตรายการ» หรือนำเข้าไฟล์
+Nessun beacon con questi filtri.	ไม่มีบีคอนตามตัวกรองนี้
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	คลิกบีคอนบนแผนที่หรือในรายการ «หันไป» จะหมุนสายอากาศ
+orizzonte	ขอบฟ้า
+dietro l'orizzonte o oltre la portata tipica	อยู่หลังขอบฟ้าหรือไกลกว่าระยะปกติ
+Locatore	โลเคเตอร์
+Oriz.	ขฟ.
+taratura del rotore	การปรับเทียบโรเตเตอร์
+Calcola	คำนวณ
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	โรเตเตอร์ไม่อ่านตำแหน่ง: ให้เชื่อมต่อ (ต้องมีตัวควบคุมที่ตอบสนอง)
+Il Sole è sotto l'orizzonte	ดวงอาทิตย์อยู่ใต้ขอบฟ้า
+La Luna è sotto l'orizzonte	ดวงจันทร์อยู่ใต้ขอบฟ้า
+Scrivi il riferimento (locatore o azimut)	พิมพ์จุดอ้างอิง (โลเคเตอร์หรือมุมทิศ)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	อ้างอิง {0:0.0}° · อ่านได้ {1:0.0}° · ค่าแก้ที่เสนอ {2:+0.0;-0.0;0.0}° (ขณะนี้ {3:+0.0;-0.0;0.0}°)
+Applica	ใช้
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	บันทึกค่าแก้มุมทิศแล้ว: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. ทิศเหนือจริง
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	หันสายอากาศไปที่จุดอ้างอิงให้ตรง (สัญญาณสูงสุดของบีคอน เงาหรือสัญญาณรบกวนจากดวงอาทิตย์) แล้วกด «คำนวณ»
+Riferimento	อ้างอิง
+Escursione in uso: {0:0}…{1:0}°	ช่วงการหมุนที่ใช้: {0:0}…{1:0}°
+2. Fondi corsa	2. จุดหยุดปลายทาง
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	หมุนโรเตเตอร์ไปที่จุดหยุดปลายทางด้วยปุ่มของตัวควบคุม แล้วอ่านมุมทิศด้านบน หากช่วงจริงต่างไป ให้พิมพ์ใน การตั้งค่า › ขีดจำกัดและขอบฟ้า โดยเอาเครื่องหมาย «ช่วงจากไดรเวอร์» ออก
+Apri i limiti	เปิดขีดจำกัด
+Parcheggio attuale: {0:0.0}°	ตำแหน่งจอดปัจจุบัน: {0:0.0}°
+3. Parcheggio	3. การจอด
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	ตำแหน่งที่สายอากาศอยู่เมื่อไม่ใช้งาน (ลม กลางคืน ปิดโปรแกรม)
+Usa la posizione attuale	ใช้ตำแหน่งปัจจุบัน
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	โรเตเตอร์: อ่านได้ {0:0.0}° · รวมค่าแก้ {1:0.0}°
+Rotore: posizione non letta	โรเตเตอร์: ยังไม่ได้อ่านตำแหน่ง
+Azimut scritto	มุมทิศที่พิมพ์
+Rotori	โรเตเตอร์
+Memorie	หน่วยความจำ
+È disponibile YA-ROT {0}	มี YA-ROT {0} ให้ใช้แล้ว
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	ดาวน์โหลดและตรวจสอบแล้ว (ลายเซ็นถูกต้อง) การติดตั้งจะปิด YA-ROT แล้วเปิดใหม่ในรุ่นล่าสุด การตั้งค่าและข้อมูลยังคงอยู่
+Installa adesso	ติดตั้งเดี๋ยวนี้
+YA-ROT {0} installato	ติดตั้ง YA-ROT {0} แล้ว
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT จะปิดแล้วเปิดใหม่ในรุ่นล่าสุด การตั้งค่าและข้อมูลยังคงอยู่
+Riavvia adesso	เริ่มใหม่เดี๋ยวนี้
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	ระบบนี้ต้องอัปเดตด้วยตนเอง: เปิดหน้าดาวน์โหลด
+Apri la pagina	เปิดหน้า
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	หน่วยความจำใหม่: จุดที่เลือกบนแผนที่หรือมุมทิศปัจจุบันของสายอากาศ (คลิกขวาที่หน่วยความจำเพื่อลบ)
+Beacon…	บีคอน…
+Beacon 50 MHz … 47 GHz (B)	บีคอน 50 MHz … 47 GHz (B)
+Taratura…	ปรับเทียบ…
+Taratura guidata del rotore (T)	ปรับเทียบโรเตเตอร์แบบมีคำแนะนำ (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld รอรับที่พอร์ต TCP {0}
+(la 4533 la usa il rotore)	(โรเตเตอร์ใช้ 4533)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	ย้ายไปบนหน้าจอได้ (ขนาดเท่าเดิม ไม่ติดขอบ)
+Vuoi anche la finestra ancorata a lato dello schermo?	ต้องการหน้าต่างที่ยึดไว้ข้างจอด้วยหรือไม่
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	แถบกะทัดรัดอยู่บนสุดเสมอ แสดงมุมทิศ โซน และหน่วยความจำ แผนที่ยังเป็นหน้าต่างหลัก
+Sì, verticale	ใช่ แนวตั้ง
+Sì, orizzontale	ใช่ แนวนอน
+No, solo la mappa	ไม่ เฉพาะแผนที่
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	หากต้องการสร้างหน่วยความจำ ให้เลือกจุดบนแผนที่หรือเชื่อมต่อโรเตเตอร์
+memoria aggiunta: ★ {0} ({1})	เพิ่มหน่วยความจำแล้ว: ★ {0} ({1})
+memoria tolta: ★ {0}	ลบหน่วยความจำแล้ว: ★ {0}
+tasto destro: togli	คลิกขวา: ลบ
+Togli la memoria «{0}»	ลบหน่วยความจำ «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	หน่วยความจำ «{0}»: พิมพ์มุมทิศหรือโลเคเตอร์
+parcheggio dopo {0} minuti di fermo	จอดหลังหยุดนิ่ง {0} นาที
+Yagi 144	Yagi 144
+Dipolo 20 m	ไดโพล 20 ม.
+Verticale nord	แนวตั้ง เหนือ
+Verticale sud	แนวตั้ง ใต้
+Blocco TX	ห้าม TX
+Preamp 144	ปรีแอมป์ 144
+Memorie e altro	หน่วยความจำและอื่น ๆ
+auto {0}	อัตโนมัติ {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	หากพิมพ์ไว้จะใช้ค่านี้ แม้ทราบความสูงพื้นดินแล้ว ว่าง = พื้นดิน (Copernicus) + สายอากาศเหนือพื้น
+Per i flussi indicativi delle radiosorgenti	สำหรับฟลักซ์โดยประมาณของแหล่งวิทยุ
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	หน้าต่างด้านข้างเคลื่อนย้ายบนจอได้อิสระ (ขนาดเท่าเดิม ไม่ติดขอบ)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	แถบใช้พื้นที่น้อยกว่า 15% ของจอ 1366×768 และอยู่บนสุดเสมอ
+Con la mappa, anche la finestra a lato	พร้อมแผนที่ มีหน้าต่างด้านข้างด้วย
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	เฉพาะมุมมอง «หน้าต่างแผนที่»: แถบเปิดค้างอยู่ข้างแผนที่
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = ทั้งโลก เปลี่ยนได้ด้วยล้อเมาส์บนหน้าปัด
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	ไอคอนแสดงมุมทิศในพื้นที่แจ้งเตือน (Windows) พื้นที่สถานะ (Linux) หรือแถบเมนู (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	สายอากาศได้สูงสุด 4 ต้นบนโรเตเตอร์เดียวกัน ออฟเซ็ตคือมุมที่สายอากาศหมุนเทียบกับทิศของโรเตเตอร์ (0…359°): ไดโพลที่ติดห่างจากยากิ 120° มีออฟเซ็ต 120 «หันด้วย» เลือกสายอากาศที่จะหัน
+Antenna 1 (riferimento del rotore)	สายอากาศ 1 (อ้างอิงของโรเตเตอร์)
+Antenna {0}	สายอากาศ {0}
+offset°	ออฟเซ็ต°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	จาก cty.dat (AD1C) ตามสัญญาณเรียกขาน ถ้าไม่มีสัญญาณเรียกขานใช้ตำแหน่งโลเคเตอร์
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	ระบุได้: {0} โซนในทวีปของคุณอยู่ในแถวภูมิภาค โซนอื่นอยู่ใน DX ที่เหลืออยู่ใน «โซนอื่น…»
+Mostra le città della mia nazione come pillole	แสดงเมืองในประเทศของฉันเป็นปุ่ม
+Automatica (dal locatore)	อัตโนมัติ (จากโลเคเตอร์)
+Città della mia nazione	เมืองในประเทศของฉัน
+Quante (le più popolose)	จำนวน (เมืองที่มีประชากรมากที่สุด)
+Nazione	ประเทศ
+L'elenco delle città (Natural Earth) si scarica al primo uso.	รายชื่อเมือง (Natural Earth) จะดาวน์โหลดเมื่อใช้งานครั้งแรก
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	ระบุจากโลเคเตอร์: {0} ไม่แสดงเมืองที่ห่างจากสถานีน้อยกว่า 25 กม.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = มุมทิศ สำหรับมุมเงย B (Combi-Track) หรือ E (หน่วย D แยก)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 สำหรับรุ่น D, 10 สำหรับ Combi-Track (ทศนิยมหนึ่งตำแหน่งขององศา)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib ใช้ 997 ความเห็นในไดรเวอร์กล่าวถึง 977 (หยุดนุ่มนวล) และ 999 (เร็ว): ตรวจสอบในคู่มือตัวควบคุม
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	โปรโตคอลเขียนใหม่จากไดรเวอร์ของ Hamlib ด้วย «rotctld» ใช้โรเตเตอร์ใดก็ได้ที่ Hamlib รองรับ
+Fine corsa	จุดหยุดปลายทาง
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	โรเตเตอร์หมุนรอบเดียว (360°): จุดหยุดอยู่ทิศเหนือ เส้นทางจาก 283° ไป 87° ผ่านทิศใต้ จุดหยุดอยู่ทิศใต้ («ผ่านทิศเหนือ») ผ่านทิศเหนือ มีผลกับเซกเตอร์ต้องห้ามและเส้นทางที่เลือก
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	มุมทิศจริง = ค่าที่อ่าน + ค่าแก้ (สายอากาศติดเอียง ทิศเหนือของโรเตเตอร์คลาดเคลื่อน)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	ขณะติดตาม (ดวงจันทร์ ดาวเทียม AirScout…) โรเตเตอร์จะขยับเมื่อความคลาดเคลื่อนเกินค่าเหล่านี้เท่านั้น
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	การตั้งค่าทั่วไปสองแบบของแผนที่มุมทิศ เลือกได้ด้วยปุ่มด้านบน ล้อเมาส์เปลี่ยนรัศมีของแผนที่ระดับทวีป
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	รายละเอียดสูง (Natural Earth 1:10M ประมาณ 25 MB ดาวน์โหลดครั้งเดียว)
+Distanza dal centro al bordo della mappa	ระยะจากศูนย์กลางถึงขอบแผนที่
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	ฟิลด์ (JN) หรือสแควร์ (JN70) สแควร์จะวาดถึงรัศมีประมาณ 7000 กม.
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	ช่วงจากไดรเวอร์โรเตเตอร์ (เหมือน Hamlib ใช้ rotctld แล้วโรเตเตอร์ที่ตั้งค่าไว้จะบอกเอง)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	องศาภูมิศาสตร์จาก…ถึงตามเข็มนาฬิกา คำสั่งไปยังเซกเตอร์ต้องห้ามหรือที่ต้องผ่านเซกเตอร์นั้นจะถูกปฏิเสธพร้อมคำเตือน
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	ความสูงจาก Copernicus DEM GLO-90 (ESA) ผ่าน Open-Meteo ภายใน 50 กม. การหักเหมาตรฐาน โปรแกรมจะเตือนเมื่อหันไปทางที่ขอบฟ้าถูกบัง แต่ไม่ห้ามการหมุน
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	ข้อความ <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA> คำถาม AZ? และ EL? (ตอบที่พอร์ต+1): ใช้โดยโปรแกรมบันทึก ตัวติดตาม และ SatDump จำนวนมาก
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	ใน AirScout: Options › Track › UDP «AirScout» (พอร์ต 9872) หรือ «Win-Test» (9871) YA-ROT ติดตามเครื่องบินได้แม้ไม่มีโรเตเตอร์มุมเงย
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: ใน Options › Track เลือกเอาต์พุต UDP «AirScout» หรือ «Win-Test» และเปิด tracking: YA-ROT หมุนตามมุมทิศแม้ไม่มีโมดูลมุมเงย
+Server rotctld (Hamlib)	เซิร์ฟเวอร์ rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	รับจากคอมพิวเตอร์เครื่องอื่นในเครือข่ายด้วย
+Controllo esterno rotctld (TCP)	ควบคุมภายนอกผ่าน rotctld (TCP)
+Porta TCP	พอร์ต TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG และโปรแกรม Hamlib อื่นมองเห็น YA-ROT เป็นโรเตเตอร์ rotctld: อ่านตำแหน่งและสั่งงานได้
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	ใน Gpredict: Edit › Preferences › Interfaces › Rotators โฮสต์ localhost (หรือที่อยู่ของเครื่องนี้) พอร์ต 4533 ในโปรแกรมอื่นให้เลือกโรเตเตอร์ Hamlib «NET rotctl» (รุ่น 2)
+Trovati: {0}	พบ: {0}
+nessuno per ora	ยังไม่มี
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	หากต้องการใช้พอร์ตร่วมกับโปรแกรมอื่น ให้ใช้ที่อยู่มัลติคาสต์ เช่น 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	ไฟล์ wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) จะค้นหาในโฟลเดอร์ชั่วคราวโดยอัตโนมัติ สำหรับ MSHV ให้เพิ่มพาธของ mshv_status.txt ที่นี่
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (เครือข่าย เหมือนใน PstRotator) UDP พอร์ต 12345, USB 9600 บอด; Modbus สำหรับบอร์ด RTU/TCP ทั่วไป
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199 พอร์ต 80 (WEB) หรือ 12345 (UDP); Modbus TCP: พอร์ต 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	ข้อมูลจากหน้าเว็บของบอร์ด (ค่าโรงงาน admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	สายอากาศ: รีเลย์ทำงานเมื่อคุณหันด้วยสายอากาศนั้น เซกเตอร์: ทำงานเมื่อมุมทิศอยู่ในเซกเตอร์ ย่าน: ทำงานตามความถี่ที่อ่านจากโปรแกรม FT8 TX: ห้ามส่งขณะโรเตเตอร์หมุน
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	บรรทัดละหนึ่ง: ชื่อ ; มุมทิศหรือโลเคเตอร์\nสะพาน M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	หน่วยความจำทิศทาง
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	ปุ่ม ★ บนแผนที่และในแถบ ก่อนโซน ปุ่ม 1…9 เรียกเก้ารายการแรก เป้าหมายคือมุมทิศเป็นองศาหรือโลเคเตอร์ (สูงสุด 10 ตัวอักษร)
+Parcheggia alla chiusura di YA-ROT	จอดเมื่อปิด YA-ROT
+Parcheggio automatico	จอดอัตโนมัติ
+Dopo minuti di fermo (0 = mai)	หลังหยุดนิ่งกี่นาที (0 = ไม่เลย)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	ไม่ทำขณะติดตาม ตำแหน่งจอดเลือกได้ในโรเตเตอร์หรือในการปรับเทียบแบบมีคำแนะนำ
+Taratura guidata…	ปรับเทียบแบบมีคำแนะนำ…
+Invia la posizione dell'antenna a N1MM Logger+	ส่งตำแหน่งสายอากาศไปยัง N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ ทั้งสองทาง
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM ควบคุม YA-ROT ผ่านพอร์ตใน การตั้งค่า › UDP และ FT8 ที่นี่ YA-ROT ส่งมุมทิศที่อ่านได้กลับทุกวินาที เหมือนเซิร์ฟเวอร์โรเตเตอร์ของ N1MM (พอร์ตเริ่มต้น 13010)
+Indirizzo e porta	ที่อยู่และพอร์ต
+Nome del rotore in N1MM	ชื่อโรเตเตอร์ใน N1MM
+Mappa grande e monitor 4K	แผนที่ใหญ่และจอ 4K
+Grandezza delle scritte (×)	ขนาดตัวอักษร (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = อัตโนมัติ ตัวอักษรขยายตามหน้าต่างอยู่แล้ว ที่นี่เพิ่มตัวคูณตั้งแต่ 0.7 ถึง 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	ที่อยู่ของรายการ (ว่าง = IARU ภูมิภาค 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	บีคอนส่วนตัวเพิ่มได้ใน Dati/beacon-personali.csv (สัญญาณเรียกขาน;MHz;โลเคเตอร์;หมายเหตุ) หรือด้วย «นำเข้าไฟล์…» ในหน้าต่างบีคอน
+Apri la finestra dei beacon	เปิดหน้าต่างบีคอน
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	แหล่งเดียวกับ LIVETROPOVHF และ MSHV-IC8TEM: WSJT-X Improved, EME CALL3 ของ W7GJ, grid_data.bin ของ JTDX รวมทั้งรายการในไฟล์ก่อนหน้า รายการที่ป้อนเองและบล็อก LIVETROPOVHF/NBMODES จะอยู่ด้านบน ใช้ CALL3.TXT ของ LIVETROPOVHF ได้โดยพิมพ์พาธไว้ที่นี่
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	ค่าเริ่มต้น: กลุ่ม «amateur» ของ CelesTrak ความถี่มาจาก SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	ตรวจหารุ่นใหม่เองและแจ้งให้ฉันทราบ
+Aggiornamento	การอัปเดต
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	รุ่นที่ติดตั้ง: {0} บน Windows ตัวติดตั้งใหม่จะดาวน์โหลด ตรวจสอบด้วยแฮชและลายเซ็นดิจิทัล และติดตั้งหลังคุณยืนยัน การตั้งค่าและข้อมูลยังคงอยู่
+Controlla adesso	ตรวจสอบเดี๋ยวนี้
+Pagina dei download	หน้าดาวน์โหลด
+Tutti i file stanno in {0} (mai in AppData).	ไฟล์ทั้งหมดอยู่ใน {0} (ไม่เคยอยู่ใน AppData)
+Apri il file di log	เปิดไฟล์บันทึก
+Dati/log, un file al giorno	Dati/log วันละหนึ่งไฟล์
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	ข้อความล่าสุด (ใหม่สุดอยู่บน) บันทึกทั้งหมดอยู่ใน Dati/registro.txt
+Striscia orizzontale	แถบแนวนอน
+Striscia verticale	แถบแนวตั้ง
+Finestra con la mappa	หน้าต่างแผนที่
+Nessuna	ไม่มี
+Orizzontale	แนวนอน
+Le più popolose (di serie)	เมืองที่มีประชากรมากที่สุด (ค่าเริ่มต้น)
+Elenco completo di capitali e città (per es. 50 MHz)	รายชื่อเมืองหลวงและเมืองทั้งหมด (เช่น 50 MHz)
+Le mie zone (spunta qui sotto)	โซนของฉัน (ทำเครื่องหมายด้านล่าง)
+Sud passante (fine corsa a Nord, di serie)	ผ่านทิศใต้ (จุดหยุดอยู่ทิศเหนือ ค่าเริ่มต้น)
+Nord passante (fine corsa a Sud)	ผ่านทิศเหนือ (จุดหยุดอยู่ทิศใต้)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	ศูนย์กลางแผนที่และจุดที่ใช้คำนวณมุมทิศ ดวงจันทร์ ดวงอาทิตย์ และดาวเทียม ด้วย 10 ตัวอักษร ตำแหน่งแม่นยำประมาณ 20 ม. มีประโยชน์ในการหันจาน
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	ความสูงพื้นดินจาก Copernicus DEM GLO-90 (ESA, 90 ม.) ผ่าน Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	ความสูงของสายอากาศ (จุดศูนย์กลางทางไฟฟ้า) เหนือพื้นดิน
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	สายอากาศที่ {0:0} ม. เหนือระดับน้ำทะเล ป้อนเอง: ใช้ค่านี้ (สำหรับดวงจันทร์และดาวเทียม)
+Posizione e antenna	ตำแหน่งและสายอากาศ
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	พิมพ์โลเคเตอร์ของคุณ: โปรแกรมจะอ่านความสูงพื้นดินที่ QTH ของคุณจาก Copernicus DEM แล้วระบุว่าสายอากาศสูงจากพื้นเท่าใด
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	โรเตเตอร์หมุนรอบเดียว (360°): จุดหยุดอยู่ทิศใต้ («ผ่านทิศเหนือ») เส้นทางจาก 283° ไป 87° ผ่านทิศเหนือ
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 บอด รายละเอียดอื่น (ID มุมเงย rotctld ขีดจำกัด) อยู่ใน การตั้งค่า › โรเตเตอร์
+Aspetto	รูปลักษณ์
+Taratura del rotore	การปรับเทียบโรเตเตอร์
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	ไม่มีบีคอน: เปิด «บีคอน» เพื่อดาวน์โหลดรายการหรือเปลี่ยนตัวกรอง
+Nessuna città: attivale in Impostazioni › Zone	ไม่มีเมือง: เปิดใช้ใน การตั้งค่า › โซน
+Città	เมือง
+Imp.	ตั้งค่า
+Sposta la striscia sull'altro bordo dello schermo	ย้ายแถบไปอีกขอบของจอ
+Finestra dei beacon (B)	หน้าต่างบีคอน (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	หน่วยความจำใหม่: จุดที่เลือกบนแผนที่หรือมุมทิศปัจจุบัน (คลิกขวาที่หน่วยความจำเพื่อลบ)
+Chiaro	สว่าง
+Notte	กลางคืน
+Nero	ดำ
+Pastello azzurro	พาสเทลฟ้า
+Pastello arancione	พาสเทลส้ม
+Pastello acquamarina	พาสเทลเขียวน้ำทะเล
+Pastello verde	พาสเทลเขียว
+Pastello rosa	พาสเทลชมพู
+Pastello lilla	พาสเทลม่วงอ่อน
+Pastello indaco	พาสเทลคราม
+Pastello marrone	พาสเทลน้ำตาล
+Scia meteorica	รอยดาวตก
+Chiaro (IP-TRX-CTRL)	สว่าง (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	กลางคืน (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	ดำ (IP-TRX-CTRL)
+Blu	น้ำเงิน
+Viola	ม่วง
+Verde	เขียว
+Notte rossa (shack)	กลางคืนสีแดง (shack)
+Notte attenuata	กลางคืนหรี่แสง
+Finestra dei beacon…	หน้าต่างบีคอน…
+Nascondi la striscia	ซ่อนแถบ
+Mostra la striscia	แสดงแถบ
+Impostazioni…	การตั้งค่า…
+aggiornamento	การอัปเดต
+nessuno per ora	ยังไม่มี
+Puntamenti rapidi	หันด่วน
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	หากต้องการกำหนดปุ่ม ให้เลือกจุดบนแผนที่หรือเชื่อมต่อโรเตเตอร์
+pulsante {0}: {1} ({2})	ปุ่ม {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	ปุ่มว่าง: คลิกครั้งเดียวเพื่อบันทึกจุดที่เลือกบนแผนที่หรือมุมทิศปัจจุบัน
+tasto destro: salva qui o svuota	คลิกขวา: บันทึกที่นี่หรือล้าง
+Salva qui il punto attuale	บันทึกจุดปัจจุบันที่นี่
+Svuota il pulsante	ล้างปุ่ม
+Prosistel: overlap del controllore (°)	Prosistel: ส่วนซ้อนทับของตัวควบคุม (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	ค่าที่ตั้งในเมนูของตัวควบคุม (0 = ไม่มี) ตัวควบคุมอ่าน 0…359 และเลือกรอบเอง YA-ROT ติดตามการผ่าน 0 และแสดง OVERLAP
+overlap: impostalo in Rotore	ส่วนซ้อนทับ: ตั้งค่าในโรเตเตอร์

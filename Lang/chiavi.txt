@@ -257,3 +257,219 @@ hai già l'ultima versione ({0})
 versione {0} disponibile su {1}
 versione {0} scaricata e controllata (firma valida): pronta da installare
 controllo non riuscito: {0}
+personali
+nessun beacon: premi «Aggiorna elenco»
+{0} beacon
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file
+{0} beacon scaricati
+Scarico l'elenco delle città (Natural Earth)…
+Elenco delle città non disponibile: {0}
+rotctld: collegato {0}
+rotctld: scollegato {0}
+spento durante le prove automatiche
+lo controlla la prima istanza di YA-ROT
+aggiornamento automatico spento nelle impostazioni
+aggiornato: l'ultima versione è la {0} ({1})
+versione {0}: mancano impronta o firma del pacchetto, non si installa
+scarico la versione {0} ({1})
+pacchetto troppo grande, non si scarica
+versione {0}: impronta SHA-256 diversa, pacchetto scartato
+versione {0}: FIRMA NON VALIDA, pacchetto scartato
+GitHub non risponde ({0}): riprovo alle {1}
+il setup scaricato è cambiato: scartato
+aggiornato da {0} a {1} il {2}
+installazione avviata: {0}
+il setup non è partito: {0}
+riavvio non riuscito: {0}
+versione {0} installata: YA-ROT si chiude e si riapre
+installazione della {0} non riuscita, rimessa la {1}: {2}
+Europa
+Nord America
+Sud America
+Africa
+Asia
+Oceania
+nord passante
+Raggio {0} km (rotellina)
+Beacon
+Cerca nominativo o locatore
+solo raggiungibili
+entro
+Aggiorna elenco
+scarico l'elenco…
+elenco non scaricato
+Importa file…
+Importa beacon (CSV, testo o pagina HTML)
+{0} beacon importati nei personali
+elenco IARU Regione 1, 50 MHz … 47 GHz
+Bande
+Punta
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.
+Nessun beacon con questi filtri.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.
+orizzonte
+dietro l'orizzonte o oltre la portata tipica
+Locatore
+Oriz.
+taratura del rotore
+Calcola
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).
+Il Sole è sotto l'orizzonte
+La Luna è sotto l'orizzonte
+Scrivi il riferimento (locatore o azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)
+Applica
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°
+1. Nord vero
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».
+Riferimento
+Escursione in uso: {0:0}…{1:0}°
+2. Fondi corsa
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».
+Apri i limiti
+Parcheggio attuale: {0:0.0}°
+3. Parcheggio
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).
+Usa la posizione attuale
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°
+Rotore: posizione non letta
+Azimut scritto
+Rotori
+Memorie
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.
+Riavvia adesso
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)
+Puntamenti rapidi
+Beacon…
+Beacon 50 MHz … 47 GHz (B)
+Taratura…
+Taratura guidata del rotore (T)
+rotctld in ascolto sulla porta TCP {0}
+(la 4533 la usa il rotore)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)
+Vuoi anche la finestra ancorata a lato dello schermo?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.
+Sì, verticale
+Sì, orizzontale
+No, solo la mappa
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore
+pulsante {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale
+tasto destro: salva qui o svuota
+Salva qui il punto attuale
+Svuota il pulsante
+Per creare una memoria scegli un punto sulla mappa o collega il rotore
+memoria aggiunta: ★ {0} ({1})
+memoria tolta: ★ {0}
+tasto destro: togli
+Togli la memoria «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore
+parcheggio dopo {0} minuti di fermo
+Yagi 144
+Dipolo 20 m
+Verticale nord
+Verticale sud
+Blocco TX
+Preamp 144
+Memorie e altro
+auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)
+Con la mappa, anche la finestra a lato
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)
+Antenna 1 (riferimento del rotore)
+Antenna {0}
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».
+Mostra le città della mia nazione come pillole
+Automatica (dal locatore)
+Città della mia nazione
+Quante (le più popolose)
+Nazione
+L'elenco delle città (Natural Earth) si scarica al primo uso.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.
+Prosistel: overlap del controllore (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP
+Fine corsa
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta
+PstRotator (UDP)
+Server rotctld (Hamlib)
+Accetta anche dagli altri PC della rete
+Controllo esterno rotctld (TCP)
+Porta TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).
+Trovati: {0}
+nessuno per ora
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).
+Parcheggia alla chiusura di YA-ROT
+Parcheggio automatico
+Dopo minuti di fermo (0 = mai)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata
+Taratura guidata…
+Invia la posizione dell'antenna a N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).
+Indirizzo e porta
+Nome del rotore in N1MM
+Mappa grande e monitor 4K
+Grandezza delle scritte (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.
+Apri la finestra dei beacon
+Tutti i file stanno in {0} (mai in AppData).
+Apri il file di log
+Dati/log, un file al giorno
+Striscia orizzontale
+Striscia verticale
+Finestra con la mappa
+Nessuna
+Orizzontale
+Le più popolose (di serie)
+Elenco completo di capitali e città (per es. 50 MHz)
+Le mie zone (spunta qui sotto)
+Sud passante (fine corsa a Nord, di serie)
+Nord passante (fine corsa a Sud)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)
+Posizione e antenna
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.
+Aspetto
+Taratura del rotore
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri
+Nessuna città: attivale in Impostazioni › Zone
+Città
+Imp.
+Sposta la striscia sull'altro bordo dello schermo
+Finestra dei beacon (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)
+overlap: impostalo in Rotore
+Chiaro
+Notte
+Nero
+Pastello azzurro
+Pastello arancione
+Pastello acquamarina
+Pastello verde
+Pastello rosa
+Pastello lilla
+Pastello indaco
+Pastello marrone
+Scia meteorica
+Chiaro (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)
+Blu
+Viola
+Verde
+Notte rossa (shack)
+Notte attenuata
+Finestra dei beacon…
+Nascondi la striscia
+Mostra la striscia
+Impostazioni…

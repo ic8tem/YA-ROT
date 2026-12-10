@@ -458,3 +458,13 @@ Mostra la striscia	Εμφάνιση της λωρίδας
 Impostazioni…	Ρυθμίσεις…
 aggiornamento	ενημέρωση
 nessuno per ora	κανένα ακόμη
+Puntamenti rapidi	Γρήγορες στρέψεις
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Για να γεμίσετε το κουμπί επιλέξτε σημείο στον χάρτη ή συνδέστε τον περιστροφέα
+pulsante {0}: {1} ({2})	κουμπί {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Κενό κουμπί: ένα κλικ αποθηκεύει το σημείο του χάρτη ή το τρέχον αζιμούθιο
+tasto destro: salva qui o svuota	δεξί κλικ: αποθήκευση εδώ ή άδειασμα
+Salva qui il punto attuale	Αποθήκευση του τρέχοντος σημείου εδώ
+Svuota il pulsante	Άδειασμα του κουμπιού
+Prosistel: overlap del controllore (°)	Prosistel: επικάλυψη του ελεγκτή (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Αυτή που έχει οριστεί στο μενού του ελεγκτή (0 = καμία). Ο ελεγκτής διαβάζει 0…359 και επιλέγει μόνος τη στροφή· το YA-ROT παρακολουθεί το πέρασμα από το 0 και δείχνει OVERLAP
+overlap: impostalo in Rotore	επικάλυψη: ορίστε την στο Περιστροφέας

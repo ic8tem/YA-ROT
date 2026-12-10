@@ -199,3 +199,272 @@ Misure di serie della striscia	Default na laki ng strip
 Chiudi YA-ROT	Isara ang YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Pahalang na strip: taas at lapad (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Taas mula 80 hanggang 260 px; lapad 0 = buong screen. Maaari ring i-drag ang mga gilid ng strip (double click sa gilid = default); ang strip ay inililipat sa pag-drag
+personali	personal
+nessun beacon: premi «Aggiorna elenco»	walang beacon: pindutin ang «I-update ang listahan»
+{0} beacon	{0} beacon
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	sumagot ang site ng {0}: buksan ang pahina sa browser, i-save ito at gamitin ang «Mag-import ng file…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	walang nakilalang beacon sa pahina: magbigay ng ibang address o mag-import ng file
+{0} beacon scaricati	{0} beacon ang na-download
+Scarico l'elenco delle città (Natural Earth)…	Dina-download ang listahan ng mga lungsod (Natural Earth)…
+Elenco delle città non disponibile: {0}	Hindi available ang listahan ng mga lungsod: {0}
+rotctld: collegato {0}	rotctld: nakakonekta {0}
+rotctld: scollegato {0}	rotctld: nadiskonekta {0}
+spento durante le prove automatiche	nakapatay habang may awtomatikong pagsubok
+lo controlla la prima istanza di YA-ROT	sinusuri ito ng unang instance ng YA-ROT
+aggiornamento automatico spento nelle impostazioni	nakapatay ang awtomatikong pag-update sa mga setting
+hai già l'ultima versione ({0})	nasa iyo na ang pinakabagong bersyon ({0})
+aggiornato: l'ultima versione è la {0} ({1})	napapanahon: ang pinakabagong bersyon ay {0} ({1})
+versione {0} disponibile su {1}	available ang bersyon {0} sa {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	bersyon {0}: walang hash o lagda ang package, hindi ii-install
+scarico la versione {0} ({1})	dina-download ang bersyon {0} ({1})
+pacchetto troppo grande, non si scarica	masyadong malaki ang package, hindi ida-download
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	bersyon {0}: iba ang SHA-256 hash, itinapon ang package
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	bersyon {0}: HINDI WASTONG LAGDA, itinapon ang package
+versione {0} scaricata e controllata (firma valida): pronta da installare	na-download at nasuri ang bersyon {0} (wastong lagda): handa nang i-install
+controllo non riuscito: {0}	nabigo ang pagsusuri: {0}
+GitHub non risponde ({0}): riprovo alle {1}	hindi sumasagot ang GitHub ({0}): susubok muli sa {1}
+il setup scaricato è cambiato: scartato	nagbago ang na-download na setup: itinapon
+aggiornato da {0} a {1} il {2}	na-update mula {0} papuntang {1} noong {2}
+installazione avviata: {0}	sinimulan ang pag-install: {0}
+il setup non è partito: {0}	hindi nagsimula ang setup: {0}
+riavvio non riuscito: {0}	nabigo ang pag-restart: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	na-install ang bersyon {0}: magsasara at magbubukas muli ang YA-ROT
+installazione della {0} non riuscita, rimessa la {1}: {2}	nabigo ang pag-install ng {0}, ibinalik ang {1}: {2}
+Europa	Europa
+Nord America	Hilagang Amerika
+Sud America	Timog Amerika
+Africa	Aprika
+Asia	Asya
+Oceania	Oceania
+nord passante	dumaraan sa hilaga
+Raggio {0} km (rotellina)	Radius {0} km (gulong ng mouse)
+Beacon	Mga beacon
+Cerca nominativo o locatore	Hanapin ang callsign o locator
+solo raggiungibili	naaabot lang
+entro	hanggang
+Aggiorna elenco	I-update ang listahan
+scarico l'elenco…	dina-download ang listahan…
+elenco non scaricato	hindi na-download ang listahan
+Importa file…	Mag-import ng file…
+Importa beacon (CSV, testo o pagina HTML)	Mag-import ng mga beacon (CSV, text o HTML na pahina)
+{0} beacon importati nei personali	{0} beacon ang na-import sa personal na listahan
+elenco IARU Regione 1, 50 MHz … 47 GHz	listahan ng IARU Region 1, 50 MHz … 47 GHz
+Bande	Mga band
+Punta	Ituro
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Walang laman ang listahan: pindutin ang «I-update ang listahan» o mag-import ng file.
+Nessun beacon con questi filtri.	Walang beacon sa mga filter na ito.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	I-click ang isang beacon sa mapa o sa listahan; iniikot ng «Ituro» ang antenna.
+orizzonte	horizon
+dietro l'orizzonte o oltre la portata tipica	lampas sa horizon o higit sa karaniwang abot
+Locatore	Locator
+Oriz.	Hor.
+taratura del rotore	kalibrasyon ng rotator
+Calcola	Kalkulahin
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Hindi nababasa ng rotator ang posisyon nito: ikonekta ito (kailangan ng controller na sumasagot).
+Il Sole è sotto l'orizzonte	Nasa ilalim ng horizon ang Araw
+La Luna è sotto l'orizzonte	Nasa ilalim ng horizon ang Buwan
+Scrivi il riferimento (locatore o azimut)	Isulat ang sanggunian (locator o azimuth)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Sanggunian {0:0.0}° · nabasa {1:0.0}° · iminumungkahing pagwawasto {2:+0.0;-0.0;0.0}° (ngayon {3:+0.0;-0.0;0.0}°)
+Applica	Ilapat
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Na-save ang pagwawasto ng azimuth: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Tunay na hilaga
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Ituro nang eksakto ang antenna sa sanggunian (pinakamalakas na signal para sa beacon, anino o solar noise para sa Araw), saka pindutin ang «Kalkulahin».
+Riferimento	Sanggunian
+Escursione in uso: {0:0}…{1:0}°	Saklaw ng pag-ikot na ginagamit: {0:0}…{1:0}°
+2. Fondi corsa	2. Mga hangganan ng pag-ikot
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Dalhin ang rotator sa hangganan gamit ang mga button ng controller at basahin ang azimuth sa itaas; kung iba ang tunay na saklaw, isulat ito sa Mga Setting › Mga hangganan at horizon at alisin ang tsek sa «Saklaw mula sa driver».
+Apri i limiti	Buksan ang mga hangganan
+Parcheggio attuale: {0:0.0}°	Kasalukuyang posisyon ng pagparada: {0:0.0}°
+3. Parcheggio	3. Pagparada
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Ang posisyon kung saan nananatili ang antenna kapag hindi ginagamit (hangin, gabi, pagsara ng programa).
+Usa la posizione attuale	Gamitin ang kasalukuyang posisyon
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotator: nabasa {0:0.0}° · may pagwawasto {1:0.0}°
+Rotore: posizione non letta	Rotator: hindi nabasa ang posisyon
+Azimut scritto	Isinulat na azimuth
+Rotori	Mga rotator
+Memorie	Mga memorya
+È disponibile YA-ROT {0}	Available ang YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Na-download at nasuri (wastong lagda). Isinasara ng pag-install ang YA-ROT at binubuksan itong updated; nananatili ang mga setting at data.
+Installa adesso	I-install ngayon
+YA-ROT {0} installato	Na-install ang YA-ROT {0}
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	Magsasara at magbubukas muli ang YA-ROT na updated; nananatili ang mga setting at data.
+Riavvia adesso	I-restart ngayon
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Sa sistemang ito, mano-mano ang pag-update: buksan ang pahina ng mga download.
+Apri la pagina	Buksan ang pahina
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Bagong memorya: ang puntong pinili sa mapa o ang kasalukuyang azimuth ng antenna (right-click sa memorya para alisin ito)
+Beacon…	Mga beacon…
+Beacon 50 MHz … 47 GHz (B)	Mga beacon 50 MHz … 47 GHz (B)
+Taratura…	Kalibrasyon…
+Taratura guidata del rotore (T)	Ginagabayang kalibrasyon ng rotator (T)
+rotctld in ascolto sulla porta TCP {0}	nakikinig ang rotctld sa TCP port {0}
+(la 4533 la usa il rotore)	(ginagamit ng rotator ang 4533)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Maaaring ilipat sa screen (parehong laki, hindi kumakapit sa mga gilid)
+Vuoi anche la finestra ancorata a lato dello schermo?	Gusto mo rin ba ang window na nakakabit sa gilid ng screen?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Isang siksik na strip na laging nasa itaas na may azimuth, mga zone at mga memorya; nananatiling pangunahing window ang mapa.
+Sì, verticale	Oo, patayo
+Sì, orizzontale	Oo, pahalang
+No, solo la mappa	Hindi, mapa lang
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Para gumawa ng memorya, pumili ng punto sa mapa o ikonekta ang rotator
+memoria aggiunta: ★ {0} ({1})	naidagdag ang memorya: ★ {0} ({1})
+memoria tolta: ★ {0}	inalis ang memorya: ★ {0}
+tasto destro: togli	right-click: alisin
+Togli la memoria «{0}»	Alisin ang memoryang «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Memoryang «{0}»: isulat ang azimuth o locator
+parcheggio dopo {0} minuti di fermo	pagparada pagkatapos ng {0} minutong walang galaw
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipole 20 m
+Verticale nord	Patayo hilaga
+Verticale sud	Patayo timog
+Blocco TX	Harang sa TX
+Preamp 144	Preamp 144
+Memorie e altro	Mga memorya at iba pa
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Kung isusulat mo ito, ito ang masusunod, kahit alam ang taas ng lupa; walang laman = lupa (Copernicus) + antenna sa ibabaw ng lupa
+Per i flussi indicativi delle radiosorgenti	Para sa tinatayang flux ng mga radio source
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Malayang gumagalaw sa screen ang side window (parehong laki, hindi kumakapit sa mga gilid)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Ang mga strip ay gumagamit ng mas mababa sa 15% ng 1366×768 na screen at laging nasa itaas
+Con la mappa, anche la finestra a lato	Kasama ng mapa, pati ang side window
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Sa view na «Window na may mapa» lang: nananatiling bukas ang strip sa tabi ng mapa
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = buong mundo; nababago rin gamit ang gulong ng mouse sa dial
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Icon na may azimuth sa notification area (Windows), status area (Linux) o menu bar (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Hanggang 4 na antenna sa iisang rotator. Ang offset ay ang anggulo kung gaano nakaikot ang antenna kumpara sa direksyon ng rotator (0…359°): ang dipole na nakakabit sa 120° mula sa yagi ay may offset na 120. Pinipili ng «Ituro gamit» ang antennang itinuturo.
+Antenna 1 (riferimento del rotore)	Antenna 1 (sanggunian ng rotator)
+Antenna {0}	Antenna {0}
+offset°	offset°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Mula sa cty.dat (AD1C) ayon sa callsign; kung walang callsign, mula sa posisyon ng locator
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Nakilala: {0}. Ang mga zone ng iyong kontinente ay nasa hanay na rehiyonal, ang iba ay kasama ng DX; ang natitira ay nasa «Iba pang zone…».
+Mostra le città della mia nazione come pillole	Ipakita ang mga lungsod ng aking bansa bilang mga button
+Automatica (dal locatore)	Awtomatiko (mula sa locator)
+Città della mia nazione	Mga lungsod ng aking bansa
+Quante (le più popolose)	Ilan (ang pinakamatao)
+Nazione	Bansa
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Dina-download ang listahan ng mga lungsod (Natural Earth) sa unang paggamit.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Nakilala mula sa locator: {0}. Hindi ipinapakita ang mga lungsod na mas malapit sa 25 km mula sa istasyon.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimuth; para sa elevation B (Combi-Track) o E (hiwalay na D unit)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 para sa mga modelong D, 10 para sa Combi-Track (ikasampu ng digri)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Gumagamit ang Hamlib ng 997; binabanggit ng mga komento ng driver ang 977 (malumanay na hinto) at 999 (mabilis): tingnan sa manual ng controller
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Mga protocol na muling isinulat mula sa mga driver ng Hamlib; gamit ang «rotctld», magagamit ang anumang rotator na sinusuportahan ng Hamlib
+Fine corsa	Hangganan ng pag-ikot
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Mga rotator na isang ikot (360°): kapag nasa Hilaga ang hangganan, ang daan mula 283° papuntang 87° ay dumaraan sa Timog; kapag nasa Timog («dumaraan sa hilaga») dumaraan sa Hilaga. Mahalaga ito sa mga bawal na sektor at sa piniling daan
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Tunay na azimuth = nabasa + pagwawasto (tabingi ang pagkakakabit ng antenna, nausog ang hilaga ng rotator)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Habang sumusubaybay (Buwan, satellite, AirScout…) gumagalaw lang ang rotator kapag lumampas ang paglihis sa mga halagang ito
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Dalawang pangkalahatang configuration ng azimuthal na mapa, pinipili gamit ang mga button sa itaas. Binabago ng gulong ng mouse ang radius ng kontinental.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Mataas na detalye (Natural Earth 1:10M, mga 25 MB, minsanang download)
+Distanza dal centro al bordo della mappa	Layo mula sa gitna hanggang sa gilid ng mapa
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Mga field (JN) o square (JN70); iginuguhit ang mga square hanggang mga 7000 km na radius
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Saklaw mula sa driver ng rotator (tulad ng Hamlib; sa rotctld, sinasabi ito ng naka-configure na rotator)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Mga digring heograpiko mula…hanggang pakanan. Tinatanggihan nang may babala ang utos papunta sa bawal na sektor, o na kailangang tumawid dito.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Mga taas mula sa Copernicus DEM GLO-90 (ESA) sa pamamagitan ng Open-Meteo, hanggang 50 km, karaniwang refraction. Binabalaan ka ng programa kapag nagtuturo ka kung saan sarado ang horizon, pero hindi ka nito pinipigilang umikot.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Mga mensaheng <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, mga tanong na AZ? at EL? (sagot sa port+1): ginagamit ng maraming log, tracker at SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	Sa AirScout: Options › Track › UDP «AirScout» (port 9872) o «Win-Test» (9871). Sinusundan ng YA-ROT ang mga eroplano kahit walang elevation rotator
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: sa Options › Track piliin ang UDP output na «AirScout» o «Win-Test» at buksan ang tracking: umiikot ang YA-ROT sa azimuth kahit walang elevation module.
+Server rotctld (Hamlib)	rotctld server (Hamlib)
+Accetta anche dagli altri PC della rete	Tumanggap din mula sa ibang PC sa network
+Controllo esterno rotctld (TCP)	Panlabas na kontrol sa pamamagitan ng rotctld (TCP)
+Porta TCP	TCP port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Nakikita ng Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG at iba pang programang Hamlib ang YA-ROT bilang rotctld na rotator: binabasa nila ang posisyon at kinokontrol ito
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Sa Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o address ng PC na ito), port 4533. Sa ibang programa, piliin ang Hamlib rotator na «NET rotctl» (model 2).
+Trovati: {0}	Natagpuan: {0}
+nessuno per ora	wala pa
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Para ibahagi ang port sa ibang programa, gumamit ng multicast address, halimbawa 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Awtomatikong hinahanap ang mga file na wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) sa pansamantalang folder; para sa MSHV, idagdag dito ang path ng mshv_status.txt nito.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (network, tulad sa PstRotator), UDP port 12345, USB 9600 baud; Modbus para sa mga pangkalahatang RTU/TCP board
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) o 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Ang nasa web page ng board (sa pabrika admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenna: bumubukas ang relay kapag nagtuturo ka gamit ang antennang iyon. Sektor: bumubukas kapag nasa sektor ang azimuth. Mga band: bumubukas ayon sa frequency na nabasa mula sa mga programang FT8. TX: harang sa pagpapadala habang umiikot ang rotator.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	isa bawat linya: pangalan ; azimuth o locator\nTulay ng M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Mga memorya ng direksyon
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Mga button na ★ sa mapa at sa mga strip, bago ang mga zone; tinatawag ng mga key na 1…9 ang unang siyam. Ang target ay azimuth sa digri o locator (hanggang 10 character).
+Parcheggia alla chiusura di YA-ROT	Iparada kapag isinara ang YA-ROT
+Parcheggio automatico	Awtomatikong pagparada
+Dopo minuti di fermo (0 = mai)	Pagkatapos ng mga minutong walang galaw (0 = hindi kailanman)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Hindi habang sumusubaybay; pinipili ang posisyon ng pagparada sa Rotator o sa ginagabayang kalibrasyon
+Taratura guidata…	Ginagabayang kalibrasyon…
+Invia la posizione dell'antenna a N1MM Logger+	Ipadala ang posisyon ng antenna sa N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ sa magkabilang direksyon
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	Kinokontrol ng N1MM ang YA-ROT sa port na nasa Mga Setting › UDP at FT8; dito, ibinabalik ng YA-ROT bawat segundo ang nabasang azimuth, tulad ng rotator server ng N1MM (default port 13010).
+Indirizzo e porta	Address at port
+Nome del rotore in N1MM	Pangalan ng rotator sa N1MM
+Mappa grande e monitor 4K	Malaking mapa at 4K na monitor
+Grandezza delle scritte (×)	Laki ng teksto (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = awtomatiko; lumalaki na ang teksto kasama ng window, dito nagdadagdag ng factor mula 0.7 hanggang 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Address ng listahan (walang laman = IARU Region 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Idinadagdag ang mga personal na beacon sa Dati/beacon-personali.csv (callsign;MHz;locator;tala) o gamit ang «Mag-import ng file…» sa window ng beacon.
+Apri la finestra dei beacon	Buksan ang window ng beacon
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Parehong pinagkukunan ng LIVETROPOVHF at MSHV-IC8TEM: WSJT-X Improved, EME CALL3 ni W7GJ, grid_data.bin ng JTDX, pati ang mga entry ng nakaraang file. Nananatili sa itaas ang mga manual na entry at ang mga block ng LIVETROPOVHF/NBMODES. Magagamit mo ang CALL3.TXT ng LIVETROPOVHF sa pagsulat ng path nito dito.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Default: grupong «amateur» ng CelesTrak; mula sa SatNOGS DB ang mga frequency
+Controlla da solo le versioni nuove e avvisami	Kusang maghanap ng bagong bersyon at abisuhan ako
+Aggiornamento	Pag-update
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Naka-install na bersyon: {0}. Sa Windows, dina-download ang bagong setup, sinusuri gamit ang hash at digital na lagda at ini-install pagkatapos ng iyong kumpirmasyon; nananatili ang mga setting at data.
+Controlla adesso	Suriin ngayon
+Pagina dei download	Pahina ng mga download
+Tutti i file stanno in {0} (mai in AppData).	Nasa {0} ang lahat ng file (hindi kailanman sa AppData).
+Apri il file di log	Buksan ang log file
+Dati/log, un file al giorno	Dati/log, isang file bawat araw
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Mga huling mensahe (pinakabago sa itaas); nasa Dati/registro.txt ang buong log.
+Striscia orizzontale	Pahalang na strip
+Striscia verticale	Patayong strip
+Finestra con la mappa	Window na may mapa
+Nessuna	Wala
+Orizzontale	Pahalang
+Le più popolose (di serie)	Ang pinakamatao (default)
+Elenco completo di capitali e città (per es. 50 MHz)	Kumpletong listahan ng mga kabisera at lungsod (hal. 50 MHz)
+Le mie zone (spunta qui sotto)	Mga zone ko (lagyan ng tsek sa ibaba)
+Sud passante (fine corsa a Nord, di serie)	Dumaraan sa timog (hangganan sa Hilaga, default)
+Nord passante (fine corsa a Sud)	Dumaraan sa hilaga (hangganan sa Timog)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Gitna ng mapa at ang puntong pinagkukuwentahan ng azimuth, Buwan, Araw at mga satellite. Sa 10 character, tumpak ang posisyon hanggang mga 20 m: kapaki-pakinabang sa pagtuturo ng mga dish
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Taas ng lupa mula sa Copernicus DEM GLO-90 (ESA, 90 m) sa pamamagitan ng Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Taas ng antenna (electrical center) mula sa lupa
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenna sa {0:0} m mula sa dagat, isinulat nang mano-mano: ito ang masusunod (para sa Buwan at mga satellite)
+Posizione e antenna	Posisyon at antenna
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Isulat ang iyong locator: binabasa ng programa ang taas ng lupa sa iyong QTH mula sa Copernicus DEM. Pagkatapos ay sabihin kung gaano kataas mula sa lupa ang antenna.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Mga rotator na isang ikot (360°): kapag nasa Timog ang hangganan («dumaraan sa hilaga»), ang daan mula 283° papuntang 87° ay dumaraan sa Hilaga
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Ang iba pang detalye (ID, elevation, rotctld, hangganan) ay nasa Mga Setting › Rotator.
+Aspetto	Hitsura
+Taratura del rotore	Kalibrasyon ng rotator
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Walang beacon: buksan ang «Mga beacon» para i-download ang listahan o baguhin ang mga filter
+Nessuna città: attivale in Impostazioni › Zone	Walang lungsod: buksan sila sa Mga Setting › Mga zone
+Città	Mga lungsod
+Imp.	Set.
+Sposta la striscia sull'altro bordo dello schermo	Ilipat ang strip sa kabilang gilid ng screen
+Finestra dei beacon (B)	Window ng beacon (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Bagong memorya: ang puntong pinili sa mapa o ang kasalukuyang azimuth (right-click sa memorya para alisin ito)
+Chiaro	Maliwanag
+Notte	Gabi
+Nero	Itim
+Pastello azzurro	Pastel na asul-langit
+Pastello arancione	Pastel na kahel
+Pastello acquamarina	Pastel na aquamarine
+Pastello verde	Pastel na berde
+Pastello rosa	Pastel na rosas
+Pastello lilla	Pastel na lila
+Pastello indaco	Pastel na indigo
+Pastello marrone	Pastel na kayumanggi
+Scia meteorica	Bakas ng bulalakaw
+Chiaro (IP-TRX-CTRL)	Maliwanag (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Gabi (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Itim (IP-TRX-CTRL)
+Blu	Asul
+Viola	Lila
+Verde	Berde
+Notte rossa (shack)	Pulang gabi (shack)
+Notte attenuata	Pinalamlam na gabi
+Finestra dei beacon…	Window ng beacon…
+Nascondi la striscia	Itago ang strip
+Mostra la striscia	Ipakita ang strip
+Impostazioni…	Mga Setting…
+aggiornamento	pag-update
+nessuno per ora	wala pa
+Puntamenti rapidi	Mabilisang pagturo
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Para punan ang button, pumili ng punto sa mapa o ikonekta ang rotator
+pulsante {0}: {1} ({2})	button {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Walang lamang button: isang click ang nagse-save ng puntong pinili sa mapa o ng kasalukuyang azimuth
+tasto destro: salva qui o svuota	right-click: i-save dito o alisan ng laman
+Salva qui il punto attuale	I-save dito ang kasalukuyang punto
+Svuota il pulsante	Alisan ng laman ang button
+Prosistel: overlap del controllore (°)	Prosistel: overlap ng controller (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Ang nakatakda sa menu ng controller (0 = wala). Binabasa ng controller ang 0…359 at ito mismo ang pumipili ng ikot; sinusundan ng YA-ROT ang pagdaan sa 0 at ipinapakita ang OVERLAP
+overlap: impostalo in Rotore	overlap: itakda ito sa Rotator

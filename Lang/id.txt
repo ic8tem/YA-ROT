@@ -199,3 +199,272 @@ Misure di serie della striscia	Ukuran bawaan strip
 Chiudi YA-ROT	Tutup YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Strip horizontal: tinggi dan lebar (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Tinggi 80 sampai 260 px; lebar 0 = seluruh layar. Bisa juga diatur dengan menyeret tepi strip (klik ganda tepi = ukuran bawaan); strip dipindah dengan menyeretnya
+personali	pribadi
+nessun beacon: premi «Aggiorna elenco»	tidak ada beacon: tekan «Perbarui daftar»
+{0} beacon	{0} beacon
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	situs menjawab {0}: buka halaman di peramban, simpan, lalu gunakan «Impor berkas…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	tidak ada beacon yang dikenali di halaman: berikan alamat lain atau impor berkas
+{0} beacon scaricati	{0} beacon diunduh
+Scarico l'elenco delle città (Natural Earth)…	Mengunduh daftar kota (Natural Earth)…
+Elenco delle città non disponibile: {0}	Daftar kota tidak tersedia: {0}
+rotctld: collegato {0}	rotctld: terhubung {0}
+rotctld: scollegato {0}	rotctld: terputus {0}
+spento durante le prove automatiche	mati selama uji otomatis
+lo controlla la prima istanza di YA-ROT	diperiksa oleh instans YA-ROT pertama
+aggiornamento automatico spento nelle impostazioni	pembaruan otomatis dimatikan di pengaturan
+hai già l'ultima versione ({0})	Anda sudah memiliki versi terbaru ({0})
+aggiornato: l'ultima versione è la {0} ({1})	terkini: versi terbaru adalah {0} ({1})
+versione {0} disponibile su {1}	versi {0} tersedia di {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	versi {0}: hash atau tanda tangan paket tidak ada, tidak dipasang
+scarico la versione {0} ({1})	mengunduh versi {0} ({1})
+pacchetto troppo grande, non si scarica	paket terlalu besar, tidak diunduh
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	versi {0}: hash SHA-256 berbeda, paket dibuang
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	versi {0}: TANDA TANGAN TIDAK SAH, paket dibuang
+versione {0} scaricata e controllata (firma valida): pronta da installare	versi {0} diunduh dan diperiksa (tanda tangan sah): siap dipasang
+controllo non riuscito: {0}	pemeriksaan gagal: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub tidak menjawab ({0}): coba lagi pukul {1}
+il setup scaricato è cambiato: scartato	setup yang diunduh berubah: dibuang
+aggiornato da {0} a {1} il {2}	diperbarui dari {0} ke {1} pada {2}
+installazione avviata: {0}	pemasangan dimulai: {0}
+il setup non è partito: {0}	setup tidak berjalan: {0}
+riavvio non riuscito: {0}	mulai ulang gagal: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	versi {0} terpasang: YA-ROT menutup dan membuka lagi
+installazione della {0} non riuscita, rimessa la {1}: {2}	pemasangan {0} gagal, {1} dipulihkan: {2}
+Europa	Eropa
+Nord America	Amerika Utara
+Sud America	Amerika Selatan
+Africa	Afrika
+Asia	Asia
+Oceania	Oseania
+nord passante	lewat utara
+Raggio {0} km (rotellina)	Radius {0} km (roda tetikus)
+Beacon	Beacon
+Cerca nominativo o locatore	Cari callsign atau lokator
+solo raggiungibili	hanya yang terjangkau
+entro	dalam
+Aggiorna elenco	Perbarui daftar
+scarico l'elenco…	mengunduh daftar…
+elenco non scaricato	daftar belum diunduh
+Importa file…	Impor berkas…
+Importa beacon (CSV, testo o pagina HTML)	Impor beacon (CSV, teks, atau halaman HTML)
+{0} beacon importati nei personali	{0} beacon diimpor ke daftar pribadi
+elenco IARU Regione 1, 50 MHz … 47 GHz	daftar IARU Region 1, 50 MHz … 47 GHz
+Bande	Band
+Punta	Arahkan
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Daftar kosong: tekan «Perbarui daftar» atau impor berkas.
+Nessun beacon con questi filtri.	Tidak ada beacon dengan filter ini.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klik beacon di peta atau di daftar; «Arahkan» memutar antena.
+orizzonte	cakrawala
+dietro l'orizzonte o oltre la portata tipica	di balik cakrawala atau di luar jangkauan biasa
+Locatore	Lokator
+Oriz.	Cak.
+taratura del rotore	kalibrasi rotator
+Calcola	Hitung
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotator tidak membaca posisinya: hubungkan (perlu pengendali yang menjawab).
+Il Sole è sotto l'orizzonte	Matahari di bawah cakrawala
+La Luna è sotto l'orizzonte	Bulan di bawah cakrawala
+Scrivi il riferimento (locatore o azimut)	Tulis acuan (lokator atau azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Acuan {0:0.0}° · terbaca {1:0.0}° · koreksi yang disarankan {2:+0.0;-0.0;0.0}° (sekarang {3:+0.0;-0.0;0.0}°)
+Applica	Terapkan
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Koreksi azimut disimpan: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Utara sejati
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Arahkan antena tepat ke acuan (puncak sinyal untuk beacon, bayangan atau derau matahari untuk Matahari), lalu tekan «Hitung».
+Riferimento	Acuan
+Escursione in uso: {0:0}…{1:0}°	Rentang putar yang dipakai: {0:0}…{1:0}°
+2. Fondi corsa	2. Batas mekanis
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Putar rotator ke batas mekanis dengan tombol pengendali dan baca azimut di atas; jika rentang sebenarnya berbeda, tulis di Pengaturan › Batas dan cakrawala dengan menghapus centang «Rentang dari driver».
+Apri i limiti	Buka batas
+Parcheggio attuale: {0:0.0}°	Posisi parkir saat ini: {0:0.0}°
+3. Parcheggio	3. Parkir
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Posisi antena saat tidak dipakai (angin, malam, program ditutup).
+Usa la posizione attuale	Gunakan posisi saat ini
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotator: terbaca {0:0.0}° · dengan koreksi {1:0.0}°
+Rotore: posizione non letta	Rotator: posisi tidak terbaca
+Azimut scritto	Azimut yang ditulis
+Rotori	Rotator
+Memorie	Memori
+È disponibile YA-ROT {0}	YA-ROT {0} tersedia
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Diunduh dan diperiksa (tanda tangan sah). Pemasangan menutup YA-ROT dan membukanya lagi dalam versi baru; pengaturan dan data tetap ada.
+Installa adesso	Pasang sekarang
+YA-ROT {0} installato	YA-ROT {0} terpasang
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT menutup dan membuka lagi dalam versi baru; pengaturan dan data tetap ada.
+Riavvia adesso	Mulai ulang sekarang
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Di sistem ini pembaruan dilakukan manual: buka halaman unduhan.
+Apri la pagina	Buka halaman
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Memori baru: titik yang dipilih di peta atau azimut antena saat ini (klik kanan pada memori untuk menghapusnya)
+Beacon…	Beacon…
+Beacon 50 MHz … 47 GHz (B)	Beacon 50 MHz … 47 GHz (B)
+Taratura…	Kalibrasi…
+Taratura guidata del rotore (T)	Kalibrasi rotator terpandu (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld mendengarkan di port TCP {0}
+(la 4533 la usa il rotore)	(4533 dipakai rotator)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Bisa dipindah di layar (ukuran sama, tanpa menempel ke tepi)
+Vuoi anche la finestra ancorata a lato dello schermo?	Apakah Anda juga ingin jendela yang menempel di sisi layar?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Strip ringkas yang selalu di atas dengan azimut, zona, dan memori; peta tetap menjadi jendela utama.
+Sì, verticale	Ya, vertikal
+Sì, orizzontale	Ya, horizontal
+No, solo la mappa	Tidak, hanya peta
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Untuk membuat memori, pilih titik di peta atau hubungkan rotator
+memoria aggiunta: ★ {0} ({1})	memori ditambahkan: ★ {0} ({1})
+memoria tolta: ★ {0}	memori dihapus: ★ {0}
+tasto destro: togli	klik kanan: hapus
+Togli la memoria «{0}»	Hapus memori «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Memori «{0}»: tulis azimut atau lokator
+parcheggio dopo {0} minuti di fermo	parkir setelah {0} menit diam
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipol 20 m
+Verticale nord	Vertikal utara
+Verticale sud	Vertikal selatan
+Blocco TX	Blokir TX
+Preamp 144	Praamplifier 144
+Memorie e altro	Memori dan lainnya
+auto {0}	otomatis {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Jika Anda menulisnya, nilai ini yang berlaku, meski ketinggian tanah diketahui; kosong = tanah (Copernicus) + antena di atas tanah
+Per i flussi indicativi delle radiosorgenti	Untuk fluks perkiraan sumber radio
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Jendela samping bergerak bebas di layar (ukuran sama, tanpa menempel ke tepi)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Strip memakai kurang dari 15% layar 1366×768 dan selalu di atas
+Con la mappa, anche la finestra a lato	Dengan peta, juga jendela samping
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Hanya dengan tampilan «Jendela dengan peta»: strip tetap terbuka di samping peta
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = seluruh dunia; juga diubah dengan roda tetikus pada piringan
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikon dengan azimut di area notifikasi (Windows), area status (Linux), atau bilah menu (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Hingga 4 antena pada rotator yang sama. Offset adalah sudut putaran antena terhadap arah rotator (0…359°): dipol yang dipasang 120° dari yagi memiliki offset 120. «Arahkan dengan» memilih antena yang diarahkan.
+Antenna 1 (riferimento del rotore)	Antena 1 (acuan rotator)
+Antenna {0}	Antena {0}
+offset°	offset°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Dari cty.dat (AD1C) menurut callsign; tanpa callsign dari posisi lokator
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Dikenali: {0}. Zona benua Anda masuk ke baris regional, yang lain ke DX; sisanya di «Zona lain…».
+Mostra le città della mia nazione come pillole	Tampilkan kota-kota negara saya sebagai tombol
+Automatica (dal locatore)	Otomatis (dari lokator)
+Città della mia nazione	Kota-kota negara saya
+Quante (le più popolose)	Berapa (yang terpadat)
+Nazione	Negara
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Daftar kota (Natural Earth) diunduh saat pertama dipakai.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Dikenali dari lokator: {0}. Kota yang berjarak kurang dari 25 km dari stasiun tidak ditampilkan.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; untuk elevasi B (Combi-Track) atau E (unit D terpisah)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 untuk model D, 10 untuk Combi-Track (persepuluhan derajat)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib memakai 997; komentar driver menyebut 977 (berhenti halus) dan 999 (cepat): periksa di manual pengendali
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokol ditulis ulang dari driver Hamlib; dengan «rotctld» bisa dipakai rotator apa pun yang didukung Hamlib
+Fine corsa	Batas mekanis
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Rotator satu putaran (360°): dengan batas di Utara, dari 283° ke 87° lewat Selatan; dengan batas di Selatan («lewat utara») lewat Utara. Berpengaruh pada sektor terlarang dan jalur yang dipilih
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Azimut sejati = terbaca + koreksi (antena terpasang miring, utara rotator bergeser)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Saat pelacakan (Bulan, satelit, AirScout…) rotator hanya bergerak bila selisih melebihi nilai ini
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Dua konfigurasi umum peta azimut, dipilih dengan tombol di atas. Roda tetikus mengubah radius peta kontinental.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Detail tinggi (Natural Earth 1:10M, sekitar 25 MB, diunduh sekali)
+Distanza dal centro al bordo della mappa	Jarak dari pusat ke tepi peta
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Medan (JN) atau kotak (JN70); kotak digambar hingga radius sekitar 7000 km
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Rentang dari driver rotator (seperti Hamlib; dengan rotctld diberikan oleh rotator yang dikonfigurasi)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Derajat geografis dari…ke searah jarum jam. Perintah ke sektor terlarang, atau yang harus melintasinya, ditolak dengan peringatan.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Ketinggian dari Copernicus DEM GLO-90 (ESA) melalui Open-Meteo, dalam 50 km, refraksi standar. Program memperingatkan saat Anda mengarah ke cakrawala yang tertutup, tetapi tidak mencegah Anda memutar.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Pesan <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, kueri AZ? dan EL? (jawaban di port+1): dipakai banyak program log, pelacak, dan SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	Di AirScout: Options › Track › UDP «AirScout» (port 9872) atau «Win-Test» (9871). YA-ROT mengikuti pesawat meski tanpa rotator elevasi
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: di Options › Track pilih keluaran UDP «AirScout» atau «Win-Test» dan aktifkan tracking: YA-ROT memutar azimut meski tanpa modul elevasi.
+Server rotctld (Hamlib)	Server rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Terima juga dari PC lain di jaringan
+Controllo esterno rotctld (TCP)	Kendali eksternal lewat rotctld (TCP)
+Porta TCP	Port TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG, dan program Hamlib lain melihat YA-ROT sebagai rotator rotctld: membaca posisi dan mengendalikannya
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Di Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (atau alamat PC ini), port 4533. Di program lain pilih rotator Hamlib «NET rotctl» (model 2).
+Trovati: {0}	Ditemukan: {0}
+nessuno per ora	belum ada
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Untuk berbagi port dengan program lain gunakan alamat multicast, misalnya 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Berkas wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) dicari otomatis di folder sementara; untuk MSHV tambahkan di sini jalur mshv_status.txt-nya.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (jaringan, seperti di PstRotator), UDP port 12345, USB 9600 baud; Modbus untuk papan RTU/TCP umum
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) atau 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Yang di halaman web papan (bawaan pabrik admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antena: relai menyala saat Anda mengarahkan dengan antena itu. Sektor: menyala saat azimut berada di sektor. Band: menyala sesuai frekuensi yang dibaca dari program FT8. TX: blokir pancaran selama rotator berputar.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	satu per baris: nama ; azimut atau lokator\nJembatan M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Memori arah
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Tombol ★ di peta dan di strip, sebelum zona; tombol 1…9 memanggil sembilan yang pertama. Sasarannya azimut dalam derajat atau lokator (hingga 10 karakter).
+Parcheggia alla chiusura di YA-ROT	Parkir saat YA-ROT ditutup
+Parcheggio automatico	Parkir otomatis
+Dopo minuti di fermo (0 = mai)	Setelah menit diam (0 = tidak pernah)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Tidak saat pelacakan; posisi parkir dipilih di Rotator atau di kalibrasi terpandu
+Taratura guidata…	Kalibrasi terpandu…
+Invia la posizione dell'antenna a N1MM Logger+	Kirim posisi antena ke N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ dua arah
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM mengendalikan YA-ROT di port pada Pengaturan › UDP dan FT8; di sini YA-ROT mengirim balik azimut terbaca setiap detik, seperti server rotator N1MM (port bawaan 13010).
+Indirizzo e porta	Alamat dan port
+Nome del rotore in N1MM	Nama rotator di N1MM
+Mappa grande e monitor 4K	Peta besar dan monitor 4K
+Grandezza delle scritte (×)	Ukuran teks (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = otomatis; teks sudah membesar bersama jendela, di sini ditambah faktor 0.7 hingga 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Alamat daftar (kosong = IARU Region 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Beacon pribadi ditambahkan di Dati/beacon-personali.csv (callsign;MHz;lokator;catatan) atau dengan «Impor berkas…» di jendela beacon.
+Apri la finestra dei beacon	Buka jendela beacon
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Sumber yang sama dengan LIVETROPOVHF dan MSHV-IC8TEM: WSJT-X Improved, CALL3 EME dari W7GJ, grid_data.bin dari JTDX, ditambah entri berkas sebelumnya. Entri manual dan blok LIVETROPOVHF/NBMODES tetap di atas. Anda dapat memakai CALL3.TXT dari LIVETROPOVHF dengan menulis jalurnya di sini.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Bawaan: grup «amateur» CelesTrak; frekuensi berasal dari SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Periksa sendiri versi baru dan beri tahu saya
+Aggiornamento	Pembaruan
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Versi terpasang: {0}. Di Windows setup baru diunduh, diperiksa dengan hash dan tanda tangan digital, lalu dipasang setelah Anda konfirmasi; pengaturan dan data tetap ada.
+Controlla adesso	Periksa sekarang
+Pagina dei download	Halaman unduhan
+Tutti i file stanno in {0} (mai in AppData).	Semua berkas ada di {0} (tidak pernah di AppData).
+Apri il file di log	Buka berkas log
+Dati/log, un file al giorno	Dati/log, satu berkas per hari
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Pesan terakhir (terbaru di atas); log lengkap ada di Dati/registro.txt.
+Striscia orizzontale	Strip horizontal
+Striscia verticale	Strip vertikal
+Finestra con la mappa	Jendela dengan peta
+Nessuna	Tidak ada
+Orizzontale	Horizontal
+Le più popolose (di serie)	Yang terpadat (bawaan)
+Elenco completo di capitali e città (per es. 50 MHz)	Daftar lengkap ibu kota dan kota (mis. 50 MHz)
+Le mie zone (spunta qui sotto)	Zona saya (centang di bawah)
+Sud passante (fine corsa a Nord, di serie)	Lewat selatan (batas di Utara, bawaan)
+Nord passante (fine corsa a Sud)	Lewat utara (batas di Selatan)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Pusat peta dan titik dari mana azimut, Bulan, Matahari, dan satelit dihitung. Dengan 10 karakter posisi akurat hingga sekitar 20 m: berguna untuk mengarahkan parabola
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Ketinggian tanah dari Copernicus DEM GLO-90 (ESA, 90 m) melalui Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Tinggi antena (pusat listrik) di atas tanah
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antena pada {0:0} m di atas permukaan laut, ditulis manual: nilai ini yang berlaku (untuk Bulan dan satelit)
+Posizione e antenna	Posisi dan antena
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Tulis lokator Anda: program membaca ketinggian tanah di QTH Anda dari Copernicus DEM. Lalu tunjukkan setinggi apa antena di atas tanah.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Rotator satu putaran (360°): dengan batas di Selatan («lewat utara») dari 283° ke 87° lewat Utara
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Detail lain (ID, elevasi, rotctld, batas) ada di Pengaturan › Rotator.
+Aspetto	Tampilan
+Taratura del rotore	Kalibrasi rotator
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Tidak ada beacon: buka «Beacon» untuk mengunduh daftar atau mengubah filter
+Nessuna città: attivale in Impostazioni › Zone	Tidak ada kota: aktifkan di Pengaturan › Zona
+Città	Kota
+Imp.	Atur
+Sposta la striscia sull'altro bordo dello schermo	Pindahkan strip ke tepi layar yang lain
+Finestra dei beacon (B)	Jendela beacon (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Memori baru: titik yang dipilih di peta atau azimut saat ini (klik kanan pada memori untuk menghapusnya)
+Chiaro	Terang
+Notte	Malam
+Nero	Hitam
+Pastello azzurro	Pastel biru langit
+Pastello arancione	Pastel oranye
+Pastello acquamarina	Pastel akuamarin
+Pastello verde	Pastel hijau
+Pastello rosa	Pastel merah muda
+Pastello lilla	Pastel ungu muda
+Pastello indaco	Pastel nila
+Pastello marrone	Pastel cokelat
+Scia meteorica	Jejak meteor
+Chiaro (IP-TRX-CTRL)	Terang (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Malam (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Hitam (IP-TRX-CTRL)
+Blu	Biru
+Viola	Ungu
+Verde	Hijau
+Notte rossa (shack)	Malam merah (shack)
+Notte attenuata	Malam redup
+Finestra dei beacon…	Jendela beacon…
+Nascondi la striscia	Sembunyikan strip
+Mostra la striscia	Tampilkan strip
+Impostazioni…	Pengaturan…
+aggiornamento	pembaruan
+nessuno per ora	belum ada
+Puntamenti rapidi	Arah cepat
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Untuk mengisi tombol, pilih titik di peta atau hubungkan rotator
+pulsante {0}: {1} ({2})	tombol {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Tombol kosong: satu klik menyimpan titik yang dipilih di peta atau azimut saat ini
+tasto destro: salva qui o svuota	klik kanan: simpan di sini atau kosongkan
+Salva qui il punto attuale	Simpan titik saat ini di sini
+Svuota il pulsante	Kosongkan tombol
+Prosistel: overlap del controllore (°)	Prosistel: overlap pengendali (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Yang diatur di menu pengendali (0 = tidak ada). Pengendali membaca 0…359 dan memilih putaran sendiri; YA-ROT mengikuti lintasan melewati 0 dan menampilkan OVERLAP
+overlap: impostalo in Rotore	overlap: atur di Rotator

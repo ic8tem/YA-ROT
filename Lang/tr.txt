@@ -458,3 +458,13 @@ Mostra la striscia	Şeridi göster
 Impostazioni…	Ayarlar…
 aggiornamento	güncelleme
 nessuno per ora	henüz yok
+Puntamenti rapidi	Hızlı yönlendirme
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Düğmeyi doldurmak için haritada bir nokta seçin veya rotoru bağlayın
+pulsante {0}: {1} ({2})	düğme {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Boş düğme: tek tık haritada seçilen noktayı veya geçerli azimutu kaydeder
+tasto destro: salva qui o svuota	sağ tık: buraya kaydet veya boşalt
+Salva qui il punto attuale	Geçerli noktayı buraya kaydet
+Svuota il pulsante	Düğmeyi boşalt
+Prosistel: overlap del controllore (°)	Prosistel: kontrol ünitesi örtüşmesi (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Kontrol ünitesinin menüsünde ayarlanan (0 = yok). Kontrol ünitesi 0…359 okur ve turu kendisi seçer; YA-ROT 0'dan geçişi izler ve OVERLAP gösterir
+overlap: impostalo in Rotore	örtüşme: Rotor bölümünde ayarlayın

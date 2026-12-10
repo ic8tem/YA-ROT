@@ -464,3 +464,13 @@ Nascondi la striscia	Masquer la bande
 Mostra la striscia	Afficher la bande
 Impostazioni…	Réglages…
 nessuno per ora	aucun pour l'instant
+Puntamenti rapidi	Pointages rapides
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Pour remplir le bouton choisissez un point sur la carte ou connectez le rotor
+pulsante {0}: {1} ({2})	bouton {0} : {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Bouton vide : un clic mémorise le point choisi sur la carte ou l'azimut actuel
+tasto destro: salva qui o svuota	clic droit : enregistrer ici ou vider
+Salva qui il punto attuale	Enregistrer ici le point actuel
+Svuota il pulsante	Vider le bouton
+Prosistel: overlap del controllore (°)	Prosistel : overlap du contrôleur (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Celui réglé dans le menu du contrôleur (0 = aucun). Le contrôleur lit 0…359 et choisit lui-même le tour ; YA-ROT suit le passage par 0 et affiche OVERLAP
+overlap: impostalo in Rotore	overlap : à régler dans Rotor

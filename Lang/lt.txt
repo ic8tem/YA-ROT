@@ -458,3 +458,13 @@ Mostra la striscia	Rodyti juostą
 Impostazioni…	Nustatymai…
 aggiornamento	atnaujinimas
 nessuno per ora	kol kas nė vieno
+Puntamenti rapidi	Greitasis nukreipimas
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Norėdami užpildyti mygtuką, pasirinkite tašką žemėlapyje arba prijunkite rotorių
+pulsante {0}: {1} ({2})	mygtukas {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Tuščias mygtukas: vienas paspaudimas įsimena žemėlapyje pasirinktą tašką arba dabartinį azimutą
+tasto destro: salva qui o svuota	dešinysis mygtukas: išsaugoti čia arba išvalyti
+Salva qui il punto attuale	Išsaugoti dabartinį tašką čia
+Svuota il pulsante	Išvalyti mygtuką
+Prosistel: overlap del controllore (°)	Prosistel: valdiklio persidengimas (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Nustatytas valdiklio meniu (0 = nėra). Valdiklis skaito 0…359 ir pats pasirenka apsisukimą; YA-ROT seka perėjimą per 0 ir rodo OVERLAP
+overlap: impostalo in Rotore	persidengimas: nustatykite skiltyje Rotorius

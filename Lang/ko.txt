@@ -199,3 +199,272 @@ Misure di serie della striscia	스트립 기본 크기
 Chiudi YA-ROT	YA-ROT 닫기
 Striscia orizzontale: altezza e larghezza (px)	가로 스트립: 높이와 너비 (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	높이 80–260 px, 너비 0 = 화면 전체. 스트립 가장자리를 끌어서도 조정하며 (가장자리 더블 클릭 = 기본 크기), 스트립은 끌어서 옮깁니다
+personali	개인
+nessun beacon: premi «Aggiorna elenco»	비컨 없음: «목록 업데이트»를 누르세요
+{0} beacon	비컨 {0}개
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	사이트 응답 {0}: 브라우저에서 페이지를 열어 저장한 뒤 «파일 가져오기…»를 사용하세요
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	페이지에서 비컨을 찾지 못했습니다: 다른 주소를 지정하거나 파일을 가져오세요
+{0} beacon scaricati	비컨 {0}개 다운로드됨
+Scarico l'elenco delle città (Natural Earth)…	도시 목록 다운로드 중 (Natural Earth)…
+Elenco delle città non disponibile: {0}	도시 목록을 사용할 수 없음: {0}
+rotctld: collegato {0}	rotctld: 연결됨 {0}
+rotctld: scollegato {0}	rotctld: 연결 끊김 {0}
+spento durante le prove automatiche	자동 테스트 중에는 꺼짐
+lo controlla la prima istanza di YA-ROT	첫 번째 YA-ROT 인스턴스가 확인합니다
+aggiornamento automatico spento nelle impostazioni	설정에서 자동 업데이트가 꺼져 있습니다
+hai già l'ultima versione ({0})	이미 최신 버전입니다 ({0})
+aggiornato: l'ultima versione è la {0} ({1})	최신: 최신 버전은 {0} ({1})
+versione {0} disponibile su {1}	버전 {0}을(를) {1}에서 받을 수 있습니다
+versione {0}: mancano impronta o firma del pacchetto, non si installa	버전 {0}: 패키지의 해시 또는 서명이 없어 설치하지 않습니다
+scarico la versione {0} ({1})	버전 {0} 다운로드 중 ({1})
+pacchetto troppo grande, non si scarica	패키지가 너무 커서 다운로드하지 않습니다
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	버전 {0}: SHA-256 해시가 달라 패키지를 버렸습니다
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	버전 {0}: 서명이 유효하지 않아 패키지를 버렸습니다
+versione {0} scaricata e controllata (firma valida): pronta da installare	버전 {0} 다운로드 및 확인 완료 (서명 유효): 설치 준비됨
+controllo non riuscito: {0}	확인 실패: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub 응답 없음 ({0}): {1}에 다시 시도
+il setup scaricato è cambiato: scartato	다운로드한 설치 파일이 바뀌어 버렸습니다
+aggiornato da {0} a {1} il {2}	{2}에 {0}에서 {1}(으)로 업데이트됨
+installazione avviata: {0}	설치 시작: {0}
+il setup non è partito: {0}	설치 프로그램이 시작되지 않음: {0}
+riavvio non riuscito: {0}	다시 시작 실패: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	버전 {0} 설치됨: YA-ROT가 닫혔다가 다시 열립니다
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} 설치 실패, {1}(으)로 복원: {2}
+Europa	유럽
+Nord America	북아메리카
+Sud America	남아메리카
+Africa	아프리카
+Asia	아시아
+Oceania	오세아니아
+nord passante	북쪽 경유
+Raggio {0} km (rotellina)	반경 {0} km (마우스 휠)
+Beacon	비컨
+Cerca nominativo o locatore	호출부호 또는 로케이터 검색
+solo raggiungibili	도달 가능한 것만
+entro	이내
+Aggiorna elenco	목록 업데이트
+scarico l'elenco…	목록 다운로드 중…
+elenco non scaricato	목록이 다운로드되지 않음
+Importa file…	파일 가져오기…
+Importa beacon (CSV, testo o pagina HTML)	비컨 가져오기 (CSV, 텍스트 또는 HTML 페이지)
+{0} beacon importati nei personali	개인 목록에 비컨 {0}개를 가져왔습니다
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 1지역 목록, 50 MHz … 47 GHz
+Bande	밴드
+Punta	향하기
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	목록이 비어 있습니다: «목록 업데이트»를 누르거나 파일을 가져오세요.
+Nessun beacon con questi filtri.	이 필터에 맞는 비컨이 없습니다.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	지도나 목록에서 비컨을 클릭하세요. «향하기»로 안테나가 돌아갑니다.
+orizzonte	지평선
+dietro l'orizzonte o oltre la portata tipica	지평선 너머 또는 일반적인 도달 거리 밖
+Locatore	로케이터
+Oriz.	지평
+taratura del rotore	로테이터 보정
+Calcola	계산
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	로테이터가 위치를 읽지 못합니다: 연결하세요 (응답하는 컨트롤러가 필요합니다).
+Il Sole è sotto l'orizzonte	태양이 지평선 아래에 있습니다
+La Luna è sotto l'orizzonte	달이 지평선 아래에 있습니다
+Scrivi il riferimento (locatore o azimut)	기준을 입력하세요 (로케이터 또는 방위각)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	기준 {0:0.0}° · 읽은 값 {1:0.0}° · 제안 보정 {2:+0.0;-0.0;0.0}° (현재 {3:+0.0;-0.0;0.0}°)
+Applica	적용
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	방위 보정 저장됨: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. 진북
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	안테나를 기준에 정확히 맞춘 뒤 (비컨은 신호 최대, 태양은 그림자나 태양 잡음) «계산»을 누르세요.
+Riferimento	기준
+Escursione in uso: {0:0}…{1:0}°	사용 중인 회전 범위: {0:0}…{1:0}°
+2. Fondi corsa	2. 끝 정지점
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	컨트롤러 버튼으로 로테이터를 끝 정지점까지 돌리고 위의 방위각을 읽으세요. 실제 범위가 다르면 «범위를 드라이버에서»를 해제하고 설정 › 한계와 지평선에 입력하세요.
+Apri i limiti	한계 열기
+Parcheggio attuale: {0:0.0}°	현재 주차 위치: {0:0.0}°
+3. Parcheggio	3. 주차
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	사용하지 않을 때 안테나가 머무는 위치 (강풍, 야간, 프로그램 종료).
+Usa la posizione attuale	현재 위치 사용
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	로테이터: 읽은 값 {0:0.0}° · 보정 후 {1:0.0}°
+Rotore: posizione non letta	로테이터: 위치를 읽지 못함
+Azimut scritto	입력한 방위각
+Rotori	로테이터
+Memorie	메모리
+È disponibile YA-ROT {0}	YA-ROT {0} 사용 가능
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	다운로드 및 확인 완료 (서명 유효). 설치하면 YA-ROT를 닫고 새 버전으로 다시 엽니다. 설정과 데이터는 유지됩니다.
+Installa adesso	지금 설치
+YA-ROT {0} installato	YA-ROT {0} 설치됨
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT가 닫히고 새 버전으로 다시 열립니다. 설정과 데이터는 유지됩니다.
+Riavvia adesso	지금 다시 시작
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	이 시스템에서는 수동으로 업데이트합니다: 다운로드 페이지를 여세요.
+Apri la pagina	페이지 열기
+az°	방위°
+el°	앙각°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	새 메모리: 지도에서 고른 지점 또는 안테나의 현재 방위각 (메모리를 오른쪽 클릭하면 삭제)
+Beacon…	비컨…
+Beacon 50 MHz … 47 GHz (B)	비컨 50 MHz … 47 GHz (B)
+Taratura…	보정…
+Taratura guidata del rotore (T)	로테이터 안내 보정 (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld가 TCP 포트 {0}에서 대기 중
+(la 4533 la usa il rotore)	(4533은 로테이터가 사용 중)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	화면에서 옮길 수 있음 (같은 크기, 가장자리에 붙지 않음)
+Vuoi anche la finestra ancorata a lato dello schermo?	화면 가장자리에 고정된 창도 사용하시겠습니까?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	방위각, 구역, 메모리를 보여 주는 항상 위의 작은 막대. 지도가 기본 창으로 유지됩니다.
+Sì, verticale	예, 세로
+Sì, orizzontale	예, 가로
+No, solo la mappa	아니요, 지도만
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	메모리를 만들려면 지도에서 지점을 고르거나 로테이터를 연결하세요
+memoria aggiunta: ★ {0} ({1})	메모리 추가됨: ★ {0} ({1})
+memoria tolta: ★ {0}	메모리 삭제됨: ★ {0}
+tasto destro: togli	오른쪽 클릭: 삭제
+Togli la memoria «{0}»	메모리 «{0}» 삭제
+Memoria «{0}»: scrivi un azimut o un locatore	메모리 «{0}»: 방위각이나 로케이터를 입력하세요
+parcheggio dopo {0} minuti di fermo	{0}분 정지 후 주차
+Yagi 144	Yagi 144
+Dipolo 20 m	다이폴 20 m
+Verticale nord	수직 북
+Verticale sud	수직 남
+Blocco TX	TX 차단
+Preamp 144	프리앰프 144
+Memorie e altro	메모리 및 기타
+auto {0}	자동 {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	입력하면 지면 고도를 알고 있어도 이 값이 우선합니다. 비우면 = 지면 (Copernicus) + 지상고
+Per i flussi indicativi delle radiosorgenti	전파원의 대략적인 플럭스용
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	측면 창이 화면에서 자유롭게 움직입니다 (같은 크기, 가장자리에 붙지 않음)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	막대는 1366×768 화면의 15% 미만을 차지하며 항상 위에 있습니다
+Con la mappa, anche la finestra a lato	지도와 함께 측면 창도
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	«지도 창» 보기에서만: 막대가 지도 옆에 열려 있습니다
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = 전 세계. 다이얼 위에서 마우스 휠로도 바꿀 수 있습니다
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	알림 영역 (Windows), 상태 영역 (Linux) 또는 메뉴 막대 (Mac)에 방위각 아이콘
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	같은 로테이터에 안테나 최대 4개. 오프셋은 로테이터 방향에 대해 안테나가 돌아간 각도입니다 (0…359°). 야기에서 120°에 설치한 다이폴은 오프셋 120. «향할 안테나»로 향할 안테나를 고릅니다.
+Antenna 1 (riferimento del rotore)	안테나 1 (로테이터 기준)
+Antenna {0}	안테나 {0}
+offset°	오프셋°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	호출부호로 cty.dat (AD1C)에서 판정. 호출부호가 없으면 로케이터 위치로
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	판정: {0}. 내 대륙의 구역은 지역 행에, 나머지는 DX에, 그 외는 «기타 구역…»에 들어갑니다.
+Mostra le città della mia nazione come pillole	우리나라 도시를 버튼으로 표시
+Automatica (dal locatore)	자동 (로케이터에서)
+Città della mia nazione	우리나라 도시
+Quante (le più popolose)	개수 (인구 많은 순)
+Nazione	나라
+L'elenco delle città (Natural Earth) si scarica al primo uso.	도시 목록 (Natural Earth)은 처음 사용할 때 다운로드됩니다.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	로케이터로 판정: {0}. 국에서 25 km 이내의 도시는 표시하지 않습니다.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = 방위. 앙각은 B (Combi-Track) 또는 E (별도 D 유닛)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D 모델은 1, Combi-Track은 10 (0.1도 단위)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib는 997을 사용합니다. 드라이버 주석에는 977 (부드러운 정지)과 999 (빠른 정지)가 있습니다: 컨트롤러 설명서를 확인하세요
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Hamlib 드라이버를 바탕으로 다시 작성한 프로토콜. «rotctld»를 고르면 Hamlib가 지원하는 어떤 로테이터든 사용할 수 있습니다
+Fine corsa	끝 정지점
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	1회전 로테이터 (360°): 정지점이 북쪽이면 283°에서 87°까지 남쪽을 거쳐 가고, 정지점이 남쪽이면 («북쪽 경유») 북쪽을 거쳐 갑니다. 금지 구역과 경로 선택에 영향을 줍니다
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	실제 방위각 = 읽은 값 + 보정 (안테나가 비뚤게 설치됨, 로테이터 북쪽이 어긋남)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	추적 중 (달, 위성, AirScout…)에는 차이가 이 값을 넘을 때만 로테이터가 움직입니다
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	방위 지도의 두 가지 기본 설정으로, 위쪽 버튼으로 고릅니다. 마우스 휠로 대륙 지도의 반경을 바꿉니다.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	고해상도 (Natural Earth 1:10M, 약 25 MB, 한 번만 다운로드)
+Distanza dal centro al bordo della mappa	중심에서 지도 가장자리까지의 거리
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	필드 (JN) 또는 스퀘어 (JN70). 스퀘어는 반경 약 7000 km까지 그립니다
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	로테이터 드라이버의 범위 (Hamlib와 같음. rotctld에서는 설정된 로테이터가 알려 줌)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	시계 방향으로 …부터 …까지의 지리적 각도. 금지 구역을 향하거나 그곳을 지나야 하는 명령은 경고와 함께 거부됩니다.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Copernicus DEM GLO-90 (ESA) 고도를 Open-Meteo로 가져옴, 50 km 이내, 표준 굴절. 지평선이 막힌 방향을 향하면 경고하지만 회전을 막지는 않습니다.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	메시지 <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, 질의 AZ? 및 EL? (응답은 포트+1): 많은 로그 프로그램, 추적기, SatDump가 사용
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout에서: Options › Track › UDP «AirScout» (포트 9872) 또는 «Win-Test» (9871). 앙각 로테이터가 없어도 YA-ROT는 항공기를 추적합니다
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: Options › Track에서 UDP 출력 «AirScout» 또는 «Win-Test»를 고르고 tracking을 켜세요. 앙각 모듈이 없어도 YA-ROT는 방위로 돕니다.
+Server rotctld (Hamlib)	rotctld 서버 (Hamlib)
+Accetta anche dagli altri PC della rete	네트워크의 다른 PC에서도 받기
+Controllo esterno rotctld (TCP)	rotctld를 통한 외부 제어 (TCP)
+Porta TCP	TCP 포트
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG 등 Hamlib 프로그램은 YA-ROT를 rotctld 로테이터로 인식하여 위치를 읽고 제어합니다
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict에서: Edit › Preferences › Interfaces › Rotators, 호스트 localhost (또는 이 PC의 주소), 포트 4533. 다른 프로그램에서는 Hamlib 로테이터 «NET rotctl» (모델 2)을 고르세요.
+Trovati: {0}	찾음: {0}
+nessuno per ora	아직 없음
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	다른 프로그램과 포트를 공유하려면 멀티캐스트 주소를 사용하세요. 예: 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt 파일 (WSJT-X, JTDX, NBMODES-IC8TEM)은 임시 폴더에서 자동으로 찾습니다. MSHV는 여기에 mshv_status.txt 경로를 추가하세요.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (네트워크, PstRotator와 동일), UDP 포트 12345, USB 9600 baud. 일반 RTU/TCP 보드에는 Modbus
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, 포트 80 (WEB) 또는 12345 (UDP). Modbus TCP: 포트 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	보드 웹 페이지의 것 (출고 시 admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	안테나: 그 안테나로 향할 때 릴레이가 켜집니다. 섹터: 방위각이 섹터 안일 때 켜집니다. 밴드: FT8 프로그램에서 읽은 주파수로 켜집니다. TX: 로테이터가 도는 동안 송신 차단.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	한 줄에 하나: 이름 ; 방위각 또는 로케이터\nM. Faito 다리 ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	방향 메모리
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	지도와 막대의 구역 앞에 ★ 버튼. 키 1…9로 처음 9개를 불러옵니다. 대상은 도 단위 방위각 또는 로케이터 (최대 10자).
+Parcheggia alla chiusura di YA-ROT	YA-ROT 종료 시 주차
+Parcheggio automatico	자동 주차
+Dopo minuti di fermo (0 = mai)	정지 후 분 (0 = 안 함)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	추적 중에는 하지 않음. 주차 위치는 로테이터 또는 안내 보정에서 고릅니다
+Taratura guidata…	안내 보정…
+Invia la posizione dell'antenna a N1MM Logger+	안테나 위치를 N1MM Logger+로 보내기
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ 양방향
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM은 설정 › UDP 및 FT8의 포트로 YA-ROT를 제어합니다. 여기서 YA-ROT는 읽은 방위각을 매초 돌려보냅니다 (N1MM 로테이터 서버와 같음, 기본 포트 13010).
+Indirizzo e porta	주소와 포트
+Nome del rotore in N1MM	N1MM에서의 로테이터 이름
+Mappa grande e monitor 4K	큰 지도와 4K 모니터
+Grandezza delle scritte (×)	글자 크기 (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = 자동. 글자는 이미 창 크기에 따라 커지며, 여기서 0.7~2.5 배율을 더합니다
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	목록 주소 (비우면 = IARU 1지역)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	개인 비컨은 Dati/beacon-personali.csv (호출부호;MHz;로케이터;메모)에 추가하거나 비컨 창의 «파일 가져오기…»로 추가합니다.
+Apri la finestra dei beacon	비컨 창 열기
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	LIVETROPOVHF 및 MSHV-IC8TEM과 같은 출처: WSJT-X Improved, W7GJ의 EME CALL3, JTDX의 grid_data.bin, 그리고 이전 파일의 항목. 수동 항목과 LIVETROPOVHF/NBMODES 블록은 맨 위에 남습니다. 여기에 경로를 입력하면 LIVETROPOVHF의 CALL3.TXT를 쓸 수 있습니다.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	기본값: CelesTrak의 «amateur» 그룹. 주파수는 SatNOGS DB에서 가져옴
+Controlla da solo le versioni nuove e avvisami	새 버전을 스스로 확인하고 알려 주기
+Aggiornamento	업데이트
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	설치된 버전: {0}. Windows에서는 새 설치 파일을 다운로드하여 해시와 디지털 서명으로 확인한 뒤 확인을 받고 설치합니다. 설정과 데이터는 유지됩니다.
+Controlla adesso	지금 확인
+Pagina dei download	다운로드 페이지
+Tutti i file stanno in {0} (mai in AppData).	모든 파일은 {0}에 있습니다 (AppData에는 두지 않음).
+Apri il file di log	로그 파일 열기
+Dati/log, un file al giorno	Dati/log, 하루에 파일 하나
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	최근 메시지 (최신이 위). 전체 로그는 Dati/registro.txt에 있습니다.
+Striscia orizzontale	가로 막대
+Striscia verticale	세로 막대
+Finestra con la mappa	지도 창
+Nessuna	없음
+Orizzontale	가로
+Le più popolose (di serie)	인구 많은 도시 (기본값)
+Elenco completo di capitali e città (per es. 50 MHz)	수도와 도시 전체 목록 (예: 50 MHz)
+Le mie zone (spunta qui sotto)	내 구역 (아래에서 선택)
+Sud passante (fine corsa a Nord, di serie)	남쪽 경유 (정지점 북쪽, 기본값)
+Nord passante (fine corsa a Sud)	북쪽 경유 (정지점 남쪽)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	지도의 중심이자 방위각, 달, 태양, 위성 계산의 기준점. 10자면 위치 정확도가 약 20 m: 접시 안테나를 맞출 때 유용
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Copernicus DEM GLO-90 (ESA, 90 m) 지면 고도를 Open-Meteo로 가져옴
+Altezza dell'antenna (centro elettrico) sopra il terreno	안테나 (전기적 중심)의 지상 높이
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	안테나 해발 {0:0} m, 직접 입력: 이 값이 우선합니다 (달과 위성용)
+Posizione e antenna	위치와 안테나
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	로케이터를 입력하세요: 프로그램이 Copernicus DEM에서 QTH의 지면 고도를 읽습니다. 그다음 안테나가 지면에서 얼마나 높은지 입력하세요.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	1회전 로테이터 (360°): 정지점이 남쪽이면 («북쪽 경유») 283°에서 87°까지 북쪽을 거쳐 갑니다
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. 다른 세부 사항 (ID, 앙각, rotctld, 한계)은 설정 › 로테이터에 있습니다.
+Aspetto	모양
+Taratura del rotore	로테이터 보정
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	비컨 없음: «비컨»을 열어 목록을 다운로드하거나 필터를 바꾸세요
+Nessuna città: attivale in Impostazioni › Zone	도시 없음: 설정 › 구역에서 켜세요
+Città	도시
+Imp.	설정
+Sposta la striscia sull'altro bordo dello schermo	막대를 화면 반대쪽 가장자리로 옮기기
+Finestra dei beacon (B)	비컨 창 (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	새 메모리: 지도에서 고른 지점 또는 현재 방위각 (메모리를 오른쪽 클릭하면 삭제)
+Chiaro	밝게
+Notte	야간
+Nero	검정
+Pastello azzurro	파스텔 하늘색
+Pastello arancione	파스텔 주황
+Pastello acquamarina	파스텔 아쿠아마린
+Pastello verde	파스텔 초록
+Pastello rosa	파스텔 분홍
+Pastello lilla	파스텔 라일락
+Pastello indaco	파스텔 남색
+Pastello marrone	파스텔 갈색
+Scia meteorica	유성 흔적
+Chiaro (IP-TRX-CTRL)	밝게 (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	야간 (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	검정 (IP-TRX-CTRL)
+Blu	파랑
+Viola	보라
+Verde	초록
+Notte rossa (shack)	빨간 야간 (shack)
+Notte attenuata	어둡게 한 야간
+Finestra dei beacon…	비컨 창…
+Nascondi la striscia	막대 숨기기
+Mostra la striscia	막대 표시
+Impostazioni…	설정…
+aggiornamento	업데이트
+nessuno per ora	아직 없음
+Puntamenti rapidi	빠른 향하기
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	버튼을 채우려면 지도에서 지점을 고르거나 로테이터를 연결하세요
+pulsante {0}: {1} ({2})	버튼 {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	빈 버튼: 한 번 클릭하면 지도에서 고른 지점이나 현재 방위각을 저장합니다
+tasto destro: salva qui o svuota	오른쪽 클릭: 여기에 저장 또는 비우기
+Salva qui il punto attuale	현재 지점을 여기에 저장
+Svuota il pulsante	버튼 비우기
+Prosistel: overlap del controllore (°)	Prosistel: 컨트롤러 오버랩 (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	컨트롤러 메뉴에서 설정한 값 (0 = 없음). 컨트롤러는 0…359를 읽고 회전을 스스로 고릅니다. YA-ROT는 0 통과를 추적해 OVERLAP을 표시합니다
+overlap: impostalo in Rotore	오버랩: 로테이터에서 설정하세요

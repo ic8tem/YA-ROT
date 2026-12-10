@@ -199,3 +199,272 @@ Misure di serie della striscia	पट्टी का डिफ़ॉल्ट �
 Chiudi YA-ROT	YA-ROT बंद करें
 Striscia orizzontale: altezza e larghezza (px)	क्षैतिज पट्टी: ऊँचाई और चौड़ाई (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	ऊँचाई 80 से 260 px; चौड़ाई 0 = पूरी स्क्रीन। पट्टी के किनारे खींचकर भी बदलें (किनारे पर डबल क्लिक = डिफ़ॉल्ट); पट्टी को खींचकर कहीं भी ले जाएँ
+personali	निजी
+nessun beacon: premi «Aggiorna elenco»	कोई बीकन नहीं: «सूची अपडेट करें» दबाएँ
+{0} beacon	{0} बीकन
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	साइट ने {0} उत्तर दिया: पेज ब्राउज़र में खोलें, सहेजें और «फ़ाइल आयात करें…» का उपयोग करें
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	पेज में कोई बीकन नहीं पहचाना गया: दूसरा पता दें या फ़ाइल आयात करें
+{0} beacon scaricati	{0} बीकन डाउनलोड हुए
+Scarico l'elenco delle città (Natural Earth)…	शहरों की सूची डाउनलोड हो रही है (Natural Earth)…
+Elenco delle città non disponibile: {0}	शहरों की सूची उपलब्ध नहीं: {0}
+rotctld: collegato {0}	rotctld: जुड़ा {0}
+rotctld: scollegato {0}	rotctld: अलग हुआ {0}
+spento durante le prove automatiche	स्वचालित परीक्षणों के दौरान बंद
+lo controlla la prima istanza di YA-ROT	YA-ROT का पहला इंस्टेंस इसे जाँचता है
+aggiornamento automatico spento nelle impostazioni	स्वचालित अपडेट सेटिंग्स में बंद है
+hai già l'ultima versione ({0})	आपके पास पहले से नवीनतम संस्करण है ({0})
+aggiornato: l'ultima versione è la {0} ({1})	अद्यतन: नवीनतम संस्करण {0} है ({1})
+versione {0} disponibile su {1}	संस्करण {0} यहाँ उपलब्ध: {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	संस्करण {0}: पैकेज का हैश या हस्ताक्षर नहीं है, इंस्टॉल नहीं होगा
+scarico la versione {0} ({1})	संस्करण {0} डाउनलोड हो रहा है ({1})
+pacchetto troppo grande, non si scarica	पैकेज बहुत बड़ा है, डाउनलोड नहीं होगा
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	संस्करण {0}: SHA-256 हैश अलग, पैकेज अस्वीकार
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	संस्करण {0}: अमान्य हस्ताक्षर, पैकेज अस्वीकार
+versione {0} scaricata e controllata (firma valida): pronta da installare	संस्करण {0} डाउनलोड और जाँचा गया (मान्य हस्ताक्षर): इंस्टॉल के लिए तैयार
+controllo non riuscito: {0}	जाँच विफल: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub उत्तर नहीं दे रहा ({0}): {1} पर फिर प्रयास
+il setup scaricato è cambiato: scartato	डाउनलोड किया सेटअप बदल गया: अस्वीकार
+aggiornato da {0} a {1} il {2}	{0} से {1} में अपडेट, {2}
+installazione avviata: {0}	इंस्टॉलेशन शुरू: {0}
+il setup non è partito: {0}	सेटअप शुरू नहीं हुआ: {0}
+riavvio non riuscito: {0}	पुनः आरंभ विफल: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	संस्करण {0} इंस्टॉल हुआ: YA-ROT बंद होकर फिर खुलेगा
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} का इंस्टॉलेशन विफल, {1} वापस लाया गया: {2}
+Europa	यूरोप
+Nord America	उत्तर अमेरिका
+Sud America	दक्षिण अमेरिका
+Africa	अफ़्रीका
+Asia	एशिया
+Oceania	ओशिनिया
+nord passante	उत्तर से होकर
+Raggio {0} km (rotellina)	त्रिज्या {0} किमी (माउस व्हील)
+Beacon	बीकन
+Cerca nominativo o locatore	कॉलसाइन या लोकेटर खोजें
+solo raggiungibili	केवल पहुँच योग्य
+entro	तक
+Aggiorna elenco	सूची अपडेट करें
+scarico l'elenco…	सूची डाउनलोड हो रही है…
+elenco non scaricato	सूची डाउनलोड नहीं हुई
+Importa file…	फ़ाइल आयात करें…
+Importa beacon (CSV, testo o pagina HTML)	बीकन आयात करें (CSV, पाठ या HTML पेज)
+{0} beacon importati nei personali	{0} बीकन निजी सूची में आयात हुए
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU क्षेत्र 1 सूची, 50 MHz … 47 GHz
+Bande	बैंड
+Punta	दिशा दें
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	सूची खाली: «सूची अपडेट करें» दबाएँ या फ़ाइल आयात करें।
+Nessun beacon con questi filtri.	इन फ़िल्टरों के साथ कोई बीकन नहीं।
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	मानचित्र या सूची में किसी बीकन पर क्लिक करें; «दिशा दें» एंटीना घुमाता है।
+orizzonte	क्षितिज
+dietro l'orizzonte o oltre la portata tipica	क्षितिज के पीछे या सामान्य पहुँच से परे
+Locatore	लोकेटर
+Oriz.	क्षि.
+taratura del rotore	रोटेटर का अंशांकन
+Calcola	गणना करें
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	रोटेटर अपनी स्थिति नहीं पढ़ता: उसे जोड़ें (उत्तर देने वाला नियंत्रक चाहिए)।
+Il Sole è sotto l'orizzonte	सूर्य क्षितिज से नीचे है
+La Luna è sotto l'orizzonte	चंद्रमा क्षितिज से नीचे है
+Scrivi il riferimento (locatore o azimut)	संदर्भ लिखें (लोकेटर या दिगंश)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	संदर्भ {0:0.0}° · पढ़ा {1:0.0}° · सुझाया सुधार {2:+0.0;-0.0;0.0}° (अभी {3:+0.0;-0.0;0.0}°)
+Applica	लागू करें
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	दिगंश सुधार सहेजा गया: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. सच्चा उत्तर
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	एंटीना को ठीक संदर्भ की ओर करें (बीकन के लिए अधिकतम सिग्नल, सूर्य के लिए छाया या सौर शोर), फिर «गणना करें» दबाएँ।
+Riferimento	संदर्भ
+Escursione in uso: {0:0}…{1:0}°	उपयोग में घूर्णन सीमा: {0:0}…{1:0}°
+2. Fondi corsa	2. अंतिम सीमाएँ
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	नियंत्रक के बटनों से रोटेटर को अंतिम सीमा तक ले जाएँ और ऊपर दिगंश पढ़ें; यदि वास्तविक सीमा अलग है तो «ड्राइवर से सीमा» का चिह्न हटाकर उसे सेटिंग्स › सीमाएँ और क्षितिज में लिखें।
+Apri i limiti	सीमाएँ खोलें
+Parcheggio attuale: {0:0.0}°	वर्तमान पार्किंग स्थिति: {0:0.0}°
+3. Parcheggio	3. पार्किंग
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	वह स्थिति जिसमें एंटीना उपयोग न होने पर रहता है (हवा, रात, प्रोग्राम बंद होना)।
+Usa la posizione attuale	वर्तमान स्थिति का उपयोग करें
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	रोटेटर: पढ़ा {0:0.0}° · सुधार सहित {1:0.0}°
+Rotore: posizione non letta	रोटेटर: स्थिति नहीं पढ़ी गई
+Azimut scritto	लिखा गया दिगंश
+Rotori	रोटेटर
+Memorie	स्मृतियाँ
+È disponibile YA-ROT {0}	YA-ROT {0} उपलब्ध है
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	डाउनलोड और जाँचा गया (मान्य हस्ताक्षर)। इंस्टॉलेशन YA-ROT बंद करके उसे अपडेट के साथ फिर खोलता है; सेटिंग्स और डेटा बने रहते हैं।
+Installa adesso	अभी इंस्टॉल करें
+YA-ROT {0} installato	YA-ROT {0} इंस्टॉल हुआ
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT बंद होकर अपडेट के साथ फिर खुलता है; सेटिंग्स और डेटा बने रहते हैं।
+Riavvia adesso	अभी पुनः आरंभ करें
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	इस सिस्टम पर अपडेट हाथ से होता है: डाउनलोड पेज खोलें।
+Apri la pagina	पेज खोलें
+az°	दि°
+el°	उ°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	नई स्मृति: मानचित्र पर चुना बिंदु या एंटीना का वर्तमान दिगंश (हटाने के लिए स्मृति पर राइट-क्लिक करें)
+Beacon…	बीकन…
+Beacon 50 MHz … 47 GHz (B)	बीकन 50 MHz … 47 GHz (B)
+Taratura…	अंशांकन…
+Taratura guidata del rotore (T)	रोटेटर का निर्देशित अंशांकन (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld TCP पोर्ट {0} पर सुन रहा है
+(la 4533 la usa il rotore)	(4533 रोटेटर उपयोग करता है)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	स्क्रीन पर खिसकाई जा सकती है (वही आकार, किनारों से चिपके बिना)
+Vuoi anche la finestra ancorata a lato dello schermo?	क्या आप स्क्रीन के किनारे पर लगी विंडो भी चाहते हैं?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	दिगंश, क्षेत्रों और स्मृतियों वाली एक संक्षिप्त पट्टी हमेशा ऊपर; मानचित्र मुख्य विंडो रहता है।
+Sì, verticale	हाँ, लंबवत
+Sì, orizzontale	हाँ, क्षैतिज
+No, solo la mappa	नहीं, केवल मानचित्र
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	स्मृति बनाने के लिए मानचित्र पर बिंदु चुनें या रोटेटर जोड़ें
+memoria aggiunta: ★ {0} ({1})	स्मृति जोड़ी गई: ★ {0} ({1})
+memoria tolta: ★ {0}	स्मृति हटाई गई: ★ {0}
+tasto destro: togli	राइट-क्लिक: हटाएँ
+Togli la memoria «{0}»	स्मृति «{0}» हटाएँ
+Memoria «{0}»: scrivi un azimut o un locatore	स्मृति «{0}»: दिगंश या लोकेटर लिखें
+parcheggio dopo {0} minuti di fermo	{0} मिनट रुकने के बाद पार्किंग
+Yagi 144	Yagi 144
+Dipolo 20 m	डाइपोल 20 मी
+Verticale nord	ऊर्ध्वाधर उत्तर
+Verticale sud	ऊर्ध्वाधर दक्षिण
+Blocco TX	TX रोक
+Preamp 144	प्रीएम्प 144
+Memorie e altro	स्मृतियाँ और अन्य
+auto {0}	स्वतः {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	यदि आप इसे लिखते हैं तो यही मान लागू होगा, भले ज़मीन की ऊँचाई ज्ञात हो; खाली = ज़मीन (Copernicus) + ज़मीन के ऊपर एंटीना
+Per i flussi indicativi delle radiosorgenti	रेडियो स्रोतों के अनुमानित प्रवाह के लिए
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	पार्श्व विंडो स्क्रीन पर स्वतंत्र रूप से चलती है (वही आकार, किनारों से चिपके बिना)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	पट्टियाँ 1366×768 स्क्रीन का 15% से कम लेती हैं और हमेशा ऊपर रहती हैं
+Con la mappa, anche la finestra a lato	मानचित्र के साथ पार्श्व विंडो भी
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	केवल «मानचित्र वाली विंडो» दृश्य में: पट्टी मानचित्र के बगल में खुली रहती है
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = पूरी दुनिया; डायल पर माउस व्हील से भी बदलता है
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	अधिसूचना क्षेत्र (Windows), स्थिति क्षेत्र (Linux) या मेनू बार (Mac) में दिगंश वाला आइकन
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	एक ही रोटेटर पर 4 तक एंटीना। ऑफ़सेट वह कोण है जितना एंटीना रोटेटर की दिशा से घूमा है (0…359°): यागी से 120° पर लगे डाइपोल का ऑफ़सेट 120 है। «इससे दिशा दें» दिशा दिए जाने वाला एंटीना चुनता है।
+Antenna 1 (riferimento del rotore)	एंटीना 1 (रोटेटर का संदर्भ)
+Antenna {0}	एंटीना {0}
+offset°	ऑफ़सेट°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	cty.dat (AD1C) से कॉलसाइन के अनुसार; कॉलसाइन के बिना लोकेटर की स्थिति से
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	पहचाना गया: {0}। आपके महाद्वीप के क्षेत्र क्षेत्रीय पंक्ति में जाते हैं, बाकी DX में; शेष «अन्य क्षेत्र…» में।
+Mostra le città della mia nazione come pillole	मेरे देश के शहर बटन के रूप में दिखाएँ
+Automatica (dal locatore)	स्वचालित (लोकेटर से)
+Città della mia nazione	मेरे देश के शहर
+Quante (le più popolose)	कितने (सबसे अधिक आबादी वाले)
+Nazione	देश
+L'elenco delle città (Natural Earth) si scarica al primo uso.	शहरों की सूची (Natural Earth) पहली बार उपयोग पर डाउनलोड होती है।
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	लोकेटर से पहचाना गया: {0}। स्टेशन से 25 किमी से नज़दीक शहर नहीं दिखाए जाते।
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = दिगंश; उन्नयन के लिए B (Combi-Track) या E (अलग D इकाई)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D मॉडलों के लिए 1, Combi-Track के लिए 10 (डिग्री के दसवें भाग)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib 997 उपयोग करता है; ड्राइवर की टिप्पणियाँ 977 (कोमल रोक) और 999 (तेज़) बताती हैं: नियंत्रक के मैनुअल में जाँचें
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Hamlib ड्राइवरों से फिर लिखे गए प्रोटोकॉल; «rotctld» से Hamlib समर्थित कोई भी रोटेटर उपयोग हो सकता है
+Fine corsa	अंतिम सीमा
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	एक चक्कर वाले रोटेटर (360°): उत्तर में अंतिम सीमा होने पर 283° से 87° का रास्ता दक्षिण से जाता है; दक्षिण में सीमा होने पर («उत्तर से होकर») उत्तर से। यह निषिद्ध क्षेत्रों और चुने रास्ते के लिए मायने रखता है
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	सच्चा दिगंश = पढ़ा + सुधार (टेढ़ा लगा एंटीना, रोटेटर का उत्तर खिसका)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	ट्रैकिंग में (चंद्रमा, उपग्रह, AirScout…) रोटेटर तभी चलता है जब अंतर इन मानों से अधिक हो
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	दिगंशीय मानचित्र के दो सामान्य विन्यास, ऊपर के बटनों से चुने जाते हैं। माउस व्हील से महाद्वीपीय मानचित्र की त्रिज्या बदलती है।
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	उच्च विवरण (Natural Earth 1:10M, लगभग 25 MB, एक बार डाउनलोड)
+Distanza dal centro al bordo della mappa	केंद्र से मानचित्र के किनारे तक दूरी
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	फ़ील्ड (JN) या वर्ग (JN70); वर्ग लगभग 7000 किमी त्रिज्या तक बनते हैं
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	रोटेटर ड्राइवर से सीमा (Hamlib की तरह; rotctld में विन्यस्त रोटेटर बताता है)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	भौगोलिक डिग्री…से…तक दक्षिणावर्त। निषिद्ध क्षेत्र की ओर या उसे पार करने वाला आदेश चेतावनी के साथ अस्वीकार होता है।
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Copernicus DEM GLO-90 (ESA) से Open-Meteo द्वारा ऊँचाइयाँ, 50 किमी के भीतर, मानक अपवर्तन। जहाँ क्षितिज बंद हो वहाँ दिशा देने पर प्रोग्राम चेताता है, पर घुमाने से नहीं रोकता।
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	संदेश <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, प्रश्न AZ? और EL? (उत्तर पोर्ट+1 पर): कई लॉग, ट्रैकर और SatDump उपयोग करते हैं
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout में: Options › Track › UDP «AirScout» (पोर्ट 9872) या «Win-Test» (9871)। YA-ROT उन्नयन रोटेटर के बिना भी विमानों का पीछा करता है
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: Options › Track में UDP आउटपुट «AirScout» या «Win-Test» चुनें और tracking चालू करें: YA-ROT उन्नयन मॉड्यूल के बिना भी दिगंश में घूमता है।
+Server rotctld (Hamlib)	rotctld सर्वर (Hamlib)
+Accetta anche dagli altri PC della rete	नेटवर्क के अन्य कंप्यूटरों से भी स्वीकारें
+Controllo esterno rotctld (TCP)	rotctld द्वारा बाहरी नियंत्रण (TCP)
+Porta TCP	TCP पोर्ट
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG और अन्य Hamlib प्रोग्राम YA-ROT को rotctld रोटेटर मानते हैं: स्थिति पढ़ते और उसे नियंत्रित करते हैं
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict में: Edit › Preferences › Interfaces › Rotators, होस्ट localhost (या इस कंप्यूटर का पता), पोर्ट 4533। अन्य प्रोग्रामों में Hamlib रोटेटर «NET rotctl» (मॉडल 2) चुनें।
+Trovati: {0}	मिले: {0}
+nessuno per ora	अभी कोई नहीं
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	पोर्ट को अन्य प्रोग्रामों के साथ साझा करने के लिए मल्टीकास्ट पता उपयोग करें, जैसे 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt फ़ाइलें (WSJT-X, JTDX, NBMODES-IC8TEM) अस्थायी फ़ोल्डर में स्वतः खोजी जाती हैं; MSHV के लिए यहाँ उसकी mshv_status.txt का पथ जोड़ें।
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (नेटवर्क, PstRotator की तरह), UDP पोर्ट 12345, USB 9600 बॉड; सामान्य RTU/TCP बोर्डों के लिए Modbus
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, पोर्ट 80 (WEB) या 12345 (UDP); Modbus TCP: पोर्ट 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	बोर्ड के वेब पेज वाले (फ़ैक्टरी admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	एंटीना: उस एंटीना से दिशा देने पर रिले चालू होता है। क्षेत्र: दिगंश क्षेत्र में आने पर चालू। बैंड: FT8 प्रोग्रामों से पढ़ी आवृत्ति के अनुसार चालू। TX: रोटेटर घूमते समय प्रसारण रोक।
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	प्रति पंक्ति एक: नाम ; दिगंश या लोकेटर\nM. Faito पुल ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	दिशा स्मृतियाँ
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	मानचित्र और पट्टियों में क्षेत्रों से पहले ★ बटन; कुंजियाँ 1…9 पहली नौ को बुलाती हैं। लक्ष्य डिग्री में दिगंश या लोकेटर है (10 अक्षरों तक)।
+Parcheggia alla chiusura di YA-ROT	YA-ROT बंद होने पर पार्क करें
+Parcheggio automatico	स्वचालित पार्किंग
+Dopo minuti di fermo (0 = mai)	रुकने के मिनटों बाद (0 = कभी नहीं)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	ट्रैकिंग के दौरान नहीं; पार्किंग स्थिति रोटेटर में या निर्देशित अंशांकन में चुनी जाती है
+Taratura guidata…	निर्देशित अंशांकन…
+Invia la posizione dell'antenna a N1MM Logger+	एंटीना की स्थिति N1MM Logger+ को भेजें
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ दोनों दिशाओं में
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM सेटिंग्स › UDP और FT8 वाले पोर्ट पर YA-ROT को नियंत्रित करता है; यहाँ YA-ROT हर सेकंड पढ़ा गया दिगंश वापस भेजता है, N1MM के रोटेटर सर्वर की तरह (डिफ़ॉल्ट पोर्ट 13010)।
+Indirizzo e porta	पता और पोर्ट
+Nome del rotore in N1MM	N1MM में रोटेटर का नाम
+Mappa grande e monitor 4K	बड़ा मानचित्र और 4K मॉनिटर
+Grandezza delle scritte (×)	पाठ का आकार (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = स्वचालित; पाठ पहले से विंडो के साथ बढ़ता है, यहाँ 0.7 से 2.5 तक का गुणक जुड़ता है
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	सूची का पता (खाली = IARU क्षेत्र 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	निजी बीकन Dati/beacon-personali.csv (कॉलसाइन;MHz;लोकेटर;टिप्पणी) में या बीकन विंडो में «फ़ाइल आयात करें…» से जोड़े जाते हैं।
+Apri la finestra dei beacon	बीकन विंडो खोलें
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	LIVETROPOVHF और MSHV-IC8TEM वाले ही स्रोत: WSJT-X Improved, W7GJ का EME CALL3, JTDX का grid_data.bin, साथ में पिछली फ़ाइल की प्रविष्टियाँ। हाथ की प्रविष्टियाँ और LIVETROPOVHF/NBMODES के ब्लॉक ऊपर रहते हैं। यहाँ पथ लिखकर आप LIVETROPOVHF की CALL3.TXT उपयोग कर सकते हैं।
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	डिफ़ॉल्ट: CelesTrak का «amateur» समूह; आवृत्तियाँ SatNOGS DB से आती हैं
+Controlla da solo le versioni nuove e avvisami	स्वयं नए संस्करण जाँचें और मुझे बताएँ
+Aggiornamento	अपडेट
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	इंस्टॉल संस्करण: {0}। Windows पर नया सेटअप डाउनलोड होकर हैश और डिजिटल हस्ताक्षर से जाँचा जाता है और आपकी पुष्टि के बाद इंस्टॉल होता है; सेटिंग्स और डेटा बने रहते हैं।
+Controlla adesso	अभी जाँचें
+Pagina dei download	डाउनलोड पेज
+Tutti i file stanno in {0} (mai in AppData).	सभी फ़ाइलें {0} में हैं (कभी AppData में नहीं)।
+Apri il file di log	लॉग फ़ाइल खोलें
+Dati/log, un file al giorno	Dati/log, प्रति दिन एक फ़ाइल
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	अंतिम संदेश (नए ऊपर); पूरा लॉग Dati/registro.txt में है।
+Striscia orizzontale	क्षैतिज पट्टी
+Striscia verticale	लंबवत पट्टी
+Finestra con la mappa	मानचित्र वाली विंडो
+Nessuna	कोई नहीं
+Orizzontale	क्षैतिज
+Le più popolose (di serie)	सबसे अधिक आबादी वाले (डिफ़ॉल्ट)
+Elenco completo di capitali e città (per es. 50 MHz)	राजधानियों और शहरों की पूरी सूची (जैसे 50 MHz)
+Le mie zone (spunta qui sotto)	मेरे क्षेत्र (नीचे चिह्नित करें)
+Sud passante (fine corsa a Nord, di serie)	दक्षिण से होकर (सीमा उत्तर में, डिफ़ॉल्ट)
+Nord passante (fine corsa a Sud)	उत्तर से होकर (सीमा दक्षिण में)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	मानचित्र का केंद्र और वह बिंदु जहाँ से दिगंश, चंद्रमा, सूर्य और उपग्रह गिने जाते हैं। 10 अक्षरों से स्थिति लगभग 20 मी तक सटीक होती है: डिश की दिशा के लिए उपयोगी
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Copernicus DEM GLO-90 (ESA, 90 मी) से Open-Meteo द्वारा ज़मीन की ऊँचाई
+Altezza dell'antenna (centro elettrico) sopra il terreno	ज़मीन से एंटीना (विद्युत केंद्र) की ऊँचाई
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	समुद्र तल से {0:0} मी पर एंटीना, हाथ से लिखा: यही मान लागू (चंद्रमा और उपग्रहों के लिए)
+Posizione e antenna	स्थिति और एंटीना
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	अपना लोकेटर लिखें: प्रोग्राम Copernicus DEM से आपके QTH पर ज़मीन की ऊँचाई पढ़ता है। फिर बताएँ कि एंटीना ज़मीन से कितना ऊँचा है।
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	एक चक्कर वाले रोटेटर (360°): दक्षिण में सीमा होने पर («उत्तर से होकर») 283° से 87° का रास्ता उत्तर से जाता है
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 बॉड। अन्य विवरण (ID, उन्नयन, rotctld, सीमाएँ) सेटिंग्स › रोटेटर में हैं।
+Aspetto	रूप
+Taratura del rotore	रोटेटर का अंशांकन
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	कोई बीकन नहीं: सूची डाउनलोड करने या फ़िल्टर बदलने के लिए «बीकन» खोलें
+Nessuna città: attivale in Impostazioni › Zone	कोई शहर नहीं: उन्हें सेटिंग्स › क्षेत्र में चालू करें
+Città	शहर
+Imp.	सेटि.
+Sposta la striscia sull'altro bordo dello schermo	पट्टी को स्क्रीन के दूसरे किनारे पर ले जाएँ
+Finestra dei beacon (B)	बीकन विंडो (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	नई स्मृति: मानचित्र पर चुना बिंदु या वर्तमान दिगंश (हटाने के लिए स्मृति पर राइट-क्लिक करें)
+Chiaro	हल्का
+Notte	रात
+Nero	काला
+Pastello azzurro	पेस्टल आसमानी
+Pastello arancione	पेस्टल नारंगी
+Pastello acquamarina	पेस्टल फ़िरोज़ी
+Pastello verde	पेस्टल हरा
+Pastello rosa	पेस्टल गुलाबी
+Pastello lilla	पेस्टल बकाइनी
+Pastello indaco	पेस्टल नील
+Pastello marrone	पेस्टल भूरा
+Scia meteorica	उल्का रेखा
+Chiaro (IP-TRX-CTRL)	हल्का (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	रात (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	काला (IP-TRX-CTRL)
+Blu	नीला
+Viola	बैंगनी
+Verde	हरा
+Notte rossa (shack)	लाल रात (shack)
+Notte attenuata	मंद रात
+Finestra dei beacon…	बीकन विंडो…
+Nascondi la striscia	पट्टी छिपाएँ
+Mostra la striscia	पट्टी दिखाएँ
+Impostazioni…	सेटिंग्स…
+aggiornamento	अपडेट
+nessuno per ora	अभी कोई नहीं
+Puntamenti rapidi	त्वरित दिशाएँ
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	बटन भरने के लिए मानचित्र पर बिंदु चुनें या रोटेटर जोड़ें
+pulsante {0}: {1} ({2})	बटन {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	खाली बटन: एक क्लिक मानचित्र पर चुना बिंदु या वर्तमान दिगंश सहेजता है
+tasto destro: salva qui o svuota	राइट-क्लिक: यहाँ सहेजें या खाली करें
+Salva qui il punto attuale	वर्तमान बिंदु यहाँ सहेजें
+Svuota il pulsante	बटन खाली करें
+Prosistel: overlap del controllore (°)	Prosistel: नियंत्रक का ओवरलैप (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	नियंत्रक के मेनू में सेट किया गया (0 = कोई नहीं)। नियंत्रक 0…359 पढ़ता है और चक्कर स्वयं चुनता है; YA-ROT 0 से गुज़रने पर नज़र रखता है और OVERLAP दिखाता है
+overlap: impostalo in Rotore	ओवरलैप: इसे रोटेटर में सेट करें

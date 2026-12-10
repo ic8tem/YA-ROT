@@ -199,3 +199,272 @@ Misure di serie della striscia	גודל ברירת המחדל של הרצועה
 Chiudi YA-ROT	סגור את YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	רצועה אופקית: גובה ורוחב (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	גובה 80 עד 260 px; רוחב 0 = כל המסך. אפשר גם לגרור את קצוות הרצועה (לחיצה כפולה על קצה = ברירת מחדל), והרצועה זזה בגרירה
+personali	אישיים
+nessun beacon: premi «Aggiorna elenco»	אין משואות: לחץ «עדכן רשימה»
+{0} beacon	{0} משואות
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	האתר השיב {0}: פתח את הדף בדפדפן, שמור אותו והשתמש ב«ייבוא קובץ…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	לא זוהתה אף משואה בדף: ציין כתובת אחרת או ייבא קובץ
+{0} beacon scaricati	הורדו {0} משואות
+Scarico l'elenco delle città (Natural Earth)…	מוריד את רשימת הערים (Natural Earth)…
+Elenco delle città non disponibile: {0}	רשימת הערים אינה זמינה: {0}
+rotctld: collegato {0}	rotctld: מחובר {0}
+rotctld: scollegato {0}	rotctld: מנותק {0}
+spento durante le prove automatiche	כבוי בזמן בדיקות אוטומטיות
+lo controlla la prima istanza di YA-ROT	המופע הראשון של YA-ROT בודק זאת
+aggiornamento automatico spento nelle impostazioni	העדכון האוטומטי כבוי בהגדרות
+hai già l'ultima versione ({0})	כבר יש לך את הגרסה העדכנית ({0})
+aggiornato: l'ultima versione è la {0} ({1})	מעודכן: הגרסה העדכנית היא {0} ({1})
+versione {0} disponibile su {1}	גרסה {0} זמינה ב-{1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	גרסה {0}: חסרים טביעה או חתימה של החבילה, לא מותקנת
+scarico la versione {0} ({1})	מוריד גרסה {0} ({1})
+pacchetto troppo grande, non si scarica	החבילה גדולה מדי, לא מורידים
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	גרסה {0}: טביעת SHA-256 שונה, החבילה נדחתה
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	גרסה {0}: חתימה לא תקפה, החבילה נדחתה
+versione {0} scaricata e controllata (firma valida): pronta da installare	גרסה {0} הורדה ונבדקה (חתימה תקפה): מוכנה להתקנה
+controllo non riuscito: {0}	הבדיקה נכשלה: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub לא עונה ({0}): ניסיון חוזר ב-{1}
+il setup scaricato è cambiato: scartato	קובץ ההתקנה שהורד השתנה: נדחה
+aggiornato da {0} a {1} il {2}	עודכן מ-{0} ל-{1} ב-{2}
+installazione avviata: {0}	ההתקנה החלה: {0}
+il setup non è partito: {0}	קובץ ההתקנה לא הופעל: {0}
+riavvio non riuscito: {0}	ההפעלה מחדש נכשלה: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	גרסה {0} הותקנה: YA-ROT נסגר ונפתח מחדש
+installazione della {0} non riuscita, rimessa la {1}: {2}	התקנת {0} נכשלה, שוחזרה {1}: {2}
+Europa	אירופה
+Nord America	צפון אמריקה
+Sud America	דרום אמריקה
+Africa	אפריקה
+Asia	אסיה
+Oceania	אוקיאניה
+nord passante	מעבר דרך צפון
+Raggio {0} km (rotellina)	רדיוס {0} ק"מ (גלגלת העכבר)
+Beacon	משואות
+Cerca nominativo o locatore	חפש אות קריאה או לוקטור
+solo raggiungibili	רק נגישות
+entro	עד
+Aggiorna elenco	עדכן רשימה
+scarico l'elenco…	מוריד את הרשימה…
+elenco non scaricato	הרשימה לא הורדה
+Importa file…	ייבוא קובץ…
+Importa beacon (CSV, testo o pagina HTML)	ייבוא משואות (CSV, טקסט או דף HTML)
+{0} beacon importati nei personali	יובאו {0} משואות לרשימה האישית
+elenco IARU Regione 1, 50 MHz … 47 GHz	רשימת IARU אזור 1, 50 MHz … 47 GHz
+Bande	תחומים
+Punta	כוון
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	הרשימה ריקה: לחץ «עדכן רשימה» או ייבא קובץ.
+Nessun beacon con questi filtri.	אין משואות עם מסננים אלה.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	לחץ על משואה במפה או ברשימה; «כוון» מסובב את האנטנה.
+orizzonte	אופק
+dietro l'orizzonte o oltre la portata tipica	מעבר לאופק או מעבר לטווח הרגיל
+Locatore	לוקטור
+Oriz.	אופק
+taratura del rotore	כיול הרוטור
+Calcola	חשב
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	הרוטור לא קורא את מיקומו: חבר אותו (נדרש בקר שעונה).
+Il Sole è sotto l'orizzonte	השמש מתחת לאופק
+La Luna è sotto l'orizzonte	הירח מתחת לאופק
+Scrivi il riferimento (locatore o azimut)	כתוב את נקודת הייחוס (לוקטור או אזימוט)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	ייחוס {0:0.0}° · נקרא {1:0.0}° · תיקון מוצע {2:+0.0;-0.0;0.0}° (כעת {3:+0.0;-0.0;0.0}°)
+Applica	החל
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	תיקון האזימוט נשמר: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. צפון אמיתי
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	כוון את האנטנה בדיוק לנקודת הייחוס (שיא האות של משואה, צל או רעש שמש עבור השמש), ואז לחץ «חשב».
+Riferimento	ייחוס
+Escursione in uso: {0:0}…{1:0}°	טווח הסיבוב בשימוש: {0:0}…{1:0}°
+2. Fondi corsa	2. עצרי קצה
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	הבא את הרוטור לעצר קצה בלחצני הבקר וקרא את האזימוט למעלה; אם הטווח האמיתי שונה, כתוב אותו בהגדרות › גבולות ואופק לאחר ביטול הסימון «טווח מהמנהל».
+Apri i limiti	פתח את הגבולות
+Parcheggio attuale: {0:0.0}°	מיקום חניה נוכחי: {0:0.0}°
+3. Parcheggio	3. חניה
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	המיקום שבו האנטנה נשארת כשאינך משתמש בה (רוח, לילה, סגירת התוכנה).
+Usa la posizione attuale	השתמש במיקום הנוכחי
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	רוטור: נקרא {0:0.0}° · עם תיקון {1:0.0}°
+Rotore: posizione non letta	רוטור: המיקום לא נקרא
+Azimut scritto	אזימוט שנכתב
+Rotori	רוטורים
+Memorie	זיכרונות
+È disponibile YA-ROT {0}	YA-ROT {0} זמין
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	הורד ונבדק (חתימה תקפה). ההתקנה סוגרת את YA-ROT ופותחת אותו מעודכן; ההגדרות והנתונים נשמרים.
+Installa adesso	התקן עכשיו
+YA-ROT {0} installato	YA-ROT {0} הותקן
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT נסגר ונפתח מעודכן; ההגדרות והנתונים נשמרים.
+Riavvia adesso	הפעל מחדש עכשיו
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	במערכת זו העדכון ידני: פתח את דף ההורדות.
+Apri la pagina	פתח את הדף
+az°	אז°
+el°	גובה°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	זיכרון חדש: הנקודה שנבחרה במפה או האזימוט הנוכחי של האנטנה (לחיצה ימנית על זיכרון למחיקתו)
+Beacon…	משואות…
+Beacon 50 MHz … 47 GHz (B)	משואות 50 MHz … 47 GHz (B)
+Taratura…	כיול…
+Taratura guidata del rotore (T)	כיול מודרך של הרוטור (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld מאזין בפורט TCP {0}
+(la 4533 la usa il rotore)	(4533 בשימוש הרוטור)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	ניתן להזזה על המסך (אותו גודל, בלי היצמדות לשוליים)
+Vuoi anche la finestra ancorata a lato dello schermo?	האם תרצה גם את החלון המעוגן לצד המסך?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	פס קומפקטי תמיד מעל עם אזימוט, אזורים וזיכרונות; המפה נשארת החלון הראשי.
+Sì, verticale	כן, אנכי
+Sì, orizzontale	כן, אופקי
+No, solo la mappa	לא, רק המפה
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	כדי ליצור זיכרון בחר נקודה במפה או חבר את הרוטור
+memoria aggiunta: ★ {0} ({1})	זיכרון נוסף: ★ {0} ({1})
+memoria tolta: ★ {0}	זיכרון הוסר: ★ {0}
+tasto destro: togli	לחיצה ימנית: הסר
+Togli la memoria «{0}»	הסר את הזיכרון «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	זיכרון «{0}»: כתוב אזימוט או לוקטור
+parcheggio dopo {0} minuti di fermo	חניה אחרי {0} דקות ללא תנועה
+Yagi 144	Yagi 144
+Dipolo 20 m	דיפול 20 מ'
+Verticale nord	אנכית צפון
+Verticale sud	אנכית דרום
+Blocco TX	חסימת TX
+Preamp 144	קדם-מגבר 144
+Memorie e altro	זיכרונות ועוד
+auto {0}	אוטו {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	אם תכתוב אותו, ערך זה קובע, גם אם גובה הקרקע ידוע; ריק = קרקע (Copernicus) + אנטנה מעל הקרקע
+Per i flussi indicativi delle radiosorgenti	לשטפים המשוערים של מקורות הרדיו
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	חלון הצד נע בחופשיות על המסך (אותו גודל, בלי היצמדות לשוליים)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	הפסים תופסים פחות מ-15% ממסך 1366×768 ונשארים תמיד מעל
+Con la mappa, anche la finestra a lato	עם המפה, גם חלון הצד
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	רק בתצוגה «חלון עם מפה»: הפס נשאר פתוח לצד המפה
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = כל העולם; משתנה גם בגלגלת העכבר על החוגה
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	סמל עם האזימוט באזור ההודעות (Windows), אזור המצב (Linux) או שורת התפריטים (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	עד 4 אנטנות על אותו רוטור. ההיסט הוא הזווית שבה האנטנה מסובבת ביחס לכיוון הרוטור (0…359°): לדיפול המותקן 120° מהיאגי יש היסט 120. «כוון עם» בוחר את האנטנה המכוונת.
+Antenna 1 (riferimento del rotore)	אנטנה 1 (ייחוס הרוטור)
+Antenna {0}	אנטנה {0}
+offset°	היסט°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	מ-cty.dat (AD1C) לפי אות הקריאה; בלי אות קריאה לפי מיקום הלוקטור
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	זוהה: {0}. אזורי היבשת שלך נכנסים לשורה האזורית, האחרים ל-DX; השאר ב«אזורים נוספים…».
+Mostra le città della mia nazione come pillole	הצג את ערי המדינה שלי ככפתורים
+Automatica (dal locatore)	אוטומטי (מהלוקטור)
+Città della mia nazione	ערי המדינה שלי
+Quante (le più popolose)	כמה (המאוכלסות ביותר)
+Nazione	מדינה
+L'elenco delle città (Natural Earth) si scarica al primo uso.	רשימת הערים (Natural Earth) מורדת בשימוש הראשון.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	זוהה מהלוקטור: {0}. ערים קרובות מ-25 ק"מ לתחנה אינן מוצגות.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = אזימוט; לגובה B (Combi-Track) או E (יחידת D נפרדת)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 לדגמי D, 10 ל-Combi-Track (עשיריות מעלה)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib משתמש ב-997; הערות המנהל מזכירות 977 (עצירה רכה) ו-999 (מהירה): בדוק במדריך הבקר
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	פרוטוקולים שנכתבו מחדש ממנהלי Hamlib; עם «rotctld» אפשר להשתמש בכל רוטור שנתמך ב-Hamlib
+Fine corsa	עצר קצה
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	רוטורים של סיבוב אחד (360°): עם עצר בצפון, הדרך מ-283° ל-87° עוברת דרך הדרום; עם עצר בדרום («מעבר דרך צפון») דרך הצפון. חשוב לגזרות האסורות ולדרך הנבחרת
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	אזימוט אמיתי = נקרא + תיקון (אנטנה מותקנת עקום, צפון הרוטור מוסט)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	במעקב (ירח, לוויינים, AirScout…) הרוטור זז רק כשהסטייה עולה על ערכים אלה
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	שתי תצורות כלליות של מפת האזימוט, נבחרות בכפתורים למעלה. גלגלת העכבר משנה את רדיוס המפה היבשתית.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	פירוט גבוה (Natural Earth 1:10M, כ-25 MB להורדה חד-פעמית)
+Distanza dal centro al bordo della mappa	המרחק מהמרכז לשולי המפה
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	שדות (JN) או ריבועים (JN70); ריבועים מצוירים עד רדיוס של כ-7000 ק"מ
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	טווח ממנהל הרוטור (כמו Hamlib; עם rotctld הרוטור המוגדר מוסר אותו)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	מעלות גאוגרפיות מ…עד עם כיוון השעון. פקודה לגזרה אסורה, או כזו שתחייב לחצות אותה, נדחית עם אזהרה.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	גבהים מ-Copernicus DEM GLO-90 (ESA) דרך Open-Meteo, בטווח 50 ק"מ, שבירה תקנית. התוכנה מזהירה כשאתה מכוון למקום שבו האופק חסום, אך אינה מונעת סיבוב.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	הודעות <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, שאילתות AZ? ו-EL? (תשובה בפורט+1): בשימוש תוכנות יומן רבות, עוקבים ו-SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	ב-AirScout: Options › Track › UDP «AirScout» (פורט 9872) או «Win-Test» (9871). YA-ROT עוקב אחר מטוסים גם בלי רוטור גובה
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: ב-Options › Track בחר את יציאת UDP «AirScout» או «Win-Test» והפעל tracking: YA-ROT מסתובב באזימוט גם בלי מודול גובה.
+Server rotctld (Hamlib)	שרת rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	קבל גם ממחשבים אחרים ברשת
+Controllo esterno rotctld (TCP)	שליטה חיצונית דרך rotctld (TCP)
+Porta TCP	פורט TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG ותוכנות Hamlib אחרות רואות את YA-ROT כרוטור rotctld: קוראות את המיקום ושולטות בו
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	ב-Gpredict: Edit › Preferences › Interfaces › Rotators, מארח localhost (או כתובת מחשב זה), פורט 4533. בתוכנות אחרות בחר את רוטור Hamlib «NET rotctl» (דגם 2).
+Trovati: {0}	נמצאו: {0}
+nessuno per ora	עדיין אין
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	כדי לשתף את הפורט עם תוכנות אחרות השתמש בכתובת multicast, למשל 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	הקבצים wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) נמצאים אוטומטית בתיקייה הזמנית; ל-MSHV הוסף כאן את הנתיב של mshv_status.txt שלו.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (רשת, כמו ב-PstRotator), UDP פורט 12345, USB 9600 באוד; Modbus לכרטיסי RTU/TCP כלליים
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, פורט 80 (WEB) או 12345 (UDP); Modbus TCP: פורט 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	אלה של דף האינטרנט של הכרטיס (ממפעל admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	אנטנה: הממסר נדלק כשאתה מכוון עם אותה אנטנה. גזרה: נדלק כשהאזימוט נמצא בגזרה. תחומים: נדלק לפי התדר שנקרא מתוכנות FT8. TX: חסימת שידור בזמן שהרוטור מסתובב.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	אחד בכל שורה: שם ; אזימוט או לוקטור\nגשר M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	זיכרונות כיוון
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	כפתורי ★ במפה ובפסים, לפני האזורים; המקשים 1…9 מזמנים את תשעת הראשונים. היעד הוא אזימוט במעלות או לוקטור (עד 10 תווים).
+Parcheggia alla chiusura di YA-ROT	חנה בסגירת YA-ROT
+Parcheggio automatico	חניה אוטומטית
+Dopo minuti di fermo (0 = mai)	אחרי דקות ללא תנועה (0 = אף פעם)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	לא בזמן מעקב; מיקום החניה נבחר ברוטור או בכיול המודרך
+Taratura guidata…	כיול מודרך…
+Invia la posizione dell'antenna a N1MM Logger+	שלח את מיקום האנטנה ל-N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ בשני הכיוונים
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM שולט ב-YA-ROT בפורט שבהגדרות › UDP ו-FT8; כאן YA-ROT מחזיר בכל שנייה את האזימוט שנקרא, כמו שרת הרוטורים של N1MM (פורט ברירת מחדל 13010).
+Indirizzo e porta	כתובת ופורט
+Nome del rotore in N1MM	שם הרוטור ב-N1MM
+Mappa grande e monitor 4K	מפה גדולה ומסכי 4K
+Grandezza delle scritte (×)	גודל הטקסט (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = אוטומטי; הטקסט כבר גדל עם החלון, כאן מוסיפים מקדם מ-0.7 עד 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	כתובת הרשימה (ריק = IARU אזור 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	משואות אישיות מוסיפים ב-Dati/beacon-personali.csv (אות קריאה;MHz;לוקטור;הערות) או ב«ייבוא קובץ…» בחלון המשואות.
+Apri la finestra dei beacon	פתח את חלון המשואות
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	אותם מקורות כמו LIVETROPOVHF ו-MSHV-IC8TEM: WSJT-X Improved, ‏CALL3 EME של W7GJ, ‏grid_data.bin של JTDX, ועוד הרשומות של הקובץ הקודם. רשומות ידניות ובלוקים של LIVETROPOVHF/NBMODES נשארים למעלה. אפשר להשתמש ב-CALL3.TXT של LIVETROPOVHF על ידי כתיבת הנתיב שלו כאן.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	ברירת מחדל: קבוצת «amateur» של CelesTrak; התדרים מגיעים מ-SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	חפש בעצמך גרסאות חדשות והודע לי
+Aggiornamento	עדכון
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	הגרסה המותקנת: {0}. ב-Windows קובץ ההתקנה החדש מורד, נבדק בטביעה ובחתימה דיגיטלית ומותקן לאחר אישורך; ההגדרות והנתונים נשמרים.
+Controlla adesso	בדוק עכשיו
+Pagina dei download	דף ההורדות
+Tutti i file stanno in {0} (mai in AppData).	כל הקבצים נמצאים ב-{0} (לעולם לא ב-AppData).
+Apri il file di log	פתח את קובץ היומן
+Dati/log, un file al giorno	Dati/log, קובץ אחד ליום
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	ההודעות האחרונות (החדשות למעלה); היומן המלא ב-Dati/registro.txt.
+Striscia orizzontale	פס אופקי
+Striscia verticale	פס אנכי
+Finestra con la mappa	חלון עם מפה
+Nessuna	ללא
+Orizzontale	אופקי
+Le più popolose (di serie)	המאוכלסות ביותר (ברירת מחדל)
+Elenco completo di capitali e città (per es. 50 MHz)	רשימה מלאה של בירות וערים (למשל 50 MHz)
+Le mie zone (spunta qui sotto)	האזורים שלי (סמן למטה)
+Sud passante (fine corsa a Nord, di serie)	מעבר דרך דרום (עצר בצפון, ברירת מחדל)
+Nord passante (fine corsa a Sud)	מעבר דרך צפון (עצר בדרום)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	מרכז המפה והנקודה שממנה מחושבים אזימוט, ירח, שמש ולוויינים. עם 10 תווים המיקום מדויק עד כ-20 מ': שימושי לכיוון צלחות
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	גובה הקרקע מ-Copernicus DEM GLO-90 (ESA, 90 מ') דרך Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	גובה האנטנה (המרכז החשמלי) מעל הקרקע
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	אנטנה בגובה {0:0} מ' מעל פני הים, נכתב ידנית: ערך זה קובע (לירח וללוויינים)
+Posizione e antenna	מיקום ואנטנה
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	כתוב את הלוקטור שלך: התוכנה קוראת את גובה הקרקע ב-QTH שלך מ-Copernicus DEM. אחר כך ציין באיזה גובה מעל הקרקע נמצאת האנטנה.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	רוטורים של סיבוב אחד (360°): עם עצר בדרום («מעבר דרך צפון») הדרך מ-283° ל-87° עוברת דרך הצפון
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: ‏9600 באוד. שאר הפרטים (מזהה, גובה, rotctld, גבולות) בהגדרות › רוטור.
+Aspetto	מראה
+Taratura del rotore	כיול הרוטור
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	אין משואות: פתח «משואות» כדי להוריד את הרשימה או לשנות את המסננים
+Nessuna città: attivale in Impostazioni › Zone	אין ערים: הפעל אותן בהגדרות › אזורים
+Città	ערים
+Imp.	הגד'
+Sposta la striscia sull'altro bordo dello schermo	העבר את הפס לשוליים האחרים של המסך
+Finestra dei beacon (B)	חלון המשואות (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	זיכרון חדש: הנקודה שנבחרה במפה או האזימוט הנוכחי (לחיצה ימנית על זיכרון למחיקתו)
+Chiaro	בהיר
+Notte	לילה
+Nero	שחור
+Pastello azzurro	פסטל תכלת
+Pastello arancione	פסטל כתום
+Pastello acquamarina	פסטל תרשיש
+Pastello verde	פסטל ירוק
+Pastello rosa	פסטל ורוד
+Pastello lilla	פסטל לילך
+Pastello indaco	פסטל אינדיגו
+Pastello marrone	פסטל חום
+Scia meteorica	שובל מטאור
+Chiaro (IP-TRX-CTRL)	בהיר (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	לילה (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	שחור (IP-TRX-CTRL)
+Blu	כחול
+Viola	סגול
+Verde	ירוק
+Notte rossa (shack)	לילה אדום (shack)
+Notte attenuata	לילה מעומעם
+Finestra dei beacon…	חלון המשואות…
+Nascondi la striscia	הסתר את הפס
+Mostra la striscia	הצג את הפס
+Impostazioni…	הגדרות…
+aggiornamento	עדכון
+nessuno per ora	עדיין אין
+Puntamenti rapidi	כיוונים מהירים
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	כדי למלא את הכפתור בחר נקודה במפה או חבר את הרוטור
+pulsante {0}: {1} ({2})	כפתור {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	כפתור ריק: לחיצה אחת שומרת את הנקודה שנבחרה במפה או את האזימוט הנוכחי
+tasto destro: salva qui o svuota	לחיצה ימנית: שמור כאן או רוקן
+Salva qui il punto attuale	שמור כאן את הנקודה הנוכחית
+Svuota il pulsante	רוקן את הכפתור
+Prosistel: overlap del controllore (°)	Prosistel: חפיפת הבקר (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	זו שהוגדרה בתפריט הבקר (0 = אין). הבקר קורא 0…359 ובוחר בעצמו את הסיבוב; YA-ROT עוקב אחר המעבר דרך 0 ומציג OVERLAP
+overlap: impostalo in Rotore	חפיפה: הגדר אותה ברוטור

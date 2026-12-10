@@ -464,3 +464,13 @@ Nascondi la striscia	Ocultar la franja
 Mostra la striscia	Mostrar la franja
 Impostazioni…	Ajustes…
 nessuno per ora	ninguno por ahora
+Puntamenti rapidi	Apuntados rápidos
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Para llenar el botón elige un punto en el mapa o conecta el rotor
+pulsante {0}: {1} ({2})	botón {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Botón vacío: un clic guarda el punto elegido en el mapa o el azimut actual
+tasto destro: salva qui o svuota	clic derecho: guardar aquí o vaciar
+Salva qui il punto attuale	Guardar aquí el punto actual
+Svuota il pulsante	Vaciar el botón
+Prosistel: overlap del controllore (°)	Prosistel: overlap del controlador (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	El configurado en el menú del controlador (0 = ninguno). El controlador lee 0…359 y elige él mismo la vuelta; YA-ROT sigue el paso por 0 y muestra OVERLAP
+overlap: impostalo in Rotore	overlap: ajústalo en Rotor

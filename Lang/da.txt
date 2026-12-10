@@ -458,3 +458,13 @@ Mostra la striscia	Vis bjælken
 Impostazioni…	Indstillinger…
 aggiornamento	opdatering
 nessuno per ora	ingen endnu
+Puntamenti rapidi	Hurtig pegning
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	For at udfylde knappen skal du vælge et punkt på kortet eller forbinde rotoren
+pulsante {0}: {1} ({2})	knap {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Tom knap: ét klik gemmer punktet valgt på kortet eller den nuværende azimut
+tasto destro: salva qui o svuota	højreklik: gem her eller tøm
+Salva qui il punto attuale	Gem det nuværende punkt her
+Svuota il pulsante	Tøm knappen
+Prosistel: overlap del controllore (°)	Prosistel: styreenhedens overlap (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Det, der er indstillet i styreenhedens menu (0 = intet). Styreenheden læser 0…359 og vælger selv omdrejningen; YA-ROT følger passagen gennem 0 og viser OVERLAP
+overlap: impostalo in Rotore	overlap: indstil under Rotor

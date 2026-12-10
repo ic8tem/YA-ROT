@@ -458,3 +458,13 @@ Mostra la striscia	Pokaż pasek
 Impostazioni…	Ustawienia…
 aggiornamento	aktualizacja
 nessuno per ora	na razie brak
+Puntamenti rapidi	Szybkie kierunki
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Aby wypełnić przycisk, wybierz punkt na mapie lub podłącz rotor
+pulsante {0}: {1} ({2})	przycisk {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Pusty przycisk: jedno kliknięcie zapisuje punkt wybrany na mapie lub obecny azymut
+tasto destro: salva qui o svuota	prawy klik: zapisz tutaj lub wyczyść
+Salva qui il punto attuale	Zapisz tutaj obecny punkt
+Svuota il pulsante	Wyczyść przycisk
+Prosistel: overlap del controllore (°)	Prosistel: overlap sterownika (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Ustawiony w menu sterownika (0 = brak). Sterownik odczytuje 0…359 i sam wybiera obrót; YA-ROT śledzi przejście przez 0 i pokazuje OVERLAP
+overlap: impostalo in Rotore	overlap: ustaw w Rotor

@@ -458,3 +458,13 @@ Mostra la striscia	Zobraziť pás
 Impostazioni…	Nastavenia…
 aggiornamento	aktualizácia
 nessuno per ora	zatiaľ žiadne
+Puntamenti rapidi	Rýchle smery
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Na naplnenie tlačidla vyberte bod na mape alebo pripojte rotátor
+pulsante {0}: {1} ({2})	tlačidlo {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Prázdne tlačidlo: jedno kliknutie uloží bod zvolený na mape alebo aktuálny azimut
+tasto destro: salva qui o svuota	pravé tlačidlo: uložiť sem alebo vyprázdniť
+Salva qui il punto attuale	Uložiť sem aktuálny bod
+Svuota il pulsante	Vyprázdniť tlačidlo
+Prosistel: overlap del controllore (°)	Prosistel: presah ovládača (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Ten nastavený v ponuke ovládača (0 = žiadny). Ovládač číta 0…359 a sám volí otáčku; YA-ROT sleduje prechod nulou a zobrazuje OVERLAP
+overlap: impostalo in Rotore	presah: nastavte v Rotátor

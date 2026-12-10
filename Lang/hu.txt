@@ -458,3 +458,13 @@ Mostra la striscia	A sáv megjelenítése
 Impostazioni…	Beállítások…
 aggiornamento	frissítés
 nessuno per ora	még egy sincs
+Puntamenti rapidi	Gyors irányok
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	A gomb kitöltéséhez válassz pontot a térképen, vagy csatlakoztasd a rotort
+pulsante {0}: {1} ({2})	{0}. gomb: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Üres gomb: egy kattintás eltárolja a térképen választott pontot vagy a jelenlegi azimutot
+tasto destro: salva qui o svuota	jobb kattintás: mentés ide vagy ürítés
+Salva qui il punto attuale	A jelenlegi pont mentése ide
+Svuota il pulsante	A gomb ürítése
+Prosistel: overlap del controllore (°)	Prosistel: a vezérlő átfedése (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	A vezérlő menüjében beállított érték (0 = nincs). A vezérlő 0…359-et olvas, és maga választja a fordulatot; a YA-ROT követi a 0-n való áthaladást, és OVERLAP-ot mutat
+overlap: impostalo in Rotore	átfedés: állítsd be a Rotor oldalon

@@ -461,3 +461,13 @@ Mostra la striscia	Показать полосу
 Impostazioni…	Настройки…
 aggiornamento	обновление
 nessuno per ora	пока ни одного
+Puntamenti rapidi	Быстрое наведение
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Чтобы заполнить кнопку, выберите точку на карте или подключите поворотное устройство
+pulsante {0}: {1} ({2})	кнопка {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Пустая кнопка: один щелчок запоминает точку на карте или текущий азимут
+tasto destro: salva qui o svuota	правый щелчок: сохранить сюда или очистить
+Salva qui il punto attuale	Сохранить сюда текущую точку
+Svuota il pulsante	Очистить кнопку
+Prosistel: overlap del controllore (°)	Prosistel: перекрытие контроллера (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Заданное в меню контроллера (0 = нет). Контроллер читает 0…359 и сам выбирает оборот; YA-ROT отслеживает переход через 0 и показывает OVERLAP
+overlap: impostalo in Rotore	перекрытие: задайте в разделе Поворотное устройство

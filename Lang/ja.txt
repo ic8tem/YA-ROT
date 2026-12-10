@@ -235,3 +235,239 @@ Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB
 Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	ロケーターを入力してください。QTH の地面の標高を Copernicus DEM から読み取ります。次にアンテナの地上高を入力します。
 Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Copernicus DEM GLO-90 (ESA, 90 m) の地形標高、Open-Meteo 経由
 Altezza dell'antenna (centro elettrico) sopra il terreno	地面からのアンテナ (電気的中心) の高さ
+personali	個人
+nessun beacon: premi «Aggiorna elenco»	ビーコンがありません：「リストを更新」を押してください
+{0} beacon	ビーコン {0} 件
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	サイトの応答は {0}：ブラウザーでページを開いて保存し、「ファイルを読み込む…」を使ってください
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	ページにビーコンが見つかりません：別のアドレスを指定するかファイルを読み込んでください
+{0} beacon scaricati	ビーコン {0} 件をダウンロードしました
+Scarico l'elenco delle città (Natural Earth)…	都市リストをダウンロード中（Natural Earth）…
+Elenco delle città non disponibile: {0}	都市リストを利用できません：{0}
+rotctld: collegato {0}	rotctld：接続 {0}
+rotctld: scollegato {0}	rotctld：切断 {0}
+spento durante le prove automatiche	自動テスト中はオフ
+lo controlla la prima istanza di YA-ROT	最初の YA-ROT インスタンスが確認します
+aggiornamento automatico spento nelle impostazioni	自動更新は設定でオフになっています
+hai già l'ultima versione ({0})	すでに最新バージョンです（{0}）
+aggiornato: l'ultima versione è la {0} ({1})	最新：最新バージョンは {0}（{1}）
+versione {0} disponibile su {1}	バージョン {0} が {1} で入手できます
+versione {0}: mancano impronta o firma del pacchetto, non si installa	バージョン {0}：パッケージのハッシュまたは署名がないためインストールしません
+scarico la versione {0} ({1})	バージョン {0} をダウンロード中（{1}）
+pacchetto troppo grande, non si scarica	パッケージが大きすぎるためダウンロードしません
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	バージョン {0}：SHA-256 ハッシュが異なるためパッケージを破棄しました
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	バージョン {0}：署名が無効なためパッケージを破棄しました
+versione {0} scaricata e controllata (firma valida): pronta da installare	バージョン {0} をダウンロードして確認しました（署名は有効）：インストールできます
+controllo non riuscito: {0}	確認に失敗しました：{0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub が応答しません（{0}）：{1} に再試行します
+il setup scaricato è cambiato: scartato	ダウンロードしたセットアップが変更されていたため破棄しました
+aggiornato da {0} a {1} il {2}	{2} に {0} から {1} へ更新
+installazione avviata: {0}	インストール開始：{0}
+il setup non è partito: {0}	セットアップが起動しませんでした：{0}
+riavvio non riuscito: {0}	再起動に失敗しました：{0}
+versione {0} installata: YA-ROT si chiude e si riapre	バージョン {0} をインストールしました：YA-ROT を閉じて再度開きます
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} のインストールに失敗し、{1} に戻しました：{2}
+Europa	ヨーロッパ
+Nord America	北アメリカ
+Sud America	南アメリカ
+Africa	アフリカ
+Asia	アジア
+Oceania	オセアニア
+nord passante	北回り
+Raggio {0} km (rotellina)	半径 {0} km（マウスホイール）
+Beacon	ビーコン
+Cerca nominativo o locatore	コールサインまたはロケーターを検索
+solo raggiungibili	到達可能のみ
+entro	以内
+Aggiorna elenco	リストを更新
+scarico l'elenco…	リストをダウンロード中…
+elenco non scaricato	リスト未ダウンロード
+Importa file…	ファイルを読み込む…
+Importa beacon (CSV, testo o pagina HTML)	ビーコンを読み込む（CSV、テキスト、HTML ページ）
+{0} beacon importati nei personali	個人リストにビーコン {0} 件を読み込みました
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 第1地域リスト、50 MHz … 47 GHz
+Bande	バンド
+Punta	向ける
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	リストが空です：「リストを更新」を押すかファイルを読み込んでください。
+Nessun beacon con questi filtri.	この条件に合うビーコンはありません。
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	地図またはリストのビーコンをクリックすると、「向ける」でアンテナが回ります。
+orizzonte	地平線
+dietro l'orizzonte o oltre la portata tipica	地平線の向こう、または通常の到達距離外
+Locatore	ロケーター
+Oriz.	地平
+taratura del rotore	ローテーターの校正
+Calcola	計算
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	ローテーターが位置を読み取れません：接続してください（応答するコントローラーが必要です）。
+Il Sole è sotto l'orizzonte	太陽は地平線の下です
+La Luna è sotto l'orizzonte	月は地平線の下です
+Scrivi il riferimento (locatore o azimut)	基準を入力（ロケーターまたは方位）
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	基準 {0:0.0}° · 読み取り {1:0.0}° · 提案する補正 {2:+0.0;-0.0;0.0}°（現在 {3:+0.0;-0.0;0.0}°）
+Applica	適用
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	方位補正を保存しました：{0:+0.0;-0.0;0.0}°
+1. Nord vero	1. 真北
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	アンテナを基準に正確に向け（ビーコンは信号最大、太陽は影または太陽雑音）、「計算」を押してください。
+Riferimento	基準
+Escursione in uso: {0:0}…{1:0}°	使用中の回転範囲：{0:0}…{1:0}°
+2. Fondi corsa	2. 終端ストップ
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	コントローラーのボタンでローテーターを終端まで回し、上の方位を読んでください。実際の範囲が異なる場合は「設定 › 制限と地平線」で「範囲をドライバーから」のチェックを外して入力してください。
+Apri i limiti	制限を開く
+Parcheggio attuale: {0:0.0}°	現在のパーク位置：{0:0.0}°
+3. Parcheggio	3. パーク
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	使わないときにアンテナを置く位置（強風、夜間、プログラム終了時）。
+Usa la posizione attuale	現在位置を使う
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	ローテーター：読み取り {0:0.0}° · 補正後 {1:0.0}°
+Rotore: posizione non letta	ローテーター：位置を読み取れていません
+Azimut scritto	入力した方位
+Rotori	ローテーター
+Memorie	メモリー
+È disponibile YA-ROT {0}	YA-ROT {0} が利用可能です
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	ダウンロードして確認しました（署名は有効）。インストールすると YA-ROT を閉じて更新版で再度開きます。設定とデータは残ります。
+Installa adesso	今すぐインストール
+YA-ROT {0} installato	YA-ROT {0} をインストールしました
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT を閉じて更新版で再度開きます。設定とデータは残ります。
+Riavvia adesso	今すぐ再起動
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	このシステムでは手動で更新します：ダウンロードページを開いてください。
+Apri la pagina	ページを開く
+az°	方位°
+el°	仰角°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	新しいメモリー：地図で選んだ地点またはアンテナの現在方位（メモリーを右クリックで削除）
+Beacon…	ビーコン…
+Beacon 50 MHz … 47 GHz (B)	ビーコン 50 MHz … 47 GHz（B）
+Taratura…	校正…
+Taratura guidata del rotore (T)	ローテーターのガイド付き校正（T）
+rotctld in ascolto sulla porta TCP {0}	rotctld は TCP ポート {0} で待ち受け中
+(la 4533 la usa il rotore)	（4533 はローテーターが使用中）
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	画面上で移動できます（同じ大きさ、端に吸着しません）
+Vuoi anche la finestra ancorata a lato dello schermo?	画面の端に固定したウィンドウも使いますか？
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	方位、ゾーン、メモリーを表示する常に手前のコンパクトなバー。地図がメインウィンドウのままです。
+Sì, verticale	はい、縦
+Sì, orizzontale	はい、横
+No, solo la mappa	いいえ、地図のみ
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	メモリーを作るには地図で地点を選ぶか、ローテーターを接続してください
+memoria aggiunta: ★ {0} ({1})	メモリーを追加：★ {0}（{1}）
+memoria tolta: ★ {0}	メモリーを削除：★ {0}
+tasto destro: togli	右クリック：削除
+Togli la memoria «{0}»	メモリー「{0}」を削除
+Memoria «{0}»: scrivi un azimut o un locatore	メモリー「{0}」：方位またはロケーターを入力してください
+parcheggio dopo {0} minuti di fermo	{0} 分停止後にパーク
+Yagi 144	Yagi 144
+Dipolo 20 m	ダイポール 20 m
+Verticale nord	バーチカル 北
+Verticale sud	バーチカル 南
+Blocco TX	TX 禁止
+Preamp 144	プリアンプ 144
+Memorie e altro	メモリーほか
+auto {0}	自動 {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	入力するとこの値が優先されます（地面の標高がわかっていても）。空欄 = 地面（Copernicus）+ 地上高
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	サイドウィンドウは画面上を自由に移動します（同じ大きさ、端に吸着しません）
+Con la mappa, anche la finestra a lato	地図と一緒にサイドウィンドウも
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	「地図ウィンドウ」表示のみ：バーは地図の横に開いたままになります
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	通知領域（Windows）、ステータス領域（Linux）、メニューバー（Mac）に方位付きアイコン
+Antenna 1 (riferimento del rotore)	アンテナ 1（ローテーターの基準）
+Antenna {0}	アンテナ {0}
+offset°	オフセット°
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	判定：{0}。自分の大陸のゾーンは地域の行へ、その他は DX へ、残りは「その他のゾーン…」へ。
+Mostra le città della mia nazione come pillole	自国の都市をボタンで表示
+Automatica (dal locatore)	自動（ロケーターから）
+Città della mia nazione	自国の都市
+Quante (le più popolose)	件数（人口の多い順）
+Nazione	国
+L'elenco delle città (Natural Earth) si scarica al primo uso.	都市リスト（Natural Earth）は初回使用時にダウンロードされます。
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	ロケーターから判定：{0}。局から 25 km 未満の都市は表示しません。
+Fine corsa	終端ストップ
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	1 回転のローテーター（360°）：北にストップがあると 283° から 87° へは南回り、南にストップ（「北回り」）なら北回り。禁止セクターと経路の選択に影響します
+PstRotator (UDP)	PstRotator（UDP）
+Server rotctld (Hamlib)	rotctld サーバー（Hamlib）
+Accetta anche dagli altri PC della rete	ネットワーク上の他の PC からも受け付ける
+Controllo esterno rotctld (TCP)	rotctld による外部制御（TCP）
+Porta TCP	TCP ポート
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict、rotctl -m 2、SatDump、Log4OM、CQRLOG など Hamlib 対応ソフトは YA-ROT を rotctld ローテーターとして認識し、位置を読んで制御します
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict では：Edit › Preferences › Interfaces › Rotators、ホスト localhost（またはこの PC のアドレス）、ポート 4533。他のソフトでは Hamlib のローテーター「NET rotctl」（モデル 2）を選んでください。
+Trovati: {0}	検出：{0}
+nessuno per ora	まだありません
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	1 行に 1 つ：名前 ; 方位またはロケーター\nM. Faito 橋 ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	方向メモリー
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	地図とバーのゾーンの前に ★ ボタン。キー 1…9 で最初の 9 件を呼び出します。目標は度単位の方位またはロケーター（最大 10 文字）。
+Parcheggia alla chiusura di YA-ROT	YA-ROT 終了時にパーク
+Parcheggio automatico	自動パーク
+Dopo minuti di fermo (0 = mai)	停止後の分数（0 = しない）
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	追尾中は行いません。パーク位置は「ローテーター」またはガイド付き校正で選びます
+Taratura guidata…	ガイド付き校正…
+Invia la posizione dell'antenna a N1MM Logger+	アンテナ位置を N1MM Logger+ に送る
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ 双方向
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM は「設定 › UDP と FT8」のポートで YA-ROT を制御します。ここでは YA-ROT が読み取った方位を毎秒返します（N1MM のローテーターサーバーと同様、既定ポート 13010）。
+Indirizzo e porta	アドレスとポート
+Nome del rotore in N1MM	N1MM でのローテーター名
+Mappa grande e monitor 4K	大きな地図と 4K モニター
+Grandezza delle scritte (×)	文字サイズ（×）
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = 自動。文字はウィンドウに合わせて大きくなります。ここでは 0.7〜2.5 の倍率を追加します
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	リストのアドレス（空欄 = IARU 第1地域）
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	個人ビーコンは Dati/beacon-personali.csv（コールサイン;MHz;ロケーター;メモ）に追加するか、ビーコンウィンドウの「ファイルを読み込む…」で追加します。
+Apri la finestra dei beacon	ビーコンウィンドウを開く
+Controlla da solo le versioni nuove e avvisami	新しいバージョンを自動で確認して知らせる
+Aggiornamento	更新
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	インストール済みバージョン：{0}。Windows では新しいセットアップをダウンロードし、ハッシュとデジタル署名で確認したうえで、あなたの確認後にインストールします。設定とデータは残ります。
+Controlla adesso	今すぐ確認
+Pagina dei download	ダウンロードページ
+Tutti i file stanno in {0} (mai in AppData).	すべてのファイルは {0} にあります（AppData は使いません）。
+Apri il file di log	ログファイルを開く
+Dati/log, un file al giorno	Dati/log、1 日 1 ファイル
+Striscia orizzontale	横バー
+Striscia verticale	縦バー
+Finestra con la mappa	地図ウィンドウ
+Nessuna	なし
+Orizzontale	横
+Le più popolose (di serie)	人口の多い都市（既定）
+Elenco completo di capitali e città (per es. 50 MHz)	首都と都市の完全なリスト（例：50 MHz）
+Le mie zone (spunta qui sotto)	自分のゾーン（下でチェック）
+Sud passante (fine corsa a Nord, di serie)	南回り（北にストップ、既定）
+Nord passante (fine corsa a Sud)	北回り（南にストップ）
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	地図の中心で、方位、月、太陽、衛星の計算の起点。10 文字なら位置精度は約 20 m：パラボラを向けるのに便利
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	アンテナの海抜 {0:0} m、手入力：この値が優先されます（月と衛星用）
+Posizione e antenna	位置とアンテナ
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	1 回転のローテーター（360°）：南にストップ（「北回り」）なら 283° から 87° へは北回り
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel：9600 baud。その他の詳細（ID、仰角、rotctld、制限）は「設定 › ローテーター」にあります。
+Aspetto	外観
+Taratura del rotore	ローテーターの校正
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	ビーコンがありません：「ビーコン」を開いてリストをダウンロードするかフィルターを変更してください
+Nessuna città: attivale in Impostazioni › Zone	都市がありません：「設定 › ゾーン」でオンにしてください
+Città	都市
+Imp.	設定
+Sposta la striscia sull'altro bordo dello schermo	バーを画面の反対側の端へ移動
+Finestra dei beacon (B)	ビーコンウィンドウ（B）
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	新しいメモリー：地図で選んだ地点または現在の方位（メモリーを右クリックで削除）
+Chiaro	ライト
+Notte	ナイト
+Nero	ブラック
+Pastello azzurro	パステル水色
+Pastello arancione	パステルオレンジ
+Pastello acquamarina	パステルアクアマリン
+Pastello verde	パステルグリーン
+Pastello rosa	パステルピンク
+Pastello lilla	パステルライラック
+Pastello indaco	パステルインディゴ
+Pastello marrone	パステルブラウン
+Scia meteorica	流星痕
+Chiaro (IP-TRX-CTRL)	ライト（IP-TRX-CTRL）
+Notte (IP-TRX-CTRL)	ナイト（IP-TRX-CTRL）
+Nero (IP-TRX-CTRL)	ブラック（IP-TRX-CTRL）
+Blu	ブルー
+Viola	パープル
+Verde	グリーン
+Notte rossa (shack)	赤いナイト（シャック）
+Notte attenuata	減光ナイト
+Finestra dei beacon…	ビーコンウィンドウ…
+Nascondi la striscia	バーを隠す
+Mostra la striscia	バーを表示
+Impostazioni…	設定…
+aggiornamento	更新
+nessuno per ora	まだありません
+Puntamenti rapidi	クイック指向
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	ボタンに登録するには地図で地点を選ぶか、ローテーターを接続してください
+pulsante {0}: {1} ({2})	ボタン {0}：{1}（{2}）
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	空のボタン：クリックすると地図で選んだ地点か現在の方位を保存します
+tasto destro: salva qui o svuota	右クリック：ここに保存またはクリア
+Salva qui il punto attuale	現在の地点をここに保存
+Svuota il pulsante	ボタンをクリア
+Prosistel: overlap del controllore (°)	Prosistel：コントローラーのオーバーラップ（°）
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	コントローラーのメニューで設定した値（0 = なし）。コントローラーは 0…359 を読み、周回を自分で選びます。YA-ROT は 0 の通過を追跡して OVERLAP を表示します
+overlap: impostalo in Rotore	オーバーラップ：「ローテーター」で設定してください

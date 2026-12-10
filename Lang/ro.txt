@@ -458,3 +458,13 @@ Mostra la striscia	Arată banda
 Impostazioni…	Setări…
 aggiornamento	actualizare
 nessuno per ora	niciunul deocamdată
+Puntamenti rapidi	Orientări rapide
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Pentru a umple butonul alegeți un punct pe hartă sau conectați rotorul
+pulsante {0}: {1} ({2})	butonul {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Buton gol: un clic memorează punctul ales pe hartă sau azimutul actual
+tasto destro: salva qui o svuota	clic dreapta: salvează aici sau golește
+Salva qui il punto attuale	Salvează aici punctul actual
+Svuota il pulsante	Golește butonul
+Prosistel: overlap del controllore (°)	Prosistel: overlap-ul controlerului (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Cel setat în meniul controlerului (0 = niciunul). Controlerul citește 0…359 și alege singur tura; YA-ROT urmărește trecerea prin 0 și arată OVERLAP
+overlap: impostalo in Rotore	overlap: setați-l în Rotor

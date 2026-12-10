@@ -458,3 +458,13 @@ Mostra la striscia	Balk tonen
 Impostazioni…	Instellingen…
 aggiornamento	bijwerken
 nessuno per ora	nog geen
+Puntamenti rapidi	Snel richten
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Kies een punt op de kaart of verbind de rotor om de knop te vullen
+pulsante {0}: {1} ({2})	knop {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Lege knop: één klik slaat het op de kaart gekozen punt of de huidige azimut op
+tasto destro: salva qui o svuota	rechtsklik: hier opslaan of leegmaken
+Salva qui il punto attuale	Huidig punt hier opslaan
+Svuota il pulsante	Knop leegmaken
+Prosistel: overlap del controllore (°)	Prosistel: overlap van de besturing (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Die in het menu van de besturing is ingesteld (0 = geen). De besturing leest 0…359 en kiest zelf de slag; YA-ROT volgt de doorgang door 0 en toont OVERLAP
+overlap: impostalo in Rotore	overlap: stel in bij Rotor

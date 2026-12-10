@@ -199,3 +199,272 @@ Misure di serie della striscia	條形窗預設大小
 Chiudi YA-ROT	關閉 YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	水平條形窗：高度和寬度 (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	高度 80–260 px；寬度 0 = 整個螢幕。也可拖曳條形窗邊緣調整 (按兩下邊緣 = 預設大小)，拖曳條形窗可移動位置
+personali	個人
+nessun beacon: premi «Aggiorna elenco»	沒有信標：請按「更新清單」
+{0} beacon	{0} 個信標
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	網站回應 {0}：請在瀏覽器開啟該頁面並儲存，然後使用「匯入檔案…」
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	頁面中未辨識到信標：請填寫其他網址或匯入檔案
+{0} beacon scaricati	已下載 {0} 個信標
+Scarico l'elenco delle città (Natural Earth)…	正在下載城市清單（Natural Earth）…
+Elenco delle città non disponibile: {0}	城市清單無法使用：{0}
+rotctld: collegato {0}	rotctld：已連線 {0}
+rotctld: scollegato {0}	rotctld：已中斷 {0}
+spento durante le prove automatiche	自動測試期間關閉
+lo controlla la prima istanza di YA-ROT	由第一個 YA-ROT 執行個體檢查
+aggiornamento automatico spento nelle impostazioni	設定中已關閉自動更新
+hai già l'ultima versione ({0})	您已是最新版本（{0}）
+aggiornato: l'ultima versione è la {0} ({1})	已是最新：最新版本為 {0}（{1}）
+versione {0} disponibile su {1}	版本 {0} 可於 {1} 取得
+versione {0}: mancano impronta o firma del pacchetto, non si installa	版本 {0}：缺少安裝套件的指紋或簽章，不予安裝
+scarico la versione {0} ({1})	正在下載版本 {0}（{1}）
+pacchetto troppo grande, non si scarica	安裝套件過大，不予下載
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	版本 {0}：SHA-256 指紋不符，已捨棄安裝套件
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	版本 {0}：簽章無效，已捨棄安裝套件
+versione {0} scaricata e controllata (firma valida): pronta da installare	版本 {0} 已下載並驗證（簽章有效）：可以安裝
+controllo non riuscito: {0}	檢查失敗：{0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub 無回應（{0}）：將於 {1} 重試
+il setup scaricato è cambiato: scartato	下載的安裝程式已變更：已捨棄
+aggiornato da {0} a {1} il {2}	已於 {2} 從 {0} 更新至 {1}
+installazione avviata: {0}	已開始安裝：{0}
+il setup non è partito: {0}	安裝程式未能啟動：{0}
+riavvio non riuscito: {0}	重新啟動失敗：{0}
+versione {0} installata: YA-ROT si chiude e si riapre	版本 {0} 已安裝：YA-ROT 將關閉並重新開啟
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} 安裝失敗，已還原 {1}：{2}
+Europa	歐洲
+Nord America	北美洲
+Sud America	南美洲
+Africa	非洲
+Asia	亞洲
+Oceania	大洋洲
+nord passante	經北方
+Raggio {0} km (rotellina)	半徑 {0} km（滑鼠滾輪）
+Beacon	信標
+Cerca nominativo o locatore	搜尋呼號或網格定位
+solo raggiungibili	僅可到達
+entro	範圍內
+Aggiorna elenco	更新清單
+scarico l'elenco…	正在下載清單…
+elenco non scaricato	清單未下載
+Importa file…	匯入檔案…
+Importa beacon (CSV, testo o pagina HTML)	匯入信標（CSV、文字或 HTML 頁面）
+{0} beacon importati nei personali	已匯入 {0} 個信標至個人清單
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 第一區清單，50 MHz … 47 GHz
+Bande	波段
+Punta	指向
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	清單為空：請按「更新清單」或匯入檔案。
+Nessun beacon con questi filtri.	沒有符合這些篩選條件的信標。
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	在地圖或清單中點選信標；「指向」會轉動天線。
+orizzonte	地平線
+dietro l'orizzonte o oltre la portata tipica	在地平線之後或超出一般距離
+Locatore	網格定位
+Oriz.	地平
+taratura del rotore	轉台校準
+Calcola	計算
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	轉台讀不到位置：請連線（需要會回應的控制器）。
+Il Sole è sotto l'orizzonte	太陽在地平線以下
+La Luna è sotto l'orizzonte	月亮在地平線以下
+Scrivi il riferimento (locatore o azimut)	輸入參考（網格定位或方位角）
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	參考 {0:0.0}° · 讀數 {1:0.0}° · 建議修正 {2:+0.0;-0.0;0.0}°（目前 {3:+0.0;-0.0;0.0}°）
+Applica	套用
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	方位修正已儲存：{0:+0.0;-0.0;0.0}°
+1. Nord vero	1. 真北
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	將天線準確對準參考（信標取訊號最大值，太陽取陰影或太陽雜訊），然後按「計算」。
+Riferimento	參考
+Escursione in uso: {0:0}…{1:0}°	目前使用的轉動範圍：{0:0}…{1:0}°
+2. Fondi corsa	2. 限位
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	用控制器按鍵把轉台轉到限位並讀取上方的方位角；若實際範圍不同，請在「設定 › 限制與地平線」中取消勾選「範圍取自驅動程式」後填寫。
+Apri i limiti	開啟限制設定
+Parcheggio attuale: {0:0.0}°	目前停放位置：{0:0.0}°
+3. Parcheggio	3. 停放
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	不使用時天線停留的位置（強風、夜間、關閉程式時）。
+Usa la posizione attuale	使用目前位置
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	轉台：讀數 {0:0.0}° · 含修正 {1:0.0}°
+Rotore: posizione non letta	轉台：未讀取到位置
+Azimut scritto	輸入的方位角
+Rotori	轉台
+Memorie	記憶
+È disponibile YA-ROT {0}	YA-ROT {0} 可用
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	已下載並驗證（簽章有效）。安裝會關閉 YA-ROT 並以新版本重新開啟；設定和資料保留。
+Installa adesso	立即安裝
+YA-ROT {0} installato	YA-ROT {0} 已安裝
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT 將關閉並以新版本重新開啟；設定和資料保留。
+Riavvia adesso	立即重新啟動
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	此系統需手動更新：請開啟下載頁面。
+Apri la pagina	開啟頁面
+az°	方位°
+el°	仰角°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	新記憶：地圖上選取的點或天線目前方位角（在記憶上按右鍵可刪除）
+Beacon…	信標…
+Beacon 50 MHz … 47 GHz (B)	信標 50 MHz … 47 GHz（B）
+Taratura…	校準…
+Taratura guidata del rotore (T)	轉台引導式校準（T）
+rotctld in ascolto sulla porta TCP {0}	rotctld 正在監聽 TCP 連接埠 {0}
+(la 4533 la usa il rotore)	（4533 已被轉台使用）
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	可在螢幕上移動（大小不變，不吸附邊緣）
+Vuoi anche la finestra ancorata a lato dello schermo?	是否也需要停靠在螢幕邊緣的視窗？
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	永遠置頂的精簡列，顯示方位角、區域和記憶；地圖仍是主視窗。
+Sì, verticale	是，直向
+Sì, orizzontale	是，橫向
+No, solo la mappa	否，僅地圖
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	要建立記憶，請在地圖上選點或連線轉台
+memoria aggiunta: ★ {0} ({1})	已新增記憶：★ {0}（{1}）
+memoria tolta: ★ {0}	已刪除記憶：★ {0}
+tasto destro: togli	右鍵：刪除
+Togli la memoria «{0}»	刪除記憶「{0}」
+Memoria «{0}»: scrivi un azimut o un locatore	記憶「{0}」：請輸入方位角或網格定位
+parcheggio dopo {0} minuti di fermo	靜止 {0} 分鐘後停放
+Yagi 144	Yagi 144
+Dipolo 20 m	偶極 20 m
+Verticale nord	垂直 北
+Verticale sud	垂直 南
+Blocco TX	禁止發射
+Preamp 144	前置放大 144
+Memorie e altro	記憶及其他
+auto {0}	自動 {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	如填寫則以此為準，即使已知地面高度；留空 = 地面（Copernicus）+ 天線離地高度
+Per i flussi indicativi delle radiosorgenti	用於電波源的參考流量
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	側邊視窗可在螢幕上自由移動（大小不變，不吸附邊緣）
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	橫列視窗佔 1366×768 螢幕不到 15%，並永遠置頂
+Con la mappa, anche la finestra a lato	與地圖同時顯示側邊視窗
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	僅在「地圖視窗」檢視下：列保持在地圖旁邊
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = 全世界；也可在錶盤上用滑鼠滾輪變更
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	在通知區域（Windows）、狀態區域（Linux）或選單列（Mac）顯示帶方位角的圖示
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	同一轉台最多 4 支天線。偏移是天線相對轉台方向轉過的角度（0…359°）：裝在與八木天線成 120° 的偶極偏移為 120。「指向天線」選擇要指向的天線。
+Antenna 1 (riferimento del rotore)	天線 1（轉台基準）
+Antenna {0}	天線 {0}
+offset°	偏移°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	依呼號取自 cty.dat（AD1C）；無呼號時依網格定位位置
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	已辨識：{0}。本洲的區域放在區域列，其他放在 DX；其餘在「其他區域…」中。
+Mostra le città della mia nazione come pillole	以按鈕顯示本國城市
+Automatica (dal locatore)	自動（依網格定位）
+Città della mia nazione	本國城市
+Quante (le più popolose)	數量（人口最多的）
+Nazione	國家
+L'elenco delle città (Natural Earth) si scarica al primo uso.	城市清單（Natural Earth）於首次使用時下載。
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	依網格定位辨識：{0}。距電台不到 25 km 的城市不顯示。
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = 方位；仰角用 B（Combi-Track）或 E（獨立 D 單元）
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D 系列為 1，Combi-Track 為 10（十分之一度）
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib 使用 997；驅動程式註解提到 977（軟停止）和 999（快速）：請查閱控制器手冊
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	協定依 Hamlib 驅動程式重寫；選擇「rotctld」可使用 Hamlib 支援的任何轉台
+Fine corsa	限位
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	單圈轉台（360°）：限位在北時，從 283° 到 87° 經過南方；限位在南（「經北方」）時經過北方。這會影響禁區和所選路徑
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	真方位 = 讀數 + 修正（天線裝歪、轉台北向偏移）
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	追蹤時（月亮、衛星、AirScout…）僅在偏差超過這些值時轉台才轉動
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	方位地圖的兩種常用設定，用頂端按鈕選擇。滑鼠滾輪可變更洲際地圖的半徑。
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	高精細度（Natural Earth 1:10M，約 25 MB，只需下載一次）
+Distanza dal centro al bordo della mappa	從中心到地圖邊緣的距離
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	大格（JN）或小格（JN70）；小格最多繪製到約 7000 km 半徑
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	範圍取自轉台驅動程式（同 Hamlib；使用 rotctld 時由所設定的轉台提供）
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	從…到…的地理度數，順時針。指向禁區或需穿越禁區的指令會被拒絕並給出警告。
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	高程來自 Copernicus DEM GLO-90（ESA），經 Open-Meteo，50 km 範圍內，標準折射。指向地平線受遮蔽的方向時程式會提醒，但不會阻止轉動。
+PstRotator (UDP)	PstRotator（UDP）
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	訊息 <PST><AZIMUTH>…</AZIMUTH></PST>、<ELEVATION>、<STOP>、<QRA>，查詢 AZ? 和 EL?（回覆至連接埠+1）：許多日誌軟體、追蹤軟體和 SatDump 都在使用
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	在 AirScout 中：Options › Track › UDP「AirScout」（連接埠 9872）或「Win-Test」（9871）。沒有仰角轉台 YA-ROT 也能追蹤飛機
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout：在 Options › Track 中選擇 UDP 輸出「AirScout」或「Win-Test」並開啟 tracking：沒有仰角模組 YA-ROT 也會在方位上轉動。
+Server rotctld (Hamlib)	rotctld 伺服器（Hamlib）
+Accetta anche dagli altri PC della rete	也接受網路中其他電腦的連線
+Controllo esterno rotctld (TCP)	透過 rotctld 外部控制（TCP）
+Porta TCP	TCP 連接埠
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict、rotctl -m 2、SatDump、Log4OM、CQRLOG 等 Hamlib 程式會把 YA-ROT 視為 rotctld 轉台：讀取位置並控制它
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	在 Gpredict 中：Edit › Preferences › Interfaces › Rotators，主機 localhost（或本機位址），連接埠 4533。在其他程式中選擇 Hamlib 轉台「NET rotctl」（型號 2）。
+Trovati: {0}	找到：{0}
+nessuno per ora	尚無
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	要與其他程式共用連接埠，請使用多點傳送位址，例如 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt 檔案（WSJT-X、JTDX、NBMODES-IC8TEM）會在暫存資料夾中自動尋找；MSHV 請在此加入其 mshv_status.txt 的路徑。
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR（網路，同 PstRotator），UDP 連接埠 12345，USB 9600 鮑；Modbus 用於通用 RTU/TCP 板
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic：192.168.1.199，連接埠 80（WEB）或 12345（UDP）；Modbus TCP：連接埠 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	即板卡網頁上的帳號（出廠 admin / admin）
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	天線：用該天線指向時繼電器吸合。扇區：方位角落入扇區時吸合。波段：依從 FT8 程式讀取的頻率吸合。TX：轉台轉動時禁止發射。
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	每行一個：名稱 ; 方位角或網格定位\nM. Faito 橋 ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	指向記憶
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	地圖和橫列中區域之前的 ★ 按鈕；按鍵 1…9 呼叫前九個。目標為以度表示的方位角或網格定位（最多 10 個字元）。
+Parcheggia alla chiusura di YA-ROT	關閉 YA-ROT 時停放
+Parcheggio automatico	自動停放
+Dopo minuti di fermo (0 = mai)	靜止多少分鐘後（0 = 從不）
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	追蹤時不停放；停放位置在「轉台」或引導式校準中選擇
+Taratura guidata…	引導式校準…
+Invia la posizione dell'antenna a N1MM Logger+	將天線位置傳送給 N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ 雙向
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM 透過「設定 › UDP 與 FT8」中的連接埠控制 YA-ROT；此處 YA-ROT 每秒回傳讀取的方位角，如同 N1MM 的轉台伺服器（預設連接埠 13010）。
+Indirizzo e porta	位址和連接埠
+Nome del rotore in N1MM	N1MM 中的轉台名稱
+Mappa grande e monitor 4K	大地圖和 4K 螢幕
+Grandezza delle scritte (×)	文字大小（×）
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = 自動；文字本已隨視窗放大，此處再乘以 0.7 到 2.5 的係數
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	清單位址（留空 = IARU 第一區）
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	個人信標可加入 Dati/beacon-personali.csv（呼號;MHz;網格;備註），或在信標視窗中用「匯入檔案…」新增。
+Apri la finestra dei beacon	開啟信標視窗
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	與 LIVETROPOVHF 和 MSHV-IC8TEM 相同的來源：WSJT-X Improved、W7GJ 的 EME CALL3、JTDX 的 grid_data.bin，以及舊檔案中的項目。手動項目和 LIVETROPOVHF/NBMODES 區塊保留在頂端。在此填寫路徑即可使用 LIVETROPOVHF 的 CALL3.TXT。
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	預設：CelesTrak 的「amateur」群組；頻率來自 SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	自動檢查新版本並通知我
+Aggiornamento	更新
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	已安裝版本：{0}。在 Windows 上新安裝程式會被下載，經指紋和數位簽章驗證，在您確認後安裝；設定和資料保留。
+Controlla adesso	立即檢查
+Pagina dei download	下載頁面
+Tutti i file stanno in {0} (mai in AppData).	所有檔案都在 {0}（從不放在 AppData）。
+Apri il file di log	開啟記錄檔
+Dati/log, un file al giorno	Dati/log，每天一個檔案
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	最近的訊息（最新的在上）；完整記錄在 Dati/registro.txt。
+Striscia orizzontale	橫向列
+Striscia verticale	直向列
+Finestra con la mappa	地圖視窗
+Nessuna	無
+Orizzontale	橫向
+Le più popolose (di serie)	人口最多的（預設）
+Elenco completo di capitali e città (per es. 50 MHz)	首都和城市完整清單（如 50 MHz）
+Le mie zone (spunta qui sotto)	我的區域（在下方勾選）
+Sud passante (fine corsa a Nord, di serie)	經南方（限位在北，預設）
+Nord passante (fine corsa a Sud)	經北方（限位在南）
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	地圖中心，也是計算方位角、月亮、太陽和衛星的起點。10 個字元時位置精度約 20 m：適合對準碟形天線
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	地面高程來自 Copernicus DEM GLO-90（ESA，90 m），經 Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	天線（電氣中心）離地高度
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	天線海拔 {0:0} m，手動填寫：以此為準（用於月亮和衛星）
+Posizione e antenna	位置和天線
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	輸入您的網格定位：程式會從 Copernicus DEM 讀取您 QTH 的地面高程。然後填寫天線離地多高。
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	單圈轉台（360°）：限位在南（「經北方」）時，從 283° 到 87° 經過北方
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel：9600 鮑。其他細節（ID、仰角、rotctld、限制）在「設定 › 轉台」中。
+Aspetto	外觀
+Taratura del rotore	轉台校準
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	沒有信標：開啟「信標」下載清單或變更篩選條件
+Nessuna città: attivale in Impostazioni › Zone	沒有城市：請在「設定 › 區域」中開啟
+Città	城市
+Imp.	設定
+Sposta la striscia sull'altro bordo dello schermo	將橫列移到螢幕另一邊
+Finestra dei beacon (B)	信標視窗（B）
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	新記憶：地圖上選取的點或目前方位角（在記憶上按右鍵可刪除）
+Chiaro	淺色
+Notte	夜間
+Nero	黑色
+Pastello azzurro	粉彩天藍
+Pastello arancione	粉彩橙
+Pastello acquamarina	粉彩海藍
+Pastello verde	粉彩綠
+Pastello rosa	粉彩粉紅
+Pastello lilla	粉彩淡紫
+Pastello indaco	粉彩靛藍
+Pastello marrone	粉彩棕
+Scia meteorica	流星餘跡
+Chiaro (IP-TRX-CTRL)	淺色（IP-TRX-CTRL）
+Notte (IP-TRX-CTRL)	夜間（IP-TRX-CTRL）
+Nero (IP-TRX-CTRL)	黑色（IP-TRX-CTRL）
+Blu	藍色
+Viola	紫色
+Verde	綠色
+Notte rossa (shack)	紅色夜間（機房）
+Notte attenuata	暗夜
+Finestra dei beacon…	信標視窗…
+Nascondi la striscia	隱藏橫列
+Mostra la striscia	顯示橫列
+Impostazioni…	設定…
+aggiornamento	更新
+nessuno per ora	尚無
+Puntamenti rapidi	快速指向
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	要填入按鈕，請在地圖上選點或連線轉台
+pulsante {0}: {1} ({2})	按鈕 {0}：{1}（{2}）
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	空按鈕：按一下即儲存地圖上選取的點或目前方位角
+tasto destro: salva qui o svuota	右鍵：儲存到此處或清空
+Salva qui il punto attuale	將目前點儲存到此處
+Svuota il pulsante	清空按鈕
+Prosistel: overlap del controllore (°)	Prosistel：控制器重疊角（°）
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	控制器選單中設定的值（0 = 無）。控制器讀取 0…359 並自行選擇圈數；YA-ROT 追蹤經過 0 的情況並顯示 OVERLAP
+overlap: impostalo in Rotore	重疊角：請在「轉台」中設定

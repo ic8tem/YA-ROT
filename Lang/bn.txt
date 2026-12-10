@@ -199,3 +199,272 @@ Misure di serie della striscia	স্ট্রিপের ডিফল্ট �
 Chiudi YA-ROT	YA-ROT বন্ধ করুন
 Striscia orizzontale: altezza e larghezza (px)	আনুভূমিক স্ট্রিপ: উচ্চতা ও প্রস্থ (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	উচ্চতা 80–260 px; প্রস্থ 0 = পুরো পর্দা। স্ট্রিপের প্রান্ত টেনেও বদলানো যায় (প্রান্তে ডাবল ক্লিক = ডিফল্ট); স্ট্রিপ টেনে সরানো যায়
+personali	ব্যক্তিগত
+nessun beacon: premi «Aggiorna elenco»	কোনো বিকন নেই: «তালিকা হালনাগাদ» চাপুন
+{0} beacon	{0}টি বিকন
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	সাইট {0} উত্তর দিয়েছে: পাতাটি ব্রাউজারে খুলুন, সংরক্ষণ করুন এবং «ফাইল আমদানি…» ব্যবহার করুন
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	পাতায় কোনো বিকন চেনা যায়নি: অন্য ঠিকানা দিন বা একটি ফাইল আমদানি করুন
+{0} beacon scaricati	{0}টি বিকন ডাউনলোড হয়েছে
+Scarico l'elenco delle città (Natural Earth)…	শহরের তালিকা ডাউনলোড হচ্ছে (Natural Earth)…
+Elenco delle città non disponibile: {0}	শহরের তালিকা পাওয়া যাচ্ছে না: {0}
+rotctld: collegato {0}	rotctld: সংযুক্ত {0}
+rotctld: scollegato {0}	rotctld: বিচ্ছিন্ন {0}
+spento durante le prove automatiche	স্বয়ংক্রিয় পরীক্ষার সময় বন্ধ
+lo controlla la prima istanza di YA-ROT	YA-ROT-এর প্রথম ইনস্ট্যান্স এটি যাচাই করে
+aggiornamento automatico spento nelle impostazioni	স্বয়ংক্রিয় হালনাগাদ সেটিংসে বন্ধ
+hai già l'ultima versione ({0})	আপনার কাছে ইতিমধ্যে সর্বশেষ সংস্করণ আছে ({0})
+aggiornato: l'ultima versione è la {0} ({1})	হালনাগাদ: সর্বশেষ সংস্করণ {0} ({1})
+versione {0} disponibile su {1}	সংস্করণ {0} পাওয়া যাচ্ছে: {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	সংস্করণ {0}: প্যাকেজের হ্যাশ বা স্বাক্ষর নেই, ইনস্টল হবে না
+scarico la versione {0} ({1})	সংস্করণ {0} ডাউনলোড হচ্ছে ({1})
+pacchetto troppo grande, non si scarica	প্যাকেজ খুব বড়, ডাউনলোড হবে না
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	সংস্করণ {0}: SHA-256 হ্যাশ ভিন্ন, প্যাকেজ বাতিল
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	সংস্করণ {0}: অবৈধ স্বাক্ষর, প্যাকেজ বাতিল
+versione {0} scaricata e controllata (firma valida): pronta da installare	সংস্করণ {0} ডাউনলোড ও যাচাই হয়েছে (বৈধ স্বাক্ষর): ইনস্টলের জন্য প্রস্তুত
+controllo non riuscito: {0}	যাচাই ব্যর্থ: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub সাড়া দিচ্ছে না ({0}): {1}-এ আবার চেষ্টা
+il setup scaricato è cambiato: scartato	ডাউনলোড করা সেটআপ বদলে গেছে: বাতিল
+aggiornato da {0} a {1} il {2}	{0} থেকে {1}-এ হালনাগাদ, {2}
+installazione avviata: {0}	ইনস্টল শুরু: {0}
+il setup non è partito: {0}	সেটআপ চালু হয়নি: {0}
+riavvio non riuscito: {0}	পুনরায় চালু ব্যর্থ: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	সংস্করণ {0} ইনস্টল হয়েছে: YA-ROT বন্ধ হয়ে আবার খুলবে
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} ইনস্টল ব্যর্থ, {1} ফেরানো হয়েছে: {2}
+Europa	ইউরোপ
+Nord America	উত্তর আমেরিকা
+Sud America	দক্ষিণ আমেরিকা
+Africa	আফ্রিকা
+Asia	এশিয়া
+Oceania	ওশেনিয়া
+nord passante	উত্তর দিয়ে
+Raggio {0} km (rotellina)	ব্যাসার্ধ {0} কিমি (মাউস চাকা)
+Beacon	বিকন
+Cerca nominativo o locatore	কলসাইন বা লোকেটর খুঁজুন
+solo raggiungibili	শুধু নাগালের মধ্যে
+entro	পর্যন্ত
+Aggiorna elenco	তালিকা হালনাগাদ
+scarico l'elenco…	তালিকা ডাউনলোড হচ্ছে…
+elenco non scaricato	তালিকা ডাউনলোড হয়নি
+Importa file…	ফাইল আমদানি…
+Importa beacon (CSV, testo o pagina HTML)	বিকন আমদানি (CSV, লেখা বা HTML পাতা)
+{0} beacon importati nei personali	{0}টি বিকন ব্যক্তিগত তালিকায় আমদানি হয়েছে
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU অঞ্চল ১ তালিকা, 50 MHz … 47 GHz
+Bande	ব্যান্ড
+Punta	তাক করুন
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	তালিকা খালি: «তালিকা হালনাগাদ» চাপুন বা একটি ফাইল আমদানি করুন।
+Nessun beacon con questi filtri.	এই ফিল্টারে কোনো বিকন নেই।
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	মানচিত্রে বা তালিকায় একটি বিকনে ক্লিক করুন; «তাক করুন» অ্যান্টেনা ঘোরায়।
+orizzonte	দিগন্ত
+dietro l'orizzonte o oltre la portata tipica	দিগন্তের পেছনে বা সাধারণ পাল্লার বাইরে
+Locatore	লোকেটর
+Oriz.	দিগ.
+taratura del rotore	রোটেটরের ক্রমাঙ্কন
+Calcola	হিসাব করুন
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	রোটেটর তার অবস্থান পড়ছে না: এটি সংযুক্ত করুন (সাড়া দেয় এমন নিয়ন্ত্রক দরকার)।
+Il Sole è sotto l'orizzonte	সূর্য দিগন্তের নিচে
+La Luna è sotto l'orizzonte	চাঁদ দিগন্তের নিচে
+Scrivi il riferimento (locatore o azimut)	রেফারেন্স লিখুন (লোকেটর বা দিগংশ)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	রেফারেন্স {0:0.0}° · পড়া {1:0.0}° · প্রস্তাবিত সংশোধন {2:+0.0;-0.0;0.0}° (এখন {3:+0.0;-0.0;0.0}°)
+Applica	প্রয়োগ
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	দিগংশ সংশোধন সংরক্ষিত: {0:+0.0;-0.0;0.0}°
+1. Nord vero	১. প্রকৃত উত্তর
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	অ্যান্টেনা ঠিক রেফারেন্সের দিকে তাক করুন (বিকনের জন্য সর্বোচ্চ সংকেত, সূর্যের জন্য ছায়া বা সৌর শব্দ), তারপর «হিসাব করুন» চাপুন।
+Riferimento	রেফারেন্স
+Escursione in uso: {0:0}…{1:0}°	ব্যবহৃত ঘূর্ণন পরিসর: {0:0}…{1:0}°
+2. Fondi corsa	২. শেষ সীমা
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	নিয়ন্ত্রকের বোতাম দিয়ে রোটেটরকে শেষ সীমায় নিন এবং ওপরে দিগংশ পড়ুন; প্রকৃত পরিসর ভিন্ন হলে «ড্রাইভার থেকে পরিসর» টিক তুলে দিয়ে সেটিংস › সীমা ও দিগন্ত-এ লিখুন।
+Apri i limiti	সীমা খুলুন
+Parcheggio attuale: {0:0.0}°	বর্তমান পার্কিং অবস্থান: {0:0.0}°
+3. Parcheggio	৩. পার্কিং
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	অ্যান্টেনা ব্যবহার না করলে যে অবস্থানে থাকে (বাতাস, রাত, প্রোগ্রাম বন্ধ)।
+Usa la posizione attuale	বর্তমান অবস্থান ব্যবহার করুন
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	রোটেটর: পড়া {0:0.0}° · সংশোধনসহ {1:0.0}°
+Rotore: posizione non letta	রোটেটর: অবস্থান পড়া যায়নি
+Azimut scritto	লেখা দিগংশ
+Rotori	রোটেটর
+Memorie	স্মৃতি
+È disponibile YA-ROT {0}	YA-ROT {0} পাওয়া যাচ্ছে
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	ডাউনলোড ও যাচাই হয়েছে (বৈধ স্বাক্ষর)। ইনস্টল YA-ROT বন্ধ করে হালনাগাদ অবস্থায় আবার খোলে; সেটিংস ও ডেটা থাকে।
+Installa adesso	এখনই ইনস্টল
+YA-ROT {0} installato	YA-ROT {0} ইনস্টল হয়েছে
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT বন্ধ হয়ে হালনাগাদ অবস্থায় আবার খোলে; সেটিংস ও ডেটা থাকে।
+Riavvia adesso	এখনই পুনরায় চালু
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	এই সিস্টেমে হালনাগাদ হাতে করতে হয়: ডাউনলোড পাতা খুলুন।
+Apri la pagina	পাতা খুলুন
+az°	দিগ°
+el°	উন্ন°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	নতুন স্মৃতি: মানচিত্রে বেছে নেওয়া বিন্দু বা অ্যান্টেনার বর্তমান দিগংশ (মুছতে স্মৃতিতে ডান-ক্লিক করুন)
+Beacon…	বিকন…
+Beacon 50 MHz … 47 GHz (B)	বিকন 50 MHz … 47 GHz (B)
+Taratura…	ক্রমাঙ্কন…
+Taratura guidata del rotore (T)	রোটেটরের নির্দেশিত ক্রমাঙ্কন (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld TCP পোর্ট {0}-এ শুনছে
+(la 4533 la usa il rotore)	(4533 রোটেটর ব্যবহার করে)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	পর্দায় সরানো যায় (একই আকার, প্রান্তে আটকায় না)
+Vuoi anche la finestra ancorata a lato dello schermo?	আপনি কি পর্দার পাশে আটকানো জানালাও চান?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	দিগংশ, অঞ্চল ও স্মৃতিসহ একটি ছোট ফিতা সবসময় ওপরে; মানচিত্রই প্রধান জানালা থাকে।
+Sì, verticale	হ্যাঁ, উল্লম্ব
+Sì, orizzontale	হ্যাঁ, অনুভূমিক
+No, solo la mappa	না, শুধু মানচিত্র
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	স্মৃতি তৈরি করতে মানচিত্রে একটি বিন্দু বাছুন বা রোটেটর সংযুক্ত করুন
+memoria aggiunta: ★ {0} ({1})	স্মৃতি যোগ হয়েছে: ★ {0} ({1})
+memoria tolta: ★ {0}	স্মৃতি মুছেছে: ★ {0}
+tasto destro: togli	ডান-ক্লিক: মুছুন
+Togli la memoria «{0}»	স্মৃতি «{0}» মুছুন
+Memoria «{0}»: scrivi un azimut o un locatore	স্মৃতি «{0}»: দিগংশ বা লোকেটর লিখুন
+parcheggio dopo {0} minuti di fermo	{0} মিনিট থেমে থাকার পর পার্কিং
+Yagi 144	Yagi 144
+Dipolo 20 m	ডাইপোল 20 মি
+Verticale nord	উল্লম্ব উত্তর
+Verticale sud	উল্লম্ব দক্ষিণ
+Blocco TX	TX বাধা
+Preamp 144	প্রিঅ্যাম্প 144
+Memorie e altro	স্মৃতি ও অন্যান্য
+auto {0}	স্বয়ং {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	আপনি লিখলে এই মানই চলবে, এমনকি মাটির উচ্চতা জানা থাকলেও; খালি = মাটি (Copernicus) + মাটির ওপরে অ্যান্টেনা
+Per i flussi indicativi delle radiosorgenti	রেডিও উৎসের আনুমানিক প্রবাহের জন্য
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	পাশের জানালা পর্দায় অবাধে চলে (একই আকার, প্রান্তে আটকায় না)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	ফিতাগুলো 1366×768 পর্দার 15%-এর কম নেয় এবং সবসময় ওপরে থাকে
+Con la mappa, anche la finestra a lato	মানচিত্রের সঙ্গে পাশের জানালাও
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	শুধু «মানচিত্রসহ জানালা» দৃশ্যে: ফিতা মানচিত্রের পাশে খোলা থাকে
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = সারা বিশ্ব; ডায়ালে মাউস চাকা দিয়েও বদলায়
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	বিজ্ঞপ্তি এলাকায় (Windows), অবস্থা এলাকায় (Linux) বা মেনু বারে (Mac) দিগংশসহ আইকন
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	একই রোটেটরে সর্বোচ্চ ৪টি অ্যান্টেনা। অফসেট হলো রোটেটরের দিক থেকে অ্যান্টেনা যত কোণে ঘোরানো (0…359°): ইয়াগি থেকে 120°-তে বসানো ডাইপোলের অফসেট 120। «এটি দিয়ে তাক করুন» তাক করার অ্যান্টেনা বাছে।
+Antenna 1 (riferimento del rotore)	অ্যান্টেনা ১ (রোটেটরের রেফারেন্স)
+Antenna {0}	অ্যান্টেনা {0}
+offset°	অফসেট°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	cty.dat (AD1C) থেকে কলসাইন অনুযায়ী; কলসাইন ছাড়া লোকেটরের অবস্থান থেকে
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	চেনা গেছে: {0}। আপনার মহাদেশের অঞ্চলগুলো আঞ্চলিক সারিতে যায়, বাকিগুলো DX-এ; অবশিষ্ট «অন্যান্য অঞ্চল…»-এ।
+Mostra le città della mia nazione come pillole	আমার দেশের শহরগুলো বোতাম হিসেবে দেখান
+Automatica (dal locatore)	স্বয়ংক্রিয় (লোকেটর থেকে)
+Città della mia nazione	আমার দেশের শহর
+Quante (le più popolose)	কয়টি (সবচেয়ে জনবহুল)
+Nazione	দেশ
+L'elenco delle città (Natural Earth) si scarica al primo uso.	শহরের তালিকা (Natural Earth) প্রথম ব্যবহারে ডাউনলোড হয়।
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	লোকেটর থেকে চেনা গেছে: {0}। স্টেশন থেকে 25 কিমির কম দূরের শহর দেখানো হয় না।
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = দিগংশ; উন্নতির জন্য B (Combi-Track) বা E (আলাদা D ইউনিট)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D মডেলের জন্য 1, Combi-Track-এর জন্য 10 (ডিগ্রির দশমাংশ)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib 997 ব্যবহার করে; ড্রাইভারের মন্তব্যে 977 (নরম থামা) ও 999 (দ্রুত) আছে: নিয়ন্ত্রকের ম্যানুয়ালে যাচাই করুন
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Hamlib ড্রাইভার থেকে নতুন করে লেখা প্রোটোকল; «rotctld» দিয়ে Hamlib সমর্থিত যেকোনো রোটেটর ব্যবহার করা যায়
+Fine corsa	শেষ সীমা
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	এক পাকের রোটেটর (360°): উত্তরে শেষ সীমা হলে 283° থেকে 87°-এর পথ দক্ষিণ দিয়ে যায়; দক্ষিণে সীমা হলে («উত্তর দিয়ে») উত্তর দিয়ে। নিষিদ্ধ সেক্টর ও বাছা পথের জন্য গুরুত্বপূর্ণ
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	প্রকৃত দিগংশ = পড়া + সংশোধন (বাঁকা বসানো অ্যান্টেনা, রোটেটরের উত্তর সরে গেছে)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	অনুসরণে (চাঁদ, উপগ্রহ, AirScout…) রোটেটর তখনই নড়ে যখন পার্থক্য এই মানগুলো ছাড়ায়
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	দিগংশ মানচিত্রের দুটি সাধারণ বিন্যাস, ওপরের বোতাম দিয়ে বাছাই। মাউস চাকা মহাদেশীয় মানচিত্রের ব্যাসার্ধ বদলায়।
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	উচ্চ বিস্তারিত (Natural Earth 1:10M, প্রায় 25 MB, একবার ডাউনলোড)
+Distanza dal centro al bordo della mappa	কেন্দ্র থেকে মানচিত্রের প্রান্ত পর্যন্ত দূরত্ব
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	ফিল্ড (JN) বা বর্গ (JN70); বর্গ প্রায় 7000 কিমি ব্যাসার্ধ পর্যন্ত আঁকা হয়
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	রোটেটর ড্রাইভার থেকে পরিসর (Hamlib-এর মতো; rotctld-এ বিন্যস্ত রোটেটর জানায়)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	ভৌগোলিক ডিগ্রি…থেকে…পর্যন্ত ঘড়ির কাঁটার দিকে। নিষিদ্ধ সেক্টরের দিকে বা সেটি পেরোতে হবে এমন নির্দেশ সতর্কবার্তাসহ বাতিল হয়।
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Copernicus DEM GLO-90 (ESA) থেকে Open-Meteo-র মাধ্যমে উচ্চতা, 50 কিমির মধ্যে, মানক প্রতিসরণ। দিগন্ত বন্ধ এমন দিকে তাক করলে প্রোগ্রাম সতর্ক করে, তবে ঘোরাতে বাধা দেয় না।
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	বার্তা <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, প্রশ্ন AZ? ও EL? (উত্তর পোর্ট+1-এ): অনেক লগ, ট্র্যাকার ও SatDump ব্যবহার করে
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout-এ: Options › Track › UDP «AirScout» (পোর্ট 9872) বা «Win-Test» (9871)। উন্নতি রোটেটর ছাড়াও YA-ROT বিমান অনুসরণ করে
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: Options › Track-এ UDP আউটপুট «AirScout» বা «Win-Test» বেছে tracking চালু করুন: উন্নতি মডিউল ছাড়াও YA-ROT দিগংশে ঘোরে।
+Server rotctld (Hamlib)	rotctld সার্ভার (Hamlib)
+Accetta anche dagli altri PC della rete	নেটওয়ার্কের অন্য কম্পিউটার থেকেও গ্রহণ করুন
+Controllo esterno rotctld (TCP)	rotctld দিয়ে বাহ্যিক নিয়ন্ত্রণ (TCP)
+Porta TCP	TCP পোর্ট
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG ও অন্যান্য Hamlib প্রোগ্রাম YA-ROT-কে rotctld রোটেটর হিসেবে দেখে: অবস্থান পড়ে এবং এটি নিয়ন্ত্রণ করে
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict-এ: Edit › Preferences › Interfaces › Rotators, হোস্ট localhost (বা এই কম্পিউটারের ঠিকানা), পোর্ট 4533। অন্য প্রোগ্রামে Hamlib রোটেটর «NET rotctl» (মডেল 2) বাছুন।
+Trovati: {0}	পাওয়া গেছে: {0}
+nessuno per ora	এখনো কিছু নেই
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	অন্য প্রোগ্রামের সঙ্গে পোর্ট ভাগ করতে মাল্টিকাস্ট ঠিকানা ব্যবহার করুন, যেমন 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt ফাইলগুলো (WSJT-X, JTDX, NBMODES-IC8TEM) অস্থায়ী ফোল্ডারে আপনা-আপনি খোঁজা হয়; MSHV-এর জন্য এখানে তার mshv_status.txt-এর পথ যোগ করুন।
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (নেটওয়ার্ক, PstRotator-এর মতো), UDP পোর্ট 12345, USB 9600 বড; সাধারণ RTU/TCP বোর্ডের জন্য Modbus
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, পোর্ট 80 (WEB) বা 12345 (UDP); Modbus TCP: পোর্ট 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	বোর্ডের ওয়েব পাতার তথ্য (কারখানায় admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	অ্যান্টেনা: ওই অ্যান্টেনা দিয়ে তাক করলে রিলে চালু হয়। সেক্টর: দিগংশ সেক্টরে পড়লে চালু হয়। ব্যান্ড: FT8 প্রোগ্রাম থেকে পড়া কম্পাঙ্ক অনুযায়ী চালু হয়। TX: রোটেটর ঘোরার সময় সম্প্রচার বাধা।
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	প্রতি লাইনে একটি: নাম ; দিগংশ বা লোকেটর\nM. Faito সেতু ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	দিক স্মৃতি
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	মানচিত্রে ও ফিতায় অঞ্চলের আগে ★ বোতাম; 1…9 কী প্রথম নয়টি ডাকে। লক্ষ্য হলো ডিগ্রিতে দিগংশ বা লোকেটর (10 অক্ষর পর্যন্ত)।
+Parcheggia alla chiusura di YA-ROT	YA-ROT বন্ধের সময় পার্ক করুন
+Parcheggio automatico	স্বয়ংক্রিয় পার্কিং
+Dopo minuti di fermo (0 = mai)	থেমে থাকার মিনিট পরে (0 = কখনো না)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	অনুসরণের সময় নয়; পার্কিং অবস্থান রোটেটর বা নির্দেশিত ক্রমাঙ্কনে বাছা হয়
+Taratura guidata…	নির্দেশিত ক্রমাঙ্কন…
+Invia la posizione dell'antenna a N1MM Logger+	অ্যান্টেনার অবস্থান N1MM Logger+-এ পাঠান
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ দুই দিকেই
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM সেটিংস › UDP ও FT8-এর পোর্টে YA-ROT নিয়ন্ত্রণ করে; এখানে YA-ROT প্রতি সেকেন্ডে পড়া দিগংশ ফেরত পাঠায়, N1MM-এর রোটেটর সার্ভারের মতো (ডিফল্ট পোর্ট 13010)।
+Indirizzo e porta	ঠিকানা ও পোর্ট
+Nome del rotore in N1MM	N1MM-এ রোটেটরের নাম
+Mappa grande e monitor 4K	বড় মানচিত্র ও 4K মনিটর
+Grandezza delle scritte (×)	লেখার আকার (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = স্বয়ংক্রিয়; লেখা জানালার সঙ্গে এমনিতেই বড় হয়, এখানে 0.7 থেকে 2.5 গুণক যোগ হয়
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	তালিকার ঠিকানা (খালি = IARU অঞ্চল ১)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	ব্যক্তিগত বিকন Dati/beacon-personali.csv-এ (কলসাইন;MHz;লোকেটর;টীকা) বা বিকন জানালায় «ফাইল আমদানি…» দিয়ে যোগ হয়।
+Apri la finestra dei beacon	বিকন জানালা খুলুন
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	LIVETROPOVHF ও MSHV-IC8TEM-এর একই উৎস: WSJT-X Improved, W7GJ-এর EME CALL3, JTDX-এর grid_data.bin, সঙ্গে আগের ফাইলের এন্ট্রি। হাতে লেখা এন্ট্রি ও LIVETROPOVHF/NBMODES ব্লক ওপরে থাকে। এখানে পথ লিখে LIVETROPOVHF-এর CALL3.TXT ব্যবহার করতে পারেন।
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	ডিফল্ট: CelesTrak-এর «amateur» গোষ্ঠী; কম্পাঙ্ক আসে SatNOGS DB থেকে
+Controlla da solo le versioni nuove e avvisami	নিজে নতুন সংস্করণ খুঁজে আমাকে জানান
+Aggiornamento	হালনাগাদ
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	ইনস্টল করা সংস্করণ: {0}। Windows-এ নতুন সেটআপ ডাউনলোড হয়ে হ্যাশ ও ডিজিটাল স্বাক্ষরে যাচাই হয় এবং আপনার নিশ্চিতকরণের পর ইনস্টল হয়; সেটিংস ও ডেটা থাকে।
+Controlla adesso	এখনই যাচাই
+Pagina dei download	ডাউনলোড পাতা
+Tutti i file stanno in {0} (mai in AppData).	সব ফাইল {0}-এ আছে (কখনো AppData-তে নয়)।
+Apri il file di log	লগ ফাইল খুলুন
+Dati/log, un file al giorno	Dati/log, প্রতিদিন একটি ফাইল
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	শেষ বার্তা (নতুনগুলো ওপরে); পূর্ণ লগ Dati/registro.txt-এ।
+Striscia orizzontale	অনুভূমিক ফিতা
+Striscia verticale	উল্লম্ব ফিতা
+Finestra con la mappa	মানচিত্রসহ জানালা
+Nessuna	কিছু না
+Orizzontale	অনুভূমিক
+Le più popolose (di serie)	সবচেয়ে জনবহুল (ডিফল্ট)
+Elenco completo di capitali e città (per es. 50 MHz)	রাজধানী ও শহরের পূর্ণ তালিকা (যেমন 50 MHz)
+Le mie zone (spunta qui sotto)	আমার অঞ্চল (নিচে টিক দিন)
+Sud passante (fine corsa a Nord, di serie)	দক্ষিণ দিয়ে (সীমা উত্তরে, ডিফল্ট)
+Nord passante (fine corsa a Sud)	উত্তর দিয়ে (সীমা দক্ষিণে)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	মানচিত্রের কেন্দ্র এবং যে বিন্দু থেকে দিগংশ, চাঁদ, সূর্য ও উপগ্রহ হিসাব হয়। 10 অক্ষরে অবস্থান প্রায় 20 মি পর্যন্ত নির্ভুল: ডিশ তাক করতে উপকারী
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Copernicus DEM GLO-90 (ESA, 90 মি) থেকে Open-Meteo-র মাধ্যমে মাটির উচ্চতা
+Altezza dell'antenna (centro elettrico) sopra il terreno	মাটি থেকে অ্যান্টেনার (বৈদ্যুতিক কেন্দ্র) উচ্চতা
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	সমুদ্রপৃষ্ঠ থেকে {0:0} মি উচ্চতায় অ্যান্টেনা, হাতে লেখা: এই মানই চলবে (চাঁদ ও উপগ্রহের জন্য)
+Posizione e antenna	অবস্থান ও অ্যান্টেনা
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	আপনার লোকেটর লিখুন: প্রোগ্রাম Copernicus DEM থেকে আপনার QTH-এ মাটির উচ্চতা পড়ে। তারপর জানান অ্যান্টেনা মাটি থেকে কত উঁচুতে।
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	এক পাকের রোটেটর (360°): দক্ষিণে সীমা হলে («উত্তর দিয়ে») 283° থেকে 87°-এর পথ উত্তর দিয়ে যায়
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 বড। অন্যান্য বিবরণ (ID, উন্নতি, rotctld, সীমা) সেটিংস › রোটেটর-এ আছে।
+Aspetto	চেহারা
+Taratura del rotore	রোটেটরের ক্রমাঙ্কন
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	কোনো বিকন নেই: তালিকা ডাউনলোড বা ফিল্টার বদলাতে «বিকন» খুলুন
+Nessuna città: attivale in Impostazioni › Zone	কোনো শহর নেই: সেটিংস › অঞ্চল-এ চালু করুন
+Città	শহর
+Imp.	সেটি.
+Sposta la striscia sull'altro bordo dello schermo	ফিতাটি পর্দার অন্য প্রান্তে সরান
+Finestra dei beacon (B)	বিকন জানালা (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	নতুন স্মৃতি: মানচিত্রে বেছে নেওয়া বিন্দু বা বর্তমান দিগংশ (মুছতে স্মৃতিতে ডান-ক্লিক করুন)
+Chiaro	হালকা
+Notte	রাত
+Nero	কালো
+Pastello azzurro	প্যাস্টেল আকাশি
+Pastello arancione	প্যাস্টেল কমলা
+Pastello acquamarina	প্যাস্টেল নীলাভ সবুজ
+Pastello verde	প্যাস্টেল সবুজ
+Pastello rosa	প্যাস্টেল গোলাপি
+Pastello lilla	প্যাস্টেল লাইল্যাক
+Pastello indaco	প্যাস্টেল নীল
+Pastello marrone	প্যাস্টেল বাদামি
+Scia meteorica	উল্কার রেখা
+Chiaro (IP-TRX-CTRL)	হালকা (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	রাত (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	কালো (IP-TRX-CTRL)
+Blu	নীল
+Viola	বেগুনি
+Verde	সবুজ
+Notte rossa (shack)	লাল রাত (shack)
+Notte attenuata	ম্লান রাত
+Finestra dei beacon…	বিকন জানালা…
+Nascondi la striscia	ফিতা লুকান
+Mostra la striscia	ফিতা দেখান
+Impostazioni…	সেটিংস…
+aggiornamento	হালনাগাদ
+nessuno per ora	এখনো কিছু নেই
+Puntamenti rapidi	দ্রুত দিক
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	বোতাম পূরণ করতে মানচিত্রে একটি বিন্দু বাছুন বা রোটেটর সংযুক্ত করুন
+pulsante {0}: {1} ({2})	বোতাম {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	খালি বোতাম: এক ক্লিকে মানচিত্রে বাছা বিন্দু বা বর্তমান দিগংশ সংরক্ষিত হয়
+tasto destro: salva qui o svuota	ডান-ক্লিক: এখানে সংরক্ষণ বা খালি করুন
+Salva qui il punto attuale	বর্তমান বিন্দু এখানে সংরক্ষণ করুন
+Svuota il pulsante	বোতাম খালি করুন
+Prosistel: overlap del controllore (°)	Prosistel: নিয়ন্ত্রকের ওভারল্যাপ (°)
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	নিয়ন্ত্রকের মেনুতে ঠিক করা মান (0 = নেই)। নিয়ন্ত্রক 0…359 পড়ে এবং নিজেই পাক বাছে; YA-ROT 0 পেরোনো অনুসরণ করে OVERLAP দেখায়
+overlap: impostalo in Rotore	ওভারল্যাপ: রোটেটর-এ ঠিক করুন
