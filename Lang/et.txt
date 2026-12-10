@@ -199,3 +199,262 @@ Misure di serie della striscia	Riba vaikesuurus
 Chiudi YA-ROT	Sulge YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Horisontaalne riba: kõrgus ja laius (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Kõrgus 80 kuni 260 px; laius 0 = kogu ekraan. Saab muuta ka riba servi lohistades (topeltklõps serval = vaikesuurus); riba liigutatakse lohistades
+personali	isiklikud
+nessun beacon: premi «Aggiorna elenco»	majakaid pole: vajuta «Uuenda nimekirja»
+{0} beacon	{0} majakat
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	sait vastas {0}: ava leht brauseris, salvesta see ja kasuta «Impordi fail…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	lehelt ei tuvastatud ühtegi majakat: anna teine aadress või impordi fail
+{0} beacon scaricati	{0} majakat alla laaditud
+Scarico l'elenco delle città (Natural Earth)…	Laadin alla linnade nimekirja (Natural Earth)…
+Elenco delle città non disponibile: {0}	Linnade nimekiri pole saadaval: {0}
+rotctld: collegato {0}	rotctld: ühendatud {0}
+rotctld: scollegato {0}	rotctld: lahti ühendatud {0}
+spento durante le prove automatiche	automaattestide ajal väljas
+lo controlla la prima istanza di YA-ROT	seda kontrollib YA-ROT-i esimene eksemplar
+aggiornamento automatico spento nelle impostazioni	automaatne uuendamine on seadetes välja lülitatud
+hai già l'ultima versione ({0})	sul on juba uusim versioon ({0})
+aggiornato: l'ultima versione è la {0} ({1})	ajakohane: uusim versioon on {0} ({1})
+versione {0} disponibile su {1}	versioon {0} saadaval aadressil {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	versioon {0}: paketi räsi või allkiri puudub, ei paigaldata
+scarico la versione {0} ({1})	laadin alla versiooni {0} ({1})
+pacchetto troppo grande, non si scarica	pakett on liiga suur, ei laadita alla
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	versioon {0}: SHA-256 räsi erineb, pakett tagasi lükatud
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	versioon {0}: ALLKIRI KEHTETU, pakett tagasi lükatud
+versione {0} scaricata e controllata (firma valida): pronta da installare	versioon {0} alla laaditud ja kontrollitud (allkiri kehtib): valmis paigaldamiseks
+controllo non riuscito: {0}	kontroll ebaõnnestus: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub ei vasta ({0}): proovin uuesti kell {1}
+il setup scaricato è cambiato: scartato	allalaaditud paigaldaja on muutunud: tagasi lükatud
+aggiornato da {0} a {1} il {2}	uuendatud versioonist {0} versioonile {1} kuupäeval {2}
+installazione avviata: {0}	paigaldus alustatud: {0}
+il setup non è partito: {0}	paigaldaja ei käivitunud: {0}
+riavvio non riuscito: {0}	taaskäivitus ebaõnnestus: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	versioon {0} paigaldatud: YA-ROT sulgub ja avaneb uuesti
+installazione della {0} non riuscita, rimessa la {1}: {2}	versiooni {0} paigaldus ebaõnnestus, taastatud {1}: {2}
+Europa	Euroopa
+Nord America	Põhja-Ameerika
+Sud America	Lõuna-Ameerika
+Africa	Aafrika
+Asia	Aasia
+Oceania	Okeaania
+nord passante	läbi põhja
+Raggio {0} km (rotellina)	Raadius {0} km (hiireratas)
+Beacon	Majakad
+Cerca nominativo o locatore	Otsi kutsungit või lokaatorit
+solo raggiungibili	ainult saavutatavad
+entro	kuni
+Aggiorna elenco	Uuenda nimekirja
+scarico l'elenco…	laadin nimekirja…
+elenco non scaricato	nimekiri pole alla laaditud
+Importa file…	Impordi fail…
+Importa beacon (CSV, testo o pagina HTML)	Impordi majakad (CSV, tekst või HTML-leht)
+{0} beacon importati nei personali	{0} majakat imporditud isiklikku nimekirja
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 1. regiooni nimekiri, 50 MHz … 47 GHz
+Bande	Sagedusalad
+Punta	Suuna
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Tühi nimekiri: vajuta «Uuenda nimekirja» või impordi fail.
+Nessun beacon con questi filtri.	Nende filtritega majakaid pole.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klõpsa majakal kaardil või nimekirjas; «Suuna» pöörab antenni.
+orizzonte	horisont
+dietro l'orizzonte o oltre la portata tipica	horisondi taga või tavalisest ulatusest kaugemal
+Locatore	Lokaator
+Oriz.	Hor.
+taratura del rotore	rootori kalibreerimine
+Calcola	Arvuta
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rootor ei loe oma asendit: ühenda see (vaja on vastavat juhtseadet).
+Il Sole è sotto l'orizzonte	Päike on horisondi all
+La Luna è sotto l'orizzonte	Kuu on horisondi all
+Scrivi il riferimento (locatore o azimut)	Sisesta võrdluspunkt (lokaator või asimuut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Võrdlus {0:0.0}° · loetud {1:0.0}° · soovitatud parandus {2:+0.0;-0.0;0.0}° (praegu {3:+0.0;-0.0;0.0}°)
+Applica	Rakenda
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Asimuudi parandus salvestatud: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Tõeline põhi
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Suuna antenn täpselt võrdluspunktile (majaka puhul signaali maksimum, Päikese puhul vari või päikesemüra) ja vajuta siis «Arvuta».
+Riferimento	Võrdluspunkt
+Escursione in uso: {0:0}…{1:0}°	Kasutusel olev pöördeulatus: {0:0}…{1:0}°
+2. Fondi corsa	2. Lõpptõkked
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Vii rootor juhtseadme nuppudega lõpptõkkeni ja loe asimuut ülalt; kui tegelik ulatus on erinev, sisesta see menüüs Seaded › Piirid ja horisont ning eemalda linnuke «Ulatus draiverist».
+Apri i limiti	Ava piirid
+Parcheggio attuale: {0:0.0}°	Praegune parkimisasend: {0:0.0}°
+3. Parcheggio	3. Parkimine
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Asend, kus antenn on, kui sa seda ei kasuta (tuul, öö, programmi sulgemine).
+Usa la posizione attuale	Kasuta praegust asendit
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rootor: loetud {0:0.0}° · parandusega {1:0.0}°
+Rotore: posizione non letta	Rootor: asend lugemata
+Azimut scritto	Sisestatud asimuut
+Rotori	Rootorid
+Memorie	Mälud
+È disponibile YA-ROT {0}	YA-ROT {0} on saadaval
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Alla laaditud ja kontrollitud (allkiri kehtib). Paigaldus sulgeb YA-ROT-i ja avab selle uuendatuna uuesti; seaded ja andmed jäävad alles.
+Installa adesso	Paigalda kohe
+YA-ROT {0} installato	YA-ROT {0} paigaldatud
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT sulgub ja avaneb uuendatuna uuesti; seaded ja andmed jäävad alles.
+Riavvia adesso	Taaskäivita kohe
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Selles süsteemis uuendatakse käsitsi: ava allalaadimisleht.
+Apri la pagina	Ava leht
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Uus mälu: kaardil valitud punkt või antenni praegune asimuut (eemaldamiseks paremklõpsa mälul)
+Beacon…	Majakad…
+Beacon 50 MHz … 47 GHz (B)	Majakad 50 MHz … 47 GHz (B)
+Taratura…	Kalibreerimine…
+Taratura guidata del rotore (T)	Rootori juhendatud kalibreerimine (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld kuulab TCP-pordil {0}
+(la 4533 la usa il rotore)	(4533 kasutab rootor)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Saab ekraanil liigutada (sama suurus, servadesse ei kinnitu)
+Vuoi anche la finestra ancorata a lato dello schermo?	Kas soovid ka ekraani serva kinnitatud akent?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Kompaktne riba alati pealmisena asimuudi, tsoonide ja mäludega; kaart jääb põhiaknaks.
+Sì, verticale	Jah, püstine
+Sì, orizzontale	Jah, rõhtne
+No, solo la mappa	Ei, ainult kaart
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Mälu loomiseks vali kaardil punkt või ühenda rootor
+memoria aggiunta: ★ {0} ({1})	mälu lisatud: ★ {0} ({1})
+memoria tolta: ★ {0}	mälu eemaldatud: ★ {0}
+tasto destro: togli	paremklõps: eemalda
+Togli la memoria «{0}»	Eemalda mälu «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Mälu «{0}»: sisesta asimuut või lokaator
+parcheggio dopo {0} minuti di fermo	parkimine pärast {0} minutit seisakut
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipool 20 m
+Verticale nord	Vertikaal põhi
+Verticale sud	Vertikaal lõuna
+Blocco TX	TX-blokeering
+Preamp 144	Eelvõimendi 144
+Memorie e altro	Mälud ja muu
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Kui selle sisestad, kehtib see väärtus ka siis, kui maapinna kõrgus on teada; tühi = maapind (Copernicus) + antenn maapinnast
+Per i flussi indicativi delle radiosorgenti	Raadioallikate ligikaudsete voogude jaoks
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Külgaken liigub ekraanil vabalt (sama suurus, servadesse ei kinnitu)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Ribad võtavad alla 15% 1366×768 ekraanist ja jäävad alati pealmiseks
+Con la mappa, anche la finestra a lato	Kaardiga koos ka külgaken
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Ainult vaatega «Aken kaardiga»: riba jääb kaardi kõrvale avatuks
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = kogu maailm; muudetakse ka hiirerattaga ketta peal
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikoon asimuudiga teavitusalal (Windows), olekualal (Linux) või menüüribal (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Kuni 4 antenni samal rootoril. Nihe on nurk, mille võrra antenn on rootori suuna suhtes pööratud (0…359°): yagist 120° kaugusele paigaldatud dipooli nihe on 120. «Suuna antenniga» valib suunatava antenni.
+Antenna 1 (riferimento del rotore)	Antenn 1 (rootori võrdlus)
+Antenna {0}	Antenn {0}
+offset°	nihe°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	cty.dat-ist (AD1C) kutsungi järgi; kutsungita lokaatori asukoha järgi
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Tuvastatud: {0}. Sinu maailmajao tsoonid lähevad piirkondlikku ritta, teised DX-i hulka; ülejäänud «Muud tsoonid…».
+Mostra le città della mia nazione come pillole	Näita minu riigi linnu nuppudena
+Automatica (dal locatore)	Automaatne (lokaatori järgi)
+Città della mia nazione	Minu riigi linnad
+Quante (le più popolose)	Mitu (rahvarohkeimad)
+Nazione	Riik
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Linnade nimekiri (Natural Earth) laaditakse alla esimesel kasutamisel.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Lokaatori järgi tuvastatud: {0}. Jaamast lähemal kui 25 km asuvaid linnu ei näidata.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = asimuut; kõrgusnurga jaoks B (Combi-Track) või E (eraldi D-seade)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 D-mudelite jaoks, 10 Combi-Tracki jaoks (kraadi kümnendikud)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib kasutab 997; draiveri kommentaarid mainivad 977 (pehme peatus) ja 999 (kiire): kontrolli juhtseadme juhendist
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokollid on ümber kirjutatud Hamlibi draiveritest; «rotctld»-ga saab kasutada mis tahes Hamlibi toetatud rootorit
+Fine corsa	Lõpptõke
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Ühe pöördega rootorid (360°): kui lõpptõke on põhjas, läheb tee 283°-lt 87°-le läbi lõuna; kui lõpptõke on lõunas («läbi põhja»), läheb tee läbi põhja. Oluline keelatud sektorite ja valitud tee jaoks
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Tõeline asimuut = loetud + parandus (viltu paigaldatud antenn, rootori põhi nihkes)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Jälgimisel (Kuu, satelliidid, AirScout…) liigub rootor ainult siis, kui hälve ületab need väärtused
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Asimuutkaardi kaks üldist seadistust, valitakse ülemiste nuppudega. Hiirerattaga muudetakse mandrikaardi raadiust.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Suur detailsus (Natural Earth 1:10M, umbes 25 MB, laaditakse alla üks kord)
+Distanza dal centro al bordo della mappa	Kaugus keskpunktist kaardi servani
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Väljad (JN) või ruudud (JN70); ruute joonistatakse kuni umbes 7000 km raadiuseni
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Ulatus rootori draiverist (nagu Hamlib; rotctld puhul ütleb selle seadistatud rootor)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geograafilised kraadid alates…kuni päripäeva. Käsk keelatud sektorisse või käsk, mis peaks seda läbima, lükatakse hoiatusega tagasi.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Kõrgused Copernicus DEM GLO-90-st (ESA) Open-Meteo kaudu, 50 km ulatuses, standardne murdumine. Programm hoiatab, kui suunad sinna, kus horisont on kinni, kuid ei takista pööramist.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Sõnumid <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, päringud AZ? ja EL? (vastus pordil+1): kasutavad paljud logiprogrammid, jälgijad ja SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScoutis: Options › Track › UDP «AirScout» (port 9872) või «Win-Test» (9871). YA-ROT jälgib lennukeid ka ilma kõrgusrootorita
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: vali menüüs Options › Track UDP-väljund «AirScout» või «Win-Test» ja lülita tracking sisse: YA-ROT pöörab asimuudis ka ilma kõrgusmoodulita.
+Server rotctld (Hamlib)	rotctld-server (Hamlib)
+Accetta anche dagli altri PC della rete	Võta vastu ka teistelt võrgu arvutitelt
+Controllo esterno rotctld (TCP)	Väline juhtimine rotctld kaudu (TCP)
+Porta TCP	TCP-port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG ja teised Hamlibi programmid näevad YA-ROT-i rotctld-rootorina: nad loevad asendit ja juhivad seda
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredictis: Edit › Preferences › Interfaces › Rotators, host localhost (või selle arvuti aadress), port 4533. Teistes programmides vali Hamlibi rootor «NET rotctl» (mudel 2).
+Trovati: {0}	Leitud: {0}
+nessuno per ora	veel mitte ühtegi
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Pordi jagamiseks teiste programmidega kasuta multicast-aadressi, näiteks 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Faile wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) otsitakse ajutisest kaustast automaatselt; MSHV jaoks lisa siia tema mshv_status.txt tee.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (võrk, nagu PstRotatoris), UDP port 12345, USB 9600 bodi; Modbus üldiste RTU/TCP-kaartide jaoks
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) või 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Kaardi veebilehe omad (tehases admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenn: relee lülitub sisse, kui suunad selle antenniga. Sektor: lülitub sisse, kui asimuut on sektoris. Sagedusalad: lülitub FT8-programmidest loetud sageduse järgi. TX: saatmise blokeering rootori pöörlemise ajal.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	üks rea kohta: nimi ; asimuut või lokaator\nM. Faito sild ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Suunamälud
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★-nupud kaardil ja ribadel enne tsoone; klahvid 1…9 kutsuvad esimesed üheksa. Siht on asimuut kraadides või lokaator (kuni 10 märki).
+Parcheggia alla chiusura di YA-ROT	Pargi YA-ROT-i sulgemisel
+Parcheggio automatico	Automaatne parkimine
+Dopo minuti di fermo (0 = mai)	Pärast seisakuminuteid (0 = mitte kunagi)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Mitte jälgimise ajal; parkimisasend valitakse jaotises Rootor või juhendatud kalibreerimises
+Taratura guidata…	Juhendatud kalibreerimine…
+Invia la posizione dell'antenna a N1MM Logger+	Saada antenni asend N1MM Logger+-ile
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ mõlemas suunas
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM juhib YA-ROT-i pordil, mis on menüüs Seaded › UDP ja FT8; siin saadab YA-ROT igal sekundil loetud asimuudi tagasi nagu N1MM-i rootoriserver (vaikeport 13010).
+Indirizzo e porta	Aadress ja port
+Nome del rotore in N1MM	Rootori nimi N1MM-is
+Mappa grande e monitor 4K	Suur kaart ja 4K-monitorid
+Grandezza delle scritte (×)	Teksti suurus (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automaatne; tekst suureneb juba koos aknaga, siin lisandub tegur 0.7 kuni 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Nimekirja aadress (tühi = IARU 1. regioon)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Isiklikud majakad lisatakse faili Dati/beacon-personali.csv (kutsung;MHz;lokaator;märkused) või majakate aknas nupuga «Impordi fail…».
+Apri la finestra dei beacon	Ava majakate aken
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Samad allikad mis LIVETROPOVHF-il ja MSHV-IC8TEM-il: WSJT-X Improved, W7GJ EME CALL3, JTDX-i grid_data.bin ning eelmise faili kirjed. Käsitsi kirjed ja LIVETROPOVHF/NBMODES plokid jäävad ülesse. LIVETROPOVHF-i CALL3.TXT kasutamiseks kirjuta siia selle tee.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Vaikimisi: CelesTraki rühm «amateur»; sagedused tulevad SatNOGS DB-st
+Controlla da solo le versioni nuove e avvisami	Otsi ise uusi versioone ja teavita mind
+Aggiornamento	Uuendamine
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Paigaldatud versioon: {0}. Windowsis laaditakse uus paigaldaja alla, kontrollitakse räsi ja digiallkirjaga ning paigaldatakse pärast sinu kinnitust; seaded ja andmed jäävad alles.
+Controlla adesso	Kontrolli kohe
+Pagina dei download	Allalaadimisleht
+Tutti i file stanno in {0} (mai in AppData).	Kõik failid on kaustas {0} (mitte kunagi AppDatas).
+Apri il file di log	Ava logifail
+Dati/log, un file al giorno	Dati/log, üks fail päevas
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Viimased teated (uusimad ülal); täielik logi on failis Dati/registro.txt.
+Striscia orizzontale	Rõhtne riba
+Striscia verticale	Püstine riba
+Finestra con la mappa	Aken kaardiga
+Nessuna	Puudub
+Orizzontale	Rõhtne
+Le più popolose (di serie)	Rahvarohkeimad (vaikimisi)
+Elenco completo di capitali e città (per es. 50 MHz)	Pealinnade ja linnade täielik nimekiri (nt 50 MHz)
+Le mie zone (spunta qui sotto)	Minu tsoonid (märgi allpool)
+Sud passante (fine corsa a Nord, di serie)	Läbi lõuna (lõpptõke põhjas, vaikimisi)
+Nord passante (fine corsa a Sud)	Läbi põhja (lõpptõke lõunas)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Kaardi keskpunkt ja punkt, millest arvutatakse asimuut, Kuu, Päike ja satelliidid. 10 märgiga on asukoht täpne umbes 20 m: kasulik paraboolide suunamiseks
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Maapinna kõrgus Copernicus DEM GLO-90-st (ESA, 90 m) Open-Meteo kaudu
+Altezza dell'antenna (centro elettrico) sopra il terreno	Antenni (elektrilise keskpunkti) kõrgus maapinnast
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenn {0:0} m üle merepinna, sisestatud käsitsi: kehtib see väärtus (Kuu ja satelliitide jaoks)
+Posizione e antenna	Asukoht ja antenn
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Sisesta oma lokaator: programm loeb sinu QTH maapinna kõrguse Copernicus DEM-ist. Seejärel märgi, kui kõrgel maapinnast antenn on.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Ühe pöördega rootorid (360°): kui lõpptõke on lõunas («läbi põhja»), läheb tee 283°-lt 87°-le läbi põhja
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 bodi. Muud üksikasjad (ID, kõrgusnurk, rotctld, piirid) on menüüs Seaded › Rootor.
+Aspetto	Välimus
+Taratura del rotore	Rootori kalibreerimine
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Majakaid pole: ava «Majakad», et nimekiri alla laadida või filtreid muuta
+Nessuna città: attivale in Impostazioni › Zone	Linnu pole: lülita need sisse menüüs Seaded › Tsoonid
+Città	Linnad
+Imp.	Seaded
+Sposta la striscia sull'altro bordo dello schermo	Vii riba ekraani teise serva
+Finestra dei beacon (B)	Majakate aken (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Uus mälu: kaardil valitud punkt või praegune asimuut (eemaldamiseks paremklõpsa mälul)
+Chiaro	Hele
+Notte	Öö
+Nero	Must
+Pastello azzurro	Pastell taevasinine
+Pastello arancione	Pastell oranž
+Pastello acquamarina	Pastell akvamariin
+Pastello verde	Pastell roheline
+Pastello rosa	Pastell roosa
+Pastello lilla	Pastell lilla
+Pastello indaco	Pastell indigo
+Pastello marrone	Pastell pruun
+Scia meteorica	Meteoorijälg
+Chiaro (IP-TRX-CTRL)	Hele (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Öö (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Must (IP-TRX-CTRL)
+Blu	Sinine
+Viola	Violetne
+Verde	Roheline
+Notte rossa (shack)	Punane öö (shack)
+Notte attenuata	Hämardatud öö
+Finestra dei beacon…	Majakate aken…
+Nascondi la striscia	Peida riba
+Mostra la striscia	Näita riba
+Impostazioni…	Seaded…
+aggiornamento	uuendamine
+nessuno per ora	veel mitte ühtegi

@@ -199,3 +199,262 @@ Misure di serie della striscia	Mărimea implicită a benzii
 Chiudi YA-ROT	Închide YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Bandă orizontală: înălțime și lățime (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Înălțime între 80 și 260 px; lățime 0 = tot ecranul. Se reglează și trăgând de margini (dublu clic pe margine = mărimea implicită); banda se mută trăgând-o
+personali	personale
+nessun beacon: premi «Aggiorna elenco»	niciun far: apăsați «Actualizează lista»
+{0} beacon	{0} faruri
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	site-ul a răspuns {0}: deschideți pagina în browser, salvați-o și folosiți «Importă fișier…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	niciun far recunoscut în pagină: indicați altă adresă sau importați un fișier
+{0} beacon scaricati	{0} faruri descărcate
+Scarico l'elenco delle città (Natural Earth)…	Se descarcă lista orașelor (Natural Earth)…
+Elenco delle città non disponibile: {0}	Lista orașelor nu este disponibilă: {0}
+rotctld: collegato {0}	rotctld: conectat {0}
+rotctld: scollegato {0}	rotctld: deconectat {0}
+spento durante le prove automatiche	oprit în timpul testelor automate
+lo controlla la prima istanza di YA-ROT	verificat de prima instanță YA-ROT
+aggiornamento automatico spento nelle impostazioni	actualizarea automată este oprită în setări
+hai già l'ultima versione ({0})	aveți deja cea mai nouă versiune ({0})
+aggiornato: l'ultima versione è la {0} ({1})	actualizat: cea mai nouă versiune este {0} ({1})
+versione {0} disponibile su {1}	versiunea {0} disponibilă pe {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	versiunea {0}: lipsesc amprenta sau semnătura pachetului, nu se instalează
+scarico la versione {0} ({1})	se descarcă versiunea {0} ({1})
+pacchetto troppo grande, non si scarica	pachet prea mare, nu se descarcă
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	versiunea {0}: amprentă SHA-256 diferită, pachet respins
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	versiunea {0}: SEMNĂTURĂ INVALIDĂ, pachet respins
+versione {0} scaricata e controllata (firma valida): pronta da installare	versiunea {0} descărcată și verificată (semnătură validă): gata de instalare
+controllo non riuscito: {0}	verificare eșuată: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub nu răspunde ({0}): reîncerc la {1}
+il setup scaricato è cambiato: scartato	setup-ul descărcat s-a schimbat: respins
+aggiornato da {0} a {1} il {2}	actualizat de la {0} la {1} pe {2}
+installazione avviata: {0}	instalare pornită: {0}
+il setup non è partito: {0}	setup-ul nu a pornit: {0}
+riavvio non riuscito: {0}	repornire eșuată: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	versiunea {0} instalată: YA-ROT se închide și se redeschide
+installazione della {0} non riuscita, rimessa la {1}: {2}	instalarea {0} a eșuat, restaurată {1}: {2}
+Europa	Europa
+Nord America	America de Nord
+Sud America	America de Sud
+Africa	Africa
+Asia	Asia
+Oceania	Oceania
+nord passante	prin nord
+Raggio {0} km (rotellina)	Rază {0} km (rotița mouse-ului)
+Beacon	Faruri
+Cerca nominativo o locatore	Caută indicativ sau locator
+solo raggiungibili	doar accesibile
+entro	până la
+Aggiorna elenco	Actualizează lista
+scarico l'elenco…	se descarcă lista…
+elenco non scaricato	listă nedescărcată
+Importa file…	Importă fișier…
+Importa beacon (CSV, testo o pagina HTML)	Importă faruri (CSV, text sau pagină HTML)
+{0} beacon importati nei personali	{0} faruri importate în lista personală
+elenco IARU Regione 1, 50 MHz … 47 GHz	lista IARU Regiunea 1, 50 MHz … 47 GHz
+Bande	Benzi
+Punta	Orientează
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Listă goală: apăsați «Actualizează lista» sau importați un fișier.
+Nessun beacon con questi filtri.	Niciun far cu aceste filtre.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Faceți clic pe un far pe hartă sau în listă; «Orientează» rotește antena.
+orizzonte	orizont
+dietro l'orizzonte o oltre la portata tipica	dincolo de orizont sau peste raza obișnuită
+Locatore	Locator
+Oriz.	Oriz.
+taratura del rotore	calibrarea rotorului
+Calcola	Calculează
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotorul nu își citește poziția: conectați-l (e nevoie de un controler care răspunde).
+Il Sole è sotto l'orizzonte	Soarele este sub orizont
+La Luna è sotto l'orizzonte	Luna este sub orizont
+Scrivi il riferimento (locatore o azimut)	Scrieți referința (locator sau azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Referință {0:0.0}° · citit {1:0.0}° · corecție propusă {2:+0.0;-0.0;0.0}° (acum {3:+0.0;-0.0;0.0}°)
+Applica	Aplică
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Corecția de azimut salvată: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Nordul adevărat
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Orientați antena exact spre referință (maximul semnalului pentru un far, umbra sau zgomotul solar pentru Soare), apoi apăsați «Calculează».
+Riferimento	Referință
+Escursione in uso: {0:0}…{1:0}°	Cursa folosită: {0:0}…{1:0}°
+2. Fondi corsa	2. Capete de cursă
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Duceți rotorul la un capăt de cursă cu butoanele controlerului și citiți azimutul de mai sus; dacă cursa reală este alta, scrieți-o în Setări › Limite și orizont, debifând «Cursa din driver».
+Apri i limiti	Deschide limitele
+Parcheggio attuale: {0:0.0}°	Poziția de parcare actuală: {0:0.0}°
+3. Parcheggio	3. Parcare
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Poziția în care rămâne antena când nu o folosiți (vânt, noapte, închiderea programului).
+Usa la posizione attuale	Folosește poziția actuală
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: citit {0:0.0}° · cu corecția {1:0.0}°
+Rotore: posizione non letta	Rotor: poziție necitită
+Azimut scritto	Azimut scris
+Rotori	Rotoare
+Memorie	Memorii
+È disponibile YA-ROT {0}	YA-ROT {0} este disponibil
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Descărcată și verificată (semnătură validă). Instalarea închide YA-ROT și îl redeschide actualizat; setările și datele rămân.
+Installa adesso	Instalează acum
+YA-ROT {0} installato	YA-ROT {0} instalat
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT se închide și se redeschide actualizat; setările și datele rămân.
+Riavvia adesso	Repornește acum
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Pe acest sistem actualizarea se face manual: deschideți pagina de descărcări.
+Apri la pagina	Deschide pagina
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Memorie nouă: punctul ales pe hartă sau azimutul actual al antenei (clic dreapta pe o memorie pentru a o elimina)
+Beacon…	Faruri…
+Beacon 50 MHz … 47 GHz (B)	Faruri 50 MHz … 47 GHz (B)
+Taratura…	Calibrare…
+Taratura guidata del rotore (T)	Calibrare ghidată a rotorului (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld ascultă pe portul TCP {0}
+(la 4533 la usa il rotore)	(4533 este folosit de rotor)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Se poate muta pe ecran (aceeași mărime, fără lipire de margini)
+Vuoi anche la finestra ancorata a lato dello schermo?	Doriți și fereastra ancorată pe marginea ecranului?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	O bandă compactă mereu deasupra cu azimut, zone și memorii; harta rămâne fereastra principală.
+Sì, verticale	Da, verticală
+Sì, orizzontale	Da, orizontală
+No, solo la mappa	Nu, doar harta
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Pentru a crea o memorie alegeți un punct pe hartă sau conectați rotorul
+memoria aggiunta: ★ {0} ({1})	memorie adăugată: ★ {0} ({1})
+memoria tolta: ★ {0}	memorie eliminată: ★ {0}
+tasto destro: togli	clic dreapta: elimină
+Togli la memoria «{0}»	Elimină memoria «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Memoria «{0}»: scrieți un azimut sau un locator
+parcheggio dopo {0} minuti di fermo	parcare după {0} minute de inactivitate
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipol 20 m
+Verticale nord	Verticală nord
+Verticale sud	Verticală sud
+Blocco TX	Blocare TX
+Preamp 144	Preamplificator 144
+Memorie e altro	Memorii și altele
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Dacă o scrieți, valoarea aceasta contează, chiar dacă altitudinea solului este cunoscută; gol = sol (Copernicus) + antenă deasupra solului
+Per i flussi indicativi delle radiosorgenti	Pentru fluxurile orientative ale radiosurselor
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Fereastra laterală se mișcă liber pe ecran (aceeași mărime, fără lipire de margini)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Benzile ocupă mai puțin de 15% dintr-un ecran 1366×768 și rămân deasupra
+Con la mappa, anche la finestra a lato	Cu harta, și fereastra laterală
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Doar cu vizualizarea «Fereastră cu harta»: banda rămâne deschisă lângă hartă
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = lumea întreagă; se schimbă și cu rotița pe cadran
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Pictogramă cu azimutul în zona de notificare (Windows), zona de stare (Linux) sau bara de meniu (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Până la 4 antene pe același rotor. Decalajul este unghiul cu care antena este rotită față de direcția rotorului (0…359°): un dipol montat la 120° de yagi are decalaj 120. «Orientează cu» alege antena orientată.
+Antenna 1 (riferimento del rotore)	Antena 1 (referința rotorului)
+Antenna {0}	Antena {0}
+offset°	decalaj°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Din cty.dat (AD1C) după indicativ; fără indicativ după poziția locatorului
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Recunoscut: {0}. Zonele continentului dvs. merg în rândul regional, celelalte printre DX; restul în «Alte zone…».
+Mostra le città della mia nazione come pillole	Arată orașele țării mele ca butoane
+Automatica (dal locatore)	Automat (din locator)
+Città della mia nazione	Orașele țării mele
+Quante (le più popolose)	Câte (cele mai populate)
+Nazione	Țara
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Lista orașelor (Natural Earth) se descarcă la prima utilizare.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Recunoscut din locator: {0}. Orașele la mai puțin de 25 km de stație nu sunt afișate.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; pentru elevație B (Combi-Track) sau E (unitate D separată)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 pentru modelele D, 10 pentru Combi-Track (zecimi de grad)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib folosește 997; comentariile driverului menționează 977 (oprire lină) și 999 (rapidă): verificați în manualul controlerului
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protocoale rescrise după driverele Hamlib; cu «rotctld» se poate folosi orice rotor suportat de Hamlib
+Fine corsa	Capăt de cursă
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Rotoare cu o tură (360°): cu capătul de cursă la Nord, de la 283° la 87° se trece prin Sud; cu capătul de cursă la Sud («prin nord») se trece prin Nord. Contează pentru sectoarele interzise și drumul ales
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Azimut real = citit + corecție (antenă montată strâmb, nordul rotorului deplasat)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	În urmărire (Luna, sateliți, AirScout…) rotorul se mișcă doar când abaterea depășește aceste valori
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Două configurații generale ale hărții azimutale, alese cu butoanele de sus. Cu rotița mouse-ului se schimbă raza celei continentale.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Detaliu ridicat (Natural Earth 1:10M, circa 25 MB de descărcat o dată)
+Distanza dal centro al bordo della mappa	Distanța de la centru la marginea hărții
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Câmpuri (JN) sau pătrate (JN70); pătratele se desenează până la circa 7000 km rază
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Cursa din driverul rotorului (ca Hamlib; cu rotctld o indică rotorul configurat)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Grade geografice de la…la în sens orar. O comandă spre un sector interzis, sau care ar trebui să-l traverseze, este refuzată cu un avertisment.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Altitudini din Copernicus DEM GLO-90 (ESA) prin Open-Meteo, pe 50 km, refracție standard. Programul vă avertizează când orientați unde orizontul e închis, dar nu vă împiedică să rotiți.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Mesaje <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, interogări AZ? și EL? (răspuns pe port+1): folosit de multe loguri, trackere și SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	În AirScout: Options › Track › UDP «AirScout» (portul 9872) sau «Win-Test» (9871). YA-ROT urmărește avioanele și fără rotor de elevație
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: în Options › Track alegeți ieșirea UDP «AirScout» sau «Win-Test» și activați tracking: YA-ROT rotește în azimut și fără modul de elevație.
+Server rotctld (Hamlib)	Server rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Acceptă și de la alte PC-uri din rețea
+Controllo esterno rotctld (TCP)	Control extern rotctld (TCP)
+Porta TCP	Port TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG și alte programe Hamlib văd YA-ROT ca pe un rotor rotctld: citesc poziția și îl comandă
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	În Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (sau adresa acestui PC), port 4533. În alte programe alegeți rotorul Hamlib «NET rotctl» (modelul 2).
+Trovati: {0}	Găsite: {0}
+nessuno per ora	niciunul deocamdată
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Pentru a împărți portul cu alte programe folosiți o adresă multicast, de exemplu 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Fișierele wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) se caută singure în dosarul temporar; pentru MSHV adăugați aici calea fișierului său mshv_status.txt.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (rețea, ca în PstRotator), UDP portul 12345, USB 9600 baud; Modbus pentru plăcile RTU/TCP generice
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, portul 80 (WEB) sau 12345 (UDP); Modbus TCP: portul 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Cele de pe pagina web a plăcii (din fabrică admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenă: releul se activează când orientați cu acea antenă. Sector: se activează când azimutul cade în sector. Benzi: se activează după frecvența citită din programele FT8. TX: blocarea emisiei cât timp rotorul se rotește.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	una pe rând: nume ; azimut sau locator\nPodul M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Memorii de orientare
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Butoane ★ pe hartă și în benzi, înaintea zonelor; tastele 1…9 le apelează pe primele nouă. Ținta este un azimut în grade sau un locator (până la 10 caractere).
+Parcheggia alla chiusura di YA-ROT	Parchează la închiderea YA-ROT
+Parcheggio automatico	Parcare automată
+Dopo minuti di fermo (0 = mai)	După minute de inactivitate (0 = niciodată)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Nu în timpul urmăririi; poziția de parcare se alege în Rotor sau în calibrarea ghidată
+Taratura guidata…	Calibrare ghidată…
+Invia la posizione dell'antenna a N1MM Logger+	Trimite poziția antenei către N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ în ambele sensuri
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM comandă YA-ROT pe portul din Setări › UDP și FT8; aici YA-ROT trimite înapoi în fiecare secundă azimutul citit, ca serverul de rotoare N1MM (portul implicit 13010).
+Indirizzo e porta	Adresă și port
+Nome del rotore in N1MM	Numele rotorului în N1MM
+Mappa grande e monitor 4K	Hartă mare și monitoare 4K
+Grandezza delle scritte (×)	Mărimea textului (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automat; textul crește deja cu fereastra, aici se adaugă un factor de la 0.7 la 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Adresa listei (goală = IARU Regiunea 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Farurile personale se adaugă în Dati/beacon-personali.csv (indicativ;MHz;locator;note) sau cu «Importă fișier…» în fereastra farurilor.
+Apri la finestra dei beacon	Deschide fereastra farurilor
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Aceleași surse ca LIVETROPOVHF și MSHV-IC8TEM: WSJT-X Improved, CALL3 EME de la W7GJ, grid_data.bin din JTDX, plus intrările fișierului anterior. Intrările manuale și blocurile LIVETROPOVHF/NBMODES rămân sus. Puteți folosi CALL3.TXT din LIVETROPOVHF scriind aici calea lui.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Implicit: grupul «amateur» de la CelesTrak; frecvențele vin din SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Caută singur versiuni noi și anunță-mă
+Aggiornamento	Actualizare
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Versiunea instalată: {0}. Pe Windows noul setup se descarcă, se verifică cu amprentă și semnătură digitală și se instalează după confirmarea dvs.; setările și datele rămân.
+Controlla adesso	Verifică acum
+Pagina dei download	Pagina de descărcări
+Tutti i file stanno in {0} (mai in AppData).	Toate fișierele sunt în {0} (niciodată în AppData).
+Apri il file di log	Deschide fișierul jurnal
+Dati/log, un file al giorno	Dati/log, un fișier pe zi
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Ultimele mesaje (cele mai noi sus); jurnalul complet este în Dati/registro.txt.
+Striscia orizzontale	Bandă orizontală
+Striscia verticale	Bandă verticală
+Finestra con la mappa	Fereastră cu harta
+Nessuna	Niciuna
+Orizzontale	Orizontală
+Le più popolose (di serie)	Cele mai populate (implicit)
+Elenco completo di capitali e città (per es. 50 MHz)	Listă completă de capitale și orașe (de ex. 50 MHz)
+Le mie zone (spunta qui sotto)	Zonele mele (bifați mai jos)
+Sud passante (fine corsa a Nord, di serie)	Prin sud (capăt de cursă la Nord, implicit)
+Nord passante (fine corsa a Sud)	Prin nord (capăt de cursă la Sud)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Centrul hărții și punctul din care se calculează azimutul, Luna, Soarele și sateliții. Cu 10 caractere poziția este precisă la circa 20 m: util pentru orientarea parabolelor
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Altitudinea terenului din Copernicus DEM GLO-90 (ESA, 90 m) prin Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Înălțimea antenei (centrul electric) deasupra terenului
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenă la {0:0} m deasupra nivelului mării, scrisă manual: contează valoarea aceasta (pentru Lună și sateliți)
+Posizione e antenna	Poziție și antenă
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Scrieți locatorul dvs.: programul citește altitudinea solului la QTH-ul dvs. din Copernicus DEM. Apoi indicați la ce înălțime deasupra solului este antena.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Rotoare cu o tură (360°): cu capătul de cursă la Sud («prin nord»), de la 283° la 87° se trece prin Nord
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Celelalte detalii (ID, elevație, rotctld, limite) sunt în Setări › Rotor.
+Aspetto	Aspect
+Taratura del rotore	Calibrarea rotorului
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Niciun far: deschideți «Faruri» pentru a descărca lista sau a schimba filtrele
+Nessuna città: attivale in Impostazioni › Zone	Niciun oraș: activați-le în Setări › Zone
+Città	Orașe
+Imp.	Set.
+Sposta la striscia sull'altro bordo dello schermo	Mută banda pe cealaltă margine a ecranului
+Finestra dei beacon (B)	Fereastra farurilor (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Memorie nouă: punctul ales pe hartă sau azimutul actual (clic dreapta pe o memorie pentru a o elimina)
+Chiaro	Luminos
+Notte	Noapte
+Nero	Negru
+Pastello azzurro	Pastel bleu
+Pastello arancione	Pastel portocaliu
+Pastello acquamarina	Pastel acvamarin
+Pastello verde	Pastel verde
+Pastello rosa	Pastel roz
+Pastello lilla	Pastel liliachiu
+Pastello indaco	Pastel indigo
+Pastello marrone	Pastel maro
+Scia meteorica	Dâră de meteor
+Chiaro (IP-TRX-CTRL)	Luminos (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Noapte (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Negru (IP-TRX-CTRL)
+Blu	Albastru
+Viola	Violet
+Verde	Verde
+Notte rossa (shack)	Noapte roșie (shack)
+Notte attenuata	Noapte atenuată
+Finestra dei beacon…	Fereastra farurilor…
+Nascondi la striscia	Ascunde banda
+Mostra la striscia	Arată banda
+Impostazioni…	Setări…
+aggiornamento	actualizare
+nessuno per ora	niciunul deocamdată

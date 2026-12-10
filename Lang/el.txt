@@ -199,3 +199,262 @@ Misure di serie della striscia	Προεπιλεγμένο μέγεθος λωρ�
 Chiudi YA-ROT	Κλείσιμο YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Οριζόντια λωρίδα: ύψος και πλάτος (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Ύψος 80 έως 260 px· πλάτος 0 = όλη η οθόνη. Ρυθμίζεται και σύροντας τις άκρες (διπλό κλικ στην άκρη = προεπιλογή)· η λωρίδα μετακινείται σύροντάς την
+personali	προσωπικοί
+nessun beacon: premi «Aggiorna elenco»	κανένας φάρος: πατήστε «Ενημέρωση λίστας»
+{0} beacon	{0} φάροι
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	ο ιστότοπος απάντησε {0}: ανοίξτε τη σελίδα στο πρόγραμμα περιήγησης, αποθηκεύστε την και χρησιμοποιήστε «Εισαγωγή αρχείου…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	δεν αναγνωρίστηκε κανένας φάρος στη σελίδα: δώστε άλλη διεύθυνση ή εισαγάγετε αρχείο
+{0} beacon scaricati	λήφθηκαν {0} φάροι
+Scarico l'elenco delle città (Natural Earth)…	Λήψη της λίστας πόλεων (Natural Earth)…
+Elenco delle città non disponibile: {0}	Η λίστα πόλεων δεν είναι διαθέσιμη: {0}
+rotctld: collegato {0}	rotctld: συνδέθηκε {0}
+rotctld: scollegato {0}	rotctld: αποσυνδέθηκε {0}
+spento durante le prove automatiche	ανενεργό κατά τις αυτόματες δοκιμές
+lo controlla la prima istanza di YA-ROT	το ελέγχει η πρώτη παρουσία του YA-ROT
+aggiornamento automatico spento nelle impostazioni	η αυτόματη ενημέρωση είναι απενεργοποιημένη στις ρυθμίσεις
+hai già l'ultima versione ({0})	έχετε ήδη την τελευταία έκδοση ({0})
+aggiornato: l'ultima versione è la {0} ({1})	ενημερωμένο: η τελευταία έκδοση είναι η {0} ({1})
+versione {0} disponibile su {1}	η έκδοση {0} είναι διαθέσιμη στο {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	έκδοση {0}: λείπει το αποτύπωμα ή η υπογραφή του πακέτου, δεν εγκαθίσταται
+scarico la versione {0} ({1})	λήψη της έκδοσης {0} ({1})
+pacchetto troppo grande, non si scarica	το πακέτο είναι πολύ μεγάλο, δεν γίνεται λήψη
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	έκδοση {0}: διαφορετικό αποτύπωμα SHA-256, το πακέτο απορρίφθηκε
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	έκδοση {0}: ΜΗ ΕΓΚΥΡΗ ΥΠΟΓΡΑΦΗ, το πακέτο απορρίφθηκε
+versione {0} scaricata e controllata (firma valida): pronta da installare	η έκδοση {0} λήφθηκε και ελέγχθηκε (έγκυρη υπογραφή): έτοιμη για εγκατάσταση
+controllo non riuscito: {0}	ο έλεγχος απέτυχε: {0}
+GitHub non risponde ({0}): riprovo alle {1}	το GitHub δεν απαντά ({0}): νέα προσπάθεια στις {1}
+il setup scaricato è cambiato: scartato	το ληφθέν πρόγραμμα εγκατάστασης άλλαξε: απορρίφθηκε
+aggiornato da {0} a {1} il {2}	ενημερώθηκε από {0} σε {1} στις {2}
+installazione avviata: {0}	η εγκατάσταση ξεκίνησε: {0}
+il setup non è partito: {0}	το πρόγραμμα εγκατάστασης δεν ξεκίνησε: {0}
+riavvio non riuscito: {0}	η επανεκκίνηση απέτυχε: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	η έκδοση {0} εγκαταστάθηκε: το YA-ROT κλείνει και ξανανοίγει
+installazione della {0} non riuscita, rimessa la {1}: {2}	η εγκατάσταση της {0} απέτυχε, επαναφέρθηκε η {1}: {2}
+Europa	Ευρώπη
+Nord America	Βόρεια Αμερική
+Sud America	Νότια Αμερική
+Africa	Αφρική
+Asia	Ασία
+Oceania	Ωκεανία
+nord passante	μέσω βορρά
+Raggio {0} km (rotellina)	Ακτίνα {0} km (ροδέλα)
+Beacon	Φάροι
+Cerca nominativo o locatore	Αναζήτηση διακριτικού ή locator
+solo raggiungibili	μόνο προσβάσιμοι
+entro	εντός
+Aggiorna elenco	Ενημέρωση λίστας
+scarico l'elenco…	λήψη της λίστας…
+elenco non scaricato	η λίστα δεν λήφθηκε
+Importa file…	Εισαγωγή αρχείου…
+Importa beacon (CSV, testo o pagina HTML)	Εισαγωγή φάρων (CSV, κείμενο ή σελίδα HTML)
+{0} beacon importati nei personali	{0} φάροι εισήχθησαν στην προσωπική λίστα
+elenco IARU Regione 1, 50 MHz … 47 GHz	λίστα IARU Περιοχής 1, 50 MHz … 47 GHz
+Bande	Ζώνες συχνοτήτων
+Punta	Στρέψη
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Κενή λίστα: πατήστε «Ενημέρωση λίστας» ή εισαγάγετε αρχείο.
+Nessun beacon con questi filtri.	Κανένας φάρος με αυτά τα φίλτρα.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Κάντε κλικ σε έναν φάρο στον χάρτη ή στη λίστα· η «Στρέψη» γυρίζει την κεραία.
+orizzonte	ορίζοντας
+dietro l'orizzonte o oltre la portata tipica	πίσω από τον ορίζοντα ή πέρα από τη συνήθη εμβέλεια
+Locatore	Locator
+Oriz.	Ορίζ.
+taratura del rotore	βαθμονόμηση του περιστροφέα
+Calcola	Υπολογισμός
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Ο περιστροφέας δεν διαβάζει τη θέση του: συνδέστε τον (χρειάζεται ελεγκτής που απαντά).
+Il Sole è sotto l'orizzonte	Ο Ήλιος είναι κάτω από τον ορίζοντα
+La Luna è sotto l'orizzonte	Η Σελήνη είναι κάτω από τον ορίζοντα
+Scrivi il riferimento (locatore o azimut)	Γράψτε το σημείο αναφοράς (locator ή αζιμούθιο)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Αναφορά {0:0.0}° · ανάγνωση {1:0.0}° · προτεινόμενη διόρθωση {2:+0.0;-0.0;0.0}° (τώρα {3:+0.0;-0.0;0.0}°)
+Applica	Εφαρμογή
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Η διόρθωση αζιμουθίου αποθηκεύτηκε: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Γεωγραφικός βορράς
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Στρέψτε την κεραία ακριβώς στο σημείο αναφοράς (μέγιστο σήμα για φάρο, σκιά ή ηλιακός θόρυβος για τον Ήλιο) και πατήστε «Υπολογισμός».
+Riferimento	Αναφορά
+Escursione in uso: {0:0}…{1:0}°	Εύρος περιστροφής σε χρήση: {0:0}…{1:0}°
+2. Fondi corsa	2. Τερματικοί διακόπτες
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Φέρτε τον περιστροφέα σε τερματικό με τα κουμπιά του ελεγκτή και διαβάστε το αζιμούθιο παραπάνω· αν το πραγματικό εύρος διαφέρει, γράψτε το στις Ρυθμίσεις › Όρια και ορίζοντας, ξετσεκάροντας «Εύρος από τον οδηγό».
+Apri i limiti	Άνοιγμα ορίων
+Parcheggio attuale: {0:0.0}°	Τρέχουσα θέση στάθμευσης: {0:0.0}°
+3. Parcheggio	3. Στάθμευση
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Η θέση στην οποία μένει η κεραία όταν δεν τη χρησιμοποιείτε (άνεμος, νύχτα, κλείσιμο του προγράμματος).
+Usa la posizione attuale	Χρήση της τρέχουσας θέσης
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Περιστροφέας: ανάγνωση {0:0.0}° · με διόρθωση {1:0.0}°
+Rotore: posizione non letta	Περιστροφέας: η θέση δεν διαβάστηκε
+Azimut scritto	Γραπτό αζιμούθιο
+Rotori	Περιστροφείς
+Memorie	Μνήμες
+È disponibile YA-ROT {0}	Διατίθεται το YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Λήφθηκε και ελέγχθηκε (έγκυρη υπογραφή). Η εγκατάσταση κλείνει το YA-ROT και το ξανανοίγει ενημερωμένο· ρυθμίσεις και δεδομένα διατηρούνται.
+Installa adesso	Εγκατάσταση τώρα
+YA-ROT {0} installato	Το YA-ROT {0} εγκαταστάθηκε
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	Το YA-ROT κλείνει και ξανανοίγει ενημερωμένο· ρυθμίσεις και δεδομένα διατηρούνται.
+Riavvia adesso	Επανεκκίνηση τώρα
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Σε αυτό το σύστημα η ενημέρωση γίνεται χειροκίνητα: ανοίξτε τη σελίδα λήψεων.
+Apri la pagina	Άνοιγμα σελίδας
+az°	αζ°
+el°	υψ°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Νέα μνήμη: το σημείο που επιλέχθηκε στον χάρτη ή το τρέχον αζιμούθιο της κεραίας (δεξί κλικ σε μια μνήμη για αφαίρεση)
+Beacon…	Φάροι…
+Beacon 50 MHz … 47 GHz (B)	Φάροι 50 MHz … 47 GHz (B)
+Taratura…	Βαθμονόμηση…
+Taratura guidata del rotore (T)	Καθοδηγούμενη βαθμονόμηση του περιστροφέα (T)
+rotctld in ascolto sulla porta TCP {0}	το rotctld ακούει στη θύρα TCP {0}
+(la 4533 la usa il rotore)	(τη 4533 τη χρησιμοποιεί ο περιστροφέας)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Μετακινείται στην οθόνη (ίδιο μέγεθος, χωρίς προσκόλληση στις άκρες)
+Vuoi anche la finestra ancorata a lato dello schermo?	Θέλετε και το παράθυρο αγκυρωμένο στο πλάι της οθόνης;
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Μια συμπαγής λωρίδα πάντα από πάνω με αζιμούθιο, ζώνες και μνήμες· ο χάρτης μένει το κύριο παράθυρο.
+Sì, verticale	Ναι, κάθετη
+Sì, orizzontale	Ναι, οριζόντια
+No, solo la mappa	Όχι, μόνο ο χάρτης
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Για να δημιουργήσετε μνήμη επιλέξτε σημείο στον χάρτη ή συνδέστε τον περιστροφέα
+memoria aggiunta: ★ {0} ({1})	προστέθηκε μνήμη: ★ {0} ({1})
+memoria tolta: ★ {0}	αφαιρέθηκε μνήμη: ★ {0}
+tasto destro: togli	δεξί κλικ: αφαίρεση
+Togli la memoria «{0}»	Αφαίρεση της μνήμης «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Μνήμη «{0}»: γράψτε αζιμούθιο ή locator
+parcheggio dopo {0} minuti di fermo	στάθμευση μετά από {0} λεπτά αδράνειας
+Yagi 144	Yagi 144
+Dipolo 20 m	Δίπολο 20 m
+Verticale nord	Κατακόρυφη βορράς
+Verticale sud	Κατακόρυφη νότος
+Blocco TX	Φραγή TX
+Preamp 144	Προενισχυτής 144
+Memorie e altro	Μνήμες και άλλα
+auto {0}	αυτ. {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Αν το γράψετε ισχύει αυτή η τιμή, ακόμη κι αν το υψόμετρο του εδάφους είναι γνωστό· κενό = έδαφος (Copernicus) + κεραία πάνω από το έδαφος
+Per i flussi indicativi delle radiosorgenti	Για τις ενδεικτικές ροές των ραδιοπηγών
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Το πλευρικό παράθυρο κινείται ελεύθερα στην οθόνη (ίδιο μέγεθος, χωρίς προσκόλληση στις άκρες)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Οι λωρίδες πιάνουν λιγότερο από 15% μιας οθόνης 1366×768 και μένουν πάντα από πάνω
+Con la mappa, anche la finestra a lato	Με τον χάρτη, και το πλευρικό παράθυρο
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Μόνο με την προβολή «Παράθυρο με χάρτη»: η λωρίδα μένει ανοιχτή δίπλα στον χάρτη
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = όλος ο κόσμος· αλλάζει και με τη ροδέλα πάνω στο καντράν
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Εικονίδιο με το αζιμούθιο στην περιοχή ειδοποιήσεων (Windows), στην περιοχή κατάστασης (Linux) ή στη γραμμή μενού (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Έως 4 κεραίες στον ίδιο περιστροφέα. Η μετατόπιση είναι η γωνία κατά την οποία η κεραία είναι στραμμένη ως προς την κατεύθυνση του περιστροφέα (0…359°): ένα δίπολο τοποθετημένο στις 120° από τη yagi έχει μετατόπιση 120. Η «Στρέψη με» επιλέγει την κεραία που στρέφεται.
+Antenna 1 (riferimento del rotore)	Κεραία 1 (αναφορά του περιστροφέα)
+Antenna {0}	Κεραία {0}
+offset°	μετατόπιση°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Από το cty.dat (AD1C) με βάση το διακριτικό· χωρίς διακριτικό από τη θέση του locator
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Αναγνωρίστηκε: {0}. Οι ζώνες της ηπείρου σας πηγαίνουν στην περιφερειακή σειρά, οι άλλες στα DX· οι υπόλοιπες στο «Άλλες ζώνες…».
+Mostra le città della mia nazione come pillole	Εμφάνιση των πόλεων της χώρας μου ως κουμπιά
+Automatica (dal locatore)	Αυτόματα (από το locator)
+Città della mia nazione	Πόλεις της χώρας μου
+Quante (le più popolose)	Πόσες (οι πολυπληθέστερες)
+Nazione	Χώρα
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Η λίστα πόλεων (Natural Earth) λαμβάνεται στην πρώτη χρήση.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Αναγνωρίστηκε από το locator: {0}. Οι πόλεις σε απόσταση μικρότερη των 25 km από τον σταθμό δεν εμφανίζονται.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = αζιμούθιο· για ύψος B (Combi-Track) ή E (ξεχωριστή μονάδα D)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 για τα μοντέλα D, 10 για το Combi-Track (δέκατα της μοίρας)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Το Hamlib χρησιμοποιεί 997· τα σχόλια του οδηγού αναφέρουν 977 (ομαλή διακοπή) και 999 (γρήγορη): ελέγξτε στο εγχειρίδιο του ελεγκτή
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Πρωτόκολλα ξαναγραμμένα από τους οδηγούς του Hamlib· με το «rotctld» χρησιμοποιείται οποιοσδήποτε περιστροφέας υποστηρίζει το Hamlib
+Fine corsa	Τερματικό
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Περιστροφείς μίας στροφής (360°): με τερματικό στον Βορρά, από 283° σε 87° περνά από τον Νότο· με τερματικό στον Νότο («μέσω βορρά») περνά από τον Βορρά. Μετρά για τους απαγορευμένους τομείς και τη διαδρομή που επιλέγεται
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Πραγματικό αζιμούθιο = ανάγνωση + διόρθωση (κεραία στραβά τοποθετημένη, μετατοπισμένος βορράς του περιστροφέα)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Στην παρακολούθηση (Σελήνη, δορυφόροι, AirScout…) ο περιστροφέας κινείται μόνο όταν η απόκλιση ξεπερνά αυτές τις τιμές
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Δύο γενικές διαμορφώσεις του αζιμουθιακού χάρτη, επιλέγονται με τα κουμπιά επάνω. Με τη ροδέλα του ποντικιού αλλάζει η ακτίνα του ηπειρωτικού.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Υψηλή λεπτομέρεια (Natural Earth 1:10M, περίπου 25 MB, λήψη μία φορά)
+Distanza dal centro al bordo della mappa	Απόσταση από το κέντρο ως την άκρη του χάρτη
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Πεδία (JN) ή τετράγωνα (JN70)· τα τετράγωνα σχεδιάζονται ως ακτίνα περίπου 7000 km
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Εύρος από τον οδηγό του περιστροφέα (όπως το Hamlib· με rotctld το δίνει ο ρυθμισμένος περιστροφέας)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Γεωγραφικές μοίρες από…έως δεξιόστροφα. Μια εντολή προς απαγορευμένο τομέα, ή που θα έπρεπε να τον διασχίσει, απορρίπτεται με προειδοποίηση.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Υψόμετρα από το Copernicus DEM GLO-90 (ESA) μέσω Open-Meteo, εντός 50 km, τυπική διάθλαση. Το πρόγραμμα σας προειδοποιεί όταν στρέφετε εκεί όπου ο ορίζοντας είναι κλειστός, αλλά δεν σας εμποδίζει να γυρίσετε.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Μηνύματα <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, ερωτήματα AZ? και EL? (απάντηση στη θύρα+1): τα χρησιμοποιούν πολλά ημερολόγια, ιχνηλάτες και το SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	Στο AirScout: Options › Track › UDP «AirScout» (θύρα 9872) ή «Win-Test» (9871). Το YA-ROT ακολουθεί αεροπλάνα και χωρίς περιστροφέα ύψους
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: στο Options › Track επιλέξτε την έξοδο UDP «AirScout» ή «Win-Test» και ενεργοποιήστε το tracking: το YA-ROT γυρίζει σε αζιμούθιο και χωρίς μονάδα ύψους.
+Server rotctld (Hamlib)	Διακομιστής rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Αποδοχή και από άλλους υπολογιστές του δικτύου
+Controllo esterno rotctld (TCP)	Εξωτερικός έλεγχος μέσω rotctld (TCP)
+Porta TCP	Θύρα TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Τα Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG και άλλα προγράμματα Hamlib βλέπουν το YA-ROT ως περιστροφέα rotctld: διαβάζουν τη θέση και τον ελέγχουν
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Στο Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (ή η διεύθυνση αυτού του υπολογιστή), θύρα 4533. Σε άλλα προγράμματα επιλέξτε τον περιστροφέα Hamlib «NET rotctl» (μοντέλο 2).
+Trovati: {0}	Βρέθηκαν: {0}
+nessuno per ora	κανένα ακόμη
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Για να μοιραστείτε τη θύρα με άλλα προγράμματα χρησιμοποιήστε διεύθυνση multicast, για παράδειγμα 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Τα αρχεία wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) αναζητούνται αυτόματα στον προσωρινό φάκελο· για το MSHV προσθέστε εδώ τη διαδρομή του mshv_status.txt.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (δίκτυο, όπως στο PstRotator), UDP θύρα 12345, USB 9600 baud· Modbus για γενικές κάρτες RTU/TCP
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, θύρα 80 (WEB) ή 12345 (UDP)· Modbus TCP: θύρα 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Αυτά της ιστοσελίδας της κάρτας (εργοστασιακά admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Κεραία: το ρελέ ενεργοποιείται όταν στρέφετε με αυτή την κεραία. Τομέας: ενεργοποιείται όταν το αζιμούθιο πέφτει στον τομέα. Ζώνες: ενεργοποιείται με τη συχνότητα που διαβάζεται από τα προγράμματα FT8. TX: φραγή εκπομπής όσο γυρίζει ο περιστροφέας.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	μία ανά γραμμή: όνομα ; αζιμούθιο ή locator\nΓέφυρα M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Μνήμες στρέψης
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Κουμπιά ★ στον χάρτη και στις λωρίδες, πριν από τις ζώνες· τα πλήκτρα 1…9 ανακαλούν τις πρώτες εννέα. Ο στόχος είναι αζιμούθιο σε μοίρες ή locator (έως 10 χαρακτήρες).
+Parcheggia alla chiusura di YA-ROT	Στάθμευση κατά το κλείσιμο του YA-ROT
+Parcheggio automatico	Αυτόματη στάθμευση
+Dopo minuti di fermo (0 = mai)	Μετά από λεπτά αδράνειας (0 = ποτέ)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Όχι κατά την παρακολούθηση· η θέση στάθμευσης επιλέγεται στο Περιστροφέας ή στην καθοδηγούμενη βαθμονόμηση
+Taratura guidata…	Καθοδηγούμενη βαθμονόμηση…
+Invia la posizione dell'antenna a N1MM Logger+	Αποστολή της θέσης της κεραίας στο N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ και προς τις δύο κατευθύνσεις
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	Το N1MM ελέγχει το YA-ROT στη θύρα των Ρυθμίσεων › UDP και FT8· εδώ το YA-ROT στέλνει πίσω κάθε δευτερόλεπτο το αζιμούθιο που διαβάστηκε, όπως ο διακομιστής περιστροφέων του N1MM (προεπιλεγμένη θύρα 13010).
+Indirizzo e porta	Διεύθυνση και θύρα
+Nome del rotore in N1MM	Όνομα του περιστροφέα στο N1MM
+Mappa grande e monitor 4K	Μεγάλος χάρτης και οθόνες 4K
+Grandezza delle scritte (×)	Μέγεθος κειμένου (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = αυτόματο· το κείμενο ήδη μεγαλώνει με το παράθυρο, εδώ προστίθεται συντελεστής από 0.7 έως 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Διεύθυνση της λίστας (κενή = IARU Περιοχή 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Οι προσωπικοί φάροι προστίθενται στο Dati/beacon-personali.csv (διακριτικό;MHz;locator;σημειώσεις) ή με «Εισαγωγή αρχείου…» στο παράθυρο φάρων.
+Apri la finestra dei beacon	Άνοιγμα του παραθύρου φάρων
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Ίδιες πηγές με το LIVETROPOVHF και το MSHV-IC8TEM: WSJT-X Improved, CALL3 EME του W7GJ, grid_data.bin του JTDX, συν τις εγγραφές του προηγούμενου αρχείου. Οι χειροκίνητες εγγραφές και τα μπλοκ LIVETROPOVHF/NBMODES μένουν επάνω. Μπορείτε να χρησιμοποιήσετε το CALL3.TXT του LIVETROPOVHF γράφοντας εδώ τη διαδρομή του.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Προεπιλογή: ομάδα «amateur» της CelesTrak· οι συχνότητες προέρχονται από τη SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Αναζήτηση νέων εκδόσεων αυτόματα και ειδοποίηση
+Aggiornamento	Ενημέρωση
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Εγκατεστημένη έκδοση: {0}. Στα Windows το νέο πρόγραμμα εγκατάστασης λαμβάνεται, ελέγχεται με αποτύπωμα και ψηφιακή υπογραφή και εγκαθίσταται μετά την επιβεβαίωσή σας· ρυθμίσεις και δεδομένα διατηρούνται.
+Controlla adesso	Έλεγχος τώρα
+Pagina dei download	Σελίδα λήψεων
+Tutti i file stanno in {0} (mai in AppData).	Όλα τα αρχεία βρίσκονται στο {0} (ποτέ στο AppData).
+Apri il file di log	Άνοιγμα του αρχείου καταγραφής
+Dati/log, un file al giorno	Dati/log, ένα αρχείο την ημέρα
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Τελευταία μηνύματα (τα νεότερα επάνω)· το πλήρες ημερολόγιο είναι στο Dati/registro.txt.
+Striscia orizzontale	Οριζόντια λωρίδα
+Striscia verticale	Κάθετη λωρίδα
+Finestra con la mappa	Παράθυρο με χάρτη
+Nessuna	Καμία
+Orizzontale	Οριζόντια
+Le più popolose (di serie)	Οι πολυπληθέστερες (προεπιλογή)
+Elenco completo di capitali e città (per es. 50 MHz)	Πλήρης λίστα πρωτευουσών και πόλεων (π.χ. 50 MHz)
+Le mie zone (spunta qui sotto)	Οι ζώνες μου (τσεκάρετε παρακάτω)
+Sud passante (fine corsa a Nord, di serie)	Μέσω νότου (τερματικό στον Βορρά, προεπιλογή)
+Nord passante (fine corsa a Sud)	Μέσω βορρά (τερματικό στον Νότο)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Κέντρο του χάρτη και σημείο από το οποίο υπολογίζονται αζιμούθιο, Σελήνη, Ήλιος και δορυφόροι. Με 10 χαρακτήρες η θέση έχει ακρίβεια περίπου 20 m: χρήσιμο για τη στρέψη πιάτων
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Υψόμετρο εδάφους από το Copernicus DEM GLO-90 (ESA, 90 m) μέσω Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Ύψος της κεραίας (ηλεκτρικό κέντρο) πάνω από το έδαφος
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	κεραία σε {0:0} m πάνω από τη θάλασσα, γραμμένο με το χέρι: ισχύει αυτή η τιμή (για Σελήνη και δορυφόρους)
+Posizione e antenna	Θέση και κεραία
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Γράψτε το locator σας: το πρόγραμμα διαβάζει το υψόμετρο του εδάφους στο QTH σας από το Copernicus DEM. Μετά δηλώστε σε τι ύψος πάνω από το έδαφος είναι η κεραία.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Περιστροφείς μίας στροφής (360°): με τερματικό στον Νότο («μέσω βορρά») από 283° σε 87° περνά από τον Βορρά
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Οι άλλες λεπτομέρειες (ID, ύψος, rotctld, όρια) βρίσκονται στις Ρυθμίσεις › Περιστροφέας.
+Aspetto	Εμφάνιση
+Taratura del rotore	Βαθμονόμηση του περιστροφέα
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Κανένας φάρος: ανοίξτε «Φάροι» για λήψη της λίστας ή αλλαγή φίλτρων
+Nessuna città: attivale in Impostazioni › Zone	Καμία πόλη: ενεργοποιήστε τις στις Ρυθμίσεις › Ζώνες
+Città	Πόλεις
+Imp.	Ρυθμ.
+Sposta la striscia sull'altro bordo dello schermo	Μετακίνηση της λωρίδας στην άλλη άκρη της οθόνης
+Finestra dei beacon (B)	Παράθυρο φάρων (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Νέα μνήμη: το σημείο που επιλέχθηκε στον χάρτη ή το τρέχον αζιμούθιο (δεξί κλικ σε μια μνήμη για αφαίρεση)
+Chiaro	Ανοιχτό
+Notte	Νύχτα
+Nero	Μαύρο
+Pastello azzurro	Παστέλ γαλάζιο
+Pastello arancione	Παστέλ πορτοκαλί
+Pastello acquamarina	Παστέλ ακουαμαρίνα
+Pastello verde	Παστέλ πράσινο
+Pastello rosa	Παστέλ ροζ
+Pastello lilla	Παστέλ λιλά
+Pastello indaco	Παστέλ λουλακί
+Pastello marrone	Παστέλ καφέ
+Scia meteorica	Ίχνος μετεωρίτη
+Chiaro (IP-TRX-CTRL)	Ανοιχτό (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Νύχτα (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Μαύρο (IP-TRX-CTRL)
+Blu	Μπλε
+Viola	Βιολετί
+Verde	Πράσινο
+Notte rossa (shack)	Κόκκινη νύχτα (shack)
+Notte attenuata	Χαμηλωμένη νύχτα
+Finestra dei beacon…	Παράθυρο φάρων…
+Nascondi la striscia	Απόκρυψη της λωρίδας
+Mostra la striscia	Εμφάνιση της λωρίδας
+Impostazioni…	Ρυθμίσεις…
+aggiornamento	ενημέρωση
+nessuno per ora	κανένα ακόμη

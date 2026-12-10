@@ -199,3 +199,262 @@ Misure di serie della striscia	Розмір смуги за замовчуван
 Chiudi YA-ROT	Закрити YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Горизонтальна смуга: висота і ширина (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Висота від 80 до 260 px; ширина 0 = увесь екран. Можна також перетягувати краї смуги (подвійне клацання по краю — розмір за замовчуванням), а саму смугу переміщувати перетягуванням
+personali	особисті
+nessun beacon: premi «Aggiorna elenco»	маяків немає: натисніть «Оновити список»
+{0} beacon	маяків: {0}
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	сайт відповів {0}: відкрийте сторінку в браузері, збережіть її та скористайтеся «Імпорт файлу…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	на сторінці не розпізнано жодного маяка: вкажіть іншу адресу або імпортуйте файл
+{0} beacon scaricati	завантажено маяків: {0}
+Scarico l'elenco delle città (Natural Earth)…	Завантаження списку міст (Natural Earth)…
+Elenco delle città non disponibile: {0}	Список міст недоступний: {0}
+rotctld: collegato {0}	rotctld: під'єднано {0}
+rotctld: scollegato {0}	rotctld: від'єднано {0}
+spento durante le prove automatiche	вимкнено під час автоматичних перевірок
+lo controlla la prima istanza di YA-ROT	перевіряє перший екземпляр YA-ROT
+aggiornamento automatico spento nelle impostazioni	автоматичне оновлення вимкнено в налаштуваннях
+hai già l'ultima versione ({0})	у вас уже найновіша версія ({0})
+aggiornato: l'ultima versione è la {0} ({1})	оновлено: найновіша версія {0} ({1})
+versione {0} disponibile su {1}	версія {0} доступна на {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	версія {0}: немає хешу або підпису пакета, не встановлюється
+scarico la versione {0} ({1})	завантаження версії {0} ({1})
+pacchetto troppo grande, non si scarica	пакет завеликий, не завантажується
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	версія {0}: хеш SHA-256 не збігається, пакет відкинуто
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	версія {0}: НЕДІЙСНИЙ ПІДПИС, пакет відкинуто
+versione {0} scaricata e controllata (firma valida): pronta da installare	версію {0} завантажено й перевірено (підпис дійсний): готова до встановлення
+controllo non riuscito: {0}	перевірка не вдалася: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub не відповідає ({0}): повтор о {1}
+il setup scaricato è cambiato: scartato	завантажений інсталятор змінився: відкинуто
+aggiornato da {0} a {1} il {2}	оновлено з {0} до {1} {2}
+installazione avviata: {0}	встановлення запущено: {0}
+il setup non è partito: {0}	інсталятор не запустився: {0}
+riavvio non riuscito: {0}	перезапуск не вдався: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	версію {0} встановлено: YA-ROT закриється й відкриється знову
+installazione della {0} non riuscita, rimessa la {1}: {2}	встановлення {0} не вдалося, відновлено {1}: {2}
+Europa	Європа
+Nord America	Північна Америка
+Sud America	Південна Америка
+Africa	Африка
+Asia	Азія
+Oceania	Океанія
+nord passante	через північ
+Raggio {0} km (rotellina)	Радіус {0} км (коліщатко миші)
+Beacon	Маяки
+Cerca nominativo o locatore	Пошук позивного або локатора
+solo raggiungibili	лише досяжні
+entro	у межах
+Aggiorna elenco	Оновити список
+scarico l'elenco…	завантаження списку…
+elenco non scaricato	список не завантажено
+Importa file…	Імпорт файлу…
+Importa beacon (CSV, testo o pagina HTML)	Імпорт маяків (CSV, текст або HTML-сторінка)
+{0} beacon importati nei personali	імпортовано маяків до особистого списку: {0}
+elenco IARU Regione 1, 50 MHz … 47 GHz	список IARU Регіон 1, 50 МГц … 47 ГГц
+Bande	Діапазони
+Punta	Навести
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Список порожній: натисніть «Оновити список» або імпортуйте файл.
+Nessun beacon con questi filtri.	Немає маяків із такими фільтрами.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Клацніть маяк на карті або в списку; «Навести» повертає антену.
+orizzonte	горизонт
+dietro l'orizzonte o oltre la portata tipica	за горизонтом або далі звичайної дальності
+Locatore	Локатор
+Oriz.	Гор.
+taratura del rotore	калібрування поворотного пристрою
+Calcola	Обчислити
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Поворотний пристрій не читає положення: під'єднайте його (потрібен контролер, що відповідає).
+Il Sole è sotto l'orizzonte	Сонце під горизонтом
+La Luna è sotto l'orizzonte	Місяць під горизонтом
+Scrivi il riferimento (locatore o azimut)	Введіть орієнтир (локатор або азимут)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Орієнтир {0:0.0}° · прочитано {1:0.0}° · запропонована поправка {2:+0.0;-0.0;0.0}° (зараз {3:+0.0;-0.0;0.0}°)
+Applica	Застосувати
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Поправку азимута збережено: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Справжня північ
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Наведіть антену точно на орієнтир (максимум сигналу маяка, тінь або сонячний шум для Сонця), потім натисніть «Обчислити».
+Riferimento	Орієнтир
+Escursione in uso: {0:0}…{1:0}°	Діапазон повороту, що використовується: {0:0}…{1:0}°
+2. Fondi corsa	2. Кінцеві упори
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Доведіть пристрій до упору кнопками контролера й прочитайте азимут вище; якщо справжній діапазон інший, впишіть його в Налаштування › Межі й горизонт, знявши позначку «Діапазон із драйвера».
+Apri i limiti	Відкрити межі
+Parcheggio attuale: {0:0.0}°	Поточне положення паркування: {0:0.0}°
+3. Parcheggio	3. Паркування
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Положення, в якому антена лишається, коли не використовується (вітер, ніч, закриття програми).
+Usa la posizione attuale	Використати поточне положення
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Поворотний пристрій: прочитано {0:0.0}° · з поправкою {1:0.0}°
+Rotore: posizione non letta	Поворотний пристрій: положення не прочитано
+Azimut scritto	Введений азимут
+Rotori	Поворотні пристрої
+Memorie	Пам'ять
+È disponibile YA-ROT {0}	Доступна YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Завантажено й перевірено (підпис дійсний). Встановлення закриє YA-ROT і відкриє його оновленим; налаштування й дані збережуться.
+Installa adesso	Встановити зараз
+YA-ROT {0} installato	YA-ROT {0} встановлено
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT закриється й відкриється оновленим; налаштування й дані збережуться.
+Riavvia adesso	Перезапустити зараз
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	У цій системі оновлення виконується вручну: відкрийте сторінку завантажень.
+Apri la pagina	Відкрити сторінку
+az°	аз°
+el°	ел°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Нова комірка пам'яті: точка, вибрана на карті, або поточний азимут антени (правий клік по комірці — вилучити)
+Beacon…	Маяки…
+Beacon 50 MHz … 47 GHz (B)	Маяки 50 МГц … 47 ГГц (B)
+Taratura…	Калібрування…
+Taratura guidata del rotore (T)	Покрокове калібрування поворотного пристрою (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld слухає TCP-порт {0}
+(la 4533 la usa il rotore)	(4533 використовує поворотний пристрій)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Можна переміщати по екрану (той самий розмір, без прилипання до країв)
+Vuoi anche la finestra ancorata a lato dello schermo?	Потрібне ще вікно, закріплене біля краю екрана?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Компактна смуга завжди зверху з азимутом, зонами й пам'яттю; карта лишається головним вікном.
+Sì, verticale	Так, вертикальна
+Sì, orizzontale	Так, горизонтальна
+No, solo la mappa	Ні, лише карта
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Щоб створити комірку пам'яті, виберіть точку на карті або під'єднайте поворотний пристрій
+memoria aggiunta: ★ {0} ({1})	комірку додано: ★ {0} ({1})
+memoria tolta: ★ {0}	комірку вилучено: ★ {0}
+tasto destro: togli	правий клік: вилучити
+Togli la memoria «{0}»	Вилучити комірку «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Комірка «{0}»: введіть азимут або локатор
+parcheggio dopo {0} minuti di fermo	паркування після {0} хв простою
+Yagi 144	Yagi 144
+Dipolo 20 m	Диполь 20 м
+Verticale nord	Вертикал північ
+Verticale sud	Вертикал південь
+Blocco TX	Блокування TX
+Preamp 144	Передпідсилювач 144
+Memorie e altro	Пам'ять та інше
+auto {0}	авто {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Якщо її ввести, діє це значення, навіть якщо висота місцевості відома; порожньо = місцевість (Copernicus) + антена над землею
+Per i flussi indicativi delle radiosorgenti	Для орієнтовних потоків радіоджерел
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Бічне вікно вільно переміщується по екрану (той самий розмір, без прилипання до країв)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Смуги займають менше 15% екрана 1366×768 і завжди зверху
+Con la mappa, anche la finestra a lato	З картою також бічне вікно
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Лише в режимі «Вікно з картою»: смуга лишається відкритою поруч із картою
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = весь світ; змінюється й коліщатком миші на циферблаті
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Значок з азимутом в області сповіщень (Windows), області стану (Linux) або рядку меню (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	До 4 антен на одному поворотному пристрої. Зсув — кут, на який антену повернуто відносно напрямку пристрою (0…359°): диполь, встановлений під 120° до яґі, має зсув 120. «Навести антеною» вибирає антену, яку наводять.
+Antenna 1 (riferimento del rotore)	Антена 1 (опора поворотного пристрою)
+Antenna {0}	Антена {0}
+offset°	зсув°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	З cty.dat (AD1C) за позивним; без позивного — за положенням локатора
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Розпізнано: {0}. Зони вашого континенту йдуть до регіонального ряду, інші — до DX; решта — до «Інші зони…».
+Mostra le città della mia nazione come pillole	Показувати міста моєї країни кнопками
+Automatica (dal locatore)	Автоматично (за локатором)
+Città della mia nazione	Міста моєї країни
+Quante (le più popolose)	Скільки (найбільш населені)
+Nazione	Країна
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Список міст (Natural Earth) завантажується під час першого використання.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Розпізнано за локатором: {0}. Міста ближче 25 км від станції не показуються.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = азимут; для кута місця B (Combi-Track) або E (окремий блок D)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 для моделей D, 10 для Combi-Track (десяті частки градуса)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib використовує 997; у коментарях драйвера згадано 977 (м'яка зупинка) і 999 (швидка): перевірте в посібнику контролера
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Протоколи переписано за драйверами Hamlib; з «rotctld» можна використовувати будь-який пристрій, який підтримує Hamlib
+Fine corsa	Кінцевий упор
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Однообертові пристрої (360°): з упором на півночі шлях від 283° до 87° проходить через південь; з упором на півдні («через північ») — через північ. Важливо для заборонених секторів і вибору шляху
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Справжній азимут = прочитаний + поправка (антену встановлено криво, північ пристрою зміщено)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Під час супроводу (Місяць, супутники, AirScout…) пристрій повертається лише тоді, коли відхилення перевищує ці значення
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Дві загальні конфігурації азимутальної карти, вибираються кнопками вгорі. Коліщатком миші змінюється радіус континентальної.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Висока деталізація (Natural Earth 1:10M, близько 25 МБ, завантажується один раз)
+Distanza dal centro al bordo della mappa	Відстань від центру до краю карти
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Поля (JN) або квадрати (JN70); квадрати малюються до радіуса близько 7000 км
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Діапазон із драйвера поворотного пристрою (як у Hamlib; з rotctld його повідомляє налаштований пристрій)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Географічні градуси від…до за годинниковою стрілкою. Команду в заборонений сектор або таку, що мала б його перетнути, відхиляється з попередженням.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Висоти з Copernicus DEM GLO-90 (ESA) через Open-Meteo, у радіусі 50 км, стандартна рефракція. Програма попереджає, коли ви наводите туди, де горизонт закритий, але не заважає повертати.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Повідомлення <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, запити AZ? і EL? (відповідь на порт+1): використовують багато апаратних журналів, трекерів і SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	В AirScout: Options › Track › UDP «AirScout» (порт 9872) або «Win-Test» (9871). YA-ROT супроводжує літаки й без пристрою кута місця
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: в Options › Track виберіть UDP-вихід «AirScout» або «Win-Test» та увімкніть tracking: YA-ROT повертає за азимутом і без модуля кута місця.
+Server rotctld (Hamlib)	Сервер rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Приймати й з інших комп'ютерів мережі
+Controllo esterno rotctld (TCP)	Зовнішнє керування через rotctld (TCP)
+Porta TCP	TCP-порт
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG та інші програми Hamlib бачать YA-ROT як пристрій rotctld: читають положення й керують ним
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	У Gpredict: Edit › Preferences › Interfaces › Rotators, хост localhost (або адреса цього комп'ютера), порт 4533. В інших програмах виберіть пристрій Hamlib «NET rotctl» (модель 2).
+Trovati: {0}	Знайдено: {0}
+nessuno per ora	поки жодного
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Щоб ділити порт з іншими програмами, використовуйте адресу multicast, наприклад 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Файли wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) шукаються автоматично в тимчасовій теці; для MSHV додайте тут шлях до його mshv_status.txt.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (мережа, як у PstRotator), UDP порт 12345, USB 9600 бод; Modbus для універсальних плат RTU/TCP
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, порт 80 (WEB) або 12345 (UDP); Modbus TCP: порт 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Дані вебсторінки плати (заводські admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Антена: реле вмикається, коли ви наводите цією антеною. Сектор: вмикається, коли азимут потрапляє в сектор. Діапазони: вмикається за частотою, прочитаною з програм FT8. TX: блокування передачі, поки пристрій обертається.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	по одній у рядку: назва ; азимут або локатор\nМіст M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Пам'ять напрямків
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Кнопки ★ на карті й у смугах, перед зонами; клавіші 1…9 викликають перші дев'ять. Ціль — азимут у градусах або локатор (до 10 знаків).
+Parcheggia alla chiusura di YA-ROT	Паркувати під час закриття YA-ROT
+Parcheggio automatico	Автоматичне паркування
+Dopo minuti di fermo (0 = mai)	Через хвилини простою (0 = ніколи)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Не під час супроводу; положення паркування вибирається в розділі Поворотний пристрій або в покроковому калібруванні
+Taratura guidata…	Покрокове калібрування…
+Invia la posizione dell'antenna a N1MM Logger+	Передавати положення антени до N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ в обидва боки
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM керує YA-ROT через порт з Налаштування › UDP і FT8; тут YA-ROT щосекунди повертає прочитаний азимут, як сервер поворотних пристроїв N1MM (типовий порт 13010).
+Indirizzo e porta	Адреса й порт
+Nome del rotore in N1MM	Назва пристрою в N1MM
+Mappa grande e monitor 4K	Велика карта й монітори 4K
+Grandezza delle scritte (×)	Розмір тексту (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = автоматично; текст і так росте разом із вікном, тут додається множник від 0.7 до 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Адреса списку (порожньо = IARU Регіон 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Особисті маяки додаються в Dati/beacon-personali.csv (позивний;МГц;локатор;примітки) або через «Імпорт файлу…» у вікні маяків.
+Apri la finestra dei beacon	Відкрити вікно маяків
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Ті самі джерела, що й у LIVETROPOVHF та MSHV-IC8TEM: WSJT-X Improved, CALL3 EME від W7GJ, grid_data.bin із JTDX, а також записи попереднього файлу. Ручні записи й блоки LIVETROPOVHF/NBMODES лишаються вгорі. Можна використати CALL3.TXT від LIVETROPOVHF, вказавши тут його шлях.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Типово: група «amateur» CelesTrak; частоти беруться із SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Самостійно перевіряти нові версії й повідомляти мене
+Aggiornamento	Оновлення
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Встановлена версія: {0}. У Windows новий інсталятор завантажується, перевіряється хешем і цифровим підписом та встановлюється після вашого підтвердження; налаштування й дані зберігаються.
+Controlla adesso	Перевірити зараз
+Pagina dei download	Сторінка завантажень
+Tutti i file stanno in {0} (mai in AppData).	Усі файли містяться в {0} (ніколи в AppData).
+Apri il file di log	Відкрити файл журналу
+Dati/log, un file al giorno	Dati/log, один файл на день
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Останні повідомлення (нові вгорі); повний журнал — у Dati/registro.txt.
+Striscia orizzontale	Горизонтальна смуга
+Striscia verticale	Вертикальна смуга
+Finestra con la mappa	Вікно з картою
+Nessuna	Немає
+Orizzontale	Горизонтальна
+Le più popolose (di serie)	Найбільш населені (типово)
+Elenco completo di capitali e città (per es. 50 MHz)	Повний список столиць і міст (наприклад, 50 МГц)
+Le mie zone (spunta qui sotto)	Мої зони (позначте нижче)
+Sud passante (fine corsa a Nord, di serie)	Через південь (упор на півночі, типово)
+Nord passante (fine corsa a Sud)	Через північ (упор на півдні)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Центр карти й точка, від якої обчислюються азимут, Місяць, Сонце й супутники. З 10 знаками положення точне приблизно до 20 м: корисно для наведення тарілок
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Висота місцевості з Copernicus DEM GLO-90 (ESA, 90 м) через Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Висота антени (електричного центру) над землею
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	антена на {0:0} м над рівнем моря, введено вручну: діє це значення (для Місяця й супутників)
+Posizione e antenna	Положення й антена
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Введіть свій локатор: програма прочитає висоту місцевості у вашому QTH з Copernicus DEM. Потім вкажіть, на якій висоті над землею розташована антена.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Однообертові пристрої (360°): з упором на півдні («через північ») шлях від 283° до 87° проходить через північ
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 бод. Інші подробиці (ID, кут місця, rotctld, межі) — у Налаштування › Поворотний пристрій.
+Aspetto	Вигляд
+Taratura del rotore	Калібрування поворотного пристрою
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Маяків немає: відкрийте «Маяки», щоб завантажити список або змінити фільтри
+Nessuna città: attivale in Impostazioni › Zone	Міст немає: увімкніть їх у Налаштування › Зони
+Città	Міста
+Imp.	Нал.
+Sposta la striscia sull'altro bordo dello schermo	Перемістити смугу до іншого краю екрана
+Finestra dei beacon (B)	Вікно маяків (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Нова комірка пам'яті: точка, вибрана на карті, або поточний азимут (правий клік по комірці — вилучити)
+Chiaro	Світла
+Notte	Ніч
+Nero	Чорна
+Pastello azzurro	Пастельна блакитна
+Pastello arancione	Пастельна помаранчева
+Pastello acquamarina	Пастельна аквамаринова
+Pastello verde	Пастельна зелена
+Pastello rosa	Пастельна рожева
+Pastello lilla	Пастельна бузкова
+Pastello indaco	Пастельна індиго
+Pastello marrone	Пастельна коричнева
+Scia meteorica	Метеорний слід
+Chiaro (IP-TRX-CTRL)	Світла (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Ніч (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Чорна (IP-TRX-CTRL)
+Blu	Синя
+Viola	Фіолетова
+Verde	Зелена
+Notte rossa (shack)	Червона ніч (shack)
+Notte attenuata	Приглушена ніч
+Finestra dei beacon…	Вікно маяків…
+Nascondi la striscia	Сховати смугу
+Mostra la striscia	Показати смугу
+Impostazioni…	Налаштування…
+aggiornamento	оновлення
+nessuno per ora	поки жодного

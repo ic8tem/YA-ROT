@@ -199,3 +199,262 @@ Misure di serie della striscia	Numatytasis juostos dydis
 Chiudi YA-ROT	Uždaryti YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Horizontali juosta: aukštis ir plotis (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Aukštis 80–260 px; plotis 0 = visas ekranas. Galima keisti ir velkant juostos kraštus (dukart spustelėjus kraštą = numatytasis); juosta perkeliama ją velkant
+personali	asmeniniai
+nessun beacon: premi «Aggiorna elenco»	švyturių nėra: spauskite «Atnaujinti sąrašą»
+{0} beacon	{0} švyturiai
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	svetainė atsakė {0}: atidarykite puslapį naršyklėje, išsaugokite jį ir naudokite «Importuoti failą…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	puslapyje neatpažintas nė vienas švyturys: nurodykite kitą adresą arba importuokite failą
+{0} beacon scaricati	atsisiųsta švyturių: {0}
+Scarico l'elenco delle città (Natural Earth)…	Atsisiunčiamas miestų sąrašas (Natural Earth)…
+Elenco delle città non disponibile: {0}	Miestų sąrašas negalimas: {0}
+rotctld: collegato {0}	rotctld: prisijungta {0}
+rotctld: scollegato {0}	rotctld: atsijungta {0}
+spento durante le prove automatiche	išjungta automatinių bandymų metu
+lo controlla la prima istanza di YA-ROT	tai tikrina pirmasis YA-ROT egzempliorius
+aggiornamento automatico spento nelle impostazioni	automatinis atnaujinimas išjungtas nustatymuose
+hai già l'ultima versione ({0})	jau turite naujausią versiją ({0})
+aggiornato: l'ultima versione è la {0} ({1})	atnaujinta: naujausia versija yra {0} ({1})
+versione {0} disponibile su {1}	versija {0} pasiekiama {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	versija {0}: trūksta paketo maišos ar parašo, neįdiegiama
+scarico la versione {0} ({1})	atsisiunčiama versija {0} ({1})
+pacchetto troppo grande, non si scarica	paketas per didelis, neatsisiunčiamas
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	versija {0}: SHA-256 maiša skiriasi, paketas atmestas
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	versija {0}: NEGALIOJANTIS PARAŠAS, paketas atmestas
+versione {0} scaricata e controllata (firma valida): pronta da installare	versija {0} atsisiųsta ir patikrinta (parašas galioja): paruošta diegti
+controllo non riuscito: {0}	patikrinti nepavyko: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub neatsako ({0}): bandysiu vėl {1}
+il setup scaricato è cambiato: scartato	atsisiųsta diegimo programa pasikeitė: atmesta
+aggiornato da {0} a {1} il {2}	atnaujinta iš {0} į {1} {2}
+installazione avviata: {0}	diegimas pradėtas: {0}
+il setup non è partito: {0}	diegimo programa nepasileido: {0}
+riavvio non riuscito: {0}	paleisti iš naujo nepavyko: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	versija {0} įdiegta: YA-ROT užsidaro ir atsidaro iš naujo
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} įdiegti nepavyko, atkurta {1}: {2}
+Europa	Europa
+Nord America	Šiaurės Amerika
+Sud America	Pietų Amerika
+Africa	Afrika
+Asia	Azija
+Oceania	Okeanija
+nord passante	per šiaurę
+Raggio {0} km (rotellina)	Spindulys {0} km (pelės ratukas)
+Beacon	Švyturiai
+Cerca nominativo o locatore	Ieškoti šaukinio ar lokatoriaus
+solo raggiungibili	tik pasiekiami
+entro	iki
+Aggiorna elenco	Atnaujinti sąrašą
+scarico l'elenco…	atsisiunčiamas sąrašas…
+elenco non scaricato	sąrašas neatsisiųstas
+Importa file…	Importuoti failą…
+Importa beacon (CSV, testo o pagina HTML)	Importuoti švyturius (CSV, tekstas ar HTML puslapis)
+{0} beacon importati nei personali	{0} švyturiai importuoti į asmeninį sąrašą
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 1 regiono sąrašas, 50 MHz … 47 GHz
+Bande	Diapazonai
+Punta	Nukreipti
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Sąrašas tuščias: spauskite «Atnaujinti sąrašą» arba importuokite failą.
+Nessun beacon con questi filtri.	Su šiais filtrais švyturių nėra.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Spustelėkite švyturį žemėlapyje ar sąraše; «Nukreipti» pasuka anteną.
+orizzonte	horizontas
+dietro l'orizzonte o oltre la portata tipica	už horizonto arba toliau nei įprastas nuotolis
+Locatore	Lokatorius
+Oriz.	Hor.
+taratura del rotore	rotoriaus kalibravimas
+Calcola	Apskaičiuoti
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotorius nenuskaito savo padėties: prijunkite jį (reikia atsakančio valdiklio).
+Il Sole è sotto l'orizzonte	Saulė po horizontu
+La Luna è sotto l'orizzonte	Mėnulis po horizontu
+Scrivi il riferimento (locatore o azimut)	Įveskite atskaitos tašką (lokatorių arba azimutą)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Atskaita {0:0.0}° · nuskaityta {1:0.0}° · siūloma pataisa {2:+0.0;-0.0;0.0}° (dabar {3:+0.0;-0.0;0.0}°)
+Applica	Taikyti
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimuto pataisa išsaugota: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Tikroji šiaurė
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Nukreipkite anteną tiksliai į atskaitos tašką (švyturio signalo maksimumas, Saulės šešėlis ar Saulės triukšmas), tada spauskite «Apskaičiuoti».
+Riferimento	Atskaita
+Escursione in uso: {0:0}…{1:0}°	Naudojamas sukimosi diapazonas: {0:0}…{1:0}°
+2. Fondi corsa	2. Galiniai ribotuvai
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Valdiklio mygtukais nusukite rotorių iki galinio ribotuvo ir perskaitykite azimutą viršuje; jei tikrasis diapazonas kitoks, įrašykite jį skiltyje Nustatymai › Ribos ir horizontas, nuėmę žymę «Diapazonas iš tvarkyklės».
+Apri i limiti	Atidaryti ribas
+Parcheggio attuale: {0:0.0}°	Dabartinė parkavimo padėtis: {0:0.0}°
+3. Parcheggio	3. Parkavimas
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Padėtis, kurioje antena lieka, kai jos nenaudojate (vėjas, naktis, programos uždarymas).
+Usa la posizione attuale	Naudoti dabartinę padėtį
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotorius: nuskaityta {0:0.0}° · su pataisa {1:0.0}°
+Rotore: posizione non letta	Rotorius: padėtis nenuskaityta
+Azimut scritto	Įvestas azimutas
+Rotori	Rotoriai
+Memorie	Atmintys
+È disponibile YA-ROT {0}	Galima YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Atsisiųsta ir patikrinta (parašas galioja). Diegimas uždaro YA-ROT ir atidaro jį atnaujintą; nustatymai ir duomenys išlieka.
+Installa adesso	Įdiegti dabar
+YA-ROT {0} installato	YA-ROT {0} įdiegta
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT užsidaro ir atsidaro atnaujinta; nustatymai ir duomenys išlieka.
+Riavvia adesso	Paleisti iš naujo dabar
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Šioje sistemoje atnaujinama rankiniu būdu: atidarykite atsisiuntimų puslapį.
+Apri la pagina	Atidaryti puslapį
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nauja atmintis: žemėlapyje pasirinktas taškas arba dabartinis antenos azimutas (dešiniu pelės mygtuku ant atminties ją pašalinsite)
+Beacon…	Švyturiai…
+Beacon 50 MHz … 47 GHz (B)	Švyturiai 50 MHz … 47 GHz (B)
+Taratura…	Kalibravimas…
+Taratura guidata del rotore (T)	Rotoriaus kalibravimas su vedliu (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld klausosi TCP prievado {0}
+(la 4533 la usa il rotore)	(4533 naudoja rotorius)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Galima kilnoti ekrane (tas pats dydis, be prisitraukimo prie kraštų)
+Vuoi anche la finestra ancorata a lato dello schermo?	Ar norite ir lango, pritvirtinto ekrano šone?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Kompaktiška juosta visada viršuje su azimutu, zonomis ir atmintimis; žemėlapis lieka pagrindinis langas.
+Sì, verticale	Taip, vertikali
+Sì, orizzontale	Taip, horizontali
+No, solo la mappa	Ne, tik žemėlapis
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Norėdami sukurti atmintį, pasirinkite tašką žemėlapyje arba prijunkite rotorių
+memoria aggiunta: ★ {0} ({1})	atmintis pridėta: ★ {0} ({1})
+memoria tolta: ★ {0}	atmintis pašalinta: ★ {0}
+tasto destro: togli	dešinysis mygtukas: pašalinti
+Togli la memoria «{0}»	Pašalinti atmintį «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Atmintis «{0}»: įveskite azimutą arba lokatorių
+parcheggio dopo {0} minuti di fermo	parkavimas po {0} min. stovėjimo
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipolis 20 m
+Verticale nord	Vertikali šiaurė
+Verticale sud	Vertikali pietūs
+Blocco TX	TX blokavimas
+Preamp 144	Pirminis stiprintuvas 144
+Memorie e altro	Atmintys ir kita
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Jei ją įrašote, galioja ši reikšmė, net jei žemės aukštis žinomas; tuščia = žemė (Copernicus) + antena virš žemės
+Per i flussi indicativi delle radiosorgenti	Radijo šaltinių orientaciniams srautams
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Šoninis langas laisvai juda ekrane (tas pats dydis, be prisitraukimo prie kraštų)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Juostos užima mažiau nei 15% 1366×768 ekrano ir visada lieka viršuje
+Con la mappa, anche la finestra a lato	Su žemėlapiu ir šoninis langas
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Tik su rodiniu «Langas su žemėlapiu»: juosta lieka atidaryta šalia žemėlapio
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = visas pasaulis; keičiama ir pelės ratuku ant ciferblato
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Piktograma su azimutu pranešimų srityje (Windows), būsenos srityje (Linux) arba meniu juostoje (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Iki 4 antenų ant to paties rotoriaus. Poslinkis yra kampas, kuriuo antena pasukta rotoriaus krypties atžvilgiu (0…359°): dipolio, sumontuoto 120° nuo yagi, poslinkis 120. «Nukreipti su» pasirenka nukreipiamą anteną.
+Antenna 1 (riferimento del rotore)	Antena 1 (rotoriaus atskaita)
+Antenna {0}	Antena {0}
+offset°	poslinkis°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Iš cty.dat (AD1C) pagal šaukinį; be šaukinio pagal lokatoriaus padėtį
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Atpažinta: {0}. Jūsų žemyno zonos patenka į regioninę eilę, kitos – tarp DX; likusios – «Kitos zonos…».
+Mostra le città della mia nazione come pillole	Rodyti mano šalies miestus kaip mygtukus
+Automatica (dal locatore)	Automatiškai (pagal lokatorių)
+Città della mia nazione	Mano šalies miestai
+Quante (le più popolose)	Kiek (gausiausi)
+Nazione	Šalis
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Miestų sąrašas (Natural Earth) atsisiunčiamas pirmą kartą naudojant.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Atpažinta pagal lokatorių: {0}. Miestai arčiau nei 25 km nuo stoties nerodomi.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimutas; elevacijai B (Combi-Track) arba E (atskiras D blokas)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 D modeliams, 10 Combi-Track (laipsnio dešimtosios)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib naudoja 997; tvarkyklės komentaruose minimi 977 (švelnus sustojimas) ir 999 (greitas): patikrinkite valdiklio vadove
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokolai perrašyti iš Hamlib tvarkyklių; su «rotctld» galima naudoti bet kurį Hamlib palaikomą rotorių
+Fine corsa	Galinis ribotuvas
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Vieno apsisukimo rotoriai (360°): kai galinis ribotuvas šiaurėje, kelias iš 283° į 87° eina per pietus; kai ribotuvas pietuose («per šiaurę») – per šiaurę. Svarbu draudžiamiems sektoriams ir pasirinktam keliui
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Tikrasis azimutas = nuskaitytas + pataisa (kreivai sumontuota antena, pasislinkusi rotoriaus šiaurė)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Sekant (Mėnulis, palydovai, AirScout…) rotorius juda tik tada, kai nuokrypis viršija šias reikšmes
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Dvi bendros azimutinio žemėlapio konfigūracijos, pasirenkamos viršutiniais mygtukais. Pelės ratuku keičiamas žemyninio žemėlapio spindulys.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Didelis detalumas (Natural Earth 1:10M, apie 25 MB, atsisiunčiama vieną kartą)
+Distanza dal centro al bordo della mappa	Atstumas nuo centro iki žemėlapio krašto
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Laukai (JN) arba kvadratai (JN70); kvadratai piešiami iki maždaug 7000 km spindulio
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Diapazonas iš rotoriaus tvarkyklės (kaip Hamlib; su rotctld jį nurodo sukonfigūruotas rotorius)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geografiniai laipsniai nuo…iki pagal laikrodžio rodyklę. Komanda į draudžiamą sektorių arba tokia, kuri turėtų jį kirsti, atmetama su įspėjimu.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Aukščiai iš Copernicus DEM GLO-90 (ESA) per Open-Meteo, iki 50 km, standartinė refrakcija. Programa įspėja, kai nukreipiate ten, kur horizontas uždengtas, bet netrukdo sukti.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Pranešimai <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, užklausos AZ? ir EL? (atsakymas prievadu+1): naudoja daugelis žurnalų programų, sekiklių ir SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout: Options › Track › UDP «AirScout» (prievadas 9872) arba «Win-Test» (9871). YA-ROT seka lėktuvus ir be elevacijos rotoriaus
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: skiltyje Options › Track pasirinkite UDP išvestį «AirScout» arba «Win-Test» ir įjunkite tracking: YA-ROT suka azimutu ir be elevacijos modulio.
+Server rotctld (Hamlib)	rotctld serveris (Hamlib)
+Accetta anche dagli altri PC della rete	Priimti ir iš kitų tinklo kompiuterių
+Controllo esterno rotctld (TCP)	Išorinis valdymas per rotctld (TCP)
+Porta TCP	TCP prievadas
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG ir kitos Hamlib programos mato YA-ROT kaip rotctld rotorių: jos nuskaito padėtį ir jį valdo
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict: Edit › Preferences › Interfaces › Rotators, serveris localhost (arba šio kompiuterio adresas), prievadas 4533. Kitose programose pasirinkite Hamlib rotorių «NET rotctl» (modelis 2).
+Trovati: {0}	Rasta: {0}
+nessuno per ora	kol kas nė vieno
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Norėdami dalytis prievadu su kitomis programomis, naudokite multicast adresą, pavyzdžiui, 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Failai wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) automatiškai ieškomi laikinajame aplanke; MSHV atveju čia pridėkite jo mshv_status.txt kelią.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (tinklas, kaip PstRotator), UDP prievadas 12345, USB 9600 bodų; Modbus bendroms RTU/TCP plokštėms
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, prievadas 80 (WEB) arba 12345 (UDP); Modbus TCP: prievadas 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Plokštės tinklalapio duomenys (gamykloje admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antena: relė įsijungia, kai nukreipiate ta antena. Sektorius: įsijungia, kai azimutas patenka į sektorių. Diapazonai: įsijungia pagal dažnį, nuskaitytą iš FT8 programų. TX: siuntimo blokavimas, kol rotorius sukasi.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	po vieną eilutėje: pavadinimas ; azimutas arba lokatorius\nM. Faito tiltas ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Nukreipimo atmintys
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★ mygtukai žemėlapyje ir juostose prieš zonas; klavišai 1…9 iškviečia pirmąsias devynias. Tikslas yra azimutas laipsniais arba lokatorius (iki 10 simbolių).
+Parcheggia alla chiusura di YA-ROT	Parkuoti uždarant YA-ROT
+Parcheggio automatico	Automatinis parkavimas
+Dopo minuti di fermo (0 = mai)	Po stovėjimo minučių (0 = niekada)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Ne sekimo metu; parkavimo padėtis pasirenkama skiltyje Rotorius arba kalibravimo vedlyje
+Taratura guidata…	Kalibravimas su vedliu…
+Invia la posizione dell'antenna a N1MM Logger+	Siųsti antenos padėtį į N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ abiem kryptimis
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM valdo YA-ROT prievadu iš Nustatymai › UDP ir FT8; čia YA-ROT kas sekundę grąžina nuskaitytą azimutą, kaip N1MM rotorių serveris (numatytasis prievadas 13010).
+Indirizzo e porta	Adresas ir prievadas
+Nome del rotore in N1MM	Rotoriaus pavadinimas N1MM
+Mappa grande e monitor 4K	Didelis žemėlapis ir 4K monitoriai
+Grandezza delle scritte (×)	Teksto dydis (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automatiškai; tekstas jau didėja kartu su langu, čia pridedamas koeficientas nuo 0.7 iki 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Sąrašo adresas (tuščias = IARU 1 regionas)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Asmeniniai švyturiai pridedami faile Dati/beacon-personali.csv (šaukinys;MHz;lokatorius;pastabos) arba švyturių lange per «Importuoti failą…».
+Apri la finestra dei beacon	Atidaryti švyturių langą
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Tie patys šaltiniai kaip LIVETROPOVHF ir MSHV-IC8TEM: WSJT-X Improved, W7GJ EME CALL3, JTDX grid_data.bin, taip pat ankstesnio failo įrašai. Rankiniai įrašai ir LIVETROPOVHF/NBMODES blokai lieka viršuje. LIVETROPOVHF CALL3.TXT galite naudoti, įrašę čia jo kelią.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Numatyta: CelesTrak grupė «amateur»; dažniai imami iš SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Pačiam ieškoti naujų versijų ir pranešti man
+Aggiornamento	Atnaujinimas
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Įdiegta versija: {0}. Windows sistemoje nauja diegimo programa atsisiunčiama, patikrinama maiša ir skaitmeniniu parašu ir įdiegiama jums patvirtinus; nustatymai ir duomenys išlieka.
+Controlla adesso	Tikrinti dabar
+Pagina dei download	Atsisiuntimų puslapis
+Tutti i file stanno in {0} (mai in AppData).	Visi failai yra {0} (niekada AppData).
+Apri il file di log	Atidaryti žurnalo failą
+Dati/log, un file al giorno	Dati/log, vienas failas per dieną
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Paskutiniai pranešimai (naujausi viršuje); visas žurnalas yra Dati/registro.txt.
+Striscia orizzontale	Horizontali juosta
+Striscia verticale	Vertikali juosta
+Finestra con la mappa	Langas su žemėlapiu
+Nessuna	Nėra
+Orizzontale	Horizontali
+Le più popolose (di serie)	Gausiausi (numatyta)
+Elenco completo di capitali e città (per es. 50 MHz)	Visas sostinių ir miestų sąrašas (pvz., 50 MHz)
+Le mie zone (spunta qui sotto)	Mano zonos (pažymėkite žemiau)
+Sud passante (fine corsa a Nord, di serie)	Per pietus (ribotuvas šiaurėje, numatyta)
+Nord passante (fine corsa a Sud)	Per šiaurę (ribotuvas pietuose)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Žemėlapio centras ir taškas, nuo kurio skaičiuojami azimutas, Mėnulis, Saulė ir palydovai. Su 10 simbolių padėtis tiksli iki maždaug 20 m: naudinga nukreipiant parabolines antenas
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Žemės aukštis iš Copernicus DEM GLO-90 (ESA, 90 m) per Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Antenos (elektrinio centro) aukštis virš žemės
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antena {0:0} m virš jūros lygio, įvesta rankiniu būdu: galioja ši reikšmė (Mėnuliui ir palydovams)
+Posizione e antenna	Padėtis ir antena
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Įveskite savo lokatorių: programa nuskaito žemės aukštį jūsų QTH iš Copernicus DEM. Tada nurodykite, kaip aukštai virš žemės yra antena.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Vieno apsisukimo rotoriai (360°): kai ribotuvas pietuose («per šiaurę»), kelias iš 283° į 87° eina per šiaurę
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 bodų. Kitos detalės (ID, elevacija, rotctld, ribos) yra skiltyje Nustatymai › Rotorius.
+Aspetto	Išvaizda
+Taratura del rotore	Rotoriaus kalibravimas
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Švyturių nėra: atidarykite «Švyturiai», kad atsisiųstumėte sąrašą ar pakeistumėte filtrus
+Nessuna città: attivale in Impostazioni › Zone	Miestų nėra: įjunkite juos skiltyje Nustatymai › Zonos
+Città	Miestai
+Imp.	Nust.
+Sposta la striscia sull'altro bordo dello schermo	Perkelti juostą į kitą ekrano kraštą
+Finestra dei beacon (B)	Švyturių langas (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nauja atmintis: žemėlapyje pasirinktas taškas arba dabartinis azimutas (dešiniu pelės mygtuku ant atminties ją pašalinsite)
+Chiaro	Šviesi
+Notte	Naktis
+Nero	Juoda
+Pastello azzurro	Pastelinė žydra
+Pastello arancione	Pastelinė oranžinė
+Pastello acquamarina	Pastelinė akvamarino
+Pastello verde	Pastelinė žalia
+Pastello rosa	Pastelinė rožinė
+Pastello lilla	Pastelinė alyvinė
+Pastello indaco	Pastelinė indigo
+Pastello marrone	Pastelinė ruda
+Scia meteorica	Meteoro pėdsakas
+Chiaro (IP-TRX-CTRL)	Šviesi (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Naktis (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Juoda (IP-TRX-CTRL)
+Blu	Mėlyna
+Viola	Violetinė
+Verde	Žalia
+Notte rossa (shack)	Raudona naktis (shack)
+Notte attenuata	Pritemdyta naktis
+Finestra dei beacon…	Švyturių langas…
+Nascondi la striscia	Slėpti juostą
+Mostra la striscia	Rodyti juostą
+Impostazioni…	Nustatymai…
+aggiornamento	atnaujinimas
+nessuno per ora	kol kas nė vieno

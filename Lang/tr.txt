@@ -199,3 +199,262 @@ Misure di serie della striscia	Şeridin varsayılan boyutu
 Chiudi YA-ROT	YA-ROT'u kapat
 Striscia orizzontale: altezza e larghezza (px)	Yatay şerit: yükseklik ve genişlik (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Yükseklik 80–260 px; genişlik 0 = tüm ekran. Şeridin kenarlarını sürükleyerek de ayarlanır (kenara çift tık = varsayılan boyut); şerit sürüklenerek taşınır
+personali	kişisel
+nessun beacon: premi «Aggiorna elenco»	işaret vericisi yok: «Listeyi güncelle»ye basın
+{0} beacon	{0} işaret verici
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	site {0} yanıtını verdi: sayfayı tarayıcıda açın, kaydedin ve «Dosya içe aktar…» kullanın
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	sayfada işaret verici tanınmadı: başka bir adres girin veya bir dosya içe aktarın
+{0} beacon scaricati	{0} işaret verici indirildi
+Scarico l'elenco delle città (Natural Earth)…	Şehir listesi indiriliyor (Natural Earth)…
+Elenco delle città non disponibile: {0}	Şehir listesi kullanılamıyor: {0}
+rotctld: collegato {0}	rotctld: bağlandı {0}
+rotctld: scollegato {0}	rotctld: bağlantı kesildi {0}
+spento durante le prove automatiche	otomatik testler sırasında kapalı
+lo controlla la prima istanza di YA-ROT	bunu YA-ROT'un ilk örneği denetler
+aggiornamento automatico spento nelle impostazioni	otomatik güncelleme ayarlarda kapatıldı
+hai già l'ultima versione ({0})	zaten en son sürüme sahipsiniz ({0})
+aggiornato: l'ultima versione è la {0} ({1})	güncel: en son sürüm {0} ({1})
+versione {0} disponibile su {1}	{0} sürümü {1} üzerinde mevcut
+versione {0}: mancano impronta o firma del pacchetto, non si installa	{0} sürümü: paketin özeti veya imzası eksik, kurulmuyor
+scarico la versione {0} ({1})	{0} sürümü indiriliyor ({1})
+pacchetto troppo grande, non si scarica	paket çok büyük, indirilmiyor
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	{0} sürümü: SHA-256 özeti farklı, paket atıldı
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	{0} sürümü: İMZA GEÇERSİZ, paket atıldı
+versione {0} scaricata e controllata (firma valida): pronta da installare	{0} sürümü indirildi ve denetlendi (imza geçerli): kuruluma hazır
+controllo non riuscito: {0}	denetim başarısız: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub yanıt vermiyor ({0}): {1} saatinde yeniden denenecek
+il setup scaricato è cambiato: scartato	indirilen kurulum dosyası değişmiş: atıldı
+aggiornato da {0} a {1} il {2}	{0} sürümünden {1} sürümüne güncellendi, {2}
+installazione avviata: {0}	kurulum başlatıldı: {0}
+il setup non è partito: {0}	kurulum başlamadı: {0}
+riavvio non riuscito: {0}	yeniden başlatma başarısız: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	{0} sürümü kuruldu: YA-ROT kapanıp yeniden açılır
+installazione della {0} non riuscita, rimessa la {1}: {2}	{0} kurulumu başarısız, {1} geri yüklendi: {2}
+Europa	Avrupa
+Nord America	Kuzey Amerika
+Sud America	Güney Amerika
+Africa	Afrika
+Asia	Asya
+Oceania	Okyanusya
+nord passante	kuzeyden geçiş
+Raggio {0} km (rotellina)	Yarıçap {0} km (fare tekerleği)
+Beacon	İşaret vericiler
+Cerca nominativo o locatore	Çağrı işareti veya lokatör ara
+solo raggiungibili	yalnızca erişilebilir
+entro	en fazla
+Aggiorna elenco	Listeyi güncelle
+scarico l'elenco…	liste indiriliyor…
+elenco non scaricato	liste indirilmedi
+Importa file…	Dosya içe aktar…
+Importa beacon (CSV, testo o pagina HTML)	İşaret vericileri içe aktar (CSV, metin veya HTML sayfası)
+{0} beacon importati nei personali	kişisel listeye {0} işaret verici aktarıldı
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 1. Bölge listesi, 50 MHz … 47 GHz
+Bande	Bantlar
+Punta	Yönlendir
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Liste boş: «Listeyi güncelle»ye basın veya bir dosya içe aktarın.
+Nessun beacon con questi filtri.	Bu filtrelerle işaret verici yok.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Haritada veya listede bir işaret vericiye tıklayın; «Yönlendir» anteni çevirir.
+orizzonte	ufuk
+dietro l'orizzonte o oltre la portata tipica	ufkun ötesinde veya olağan menzilin dışında
+Locatore	Lokatör
+Oriz.	Ufuk
+taratura del rotore	rotorun kalibrasyonu
+Calcola	Hesapla
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotor konumunu okumuyor: bağlayın (yanıt veren bir kontrol ünitesi gerekir).
+Il Sole è sotto l'orizzonte	Güneş ufkun altında
+La Luna è sotto l'orizzonte	Ay ufkun altında
+Scrivi il riferimento (locatore o azimut)	Referansı girin (lokatör veya azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Referans {0:0.0}° · okunan {1:0.0}° · önerilen düzeltme {2:+0.0;-0.0;0.0}° (şu an {3:+0.0;-0.0;0.0}°)
+Applica	Uygula
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimut düzeltmesi kaydedildi: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Coğrafi kuzey
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Anteni tam olarak referansa yöneltin (işaret vericide sinyal tepesi, Güneş için gölge veya güneş gürültüsü), sonra «Hesapla»ya basın.
+Riferimento	Referans
+Escursione in uso: {0:0}…{1:0}°	Kullanılan dönüş aralığı: {0:0}…{1:0}°
+2. Fondi corsa	2. Son durdurucular
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Rotoru kontrol ünitesinin düğmeleriyle bir son durdurucuya getirin ve yukarıdaki azimutu okuyun; gerçek aralık farklıysa, «Aralık sürücüden» işaretini kaldırarak Ayarlar › Sınırlar ve ufuk bölümüne yazın.
+Apri i limiti	Sınırları aç
+Parcheggio attuale: {0:0.0}°	Geçerli park konumu: {0:0.0}°
+3. Parcheggio	3. Park
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Antenin kullanılmadığında kaldığı konum (rüzgâr, gece, programın kapanması).
+Usa la posizione attuale	Geçerli konumu kullan
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: okunan {0:0.0}° · düzeltmeyle {1:0.0}°
+Rotore: posizione non letta	Rotor: konum okunmadı
+Azimut scritto	Girilen azimut
+Rotori	Rotorlar
+Memorie	Bellekler
+È disponibile YA-ROT {0}	YA-ROT {0} kullanılabilir
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	İndirildi ve denetlendi (imza geçerli). Kurulum YA-ROT'u kapatır ve güncellenmiş olarak yeniden açar; ayarlar ve veriler korunur.
+Installa adesso	Şimdi kur
+YA-ROT {0} installato	YA-ROT {0} kuruldu
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT kapanır ve güncellenmiş olarak yeniden açılır; ayarlar ve veriler korunur.
+Riavvia adesso	Şimdi yeniden başlat
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Bu sistemde güncelleme elle yapılır: indirme sayfasını açın.
+Apri la pagina	Sayfayı aç
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Yeni bellek: haritada seçilen nokta veya antenin geçerli azimutu (kaldırmak için belleğe sağ tıklayın)
+Beacon…	İşaret vericiler…
+Beacon 50 MHz … 47 GHz (B)	İşaret vericiler 50 MHz … 47 GHz (B)
+Taratura…	Kalibrasyon…
+Taratura guidata del rotore (T)	Rotorun rehberli kalibrasyonu (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld {0} TCP portunu dinliyor
+(la 4533 la usa il rotore)	(4533'ü rotor kullanıyor)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Ekranda taşınabilir (aynı boyut, kenarlara yapışmadan)
+Vuoi anche la finestra ancorata a lato dello schermo?	Ekranın yanına sabitlenmiş pencereyi de ister misiniz?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Azimut, bölgeler ve belleklerle her zaman üstte duran kompakt bir şerit; harita ana pencere olarak kalır.
+Sì, verticale	Evet, dikey
+Sì, orizzontale	Evet, yatay
+No, solo la mappa	Hayır, yalnızca harita
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Bellek oluşturmak için haritada bir nokta seçin veya rotoru bağlayın
+memoria aggiunta: ★ {0} ({1})	bellek eklendi: ★ {0} ({1})
+memoria tolta: ★ {0}	bellek kaldırıldı: ★ {0}
+tasto destro: togli	sağ tık: kaldır
+Togli la memoria «{0}»	«{0}» belleğini kaldır
+Memoria «{0}»: scrivi un azimut o un locatore	«{0}» belleği: bir azimut veya lokatör girin
+parcheggio dopo {0} minuti di fermo	{0} dakika hareketsizlikten sonra park
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipol 20 m
+Verticale nord	Dikey kuzey
+Verticale sud	Dikey güney
+Blocco TX	TX engeli
+Preamp 144	Ön yükselteç 144
+Memorie e altro	Bellekler ve diğerleri
+auto {0}	otomatik {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Girerseniz, zemin yüksekliği bilinse bile bu değer geçerlidir; boş = zemin (Copernicus) + zemin üstündeki anten
+Per i flussi indicativi delle radiosorgenti	Radyo kaynaklarının yaklaşık akıları için
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Yan pencere ekranda serbestçe hareket eder (aynı boyut, kenarlara yapışmadan)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Şeritler 1366×768 bir ekranın %15'inden azını kaplar ve her zaman üstte kalır
+Con la mappa, anche la finestra a lato	Haritayla birlikte yan pencere de
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Yalnızca «Haritalı pencere» görünümüyle: şerit haritanın yanında açık kalır
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = tüm dünya; kadran üzerinde fare tekerleğiyle de değişir
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Azimutlu simge bildirim alanında (Windows), durum alanında (Linux) veya menü çubuğunda (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Aynı rotorda en fazla 4 anten. Kayma, antenin rotor yönüne göre döndürüldüğü açıdır (0…359°): yagiden 120° uzağa takılan bir dipolün kayması 120'dir. «Şununla yönlendir» yönlendirilecek anteni seçer.
+Antenna 1 (riferimento del rotore)	Anten 1 (rotor referansı)
+Antenna {0}	Anten {0}
+offset°	kayma°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	cty.dat'tan (AD1C) çağrı işaretine göre; çağrı işareti yoksa lokatör konumuna göre
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Tanındı: {0}. Kıtanızın bölgeleri bölgesel satıra, diğerleri DX'e gider; kalanlar «Diğer bölgeler…» içinde.
+Mostra le città della mia nazione come pillole	Ülkemin şehirlerini düğme olarak göster
+Automatica (dal locatore)	Otomatik (lokatörden)
+Città della mia nazione	Ülkemin şehirleri
+Quante (le più popolose)	Kaç tane (en kalabalıklar)
+Nazione	Ülke
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Şehir listesi (Natural Earth) ilk kullanımda indirilir.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Lokatörden tanındı: {0}. İstasyona 25 km'den yakın şehirler gösterilmez.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; yükselme için B (Combi-Track) veya E (ayrı D ünitesi)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	D modelleri için 1, Combi-Track için 10 (derecenin onda biri)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib 997 kullanır; sürücü yorumları 977 (yumuşak durma) ve 999'u (hızlı) anar: kontrol ünitesinin kılavuzundan doğrulayın
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Hamlib sürücülerinden yeniden yazılmış protokoller; «rotctld» ile Hamlib'in desteklediği her rotor kullanılabilir
+Fine corsa	Son durdurucu
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Tek turlu rotorlar (360°): son durdurucu kuzeydeyken 283°'den 87°'ye yol güneyden geçer; durdurucu güneydeyken («kuzeyden geçiş») kuzeyden geçer. Yasak sektörler ve seçilen yol için önemlidir
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Gerçek azimut = okunan + düzeltme (eğri takılmış anten, kaymış rotor kuzeyi)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Takipte (Ay, uydular, AirScout…) rotor yalnızca sapma bu değerleri aştığında hareket eder
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Azimut haritasının iki genel yapılandırması, üstteki düğmelerle seçilir. Fare tekerleği kıtasal olanın yarıçapını değiştirir.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Yüksek ayrıntı (Natural Earth 1:10M, yaklaşık 25 MB, bir kez indirilir)
+Distanza dal centro al bordo della mappa	Merkezden harita kenarına uzaklık
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Alanlar (JN) veya kareler (JN70); kareler yaklaşık 7000 km yarıçapa kadar çizilir
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Aralık rotor sürücüsünden (Hamlib gibi; rotctld ile yapılandırılmış rotor bildirir)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Saat yönünde …'den …'e coğrafi dereceler. Yasak bir sektöre yönelen veya onu geçmesi gereken komut uyarıyla reddedilir.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Copernicus DEM GLO-90'dan (ESA) Open-Meteo üzerinden yükseklikler, 50 km içinde, standart kırılma. Program ufkun kapalı olduğu yere yönlendirdiğinizde uyarır ama dönmenizi engellemez.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	<PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA> mesajları, AZ? ve EL? sorguları (yanıt port+1'e): birçok kayıt programı, izleyici ve SatDump kullanır
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout'ta: Options › Track › UDP «AirScout» (port 9872) veya «Win-Test» (9871). YA-ROT yükselme rotoru olmadan da uçakları izler
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: Options › Track'te UDP çıkışı «AirScout» veya «Win-Test» seçin ve tracking'i açın: YA-ROT yükselme modülü olmadan da azimutta döner.
+Server rotctld (Hamlib)	rotctld sunucusu (Hamlib)
+Accetta anche dagli altri PC della rete	Ağdaki diğer bilgisayarlardan da kabul et
+Controllo esterno rotctld (TCP)	rotctld ile harici kontrol (TCP)
+Porta TCP	TCP portu
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG ve diğer Hamlib programları YA-ROT'u bir rotctld rotoru olarak görür: konumu okur ve onu yönetir
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict'te: Edit › Preferences › Interfaces › Rotators, ana bilgisayar localhost (veya bu bilgisayarın adresi), port 4533. Diğer programlarda Hamlib rotoru «NET rotctl»i (model 2) seçin.
+Trovati: {0}	Bulunan: {0}
+nessuno per ora	henüz yok
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Portu diğer programlarla paylaşmak için bir multicast adresi kullanın, örneğin 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	wsjtx_status.txt dosyaları (WSJT-X, JTDX, NBMODES-IC8TEM) geçici klasörde otomatik aranır; MSHV için buraya mshv_status.txt dosyasının yolunu ekleyin.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (ağ, PstRotator'daki gibi), UDP port 12345, USB 9600 baud; genel RTU/TCP kartları için Modbus
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) veya 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Kartın web sayfasındakiler (fabrika ayarı admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Anten: o antenle yönlendirdiğinizde röle açılır. Sektör: azimut sektöre düştüğünde açılır. Bantlar: FT8 programlarından okunan frekansa göre açılır. TX: rotor dönerken yayın engeli.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	satır başına bir tane: ad ; azimut veya lokatör\nM. Faito köprüsü ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Yön bellekleri
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Haritada ve şeritlerde, bölgelerden önce ★ düğmeleri; 1…9 tuşları ilk dokuzunu çağırır. Hedef derece cinsinden bir azimut veya bir lokatördür (en fazla 10 karakter).
+Parcheggia alla chiusura di YA-ROT	YA-ROT kapanırken park et
+Parcheggio automatico	Otomatik park
+Dopo minuti di fermo (0 = mai)	Hareketsizlik dakikası sonra (0 = asla)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Takip sırasında değil; park konumu Rotor bölümünde veya rehberli kalibrasyonda seçilir
+Taratura guidata…	Rehberli kalibrasyon…
+Invia la posizione dell'antenna a N1MM Logger+	Anten konumunu N1MM Logger+'a gönder
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ iki yönde
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM, YA-ROT'u Ayarlar › UDP ve FT8'deki port üzerinden yönetir; burada YA-ROT her saniye okunan azimutu geri gönderir, N1MM rotor sunucusu gibi (varsayılan port 13010).
+Indirizzo e porta	Adres ve port
+Nome del rotore in N1MM	N1MM'deki rotor adı
+Mappa grande e monitor 4K	Büyük harita ve 4K monitörler
+Grandezza delle scritte (×)	Yazı boyutu (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = otomatik; yazılar zaten pencereyle büyür, burada 0.7 ile 2.5 arası bir katsayı eklenir
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Liste adresi (boş = IARU 1. Bölge)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Kişisel işaret vericiler Dati/beacon-personali.csv dosyasına (çağrı;MHz;lokatör;notlar) veya işaret verici penceresinde «Dosya içe aktar…» ile eklenir.
+Apri la finestra dei beacon	İşaret verici penceresini aç
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	LIVETROPOVHF ve MSHV-IC8TEM ile aynı kaynaklar: WSJT-X Improved, W7GJ'nin EME CALL3'ü, JTDX grid_data.bin, ayrıca önceki dosyanın kayıtları. Elle girilen kayıtlar ve LIVETROPOVHF/NBMODES blokları en üstte kalır. Yolunu buraya yazarak LIVETROPOVHF'nin CALL3.TXT dosyasını kullanabilirsiniz.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Varsayılan: CelesTrak «amateur» grubu; frekanslar SatNOGS DB'den gelir
+Controlla da solo le versioni nuove e avvisami	Yeni sürümleri kendisi denetlesin ve bana haber versin
+Aggiornamento	Güncelleme
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Kurulu sürüm: {0}. Windows'ta yeni kurulum indirilir, özet ve dijital imzayla denetlenir ve onayınızdan sonra kurulur; ayarlar ve veriler korunur.
+Controlla adesso	Şimdi denetle
+Pagina dei download	İndirme sayfası
+Tutti i file stanno in {0} (mai in AppData).	Tüm dosyalar {0} içinde (asla AppData'da değil).
+Apri il file di log	Günlük dosyasını aç
+Dati/log, un file al giorno	Dati/log, günde bir dosya
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Son mesajlar (en yeniler üstte); tam günlük Dati/registro.txt içindedir.
+Striscia orizzontale	Yatay şerit
+Striscia verticale	Dikey şerit
+Finestra con la mappa	Haritalı pencere
+Nessuna	Yok
+Orizzontale	Yatay
+Le più popolose (di serie)	En kalabalıklar (varsayılan)
+Elenco completo di capitali e città (per es. 50 MHz)	Başkentler ve şehirlerin tam listesi (ör. 50 MHz)
+Le mie zone (spunta qui sotto)	Bölgelerim (aşağıda işaretleyin)
+Sud passante (fine corsa a Nord, di serie)	Güneyden geçiş (durdurucu kuzeyde, varsayılan)
+Nord passante (fine corsa a Sud)	Kuzeyden geçiş (durdurucu güneyde)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Haritanın merkezi ve azimut, Ay, Güneş ve uyduların hesaplandığı nokta. 10 karakterle konum yaklaşık 20 m hassastır: çanak yönlendirmek için yararlı
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Copernicus DEM GLO-90'dan (ESA, 90 m) Open-Meteo üzerinden zemin yüksekliği
+Altezza dell'antenna (centro elettrico) sopra il terreno	Antenin (elektriksel merkezinin) zeminden yüksekliği
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	deniz seviyesinden {0:0} m yükseklikte anten, elle girildi: bu değer geçerlidir (Ay ve uydular için)
+Posizione e antenna	Konum ve anten
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Lokatörünüzü girin: program QTH'nizdeki zemin yüksekliğini Copernicus DEM'den okur. Sonra antenin zeminden ne kadar yüksekte olduğunu belirtin.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Tek turlu rotorlar (360°): durdurucu güneydeyken («kuzeyden geçiş») 283°'den 87°'ye yol kuzeyden geçer
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Diğer ayrıntılar (ID, yükselme, rotctld, sınırlar) Ayarlar › Rotor bölümündedir.
+Aspetto	Görünüm
+Taratura del rotore	Rotorun kalibrasyonu
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	İşaret verici yok: listeyi indirmek veya filtreleri değiştirmek için «İşaret vericiler»i açın
+Nessuna città: attivale in Impostazioni › Zone	Şehir yok: Ayarlar › Bölgeler'de açın
+Città	Şehirler
+Imp.	Ayar
+Sposta la striscia sull'altro bordo dello schermo	Şeridi ekranın diğer kenarına taşı
+Finestra dei beacon (B)	İşaret verici penceresi (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Yeni bellek: haritada seçilen nokta veya geçerli azimut (kaldırmak için belleğe sağ tıklayın)
+Chiaro	Açık
+Notte	Gece
+Nero	Siyah
+Pastello azzurro	Pastel gök mavisi
+Pastello arancione	Pastel turuncu
+Pastello acquamarina	Pastel akuamarin
+Pastello verde	Pastel yeşil
+Pastello rosa	Pastel pembe
+Pastello lilla	Pastel leylak
+Pastello indaco	Pastel çivit
+Pastello marrone	Pastel kahverengi
+Scia meteorica	Meteor izi
+Chiaro (IP-TRX-CTRL)	Açık (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Gece (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Siyah (IP-TRX-CTRL)
+Blu	Mavi
+Viola	Mor
+Verde	Yeşil
+Notte rossa (shack)	Kırmızı gece (shack)
+Notte attenuata	Kısılmış gece
+Finestra dei beacon…	İşaret verici penceresi…
+Nascondi la striscia	Şeridi gizle
+Mostra la striscia	Şeridi göster
+Impostazioni…	Ayarlar…
+aggiornamento	güncelleme
+nessuno per ora	henüz yok

@@ -199,3 +199,262 @@ Misure di serie della striscia	A sáv alapmérete
 Chiudi YA-ROT	YA-ROT bezárása
 Striscia orizzontale: altezza e larghezza (px)	Vízszintes sáv: magasság és szélesség (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Magasság 80–260 px; szélesség 0 = teljes képernyő. A sáv széleinek húzásával is állítható (dupla kattintás a szélen = alapméret), és húzással mozgatható
+personali	személyes
+nessun beacon: premi «Aggiorna elenco»	nincsenek jeladók: nyomd meg a «Lista frissítése» gombot
+{0} beacon	{0} jeladó
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	a webhely válasza {0}: nyisd meg az oldalt a böngészőben, mentsd el, és használd a «Fájl importálása…» gombot
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	az oldalon nem ismerhető fel jeladó: adj meg másik címet, vagy importálj egy fájlt
+{0} beacon scaricati	{0} jeladó letöltve
+Scarico l'elenco delle città (Natural Earth)…	A városok listájának letöltése (Natural Earth)…
+Elenco delle città non disponibile: {0}	A városok listája nem érhető el: {0}
+rotctld: collegato {0}	rotctld: csatlakozva {0}
+rotctld: scollegato {0}	rotctld: bontva {0}
+spento durante le prove automatiche	automatikus tesztek alatt kikapcsolva
+lo controlla la prima istanza di YA-ROT	a YA-ROT első példánya ellenőrzi
+aggiornamento automatico spento nelle impostazioni	az automatikus frissítés ki van kapcsolva a beállításokban
+hai già l'ultima versione ({0})	már a legújabb verzió van meg ({0})
+aggiornato: l'ultima versione è la {0} ({1})	naprakész: a legújabb verzió {0} ({1})
+versione {0} disponibile su {1}	a(z) {0} verzió elérhető itt: {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	{0} verzió: hiányzik a csomag ellenőrzőösszege vagy aláírása, nem települ
+scarico la versione {0} ({1})	a(z) {0} verzió letöltése ({1})
+pacchetto troppo grande, non si scarica	a csomag túl nagy, nem töltődik le
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	{0} verzió: eltérő SHA-256 ellenőrzőösszeg, csomag elvetve
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	{0} verzió: ÉRVÉNYTELEN ALÁÍRÁS, csomag elvetve
+versione {0} scaricata e controllata (firma valida): pronta da installare	{0} verzió letöltve és ellenőrizve (érvényes aláírás): telepítésre kész
+controllo non riuscito: {0}	az ellenőrzés nem sikerült: {0}
+GitHub non risponde ({0}): riprovo alle {1}	a GitHub nem válaszol ({0}): újrapróbálás {1}-kor
+il setup scaricato è cambiato: scartato	a letöltött telepítő megváltozott: elvetve
+aggiornato da {0} a {1} il {2}	frissítve: {0} → {1}, {2}
+installazione avviata: {0}	telepítés elindítva: {0}
+il setup non è partito: {0}	a telepítő nem indult el: {0}
+riavvio non riuscito: {0}	az újraindítás nem sikerült: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	{0} verzió telepítve: a YA-ROT bezárul és újra megnyílik
+installazione della {0} non riuscita, rimessa la {1}: {2}	a(z) {0} telepítése nem sikerült, visszaállítva: {1}: {2}
+Europa	Európa
+Nord America	Észak-Amerika
+Sud America	Dél-Amerika
+Africa	Afrika
+Asia	Ázsia
+Oceania	Óceánia
+nord passante	északon át
+Raggio {0} km (rotellina)	Sugár {0} km (egérgörgő)
+Beacon	Jeladók
+Cerca nominativo o locatore	Hívójel vagy lokátor keresése
+solo raggiungibili	csak elérhetők
+entro	legfeljebb
+Aggiorna elenco	Lista frissítése
+scarico l'elenco…	lista letöltése…
+elenco non scaricato	a lista nincs letöltve
+Importa file…	Fájl importálása…
+Importa beacon (CSV, testo o pagina HTML)	Jeladók importálása (CSV, szöveg vagy HTML-oldal)
+{0} beacon importati nei personali	{0} jeladó importálva a személyes listába
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 1. régió lista, 50 MHz … 47 GHz
+Bande	Sávok
+Punta	Ráállás
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Üres lista: nyomd meg a «Lista frissítése» gombot, vagy importálj egy fájlt.
+Nessun beacon con questi filtri.	Ezekkel a szűrőkkel nincs jeladó.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Kattints egy jeladóra a térképen vagy a listában; a «Ráállás» elforgatja az antennát.
+orizzonte	horizont
+dietro l'orizzonte o oltre la portata tipica	a horizont mögött vagy a szokásos hatótávon túl
+Locatore	Lokátor
+Oriz.	Hor.
+taratura del rotore	a rotor kalibrálása
+Calcola	Számítás
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	A rotor nem olvassa a helyzetét: csatlakoztasd (válaszoló vezérlő szükséges).
+Il Sole è sotto l'orizzonte	A Nap a horizont alatt van
+La Luna è sotto l'orizzonte	A Hold a horizont alatt van
+Scrivi il riferimento (locatore o azimut)	Add meg a referenciát (lokátor vagy azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Referencia {0:0.0}° · olvasott {1:0.0}° · javasolt korrekció {2:+0.0;-0.0;0.0}° (most {3:+0.0;-0.0;0.0}°)
+Applica	Alkalmaz
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimutkorrekció mentve: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Földrajzi észak
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Állítsd az antennát pontosan a referenciára (jeladónál jelmaximum, a Napnál árnyék vagy napzaj), majd nyomd meg a «Számítás» gombot.
+Riferimento	Referencia
+Escursione in uso: {0:0}…{1:0}°	Használt forgási tartomány: {0:0}…{1:0}°
+2. Fondi corsa	2. Végállások
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Vidd a rotort a vezérlő gombjaival végállásba, és olvasd le fent az azimutot; ha a valós tartomány más, írd be a Beállítások › Korlátok és horizont oldalon a «Tartomány a meghajtóból» jelölés kivételével.
+Apri i limiti	Korlátok megnyitása
+Parcheggio attuale: {0:0.0}°	Jelenlegi parkolóhelyzet: {0:0.0}°
+3. Parcheggio	3. Parkolás
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	A helyzet, amelyben az antenna marad, amikor nem használod (szél, éjszaka, a program bezárása).
+Usa la posizione attuale	A jelenlegi helyzet használata
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: olvasott {0:0.0}° · korrekcióval {1:0.0}°
+Rotore: posizione non letta	Rotor: a helyzet nincs leolvasva
+Azimut scritto	Beírt azimut
+Rotori	Rotorok
+Memorie	Memóriák
+È disponibile YA-ROT {0}	Elérhető a YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Letöltve és ellenőrizve (érvényes aláírás). A telepítés bezárja a YA-ROT-ot, és frissítve újra megnyitja; a beállítások és az adatok megmaradnak.
+Installa adesso	Telepítés most
+YA-ROT {0} installato	YA-ROT {0} telepítve
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	A YA-ROT bezárul, és frissítve újra megnyílik; a beállítások és az adatok megmaradnak.
+Riavvia adesso	Újraindítás most
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Ezen a rendszeren kézzel kell frissíteni: nyisd meg a letöltési oldalt.
+Apri la pagina	Oldal megnyitása
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Új memória: a térképen választott pont vagy az antenna jelenlegi azimutja (jobb kattintás egy memórián a törléshez)
+Beacon…	Jeladók…
+Beacon 50 MHz … 47 GHz (B)	Jeladók 50 MHz … 47 GHz (B)
+Taratura…	Kalibrálás…
+Taratura guidata del rotore (T)	A rotor vezetett kalibrálása (T)
+rotctld in ascolto sulla porta TCP {0}	a rotctld figyel a(z) {0} TCP-porton
+(la 4533 la usa il rotore)	(a 4533-at a rotor használja)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Mozgatható a képernyőn (azonos méret, a szélekhez tapadás nélkül)
+Vuoi anche la finestra ancorata a lato dello schermo?	Kéred a képernyő széléhez rögzített ablakot is?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Mindig felül lévő kompakt sáv azimuttal, zónákkal és memóriákkal; a térkép marad a főablak.
+Sì, verticale	Igen, függőleges
+Sì, orizzontale	Igen, vízszintes
+No, solo la mappa	Nem, csak a térkép
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Memória létrehozásához válassz pontot a térképen, vagy csatlakoztasd a rotort
+memoria aggiunta: ★ {0} ({1})	memória hozzáadva: ★ {0} ({1})
+memoria tolta: ★ {0}	memória törölve: ★ {0}
+tasto destro: togli	jobb kattintás: törlés
+Togli la memoria «{0}»	A(z) «{0}» memória törlése
+Memoria «{0}»: scrivi un azimut o un locatore	«{0}» memória: adj meg azimutot vagy lokátort
+parcheggio dopo {0} minuti di fermo	parkolás {0} perc állás után
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipól 20 m
+Verticale nord	Vertikál észak
+Verticale sud	Vertikál dél
+Blocco TX	TX-tiltás
+Preamp 144	Előerősítő 144
+Memorie e altro	Memóriák és egyebek
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Ha beírod, ez az érték érvényes, akkor is, ha a talajmagasság ismert; üres = talaj (Copernicus) + antenna a talaj felett
+Per i flussi indicativi delle radiosorgenti	A rádióforrások tájékoztató fluxusához
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Az oldalsó ablak szabadon mozog a képernyőn (azonos méret, a szélekhez tapadás nélkül)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	A sávok egy 1366×768-as képernyő kevesebb mint 15%-át foglalják, és mindig felül maradnak
+Con la mappa, anche la finestra a lato	A térképpel együtt az oldalsó ablak is
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Csak az «Ablak a térképpel» nézetben: a sáv nyitva marad a térkép mellett
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = az egész világ; az egérgörgővel is állítható a számlapon
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikon az azimuttal az értesítési területen (Windows), az állapotterületen (Linux) vagy a menüsoron (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Legfeljebb 4 antenna ugyanazon a rotoron. Az eltolás az a szög, amennyivel az antenna el van forgatva a rotor irányához képest (0…359°): a yagitól 120°-ra szerelt dipól eltolása 120. A «Ráállás ezzel» kiválasztja az irányítandó antennát.
+Antenna 1 (riferimento del rotore)	1. antenna (rotor-referencia)
+Antenna {0}	{0}. antenna
+offset°	eltolás°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	A cty.dat (AD1C) alapján a hívójelből; hívójel nélkül a lokátor helyzetéből
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Felismerve: {0}. A kontinensed zónái a regionális sorba kerülnek, a többi a DX-ek közé; a maradék a «További zónák…» közé.
+Mostra le città della mia nazione come pillole	Az országom városainak megjelenítése gombokként
+Automatica (dal locatore)	Automatikus (a lokátorból)
+Città della mia nazione	Az országom városai
+Quante (le più popolose)	Hány (a legnépesebbek)
+Nazione	Ország
+L'elenco delle città (Natural Earth) si scarica al primo uso.	A városok listája (Natural Earth) az első használatkor töltődik le.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	A lokátorból felismerve: {0}. Az állomástól 25 km-en belüli városok nem jelennek meg.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; az eleváció B (Combi-Track) vagy E (külön D egység)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 a D modellekhez, 10 a Combi-Trackhez (tized fok)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	A Hamlib 997-et használ; a meghajtó megjegyzései 977-et (lágy leállás) és 999-et (gyors) említenek: ellenőrizd a vezérlő kézikönyvében
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	A Hamlib meghajtóiból újraírt protokollok; a «rotctld» segítségével bármely Hamlib által támogatott rotor használható
+Fine corsa	Végállás
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Egyfordulatos rotorok (360°): északi végállásnál 283°-ról 87°-ra délen át vezet az út; déli végállásnál («északon át») északon át. Számít a tiltott szektoroknál és a választott útvonalnál
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Valódi azimut = olvasott + korrekció (ferdén szerelt antenna, elcsúszott rotor-észak)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Követéskor (Hold, műholdak, AirScout…) a rotor csak akkor mozdul, ha az eltérés meghaladja ezeket az értékeket
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Az azimutális térkép két általános beállítása, a felső gombokkal választható. Az egérgörgő a kontinentális térkép sugarát változtatja.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Nagy részletesség (Natural Earth 1:10M, kb. 25 MB, egyszer kell letölteni)
+Distanza dal centro al bordo della mappa	Távolság a középponttól a térkép széléig
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Mezők (JN) vagy négyzetek (JN70); a négyzetek kb. 7000 km sugárig rajzolódnak
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Tartomány a rotor meghajtójából (mint a Hamlib; rotctld esetén a beállított rotor adja meg)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Földrajzi fokok…tól…ig az óramutató járásával megegyezően. A tiltott szektor felé mutató vagy azon áthaladó parancsot figyelmeztetéssel elutasítja.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Magasságok a Copernicus DEM GLO-90-ből (ESA) az Open-Meteón keresztül, 50 km-en belül, szabványos fénytörés. A program figyelmeztet, ha olyan irányba állsz, ahol a horizont takart, de nem akadályozza a forgatást.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Üzenetek <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, AZ? és EL? lekérdezések (válasz a port+1-en): sok naplóprogram, követő és a SatDump használja
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	Az AirScoutban: Options › Track › UDP «AirScout» (9872-es port) vagy «Win-Test» (9871). A YA-ROT elevációs rotor nélkül is követi a repülőket
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: az Options › Track menüben válaszd az «AirScout» vagy «Win-Test» UDP-kimenetet, és kapcsold be a trackinget: a YA-ROT elevációs modul nélkül is forgat azimutban.
+Server rotctld (Hamlib)	rotctld-kiszolgáló (Hamlib)
+Accetta anche dagli altri PC della rete	Fogadás a hálózat más gépeiről is
+Controllo esterno rotctld (TCP)	Külső vezérlés rotctld-n keresztül (TCP)
+Porta TCP	TCP-port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	A Gpredict, a rotctl -m 2, a SatDump, a Log4OM, a CQRLOG és más Hamlib-programok rotctld-rotorként látják a YA-ROT-ot: olvassák a helyzetet és vezérlik
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	A Gpredictben: Edit › Preferences › Interfaces › Rotators, gazdagép localhost (vagy e gép címe), port 4533. Más programokban válaszd a «NET rotctl» Hamlib-rotort (2-es modell).
+Trovati: {0}	Találat: {0}
+nessuno per ora	még egy sincs
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	A port más programokkal való megosztásához használj multicast címet, például 224.0.0.1-et
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	A wsjtx_status.txt fájlokat (WSJT-X, JTDX, NBMODES-IC8TEM) automatikusan keresi az ideiglenes mappában; MSHV esetén add meg itt a mshv_status.txt útvonalát.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (hálózat, mint a PstRotatorban), UDP 12345-ös port, USB 9600 baud; Modbus az általános RTU/TCP kártyákhoz
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, 80-as port (WEB) vagy 12345 (UDP); Modbus TCP: 502-es port
+Quelli della pagina web della scheda (in fabbrica admin / admin)	A kártya weboldaláé (gyárilag admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenna: a relé bekapcsol, amikor azzal az antennával irányítasz. Szektor: bekapcsol, amikor az azimut a szektorba esik. Sávok: az FT8-programokból olvasott frekvencia szerint kapcsol. TX: adástiltás, amíg a rotor forog.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	soronként egy: név ; azimut vagy lokátor\nM. Faito híd ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Irány-memóriák
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★ gombok a térképen és a sávokban, a zónák előtt; az 1…9 billentyűk az első kilencet hívják elő. A cél fokban megadott azimut vagy lokátor (legfeljebb 10 karakter).
+Parcheggia alla chiusura di YA-ROT	Parkolás a YA-ROT bezárásakor
+Parcheggio automatico	Automatikus parkolás
+Dopo minuti di fermo (0 = mai)	Ennyi perc állás után (0 = soha)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Követés közben nem; a parkolóhelyzet a Rotor oldalon vagy a vezetett kalibrálásban választható
+Taratura guidata…	Vezetett kalibrálás…
+Invia la posizione dell'antenna a N1MM Logger+	Az antenna helyzetének küldése az N1MM Logger+-nak
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ mindkét irányban
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	Az N1MM a Beállítások › UDP és FT8 oldalon megadott porton vezérli a YA-ROT-ot; itt a YA-ROT másodpercenként visszaküldi az olvasott azimutot, mint az N1MM rotorkiszolgálója (alapértelmezett port 13010).
+Indirizzo e porta	Cím és port
+Nome del rotore in N1MM	A rotor neve az N1MM-ben
+Mappa grande e monitor 4K	Nagy térkép és 4K monitorok
+Grandezza delle scritte (×)	Szövegméret (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automatikus; a szöveg már nő az ablakkal, itt 0.7 és 2.5 közötti szorzó adható hozzá
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	A lista címe (üres = IARU 1. régió)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Saját jeladókat a Dati/beacon-personali.csv fájlban (hívójel;MHz;lokátor;megjegyzés) vagy a jeladó-ablak «Fájl importálása…» gombjával adhatsz hozzá.
+Apri la finestra dei beacon	A jeladó-ablak megnyitása
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Ugyanazok a források, mint a LIVETROPOVHF és az MSHV-IC8TEM esetén: WSJT-X Improved, W7GJ EME CALL3, JTDX grid_data.bin, valamint az előző fájl bejegyzései. A kézi bejegyzések és a LIVETROPOVHF/NBMODES blokkok felül maradnak. A LIVETROPOVHF CALL3.TXT-jét is használhatod, ha itt megadod az útvonalát.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Alapértelmezés: a CelesTrak «amateur» csoportja; a frekvenciák a SatNOGS DB-ből jönnek
+Controlla da solo le versioni nuove e avvisami	Új verziók keresése magától, és értesítés
+Aggiornamento	Frissítés
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Telepített verzió: {0}. Windowson az új telepítő letöltődik, ellenőrzőösszeggel és digitális aláírással ellenőrződik, és a jóváhagyásod után települ; a beállítások és az adatok megmaradnak.
+Controlla adesso	Ellenőrzés most
+Pagina dei download	Letöltési oldal
+Tutti i file stanno in {0} (mai in AppData).	Minden fájl itt van: {0} (soha nem az AppData-ban).
+Apri il file di log	Naplófájl megnyitása
+Dati/log, un file al giorno	Dati/log, naponta egy fájl
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Legutóbbi üzenetek (a legújabbak felül); a teljes napló a Dati/registro.txt fájlban van.
+Striscia orizzontale	Vízszintes sáv
+Striscia verticale	Függőleges sáv
+Finestra con la mappa	Ablak a térképpel
+Nessuna	Nincs
+Orizzontale	Vízszintes
+Le più popolose (di serie)	A legnépesebbek (alapértelmezett)
+Elenco completo di capitali e città (per es. 50 MHz)	A fővárosok és városok teljes listája (pl. 50 MHz)
+Le mie zone (spunta qui sotto)	Saját zónáim (jelöld be lent)
+Sud passante (fine corsa a Nord, di serie)	Délen át (északi végállás, alapértelmezett)
+Nord passante (fine corsa a Sud)	Északon át (déli végállás)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	A térkép közepe és az a pont, ahonnan az azimut, a Hold, a Nap és a műholdak számítódnak. 10 karakterrel a helyzet kb. 20 m pontos: hasznos parabolák irányításához
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Talajmagasság a Copernicus DEM GLO-90-ből (ESA, 90 m) az Open-Meteón keresztül
+Altezza dell'antenna (centro elettrico) sopra il terreno	Az antenna (elektromos középpont) magassága a talaj felett
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenna {0:0} m tengerszint feletti magasságban, kézzel beírva: ez az érték érvényes (a Holdhoz és a műholdakhoz)
+Posizione e antenna	Helyzet és antenna
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Írd be a lokátorodat: a program a Copernicus DEM-ből kiolvassa a talajmagasságot a QTH-dnál. Utána add meg, milyen magasan van az antenna a talaj felett.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Egyfordulatos rotorok (360°): déli végállásnál («északon át») 283°-ról 87°-ra északon át vezet az út
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. A többi részlet (azonosító, eleváció, rotctld, korlátok) a Beállítások › Rotor oldalon van.
+Aspetto	Megjelenés
+Taratura del rotore	A rotor kalibrálása
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Nincsenek jeladók: nyisd meg a «Jeladók» ablakot a lista letöltéséhez vagy a szűrők módosításához
+Nessuna città: attivale in Impostazioni › Zone	Nincsenek városok: kapcsold be őket a Beállítások › Zónák oldalon
+Città	Városok
+Imp.	Beáll.
+Sposta la striscia sull'altro bordo dello schermo	A sáv áthelyezése a képernyő másik szélére
+Finestra dei beacon (B)	Jeladó-ablak (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Új memória: a térképen választott pont vagy a jelenlegi azimut (jobb kattintás egy memórián a törléshez)
+Chiaro	Világos
+Notte	Éjszaka
+Nero	Fekete
+Pastello azzurro	Pasztell égkék
+Pastello arancione	Pasztell narancs
+Pastello acquamarina	Pasztell akvamarin
+Pastello verde	Pasztell zöld
+Pastello rosa	Pasztell rózsaszín
+Pastello lilla	Pasztell lila
+Pastello indaco	Pasztell indigó
+Pastello marrone	Pasztell barna
+Scia meteorica	Meteornyom
+Chiaro (IP-TRX-CTRL)	Világos (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Éjszaka (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Fekete (IP-TRX-CTRL)
+Blu	Kék
+Viola	Ibolya
+Verde	Zöld
+Notte rossa (shack)	Vörös éjszaka (shack)
+Notte attenuata	Tompított éjszaka
+Finestra dei beacon…	Jeladó-ablak…
+Nascondi la striscia	A sáv elrejtése
+Mostra la striscia	A sáv megjelenítése
+Impostazioni…	Beállítások…
+aggiornamento	frissítés
+nessuno per ora	még egy sincs

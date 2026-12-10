@@ -199,3 +199,262 @@ Misure di serie della striscia	Joslas noklusējuma izmērs
 Chiudi YA-ROT	Aizvērt YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Horizontālā josla: augstums un platums (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Augstums 80–260 px; platums 0 = viss ekrāns. Var mainīt arī velkot joslas malas (dubultklikšķis uz malas = noklusējums); joslu pārvieto, to velkot
+personali	personīgās
+nessun beacon: premi «Aggiorna elenco»	nav bāku: nospied «Atjaunināt sarakstu»
+{0} beacon	{0} bākas
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	vietne atbildēja {0}: atver lapu pārlūkā, saglabā to un izmanto «Importēt failu…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	lapā netika atpazīta neviena bāka: norādi citu adresi vai importē failu
+{0} beacon scaricati	{0} bākas lejupielādētas
+Scarico l'elenco delle città (Natural Earth)…	Lejupielādēju pilsētu sarakstu (Natural Earth)…
+Elenco delle città non disponibile: {0}	Pilsētu saraksts nav pieejams: {0}
+rotctld: collegato {0}	rotctld: savienots {0}
+rotctld: scollegato {0}	rotctld: atvienots {0}
+spento durante le prove automatiche	izslēgts automātisko testu laikā
+lo controlla la prima istanza di YA-ROT	to pārbauda pirmā YA-ROT instance
+aggiornamento automatico spento nelle impostazioni	automātiskā atjaunināšana iestatījumos izslēgta
+hai già l'ultima versione ({0})	tev jau ir jaunākā versija ({0})
+aggiornato: l'ultima versione è la {0} ({1})	atjaunināts: jaunākā versija ir {0} ({1})
+versione {0} disponibile su {1}	versija {0} pieejama vietnē {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	versija {0}: trūkst pakotnes jaucējkoda vai paraksta, netiek instalēta
+scarico la versione {0} ({1})	lejupielādēju versiju {0} ({1})
+pacchetto troppo grande, non si scarica	pakotne ir pārāk liela, netiek lejupielādēta
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	versija {0}: SHA-256 jaucējkods atšķiras, pakotne noraidīta
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	versija {0}: PARAKSTS NEDERĪGS, pakotne noraidīta
+versione {0} scaricata e controllata (firma valida): pronta da installare	versija {0} lejupielādēta un pārbaudīta (paraksts derīgs): gatava instalēšanai
+controllo non riuscito: {0}	pārbaude neizdevās: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub neatbild ({0}): mēģināšu vēlreiz {1}
+il setup scaricato è cambiato: scartato	lejupielādētais instalētājs ir mainījies: noraidīts
+aggiornato da {0} a {1} il {2}	atjaunināts no {0} uz {1} {2}
+installazione avviata: {0}	instalēšana sākta: {0}
+il setup non è partito: {0}	instalētājs nepalaidās: {0}
+riavvio non riuscito: {0}	restartēšana neizdevās: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	versija {0} instalēta: YA-ROT aizveras un atveras no jauna
+installazione della {0} non riuscita, rimessa la {1}: {2}	versijas {0} instalēšana neizdevās, atjaunota {1}: {2}
+Europa	Eiropa
+Nord America	Ziemeļamerika
+Sud America	Dienvidamerika
+Africa	Āfrika
+Asia	Āzija
+Oceania	Okeānija
+nord passante	caur ziemeļiem
+Raggio {0} km (rotellina)	Rādiuss {0} km (peles ritenis)
+Beacon	Bākas
+Cerca nominativo o locatore	Meklēt izsaukumu vai lokatoru
+solo raggiungibili	tikai sasniedzamās
+entro	līdz
+Aggiorna elenco	Atjaunināt sarakstu
+scarico l'elenco…	lejupielādēju sarakstu…
+elenco non scaricato	saraksts nav lejupielādēts
+Importa file…	Importēt failu…
+Importa beacon (CSV, testo o pagina HTML)	Importēt bākas (CSV, teksts vai HTML lapa)
+{0} beacon importati nei personali	{0} bākas importētas personīgajā sarakstā
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU 1. reģiona saraksts, 50 MHz … 47 GHz
+Bande	Joslas
+Punta	Pavērst
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Tukšs saraksts: nospied «Atjaunināt sarakstu» vai importē failu.
+Nessun beacon con questi filtri.	Ar šiem filtriem nav bāku.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Noklikšķini uz bākas kartē vai sarakstā; «Pavērst» pagriež antenu.
+orizzonte	horizonts
+dietro l'orizzonte o oltre la portata tipica	aiz horizonta vai ārpus parastā darbības attāluma
+Locatore	Lokators
+Oriz.	Hor.
+taratura del rotore	rotatora kalibrēšana
+Calcola	Aprēķināt
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotators nenolasa savu pozīciju: pievieno to (vajadzīgs vadības bloks, kas atbild).
+Il Sole è sotto l'orizzonte	Saule ir zem horizonta
+La Luna è sotto l'orizzonte	Mēness ir zem horizonta
+Scrivi il riferimento (locatore o azimut)	Ievadi atskaites punktu (lokatoru vai azimutu)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Atskaite {0:0.0}° · nolasīts {1:0.0}° · ieteiktā korekcija {2:+0.0;-0.0;0.0}° (tagad {3:+0.0;-0.0;0.0}°)
+Applica	Lietot
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimuta korekcija saglabāta: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Ģeogrāfiskie ziemeļi
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Pavērs antenu precīzi uz atskaites punktu (bākai signāla maksimums, Saulei ēna vai Saules troksnis), tad nospied «Aprēķināt».
+Riferimento	Atskaite
+Escursione in uso: {0:0}…{1:0}°	Izmantotais griešanās diapazons: {0:0}…{1:0}°
+2. Fondi corsa	2. Gala atdures
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Aizgriez rotatoru līdz gala atdurei ar vadības bloka pogām un nolasi azimutu augšā; ja īstais diapazons atšķiras, ieraksti to sadaļā Iestatījumi › Robežas un horizonts, noņemot atzīmi «Diapazons no draivera».
+Apri i limiti	Atvērt robežas
+Parcheggio attuale: {0:0.0}°	Pašreizējā stāvvieta: {0:0.0}°
+3. Parcheggio	3. Stāvvieta
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Pozīcija, kurā antena paliek, kad to neizmanto (vējš, nakts, programmas aizvēršana).
+Usa la posizione attuale	Izmantot pašreizējo pozīciju
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotators: nolasīts {0:0.0}° · ar korekciju {1:0.0}°
+Rotore: posizione non letta	Rotators: pozīcija nav nolasīta
+Azimut scritto	Ievadītais azimuts
+Rotori	Rotatori
+Memorie	Atmiņas
+È disponibile YA-ROT {0}	Pieejams YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Lejupielādēta un pārbaudīta (paraksts derīgs). Instalēšana aizver YA-ROT un atver to atjauninātu; iestatījumi un dati saglabājas.
+Installa adesso	Instalēt tagad
+YA-ROT {0} installato	YA-ROT {0} instalēts
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT aizveras un atveras atjaunināts; iestatījumi un dati saglabājas.
+Riavvia adesso	Restartēt tagad
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	Šajā sistēmā atjaunina manuāli: atver lejupielādes lapu.
+Apri la pagina	Atvērt lapu
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Jauna atmiņa: kartē izvēlētais punkts vai antenas pašreizējais azimuts (ar labo klikšķi uz atmiņas to noņem)
+Beacon…	Bākas…
+Beacon 50 MHz … 47 GHz (B)	Bākas 50 MHz … 47 GHz (B)
+Taratura…	Kalibrēšana…
+Taratura guidata del rotore (T)	Rotatora vadītā kalibrēšana (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld klausās TCP portā {0}
+(la 4533 la usa il rotore)	(4533 izmanto rotators)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Var pārvietot pa ekrānu (tāds pats izmērs, bez piestiprināšanās malām)
+Vuoi anche la finestra ancorata a lato dello schermo?	Vai vēlies arī logu, kas piestiprināts ekrāna malai?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Kompakta josla vienmēr virspusē ar azimutu, zonām un atmiņām; karte paliek galvenais logs.
+Sì, verticale	Jā, vertikāli
+Sì, orizzontale	Jā, horizontāli
+No, solo la mappa	Nē, tikai karte
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Lai izveidotu atmiņu, izvēlies punktu kartē vai pievieno rotatoru
+memoria aggiunta: ★ {0} ({1})	atmiņa pievienota: ★ {0} ({1})
+memoria tolta: ★ {0}	atmiņa noņemta: ★ {0}
+tasto destro: togli	labais klikšķis: noņemt
+Togli la memoria «{0}»	Noņemt atmiņu «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Atmiņa «{0}»: ievadi azimutu vai lokatoru
+parcheggio dopo {0} minuti di fermo	stāvvieta pēc {0} minūšu dīkstāves
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipols 20 m
+Verticale nord	Vertikālā ziemeļi
+Verticale sud	Vertikālā dienvidi
+Blocco TX	TX bloķēšana
+Preamp 144	Priekšpastiprinātājs 144
+Memorie e altro	Atmiņas un cits
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Ja to ievadi, derīga ir šī vērtība, pat ja zemes augstums ir zināms; tukšs = zeme (Copernicus) + antena virs zemes
+Per i flussi indicativi delle radiosorgenti	Radioavotu orientējošajām plūsmām
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Sānu logs brīvi pārvietojas pa ekrānu (tāds pats izmērs, bez piestiprināšanās malām)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Joslas aizņem mazāk nekā 15% no 1366×768 ekrāna un vienmēr paliek virspusē
+Con la mappa, anche la finestra a lato	Kopā ar karti arī sānu logs
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Tikai skatā «Logs ar karti»: josla paliek atvērta blakus kartei
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = visa pasaule; maina arī ar peles riteni uz ciparnīcas
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikona ar azimutu paziņojumu apgabalā (Windows), statusa apgabalā (Linux) vai izvēļņu joslā (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Līdz 4 antenām uz viena rotatora. Nobīde ir leņķis, par kādu antena pagriezta attiecībā pret rotatora virzienu (0…359°): dipolam, kas uzstādīts 120° no yagi, nobīde ir 120. «Pavērst ar» izvēlas pavēršamo antenu.
+Antenna 1 (riferimento del rotore)	Antena 1 (rotatora atskaite)
+Antenna {0}	Antena {0}
+offset°	nobīde°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	No cty.dat (AD1C) pēc izsaukuma; bez izsaukuma pēc lokatora pozīcijas
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Atpazīts: {0}. Tava kontinenta zonas nonāk reģionālajā rindā, pārējās DX; atlikušās «Citas zonas…».
+Mostra le città della mia nazione come pillole	Rādīt manas valsts pilsētas kā pogas
+Automatica (dal locatore)	Automātiski (pēc lokatora)
+Città della mia nazione	Manas valsts pilsētas
+Quante (le più popolose)	Cik (apdzīvotākās)
+Nazione	Valsts
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Pilsētu saraksts (Natural Earth) tiek lejupielādēts pirmajā lietošanas reizē.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Atpazīts pēc lokatora: {0}. Pilsētas, kas tuvāk par 25 km no stacijas, netiek rādītas.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimuts; elevācijai B (Combi-Track) vai E (atsevišķs D bloks)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 D modeļiem, 10 Combi-Track (grāda desmitdaļas)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib izmanto 997; draivera komentāros minēti 977 (mīkla apstāšanās) un 999 (ātra): pārbaudi vadības bloka rokasgrāmatā
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokoli pārrakstīti no Hamlib draiveriem; ar «rotctld» var izmantot jebkuru Hamlib atbalstītu rotatoru
+Fine corsa	Gala atdure
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Viena apgrieziena rotatori (360°): ja gala atdure ir ziemeļos, ceļš no 283° līdz 87° iet caur dienvidiem; ja gala atdure ir dienvidos («caur ziemeļiem»), tas iet caur ziemeļiem. Svarīgi aizliegtajiem sektoriem un izvēlētajam ceļam
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Patiesais azimuts = nolasīts + korekcija (šķībi uzstādīta antena, nobīdīti rotatora ziemeļi)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Sekošanā (Mēness, satelīti, AirScout…) rotators kustas tikai tad, kad novirze pārsniedz šīs vērtības
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Divas azimutālās kartes vispārējās konfigurācijas, izvēlas ar pogām augšā. Ar peles riteni maina kontinentālās kartes rādiusu.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Augsta detalizācija (Natural Earth 1:10M, apmēram 25 MB, lejupielādē vienreiz)
+Distanza dal centro al bordo della mappa	Attālums no centra līdz kartes malai
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Lauki (JN) vai kvadrāti (JN70); kvadrātus zīmē līdz apmēram 7000 km rādiusam
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Diapazons no rotatora draivera (kā Hamlib; ar rotctld to norāda konfigurētais rotators)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Ģeogrāfiskie grādi no…līdz pulksteņrādītāja virzienā. Komanda uz aizliegtu sektoru vai tāda, kam tas būtu jāšķērso, tiek noraidīta ar brīdinājumu.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Augstumi no Copernicus DEM GLO-90 (ESA) caur Open-Meteo, 50 km rādiusā, standarta refrakcija. Programma brīdina, kad pavērs tur, kur horizonts ir aizsegts, bet neliedz griezt.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Ziņojumi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, vaicājumi AZ? un EL? (atbilde portā+1): izmanto daudzas žurnālu programmas, sekotāji un SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	AirScout: Options › Track › UDP «AirScout» (ports 9872) vai «Win-Test» (9871). YA-ROT seko lidmašīnām arī bez elevācijas rotatora
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: sadaļā Options › Track izvēlies UDP izeju «AirScout» vai «Win-Test» un ieslēdz tracking: YA-ROT griežas azimutā arī bez elevācijas moduļa.
+Server rotctld (Hamlib)	rotctld serveris (Hamlib)
+Accetta anche dagli altri PC della rete	Pieņemt arī no citiem tīkla datoriem
+Controllo esterno rotctld (TCP)	Ārējā vadība caur rotctld (TCP)
+Porta TCP	TCP ports
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG un citas Hamlib programmas redz YA-ROT kā rotctld rotatoru: tās nolasa pozīciju un to vada
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	Gpredict: Edit › Preferences › Interfaces › Rotators, resursdators localhost (vai šī datora adrese), ports 4533. Citās programmās izvēlies Hamlib rotatoru «NET rotctl» (modelis 2).
+Trovati: {0}	Atrasti: {0}
+nessuno per ora	pagaidām neviena
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Lai koplietotu portu ar citām programmām, izmanto multicast adresi, piemēram, 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Faili wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) tiek meklēti pagaidu mapē automātiski; MSHV gadījumā pievieno šeit tā mshv_status.txt ceļu.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (tīkls, kā PstRotator), UDP ports 12345, USB 9600 bodi; Modbus vispārējām RTU/TCP platēm
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, ports 80 (WEB) vai 12345 (UDP); Modbus TCP: ports 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Plates tīmekļa lapas dati (rūpnīcā admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antena: relejs ieslēdzas, kad pavērs ar šo antenu. Sektors: ieslēdzas, kad azimuts ir sektorā. Joslas: ieslēdzas pēc frekvences, kas nolasīta no FT8 programmām. TX: raidīšanas bloķēšana, kamēr rotators griežas.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	viena rindā: nosaukums ; azimuts vai lokators\nM. Faito tilts ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Pavēršanas atmiņas
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★ pogas kartē un joslās pirms zonām; taustiņi 1…9 izsauc pirmās deviņas. Mērķis ir azimuts grādos vai lokators (līdz 10 zīmēm).
+Parcheggia alla chiusura di YA-ROT	Novietot stāvvietā, aizverot YA-ROT
+Parcheggio automatico	Automātiska stāvvieta
+Dopo minuti di fermo (0 = mai)	Pēc dīkstāves minūtēm (0 = nekad)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Ne sekošanas laikā; stāvvietu izvēlas sadaļā Rotators vai vadītajā kalibrēšanā
+Taratura guidata…	Vadītā kalibrēšana…
+Invia la posizione dell'antenna a N1MM Logger+	Sūtīt antenas pozīciju uz N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ abos virzienos
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM vada YA-ROT portā no Iestatījumi › UDP un FT8; šeit YA-ROT katru sekundi sūta atpakaļ nolasīto azimutu kā N1MM rotatoru serveris (noklusējuma ports 13010).
+Indirizzo e porta	Adrese un ports
+Nome del rotore in N1MM	Rotatora nosaukums N1MM
+Mappa grande e monitor 4K	Liela karte un 4K monitori
+Grandezza delle scritte (×)	Teksta izmērs (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automātiski; teksts jau aug kopā ar logu, šeit pievieno koeficientu no 0.7 līdz 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Saraksta adrese (tukša = IARU 1. reģions)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Personīgās bākas pievieno failā Dati/beacon-personali.csv (izsaukums;MHz;lokators;piezīmes) vai bāku logā ar «Importēt failu…».
+Apri la finestra dei beacon	Atvērt bāku logu
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Tie paši avoti kā LIVETROPOVHF un MSHV-IC8TEM: WSJT-X Improved, W7GJ EME CALL3, JTDX grid_data.bin, kā arī iepriekšējā faila ieraksti. Manuālie ieraksti un LIVETROPOVHF/NBMODES bloki paliek augšā. Vari izmantot LIVETROPOVHF CALL3.TXT, ierakstot šeit tā ceļu.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Noklusējums: CelesTrak grupa «amateur»; frekvences nāk no SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Pašam meklēt jaunas versijas un man paziņot
+Aggiornamento	Atjaunināšana
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Instalētā versija: {0}. Windows sistēmā jaunais instalētājs tiek lejupielādēts, pārbaudīts ar jaucējkodu un ciparparakstu un instalēts pēc tava apstiprinājuma; iestatījumi un dati saglabājas.
+Controlla adesso	Pārbaudīt tagad
+Pagina dei download	Lejupielādes lapa
+Tutti i file stanno in {0} (mai in AppData).	Visi faili atrodas {0} (nekad AppData).
+Apri il file di log	Atvērt žurnāla failu
+Dati/log, un file al giorno	Dati/log, viens fails dienā
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Pēdējie ziņojumi (jaunākie augšā); pilns žurnāls ir failā Dati/registro.txt.
+Striscia orizzontale	Horizontāla josla
+Striscia verticale	Vertikāla josla
+Finestra con la mappa	Logs ar karti
+Nessuna	Nav
+Orizzontale	Horizontāli
+Le più popolose (di serie)	Apdzīvotākās (noklusējums)
+Elenco completo di capitali e città (per es. 50 MHz)	Pilns galvaspilsētu un pilsētu saraksts (piem., 50 MHz)
+Le mie zone (spunta qui sotto)	Manas zonas (atzīmē zemāk)
+Sud passante (fine corsa a Nord, di serie)	Caur dienvidiem (gala atdure ziemeļos, noklusējums)
+Nord passante (fine corsa a Sud)	Caur ziemeļiem (gala atdure dienvidos)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Kartes centrs un punkts, no kura aprēķina azimutu, Mēnesi, Sauli un satelītus. Ar 10 zīmēm pozīcija ir precīza līdz apmēram 20 m: noderīgi šķīvju pavēršanai
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Zemes augstums no Copernicus DEM GLO-90 (ESA, 90 m) caur Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Antenas (elektriskā centra) augstums virs zemes
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antena {0:0} m virs jūras līmeņa, ievadīts manuāli: derīga ir šī vērtība (Mēnesim un satelītiem)
+Posizione e antenna	Pozīcija un antena
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Ievadi savu lokatoru: programma nolasa zemes augstumu tavā QTH no Copernicus DEM. Tad norādi, cik augstu virs zemes ir antena.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Viena apgrieziena rotatori (360°): ja gala atdure ir dienvidos («caur ziemeļiem»), ceļš no 283° līdz 87° iet caur ziemeļiem
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 bodi. Pārējās detaļas (ID, elevācija, rotctld, robežas) ir sadaļā Iestatījumi › Rotators.
+Aspetto	Izskats
+Taratura del rotore	Rotatora kalibrēšana
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Nav bāku: atver «Bākas», lai lejupielādētu sarakstu vai mainītu filtrus
+Nessuna città: attivale in Impostazioni › Zone	Nav pilsētu: ieslēdz tās sadaļā Iestatījumi › Zonas
+Città	Pilsētas
+Imp.	Iest.
+Sposta la striscia sull'altro bordo dello schermo	Pārvietot joslu uz otru ekrāna malu
+Finestra dei beacon (B)	Bāku logs (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Jauna atmiņa: kartē izvēlētais punkts vai pašreizējais azimuts (ar labo klikšķi uz atmiņas to noņem)
+Chiaro	Gaišs
+Notte	Nakts
+Nero	Melns
+Pastello azzurro	Pasteļa debeszils
+Pastello arancione	Pasteļa oranžs
+Pastello acquamarina	Pasteļa akvamarīns
+Pastello verde	Pasteļa zaļš
+Pastello rosa	Pasteļa rozā
+Pastello lilla	Pasteļa ceriņkrāsa
+Pastello indaco	Pasteļa indigo
+Pastello marrone	Pasteļa brūns
+Scia meteorica	Meteora pēda
+Chiaro (IP-TRX-CTRL)	Gaišs (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Nakts (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Melns (IP-TRX-CTRL)
+Blu	Zils
+Viola	Violets
+Verde	Zaļš
+Notte rossa (shack)	Sarkana nakts (shack)
+Notte attenuata	Aptumšota nakts
+Finestra dei beacon…	Bāku logs…
+Nascondi la striscia	Paslēpt joslu
+Mostra la striscia	Rādīt joslu
+Impostazioni…	Iestatījumi…
+aggiornamento	atjaunināšana
+nessuno per ora	pagaidām neviena

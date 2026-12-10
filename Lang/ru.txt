@@ -235,3 +235,229 @@ Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB
 Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Введите свой локатор: программа прочитает высоту земли в вашем QTH из Copernicus DEM. Затем укажите высоту антенны над землёй.
 Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Высота рельефа из Copernicus DEM GLO-90 (ESA, 90 м) через Open-Meteo
 Altezza dell'antenna (centro elettrico) sopra il terreno	Высота антенны (электрический центр) над землёй
+personali	личные
+nessun beacon: premi «Aggiorna elenco»	маяков нет: нажмите «Обновить список»
+{0} beacon	маяков: {0}
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	сайт ответил {0}: откройте страницу в браузере, сохраните её и используйте «Импорт файла…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	на странице не распознано ни одного маяка: укажите другой адрес или импортируйте файл
+{0} beacon scaricati	загружено маяков: {0}
+Scarico l'elenco delle città (Natural Earth)…	Загрузка списка городов (Natural Earth)…
+Elenco delle città non disponibile: {0}	Список городов недоступен: {0}
+rotctld: collegato {0}	rotctld: подключён {0}
+rotctld: scollegato {0}	rotctld: отключён {0}
+spento durante le prove automatiche	отключено во время автоматических проверок
+lo controlla la prima istanza di YA-ROT	проверяет первый экземпляр YA-ROT
+aggiornamento automatico spento nelle impostazioni	автоматическое обновление выключено в настройках
+hai già l'ultima versione ({0})	у вас уже последняя версия ({0})
+aggiornato: l'ultima versione è la {0} ({1})	обновлено: последняя версия {0} ({1})
+versione {0} disponibile su {1}	версия {0} доступна на {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	версия {0}: нет хеша или подписи пакета, не устанавливается
+scarico la versione {0} ({1})	загрузка версии {0} ({1})
+pacchetto troppo grande, non si scarica	пакет слишком большой, не загружается
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	версия {0}: хеш SHA-256 не совпадает, пакет отброшен
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	версия {0}: НЕВЕРНАЯ ПОДПИСЬ, пакет отброшен
+versione {0} scaricata e controllata (firma valida): pronta da installare	версия {0} загружена и проверена (подпись верна): готова к установке
+controllo non riuscito: {0}	проверка не удалась: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub не отвечает ({0}): повтор в {1}
+il setup scaricato è cambiato: scartato	загруженный установщик изменился: отброшен
+aggiornato da {0} a {1} il {2}	обновлено с {0} до {1} {2}
+installazione avviata: {0}	установка запущена: {0}
+il setup non è partito: {0}	установщик не запустился: {0}
+riavvio non riuscito: {0}	перезапуск не удался: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	версия {0} установлена: YA-ROT закроется и откроется снова
+installazione della {0} non riuscita, rimessa la {1}: {2}	установка {0} не удалась, восстановлена {1}: {2}
+Europa	Европа
+Nord America	Северная Америка
+Sud America	Южная Америка
+Africa	Африка
+Asia	Азия
+Oceania	Океания
+nord passante	через север
+Raggio {0} km (rotellina)	Радиус {0} км (колесо мыши)
+Beacon	Маяки
+Cerca nominativo o locatore	Поиск позывного или локатора
+solo raggiungibili	только достижимые
+entro	в пределах
+Aggiorna elenco	Обновить список
+scarico l'elenco…	загрузка списка…
+elenco non scaricato	список не загружен
+Importa file…	Импорт файла…
+Importa beacon (CSV, testo o pagina HTML)	Импорт маяков (CSV, текст или HTML-страница)
+{0} beacon importati nei personali	импортировано маяков в личный список: {0}
+elenco IARU Regione 1, 50 MHz … 47 GHz	список IARU Регион 1, 50 МГц … 47 ГГц
+Bande	Диапазоны
+Punta	Навести
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Список пуст: нажмите «Обновить список» или импортируйте файл.
+Nessun beacon con questi filtri.	Нет маяков с такими фильтрами.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Щёлкните по маяку на карте или в списке; «Навести» поворачивает антенну.
+orizzonte	горизонт
+dietro l'orizzonte o oltre la portata tipica	за горизонтом или дальше обычной дальности
+Locatore	Локатор
+Oriz.	Гор.
+taratura del rotore	калибровка поворотного устройства
+Calcola	Вычислить
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Поворотное устройство не читает положение: подключите его (нужен отвечающий контроллер).
+Il Sole è sotto l'orizzonte	Солнце под горизонтом
+La Luna è sotto l'orizzonte	Луна под горизонтом
+Scrivi il riferimento (locatore o azimut)	Введите ориентир (локатор или азимут)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Ориентир {0:0.0}° · прочитано {1:0.0}° · предлагаемая поправка {2:+0.0;-0.0;0.0}° (сейчас {3:+0.0;-0.0;0.0}°)
+Applica	Применить
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Поправка азимута сохранена: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Истинный север
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Наведите антенну точно на ориентир (максимум сигнала маяка, тень или солнечный шум для Солнца), затем нажмите «Вычислить».
+Riferimento	Ориентир
+Escursione in uso: {0:0}…{1:0}°	Используемый диапазон поворота: {0:0}…{1:0}°
+2. Fondi corsa	2. Концевые упоры
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Доведите поворотное устройство до упора кнопками контроллера и прочитайте азимут выше; если реальный диапазон другой, впишите его в Настройки › Пределы и горизонт, сняв флажок «Диапазон из драйвера».
+Apri i limiti	Открыть пределы
+Parcheggio attuale: {0:0.0}°	Текущее положение парковки: {0:0.0}°
+3. Parcheggio	3. Парковка
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Положение, в котором антенна остаётся, когда не используется (ветер, ночь, закрытие программы).
+Usa la posizione attuale	Использовать текущее положение
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Поворотное устройство: прочитано {0:0.0}° · с поправкой {1:0.0}°
+Rotore: posizione non letta	Поворотное устройство: положение не прочитано
+Azimut scritto	Введённый азимут
+Rotori	Поворотные устройства
+Memorie	Память
+È disponibile YA-ROT {0}	Доступна YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Загружена и проверена (подпись верна). Установка закроет YA-ROT и откроет его обновлённым; настройки и данные сохранятся.
+Installa adesso	Установить сейчас
+YA-ROT {0} installato	YA-ROT {0} установлена
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT закроется и откроется обновлённым; настройки и данные сохранятся.
+Riavvia adesso	Перезапустить сейчас
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	В этой системе обновление выполняется вручную: откройте страницу загрузок.
+Apri la pagina	Открыть страницу
+az°	аз°
+el°	эл°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Новая ячейка памяти: точка, выбранная на карте, или текущий азимут антенны (правый щелчок по ячейке — удалить)
+Beacon…	Маяки…
+Beacon 50 MHz … 47 GHz (B)	Маяки 50 МГц … 47 ГГц (B)
+Taratura…	Калибровка…
+Taratura guidata del rotore (T)	Пошаговая калибровка поворотного устройства (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld слушает TCP-порт {0}
+(la 4533 la usa il rotore)	(4533 использует поворотное устройство)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Можно перемещать по экрану (тот же размер, без прилипания к краям)
+Vuoi anche la finestra ancorata a lato dello schermo?	Нужно ли ещё окно, закреплённое у края экрана?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Компактная полоса всегда поверх с азимутом, зонами и памятью; карта остаётся главным окном.
+Sì, verticale	Да, вертикальная
+Sì, orizzontale	Да, горизонтальная
+No, solo la mappa	Нет, только карта
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Чтобы создать ячейку памяти, выберите точку на карте или подключите поворотное устройство
+memoria aggiunta: ★ {0} ({1})	ячейка добавлена: ★ {0} ({1})
+memoria tolta: ★ {0}	ячейка удалена: ★ {0}
+tasto destro: togli	правый щелчок: удалить
+Togli la memoria «{0}»	Удалить ячейку «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Ячейка «{0}»: введите азимут или локатор
+parcheggio dopo {0} minuti di fermo	парковка после {0} мин простоя
+Yagi 144	Yagi 144
+Dipolo 20 m	Диполь 20 м
+Verticale nord	Вертикал север
+Verticale sud	Вертикал юг
+Blocco TX	Блокировка TX
+Preamp 144	Предусилитель 144
+Memorie e altro	Память и прочее
+auto {0}	авто {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Если её ввести, действует это значение, даже если высота местности известна; пусто = местность (Copernicus) + антенна над землёй
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Боковое окно свободно перемещается по экрану (тот же размер, без прилипания к краям)
+Con la mappa, anche la finestra a lato	С картой также боковое окно
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Только в режиме «Окно с картой»: полоса остаётся открытой рядом с картой
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Значок с азимутом в области уведомлений (Windows), области состояния (Linux) или строке меню (Mac)
+Antenna 1 (riferimento del rotore)	Антенна 1 (опора поворотного устройства)
+Antenna {0}	Антенна {0}
+offset°	смещение°
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Распознано: {0}. Зоны вашего континента идут в региональный ряд, остальные — в DX; прочие — в «Другие зоны…».
+Mostra le città della mia nazione come pillole	Показывать города моей страны кнопками
+Automatica (dal locatore)	Автоматически (по локатору)
+Città della mia nazione	Города моей страны
+Quante (le più popolose)	Сколько (самые населённые)
+Nazione	Страна
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Список городов (Natural Earth) загружается при первом использовании.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Распознано по локатору: {0}. Города ближе 25 км от станции не показываются.
+Fine corsa	Концевой упор
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Однооборотные устройства (360°): с упором на севере путь от 283° к 87° идёт через юг; с упором на юге («через север») — через север. Важно для запрещённых секторов и выбора пути
+PstRotator (UDP)	PstRotator (UDP)
+Server rotctld (Hamlib)	Сервер rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Принимать и с других компьютеров сети
+Controllo esterno rotctld (TCP)	Внешнее управление через rotctld (TCP)
+Porta TCP	TCP-порт
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG и другие программы Hamlib видят YA-ROT как устройство rotctld: читают положение и управляют им
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	В Gpredict: Edit › Preferences › Interfaces › Rotators, хост localhost (или адрес этого компьютера), порт 4533. В других программах выберите устройство Hamlib «NET rotctl» (модель 2).
+Trovati: {0}	Найдено: {0}
+nessuno per ora	пока ни одного
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	по одной в строке: имя ; азимут или локатор\nМост M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Память направлений
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Кнопки ★ на карте и в полосах, перед зонами; клавиши 1…9 вызывают первые девять. Цель — азимут в градусах или локатор (до 10 знаков).
+Parcheggia alla chiusura di YA-ROT	Парковать при закрытии YA-ROT
+Parcheggio automatico	Автоматическая парковка
+Dopo minuti di fermo (0 = mai)	Через минуты простоя (0 = никогда)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Не во время сопровождения; положение парковки выбирается в разделе Поворотное устройство или в пошаговой калибровке
+Taratura guidata…	Пошаговая калибровка…
+Invia la posizione dell'antenna a N1MM Logger+	Передавать положение антенны в N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ в обе стороны
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM управляет YA-ROT через порт из Настройки › UDP и FT8; здесь YA-ROT каждую секунду возвращает прочитанный азимут, как сервер поворотных устройств N1MM (порт по умолчанию 13010).
+Indirizzo e porta	Адрес и порт
+Nome del rotore in N1MM	Имя устройства в N1MM
+Mappa grande e monitor 4K	Большая карта и мониторы 4K
+Grandezza delle scritte (×)	Размер текста (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = автоматически; текст уже растёт вместе с окном, здесь добавляется множитель от 0.7 до 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Адрес списка (пусто = IARU Регион 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Личные маяки добавляются в Dati/beacon-personali.csv (позывной;МГц;локатор;заметки) или через «Импорт файла…» в окне маяков.
+Apri la finestra dei beacon	Открыть окно маяков
+Controlla da solo le versioni nuove e avvisami	Самостоятельно проверять новые версии и сообщать мне
+Aggiornamento	Обновление
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Установленная версия: {0}. В Windows новый установщик загружается, проверяется хешем и цифровой подписью и устанавливается после вашего подтверждения; настройки и данные сохраняются.
+Controlla adesso	Проверить сейчас
+Pagina dei download	Страница загрузок
+Tutti i file stanno in {0} (mai in AppData).	Все файлы находятся в {0} (никогда в AppData).
+Apri il file di log	Открыть файл журнала
+Dati/log, un file al giorno	Dati/log, один файл в день
+Striscia orizzontale	Горизонтальная полоса
+Striscia verticale	Вертикальная полоса
+Finestra con la mappa	Окно с картой
+Nessuna	Нет
+Orizzontale	Горизонтальная
+Le più popolose (di serie)	Самые населённые (по умолчанию)
+Elenco completo di capitali e città (per es. 50 MHz)	Полный список столиц и городов (например, 50 МГц)
+Le mie zone (spunta qui sotto)	Мои зоны (отметьте ниже)
+Sud passante (fine corsa a Nord, di serie)	Через юг (упор на севере, по умолчанию)
+Nord passante (fine corsa a Sud)	Через север (упор на юге)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Центр карты и точка, от которой считаются азимут, Луна, Солнце и спутники. С 10 знаками положение точно примерно до 20 м: полезно для наведения тарелок
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	антенна на {0:0} м над уровнем моря, введено вручную: действует это значение (для Луны и спутников)
+Posizione e antenna	Положение и антенна
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Однооборотные устройства (360°): с упором на юге («через север») путь от 283° к 87° идёт через север
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 бод. Остальные подробности (ID, угол места, rotctld, пределы) — в Настройки › Поворотное устройство.
+Aspetto	Внешний вид
+Taratura del rotore	Калибровка поворотного устройства
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Маяков нет: откройте «Маяки», чтобы загрузить список или изменить фильтры
+Nessuna città: attivale in Impostazioni › Zone	Городов нет: включите их в Настройки › Зоны
+Città	Города
+Imp.	Наст.
+Sposta la striscia sull'altro bordo dello schermo	Переместить полосу к другому краю экрана
+Finestra dei beacon (B)	Окно маяков (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Новая ячейка памяти: точка, выбранная на карте, или текущий азимут (правый щелчок по ячейке — удалить)
+Chiaro	Светлая
+Notte	Ночь
+Nero	Чёрная
+Pastello azzurro	Пастельная голубая
+Pastello arancione	Пастельная оранжевая
+Pastello acquamarina	Пастельная аквамариновая
+Pastello verde	Пастельная зелёная
+Pastello rosa	Пастельная розовая
+Pastello lilla	Пастельная сиреневая
+Pastello indaco	Пастельная индиго
+Pastello marrone	Пастельная коричневая
+Scia meteorica	Метеорный след
+Chiaro (IP-TRX-CTRL)	Светлая (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Ночь (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Чёрная (IP-TRX-CTRL)
+Blu	Синяя
+Viola	Фиолетовая
+Verde	Зелёная
+Notte rossa (shack)	Красная ночь (shack)
+Notte attenuata	Приглушённая ночь
+Finestra dei beacon…	Окно маяков…
+Nascondi la striscia	Скрыть полосу
+Mostra la striscia	Показать полосу
+Impostazioni…	Настройки…
+aggiornamento	обновление
+nessuno per ora	пока ни одного

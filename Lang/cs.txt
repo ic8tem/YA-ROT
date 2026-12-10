@@ -199,3 +199,262 @@ Misure di serie della striscia	Výchozí velikost lišty
 Chiudi YA-ROT	Zavřít YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Vodorovná lišta: výška a šířka (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Výška 80 až 260 px; šířka 0 = celá obrazovka. Lze nastavit i tažením okrajů lišty (dvojklik na okraj = výchozí velikost); lišta se přesouvá tažením
+personali	osobní
+nessun beacon: premi «Aggiorna elenco»	žádné majáky: stiskněte «Aktualizovat seznam»
+{0} beacon	{0} majáků
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	web odpověděl {0}: otevřete stránku v prohlížeči, uložte ji a použijte «Importovat soubor…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	na stránce nebyl rozpoznán žádný maják: zadejte jinou adresu nebo importujte soubor
+{0} beacon scaricati	staženo majáků: {0}
+Scarico l'elenco delle città (Natural Earth)…	Stahuji seznam měst (Natural Earth)…
+Elenco delle città non disponibile: {0}	Seznam měst není k dispozici: {0}
+rotctld: collegato {0}	rotctld: připojeno {0}
+rotctld: scollegato {0}	rotctld: odpojeno {0}
+spento durante le prove automatiche	vypnuto během automatických testů
+lo controlla la prima istanza di YA-ROT	kontroluje první instance YA-ROT
+aggiornamento automatico spento nelle impostazioni	automatická aktualizace vypnuta v nastavení
+hai già l'ultima versione ({0})	už máte nejnovější verzi ({0})
+aggiornato: l'ultima versione è la {0} ({1})	aktuální: nejnovější verze je {0} ({1})
+versione {0} disponibile su {1}	verze {0} dostupná na {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	verze {0}: chybí otisk nebo podpis balíčku, neinstaluje se
+scarico la versione {0} ({1})	stahuji verzi {0} ({1})
+pacchetto troppo grande, non si scarica	balíček je příliš velký, nestahuje se
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	verze {0}: jiný otisk SHA-256, balíček zahozen
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	verze {0}: NEPLATNÝ PODPIS, balíček zahozen
+versione {0} scaricata e controllata (firma valida): pronta da installare	verze {0} stažena a ověřena (platný podpis): připravena k instalaci
+controllo non riuscito: {0}	kontrola selhala: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub neodpovídá ({0}): další pokus v {1}
+il setup scaricato è cambiato: scartato	stažený instalátor se změnil: zahozen
+aggiornato da {0} a {1} il {2}	aktualizováno z {0} na {1} dne {2}
+installazione avviata: {0}	instalace spuštěna: {0}
+il setup non è partito: {0}	instalátor se nespustil: {0}
+riavvio non riuscito: {0}	restart selhal: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	verze {0} nainstalována: YA-ROT se zavře a znovu otevře
+installazione della {0} non riuscita, rimessa la {1}: {2}	instalace {0} selhala, obnovena {1}: {2}
+Europa	Evropa
+Nord America	Severní Amerika
+Sud America	Jižní Amerika
+Africa	Afrika
+Asia	Asie
+Oceania	Oceánie
+nord passante	přes sever
+Raggio {0} km (rotellina)	Poloměr {0} km (kolečko myši)
+Beacon	Majáky
+Cerca nominativo o locatore	Hledat značku nebo lokátor
+solo raggiungibili	jen dosažitelné
+entro	do
+Aggiorna elenco	Aktualizovat seznam
+scarico l'elenco…	stahuji seznam…
+elenco non scaricato	seznam nestažen
+Importa file…	Importovat soubor…
+Importa beacon (CSV, testo o pagina HTML)	Importovat majáky (CSV, text nebo HTML stránka)
+{0} beacon importati nei personali	importováno majáků do osobního seznamu: {0}
+elenco IARU Regione 1, 50 MHz … 47 GHz	seznam IARU Region 1, 50 MHz … 47 GHz
+Bande	Pásma
+Punta	Nasměrovat
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Prázdný seznam: stiskněte «Aktualizovat seznam» nebo importujte soubor.
+Nessun beacon con questi filtri.	S těmito filtry žádné majáky.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klikněte na maják na mapě nebo v seznamu; «Nasměrovat» otočí anténu.
+orizzonte	horizont
+dietro l'orizzonte o oltre la portata tipica	za horizontem nebo mimo obvyklý dosah
+Locatore	Lokátor
+Oriz.	Hor.
+taratura del rotore	kalibrace rotátoru
+Calcola	Vypočítat
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotátor nečte svou polohu: připojte ho (je potřeba ovladač, který odpovídá).
+Il Sole è sotto l'orizzonte	Slunce je pod horizontem
+La Luna è sotto l'orizzonte	Měsíc je pod horizontem
+Scrivi il riferimento (locatore o azimut)	Zadejte referenci (lokátor nebo azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Reference {0:0.0}° · přečteno {1:0.0}° · navržená korekce {2:+0.0;-0.0;0.0}° (nyní {3:+0.0;-0.0;0.0}°)
+Applica	Použít
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Korekce azimutu uložena: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Zeměpisný sever
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Nasměrujte anténu přesně na referenci (maximum signálu u majáku, stín nebo sluneční šum u Slunce) a pak stiskněte «Vypočítat».
+Riferimento	Reference
+Escursione in uso: {0:0}…{1:0}°	Používaný rozsah otáčení: {0:0}…{1:0}°
+2. Fondi corsa	2. Koncové dorazy
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Otočte rotátor tlačítky ovladače na koncový doraz a přečtěte azimut výše; pokud je skutečný rozsah jiný, zapište ho v Nastavení › Limity a horizont a zrušte zaškrtnutí «Rozsah z ovladače».
+Apri i limiti	Otevřít limity
+Parcheggio attuale: {0:0.0}°	Aktuální parkovací poloha: {0:0.0}°
+3. Parcheggio	3. Parkování
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Poloha, ve které anténa zůstává, když ji nepoužíváte (vítr, noc, zavření programu).
+Usa la posizione attuale	Použít aktuální polohu
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotátor: přečteno {0:0.0}° · s korekcí {1:0.0}°
+Rotore: posizione non letta	Rotátor: poloha nepřečtena
+Azimut scritto	Zadaný azimut
+Rotori	Rotátory
+Memorie	Paměti
+È disponibile YA-ROT {0}	Je k dispozici YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Stažena a ověřena (platný podpis). Instalace zavře YA-ROT a otevře ho aktualizovaný; nastavení a data zůstanou.
+Installa adesso	Instalovat nyní
+YA-ROT {0} installato	YA-ROT {0} nainstalován
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT se zavře a znovu otevře aktualizovaný; nastavení a data zůstanou.
+Riavvia adesso	Restartovat nyní
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	V tomto systému se aktualizuje ručně: otevřete stránku ke stažení.
+Apri la pagina	Otevřít stránku
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nová paměť: bod zvolený na mapě nebo aktuální azimut antény (pravým kliknutím na paměť ji odeberete)
+Beacon…	Majáky…
+Beacon 50 MHz … 47 GHz (B)	Majáky 50 MHz … 47 GHz (B)
+Taratura…	Kalibrace…
+Taratura guidata del rotore (T)	Řízená kalibrace rotátoru (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld naslouchá na TCP portu {0}
+(la 4533 la usa il rotore)	(4533 používá rotátor)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Lze posouvat po obrazovce (stejná velikost, bez přichycení k okrajům)
+Vuoi anche la finestra ancorata a lato dello schermo?	Chcete také okno ukotvené u okraje obrazovky?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Kompaktní lišta vždy navrchu s azimutem, zónami a pamětmi; mapa zůstává hlavním oknem.
+Sì, verticale	Ano, svisle
+Sì, orizzontale	Ano, vodorovně
+No, solo la mappa	Ne, jen mapa
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Pro vytvoření paměti vyberte bod na mapě nebo připojte rotátor
+memoria aggiunta: ★ {0} ({1})	paměť přidána: ★ {0} ({1})
+memoria tolta: ★ {0}	paměť odebrána: ★ {0}
+tasto destro: togli	pravé tlačítko: odebrat
+Togli la memoria «{0}»	Odebrat paměť «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Paměť «{0}»: zadejte azimut nebo lokátor
+parcheggio dopo {0} minuti di fermo	parkování po {0} minutách nečinnosti
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipól 20 m
+Verticale nord	Vertikál sever
+Verticale sud	Vertikál jih
+Blocco TX	Blokování TX
+Preamp 144	Předzesilovač 144
+Memorie e altro	Paměti a další
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Když ji zadáte, platí tato hodnota, i když je výška terénu známa; prázdné = terén (Copernicus) + anténa nad terénem
+Per i flussi indicativi delle radiosorgenti	Pro orientační toky radiových zdrojů
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Boční okno se volně pohybuje po obrazovce (stejná velikost, bez přichycení k okrajům)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Lišty zabírají méně než 15% obrazovky 1366×768 a zůstávají navrchu
+Con la mappa, anche la finestra a lato	S mapou také boční okno
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Jen se zobrazením «Okno s mapou»: lišta zůstává otevřená vedle mapy
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = celý svět; mění se také kolečkem myši na ciferníku
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikona s azimutem v oznamovací oblasti (Windows), stavové oblasti (Linux) nebo liště nabídek (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Až 4 antény na stejném rotátoru. Posun je úhel, o který je anténa otočena vůči směru rotátoru (0…359°): dipól namontovaný 120° od yagi má posun 120. «Směrovat anténou» vybírá anténu, kterou se míří.
+Antenna 1 (riferimento del rotore)	Anténa 1 (reference rotátoru)
+Antenna {0}	Anténa {0}
+offset°	posun°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Z cty.dat (AD1C) podle značky; bez značky podle polohy lokátoru
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Rozpoznáno: {0}. Zóny vašeho kontinentu jdou do regionální řady, ostatní mezi DX; zbytek do «Další zóny…».
+Mostra le città della mia nazione come pillole	Zobrazit města mé země jako tlačítka
+Automatica (dal locatore)	Automaticky (z lokátoru)
+Città della mia nazione	Města mé země
+Quante (le più popolose)	Kolik (nejlidnatější)
+Nazione	Země
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Seznam měst (Natural Earth) se stáhne při prvním použití.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Rozpoznáno z lokátoru: {0}. Města blíže než 25 km od stanice se nezobrazují.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; pro elevaci B (Combi-Track) nebo E (samostatná jednotka D)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 pro modely D, 10 pro Combi-Track (desetiny stupně)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib používá 997; komentáře ovladače uvádějí 977 (měkké zastavení) a 999 (rychlé): ověřte v návodu ovladače
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokoly přepsané z ovladačů Hamlib; s «rotctld» lze použít libovolný rotátor podporovaný Hamlibem
+Fine corsa	Koncový doraz
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Jednootáčkové rotátory (360°): s dorazem na severu vede cesta z 283° na 87° přes jih; s dorazem na jihu («přes sever») přes sever. Platí pro zakázané sektory a zvolenou cestu
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Skutečný azimut = přečtený + korekce (anténa namontovaná nakřivo, posunutý sever rotátoru)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Při sledování (Měsíc, satelity, AirScout…) se rotátor pohne jen tehdy, když odchylka překročí tyto hodnoty
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Dvě obecná nastavení azimutální mapy, volená tlačítky nahoře. Kolečkem myši se mění poloměr kontinentální mapy.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Vysoká podrobnost (Natural Earth 1:10M, asi 25 MB ke stažení jednou)
+Distanza dal centro al bordo della mappa	Vzdálenost od středu k okraji mapy
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Pole (JN) nebo čtverce (JN70); čtverce se kreslí do poloměru asi 7000 km
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Rozsah z ovladače rotátoru (jako Hamlib; s rotctld ho udává nastavený rotátor)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Zeměpisné stupně od…do po směru hodinových ručiček. Příkaz do zakázaného sektoru nebo takový, který by jím musel projít, se odmítne s varováním.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Výšky z Copernicus DEM GLO-90 (ESA) přes Open-Meteo, do 50 km, standardní refrakce. Program upozorní, když míříte tam, kde je horizont zakrytý, ale nebrání vám v otáčení.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Zprávy <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, dotazy AZ? a EL? (odpověď na port+1): používá mnoho deníků, trackerů a SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	V AirScout: Options › Track › UDP «AirScout» (port 9872) nebo «Win-Test» (9871). YA-ROT sleduje letadla i bez elevačního rotátoru
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: v Options › Track zvolte výstup UDP «AirScout» nebo «Win-Test» a zapněte tracking: YA-ROT otáčí v azimutu i bez elevačního modulu.
+Server rotctld (Hamlib)	Server rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Přijímat i z jiných počítačů v síti
+Controllo esterno rotctld (TCP)	Externí řízení přes rotctld (TCP)
+Porta TCP	TCP port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG a další programy Hamlib vidí YA-ROT jako rotátor rotctld: čtou polohu a ovládají ho
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	V Gpredict: Edit › Preferences › Interfaces › Rotators, hostitel localhost (nebo adresa tohoto počítače), port 4533. V jiných programech zvolte rotátor Hamlib «NET rotctl» (model 2).
+Trovati: {0}	Nalezeno: {0}
+nessuno per ora	zatím žádné
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Pro sdílení portu s jinými programy použijte adresu multicast, například 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Soubory wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) se hledají automaticky v dočasné složce; pro MSHV sem přidejte cestu k jeho mshv_status.txt.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (síť, jako v PstRotator), UDP port 12345, USB 9600 Bd; Modbus pro obecné desky RTU/TCP
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) nebo 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Ty z webové stránky desky (z výroby admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Anténa: relé sepne, když míříte touto anténou. Sektor: sepne, když azimut padne do sektoru. Pásma: sepne podle kmitočtu přečteného z programů FT8. TX: blokování vysílání, zatímco se rotátor otáčí.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	jedna na řádek: název ; azimut nebo lokátor\nMost M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Paměti směrů
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Tlačítka ★ na mapě a v lištách, před zónami; klávesy 1…9 vyvolají prvních devět. Cílem je azimut ve stupních nebo lokátor (až 10 znaků).
+Parcheggia alla chiusura di YA-ROT	Zaparkovat při zavření YA-ROT
+Parcheggio automatico	Automatické parkování
+Dopo minuti di fermo (0 = mai)	Po minutách nečinnosti (0 = nikdy)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Ne během sledování; parkovací polohu zvolíte v Rotátor nebo v řízené kalibraci
+Taratura guidata…	Řízená kalibrace…
+Invia la posizione dell'antenna a N1MM Logger+	Posílat polohu antény do N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ oběma směry
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM ovládá YA-ROT na portu z Nastavení › UDP a FT8; zde YA-ROT každou sekundu posílá zpět přečtený azimut, jako server rotátorů N1MM (výchozí port 13010).
+Indirizzo e porta	Adresa a port
+Nome del rotore in N1MM	Název rotátoru v N1MM
+Mappa grande e monitor 4K	Velká mapa a monitory 4K
+Grandezza delle scritte (×)	Velikost textu (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automaticky; text už roste s oknem, zde se přidává koeficient 0.7 až 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Adresa seznamu (prázdná = IARU Region 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Osobní majáky se přidávají do Dati/beacon-personali.csv (značka;MHz;lokátor;poznámky) nebo přes «Importovat soubor…» v okně majáků.
+Apri la finestra dei beacon	Otevřít okno majáků
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Stejné zdroje jako LIVETROPOVHF a MSHV-IC8TEM: WSJT-X Improved, CALL3 EME od W7GJ, grid_data.bin z JTDX a záznamy předchozího souboru. Ruční záznamy a bloky LIVETROPOVHF/NBMODES zůstávají nahoře. CALL3.TXT z LIVETROPOVHF můžete použít zadáním jeho cesty zde.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Výchozí: skupina «amateur» z CelesTrak; kmitočty pocházejí ze SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Sám hledat nové verze a upozornit mě
+Aggiornamento	Aktualizace
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Nainstalovaná verze: {0}. Ve Windows se nový instalátor stáhne, ověří otiskem a digitálním podpisem a nainstaluje po vašem potvrzení; nastavení a data zůstanou.
+Controlla adesso	Zkontrolovat nyní
+Pagina dei download	Stránka ke stažení
+Tutti i file stanno in {0} (mai in AppData).	Všechny soubory jsou v {0} (nikdy v AppData).
+Apri il file di log	Otevřít soubor protokolu
+Dati/log, un file al giorno	Dati/log, jeden soubor denně
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Poslední zprávy (nejnovější nahoře); úplný protokol je v Dati/registro.txt.
+Striscia orizzontale	Vodorovná lišta
+Striscia verticale	Svislá lišta
+Finestra con la mappa	Okno s mapou
+Nessuna	Žádné
+Orizzontale	Vodorovně
+Le più popolose (di serie)	Nejlidnatější (výchozí)
+Elenco completo di capitali e città (per es. 50 MHz)	Úplný seznam hlavních a dalších měst (např. 50 MHz)
+Le mie zone (spunta qui sotto)	Moje zóny (zaškrtněte níže)
+Sud passante (fine corsa a Nord, di serie)	Přes jih (doraz na severu, výchozí)
+Nord passante (fine corsa a Sud)	Přes sever (doraz na jihu)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Střed mapy a bod, od kterého se počítá azimut, Měsíc, Slunce a satelity. S 10 znaky je poloha přesná na asi 20 m: užitečné pro směrování parabol
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Výška terénu z Copernicus DEM GLO-90 (ESA, 90 m) přes Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Výška antény (elektrického středu) nad terénem
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	anténa {0:0} m nad mořem, zadaná ručně: platí tato hodnota (pro Měsíc a satelity)
+Posizione e antenna	Poloha a anténa
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Zadejte svůj lokátor: program načte výšku terénu ve vašem QTH z Copernicus DEM. Pak uveďte, jak vysoko nad terénem je anténa.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Jednootáčkové rotátory (360°): s dorazem na jihu («přes sever») vede cesta z 283° na 87° přes sever
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 Bd. Ostatní podrobnosti (ID, elevace, rotctld, limity) jsou v Nastavení › Rotátor.
+Aspetto	Vzhled
+Taratura del rotore	Kalibrace rotátoru
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Žádné majáky: otevřete «Majáky» pro stažení seznamu nebo změnu filtrů
+Nessuna città: attivale in Impostazioni › Zone	Žádná města: zapněte je v Nastavení › Zóny
+Città	Města
+Imp.	Nast.
+Sposta la striscia sull'altro bordo dello schermo	Přesunout lištu na druhý okraj obrazovky
+Finestra dei beacon (B)	Okno majáků (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nová paměť: bod zvolený na mapě nebo aktuální azimut (pravým kliknutím na paměť ji odeberete)
+Chiaro	Světlý
+Notte	Noc
+Nero	Černý
+Pastello azzurro	Pastelová blankytná
+Pastello arancione	Pastelová oranžová
+Pastello acquamarina	Pastelová akvamarínová
+Pastello verde	Pastelová zelená
+Pastello rosa	Pastelová růžová
+Pastello lilla	Pastelová šeříková
+Pastello indaco	Pastelová indigová
+Pastello marrone	Pastelová hnědá
+Scia meteorica	Meteorická stopa
+Chiaro (IP-TRX-CTRL)	Světlý (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Noc (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Černý (IP-TRX-CTRL)
+Blu	Modrý
+Viola	Fialový
+Verde	Zelený
+Notte rossa (shack)	Červená noc (shack)
+Notte attenuata	Ztlumená noc
+Finestra dei beacon…	Okno majáků…
+Nascondi la striscia	Skrýt lištu
+Mostra la striscia	Zobrazit lištu
+Impostazioni…	Nastavení…
+aggiornamento	aktualizace
+nessuno per ora	zatím žádné
