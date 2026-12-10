@@ -10,6 +10,8 @@ namespace YaRot
 
         public override void OnFrameworkInitializationCompleted()
         {
+            // un errore nell'interfaccia non deve chiudere il programma: si scrive in Dati/errori.txt e si va avanti
+            Avalonia.Threading.Dispatcher.UIThread.UnhandledException += (_, e) => { ErrorLog.Write("interfaccia", e.Exception); e.Handled = true; };
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime d)
             {
                 var s = AppSettings.Load();

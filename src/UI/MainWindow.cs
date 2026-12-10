@@ -188,7 +188,7 @@ namespace YaRot
                       U.Pill("Salva", SaveManual, false, null, "Salva nominativo e locatore nel CALL3.TXT (voci a mano)"))));
 
             // inseguimento
-            cbMode = U.Combo(TrackModes, TrackMode, 130);
+            cbMode = U.Combo(TrackModes, TrackMode, 130); cbMode.ItemTemplate = U.TrTemplate;
             cbObject = new ComboBox { Width = 230, FontSize = 12.5, IsVisible = false, MaxDropDownHeight = 420 };
             cbMode.SelectionChanged += (_, _) => { TrackMode = cbMode.SelectedItem as string ?? "Nessuno"; FillObjects(); _lastTrackCalc = DateTime.MinValue; Refreshed?.Invoke(); };
             cbObject.SelectionChanged += (_, _) => { _pass = null; _lastPassCalc = DateTime.MinValue; RememberObject(); };
@@ -292,10 +292,10 @@ namespace YaRot
             elRow.IsVisible = hasEl;
             var (min, max, _, _) = Rot.Range;
             string raw = Rot.RotorAz.HasValue && Math.Abs(Geo.Norm360(Rot.RotorAz.Value + S.Rotor.AzOffset) - Rot.RotorAz.Value) > 0.5 ? $" · rotore {Rot.RotorAz.Value:0}°" : "";
-            lblTarget.Text = (S.Antenna.Offset != 0 && az.HasValue ? $"rotore {az.Value:0.0}° · " : "") + (Rot.CommandedRotorAz.HasValue ? $"comandato {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · escursione {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · senza lettura");
-            btnConnect.Content = Rot.Connected ? "Scollega" : "Collega";
+            lblTarget.Text = (S.Antenna.Offset != 0 && az.HasValue ? $"{L.T("rotore")} {az.Value:0.0}° · " : "") + (Rot.CommandedRotorAz.HasValue ? $"{L.T("comandato")} {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · {L.T("escursione")} {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · " + L.T("senza lettura"));
+            btnConnect.Content = L.T(Rot.Connected ? "Scollega" : "Collega");
             lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
-                                          : "rotore scollegato" + (Rot.Error != "" ? " · " + Rot.Error : "");
+                                          : L.T("rotore scollegato") + (Rot.Error != "" ? " · " + Rot.Error : "");
             lblRotor.Foreground = Pal.B(Rot.Error != "" ? Pal.Rgb(255, 150, 120) : Rot.Connected ? Pal.Rgb(140, 230, 160) : Pal.BarMuted);
             Map.AntennaAz = az;
             Map.TargetAz = CommandedAntennaAz;
@@ -331,7 +331,7 @@ namespace YaRot
                 return wp;
             }
             var others = Zones.Others(cont, S.ZonesShown);
-            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = "Altre zone…", Width = 230, FontSize = 12.5, MaxDropDownHeight = 420, IsVisible = others.Count > 0 };
+            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), Width = 230, FontSize = 12.5, MaxDropDownHeight = 420, IsVisible = others.Count > 0 };
             cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { GoZone(z); cbOther.SelectedItem = null; } };
             string name = Zones.ContNames.TryGetValue(cont, out var n) ? n : cont;
             return U.Card("Zone di puntamento", U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
@@ -360,8 +360,10 @@ namespace YaRot
 
         public void ShowMapWindow(bool keepStrip)
         {
-            if (!keepStrip) { S.View = "mappa"; var st = _strip; _strip = null; try { st?.CloseForSwitch(); } catch { } }
-            Show(); Activate();
+            // prima si mostra la finestra con la mappa, poi si chiude la striscia: il programma non resta mai senza finestre
+            try { Show(); Activate(); Map?.Rebuild(); }
+            catch (Exception ex) { ErrorLog.Write("apertura della mappa", ex); }
+            if (!keepStrip) { S.View = "mappa"; var st = _strip; _strip = null; try { st?.CloseForSwitch(); } catch (Exception ex) { ErrorLog.Write("chiusura striscia", ex); } }
         }
 
         public void Quit() { _quit = true; Close(); }
@@ -537,7 +539,7 @@ namespace YaRot
                 if (Rot.Plan(h, out last) != null)
                     return GoHeading(h, el, why + (a.Offset != 0 || a.Bidirectional ? $" · {a.Name} verso {Geo.Norm360(target):0.0}°" : ""));
             }
-            Alert("Non giro verso " + U.F(Geo.Norm360(target), "0") + "° con " + a.Name + ": " + last);
+            Alert(L.F("Non giro verso {0}° con {1}", U.F(Geo.Norm360(target), "0"), a.Name) + ": " + last);
             return false;
         }
 
@@ -562,9 +564,9 @@ namespace YaRot
         public bool GoHeading(double az, double? el, string why)
         {
             az = Geo.Norm360(az);
-            if (!Rot.Connected) { Alert("Rotore non collegato: premi Collega"); return false; }
+            if (!Rot.Connected) { Alert(L.T("Rotore non collegato: premi Collega")); return false; }
             string r = Rot.GoTo(az, el);
-            if (r != "") { Alert("Non giro verso " + U.F(az, "0") + "°: " + r); return false; }
+            if (r != "") { Alert(L.F("Non giro verso {0}°", U.F(az, "0")) + ": " + r); return false; }
             _alert = "";
             string info = $"→ {az:0.0}°" + (el.HasValue && Rot.HasElevation ? $" el {el.Value:0.0}°" : "") + $" ({why})";
             if (S.ShowHorizon && Hz.Valid && Hz.At(az) >= S.HorizonClosedDeg)
@@ -577,7 +579,7 @@ namespace YaRot
         void GoTyped()
         {
             var a = U.Num(txtAz.Text);
-            if (!a.HasValue) { Alert("Scrivi un azimut da 0 a 360"); return; }
+            if (!a.HasValue) { Alert(L.T("Scrivi un azimut da 0 a 360")); return; }
             GoTarget(a.Value, Rot.HasElevation ? U.Num(txtEl.Text) : null, "a mano");
         }
 
@@ -595,7 +597,7 @@ namespace YaRot
             Map.Marker = p; Map.MarkerLabel = call != "" ? call : grid;
             string hz = Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "";
             string blocked = Rot.BlockedGeo(az) ? " · DENTRO UN SETTORE VIETATO" : "";
-            lblSearch.Text = $"{(call != "" ? call + " · " : "")}{grid}\n{km:0.0} km · az {az:0.0}° (lungo {Geo.Norm360(az + 180):0.0}°){hz}{blocked}";
+            lblSearch.Text = $"{(call != "" ? call + " · " : "")}{grid}\n{km:0.0} km · az {az:0.0}° ({L.T("lungo")} {Geo.Norm360(az + 180):0.0}°){hz}{blocked}";
             Map.Refresh();
         }
 
@@ -603,13 +605,13 @@ namespace YaRot
         {
             string q = (txtSearch.Text ?? "").Trim().ToUpperInvariant();
             if (q == "") return;
-            if (!Locator.TryParse(S.Locator, out var me)) { Alert("Imposta il tuo locatore nelle impostazioni"); return; }
+            if (!Locator.TryParse(S.Locator, out var me)) { Alert(L.T("Imposta il tuo locatore nelle impostazioni")); return; }
             if ((Locator.IsValid(q) || q.Contains(',')) && Locator.TryParseAny(q, out var p))
             {
                 SetPoint(p, Geo.Azimuth(me, p), Geo.DistKm(me, p), "", Locator.IsValid(q) ? q : Locator.FromLatLon(p.Lat, p.Lon, 6));
                 return;
             }
-            lblSearch.Text = "cerco " + q + " nel CALL3.TXT…";
+            lblSearch.Text = L.F("cerco {0} nel CALL3.TXT…", q);
             string path = S.Call3File;
             string grid = await Task.Run(() => Call3.Lookup(path, q, out _));
             if (grid == null)
@@ -630,7 +632,7 @@ namespace YaRot
             var parts = t.Split(new[] { ' ', ',', ';' }, StringSplitOptions.RemoveEmptyEntries);
             string call = _ptCall, grid = _ptGrid;
             if (parts.Length == 2 && Locator.IsValid(parts[1])) { call = parts[0]; grid = parts[1]; }
-            if (call == "" || !Locator.IsValid(grid)) { Alert("Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»"); return; }
+            if (call == "" || !Locator.IsValid(grid)) { Alert(L.T("Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»")); return; }
             try
             {
                 string path = S.Call3File;
@@ -638,7 +640,7 @@ namespace YaRot
                 Log($"CALL3.TXT: {call} = {grid} (voce a mano)", true);
                 if (Locator.TryParse(S.Locator, out var me) && Locator.TryParse(grid, out var p)) SetPoint(p, Geo.Azimuth(me, p), Geo.DistKm(me, p), call, grid);
             }
-            catch (Exception ex) { Alert("CALL3.TXT non scritto: " + ex.Message); }
+            catch (Exception ex) { Alert(L.T("CALL3.TXT non scritto") + ": " + ex.Message); }
         }
 
         // ============================================================ inseguimento
@@ -717,7 +719,7 @@ namespace YaRot
         {
             var (pos, name) = TrackTarget(now, me);
             Map.SatSky = null; Map.SourceSky = null; Map.SatSub = null; Map.SatName = "";
-            if (!pos.Valid) { lblTrack.Text = ModeName == "Satellite" && Sats.All.Count == 0 ? "nessun TLE: premi TLE" + (Sats.Status != "" ? " · " + Sats.Status : "") : ""; if (ModeName != "Satellite") Map.SatTrack = null; return; }
+            if (!pos.Valid) { lblTrack.Text = ModeName == "Satellite" && Sats.All.Count == 0 ? L.T("nessun TLE: premi TLE") + (Sats.Status != "" ? " · " + Sats.Status : "") : ""; if (ModeName != "Satellite") Map.SatTrack = null; return; }
             var sb = new System.Text.StringBuilder();
             sb.Append($"{name}: az {pos.Az:0.0}° · el {pos.El:0.0}°");
             if (S.ShowHorizon && Hz.Valid) sb.Append($" · orizzonte {Hz.At(pos.Az):0.0}°");
@@ -819,12 +821,12 @@ namespace YaRot
         void Tick()
         {
             var now = DateTime.UtcNow;
-            if (!Locator.TryParse(S.Locator, out var me)) { lblStatus.Text = "Imposta il tuo locatore in Impostazioni › Stazione"; return; }
+            if (!Locator.TryParse(S.Locator, out var me)) { lblStatus.Text = L.T("Imposta il tuo locatore in Impostazioni › Stazione"); return; }
             var sun = Sky.SunAt(now, me);
             var moon = Sky.MoonAt(now, me, S.HeightM);
             Map.Sun = sun; Map.MoonSky = moon;
             if (now.Second % 20 == 0 || !Map.SunSub.HasValue) { Map.SunSub = Sky.SubSolar(now); Map.MoonSub = Sky.SubLunar(now); }
-            lblSky.Text = $"Sole az {sun.Az:0}° el {sun.El:0}° · Luna az {moon.Az:0}° el {moon.El:0}°";
+            lblSky.Text = $"{L.T("Sole")} az {sun.Az:0}° el {sun.El:0}° · {L.T("Luna")} az {moon.Az:0}° el {moon.El:0}°";
             TrackTick(now, me);
             if (S.Udp.StatusFilesEnabled) StatusFiles.Poll(S.Udp.StatusFiles.Concat(StatusFileWatcher.DefaultCandidates()));
             if (S.ModProp && (S.ShowKc2g || S.ShowAurora) && (now - _lastOverlay).TotalMinutes >= 15)
@@ -930,6 +932,11 @@ namespace YaRot
                     await Shot(st, dir, "06-striscia-" + v);
                     st.CloseForSwitch();
                 }
+                // prova del passaggio striscia → mappa (segnalato da un utente: il programma si chiudeva)
+                S.View = "orizzontale"; ShowStrip(); await Task.Delay(1500);
+                _strip?.UpdateNow();
+                ShowMapWindow(false); await Task.Delay(2500);
+                await Shot(this, dir, "09-da-striscia-a-mappa");
             }
             catch (Exception ex) { File.WriteAllText(Path.Combine(dir, "errore.txt"), ex.ToString()); }
             (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();

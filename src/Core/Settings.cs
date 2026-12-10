@@ -127,6 +127,8 @@ namespace YaRot
         public string View = "orizzontale";        // orizzontale | verticale | mappa
         public string StripEdgeH = "basso";        // basso | alto
         public string StripEdgeV = "destra";       // destra | sinistra
+        // striscia orizzontale regolabile (IC8TEM 10/12/2026): altezza, larghezza (0 = tutto lo schermo) e bordo sinistro (-1 = a sinistra)
+        public int StripHPx = 108, StripWPx = 0, StripXPx = -1;
         public double DialRadiusKm = 0;            // mappa stilizzata nell'orologio azimutale: 0 = mondo intero
         public bool DialShowKm = true;             // scrive la distanza della direzione puntata
         // antenne sul rotore (fino a 4)

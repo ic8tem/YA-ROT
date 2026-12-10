@@ -2,6 +2,7 @@
 using System.Globalization;
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.Templates;
 using Avalonia.Layout;
 using Avalonia.Media;
 
@@ -9,6 +10,9 @@ namespace YaRot
 {
     public static class U
     {
+        /// <summary>Elementi di un elenco mostrati tradotti (il valore resta la chiave italiana).</summary>
+        public static readonly IDataTemplate TrTemplate = new FuncDataTemplate<object>((o, _) => new TextBlock { Text = L.T(o?.ToString() ?? ""), FontSize = 12 });
+
         public static TextBlock Lbl(string text, double size = 12.5, bool bold = false, Color? color = null) => new TextBlock
         {
             Text = L.T(text), FontSize = size, FontWeight = bold ? FontWeight.Bold : FontWeight.Normal,

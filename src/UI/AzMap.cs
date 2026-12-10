@@ -449,8 +449,8 @@ namespace YaRot
         {
             if (S.ShowSunMoon)
             {
-                if (SunSub.HasValue) Dot(ctx, SunSub.Value, Pal.Rgb(255, 196, 0), 6, "Sole");
-                if (MoonSub.HasValue) Dot(ctx, MoonSub.Value, Pal.Rgb(200, 200, 210), 5, "Luna");
+                if (SunSub.HasValue) Dot(ctx, SunSub.Value, Pal.Rgb(255, 196, 0), 6, L.T("Sole"));
+                if (MoonSub.HasValue) Dot(ctx, MoonSub.Value, Pal.Rgb(200, 200, 210), 5, L.T("Luna"));
             }
             if (SatTrack != null && SatTrack.Count > 1)
             {

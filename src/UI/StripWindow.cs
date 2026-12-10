@@ -26,7 +26,10 @@ namespace YaRot
         TextBlock lblRelay;
         bool _filling;
 
-        const double StripH = 108, StripW = 200;
+        const double StripW = 200;
+        double StripH => Math.Max(80, Math.Min(260, S.StripHPx <= 0 ? 108 : S.StripHPx));
+        bool _docking;
+        readonly DispatcherTimer _settle = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(700) };
 
         public StripWindow(MainWindow m)
         {
@@ -34,12 +37,17 @@ namespace YaRot
             Title = "YA-ROT" + Instance.Tag;
             Icon = m.Icon;
             Topmost = true;
-            CanResize = false;
+            CanResize = true;   // senza cornice: si ridimensiona con le maniglie sui bordi
             SystemDecorations = SystemDecorations.None;
             ShowInTaskbar = true;
             Background = Pal.B(Pal.Back);
             Rebuild();
             Opened += (_, _) => Dock();
+            // dopo uno spostamento o un ridimensionamento a mano si salvano misure e posizione, poi si riaggancia al bordo
+            _settle.Tick += (_, _) => { _settle.Stop(); Settle(); };
+            PositionChanged += (_, _) => { if (!_docking && !Vertical) { _settle.Stop(); _settle.Start(); } };
+            SizeChanged += (_, _) => { if (!_docking && !Vertical) { _settle.Stop(); _settle.Start(); } };
+            Closed += (_, _) => _settle.Stop();
             m.Refreshed += OnRefresh;
             Closed += (_, _) => m.Refreshed -= OnRefresh;
         }
@@ -60,11 +68,60 @@ namespace YaRot
             }
             else
             {
-                Width = wa.Width / k; Height = StripH;
-                int off = (Instance.N - 1) * (int)Math.Round(StripH * k);   // le altre istanze si impilano
-                int y = S.StripEdgeH == "alto" ? wa.Y + off : wa.Bottom - (int)Math.Round(StripH * k) - off;
-                Position = new PixelPoint(wa.X, y);
+                _docking = true;
+                try
+                {
+                    double full = wa.Width / k;
+                    double w = S.StripWPx >= 300 ? Math.Min(S.StripWPx, full) : full;
+                    Width = w; Height = StripH;
+                    int off = (Instance.N - 1) * (int)Math.Round(StripH * k);   // le altre istanze si impilano
+                    int y = S.StripEdgeH == "alto" ? wa.Y + off : wa.Bottom - (int)Math.Round(StripH * k) - off;
+                    int x = wa.X;
+                    if (w < full && S.StripXPx >= 0) x = Math.Max(wa.X, Math.Min(wa.Right - (int)Math.Round(w * k), wa.X + S.StripXPx));
+                    Position = new PixelPoint(x, y);
+                }
+                finally { Dispatcher.UIThread.Post(() => _docking = false, DispatcherPriority.Background); }
             }
+        }
+
+        /// <summary>Misure scelte a mano: altezza e larghezza in pixel, bordo sinistro, bordo alto o basso secondo dove si è lasciata.</summary>
+        void Settle()
+        {
+            if (Vertical || MainWindow.Screenshots || Bounds.Width < 200 || Bounds.Height < 40) return;
+            var scr = Screens.ScreenFromVisual(this) ?? Screens.Primary;
+            if (scr == null) return;
+            var wa = scr.WorkingArea; double k = scr.Scaling;
+            double full = wa.Width / k;
+            if (Math.Abs(Bounds.Height - StripH) < 1 && (S.StripWPx == 0 ? Bounds.Width >= full - 4 : Math.Abs(Bounds.Width - S.StripWPx) < 1)
+                && (S.StripWPx == 0 || Position.X - wa.X == S.StripXPx)
+                && Math.Abs(Position.Y - (S.StripEdgeH == "alto" ? wa.Y + (Instance.N - 1) * (int)Math.Round(StripH * k) : wa.Bottom - (int)Math.Round(StripH * k) * Instance.N)) <= 2) return;   // niente di cambiato
+            int h = (int)Math.Round(Math.Max(80, Math.Min(260, Bounds.Height)));
+            int w = (int)Math.Round(Bounds.Width);
+            bool rebuild = Math.Abs(h - StripH) > 2;
+            S.StripHPx = h;
+            S.StripWPx = w >= full - 4 ? 0 : Math.Max(300, w);
+            S.StripXPx = S.StripWPx == 0 ? -1 : Math.Max(0, Position.X - wa.X);
+            double cy = Position.Y + h * k / 2;
+            S.StripEdgeH = cy < wa.Y + wa.Height / 2.0 ? "alto" : "basso";
+            M.S.Save();
+            if (rebuild) Rebuild();
+            Dock();
+        }
+
+        /// <summary>Torna alle misure di serie: tutta la larghezza, 108 px.</summary>
+        public void ResetSize() { S.StripHPx = 108; S.StripWPx = 0; S.StripXPx = -1; M.S.Save(); Rebuild(); Dock(); }
+
+        Control Grip(Cursor cur, WindowEdge edge, double w, double h, HorizontalAlignment ha, VerticalAlignment va)
+        {
+            var b = new Border { Width = w, Height = h, HorizontalAlignment = ha, VerticalAlignment = va, Background = Brushes.Transparent, Cursor = cur };
+            ToolTip.SetTip(b, L.T("Trascina per cambiare la misura; doppio clic per tornare alla misura di serie"));
+            b.PointerPressed += (_, e) =>
+            {
+                if (!e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) return;
+                if (e.ClickCount >= 2) { ResetSize(); return; }
+                BeginResizeDrag(edge, e);
+            };
+            return b;
         }
 
         public void CloseForSwitch() { Switching = true; Close(); }
@@ -113,11 +170,11 @@ namespace YaRot
                 wp.Children.Add(b);
             }
             var others = Zones.Others(cont, S.ZonesShown);
-            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = "Altre zone…", FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0, MinHeight = 23 };
+            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0, MinHeight = 23 };
             cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { M.GoZone(z); cbOther.SelectedItem = null; } };
 
             // inseguimento
-            cbMode = new ComboBox { ItemsSource = M.TrackModes, SelectedItem = M.TrackMode, FontSize = 12, MinHeight = 24, Width = 110 };
+            cbMode = new ComboBox { ItemsSource = M.TrackModes, SelectedItem = M.TrackMode, FontSize = 12, MinHeight = 24, Width = 110, ItemTemplate = U.TrTemplate };
             cbMode.SelectionChanged += (_, _) => { if (!_filling) { M.SetTrackMode(cbMode.SelectedItem as string ?? "Nessuno"); FillObj(); } };
             cbObj = new ComboBox { FontSize = 11.5, MinHeight = 23, MaxDropDownHeight = 400, IsVisible = false };
             cbObj.SelectionChanged += (_, _) => { if (!_filling && cbObj.SelectedItem != null) M.TrackObject = cbObj.SelectedItem; };
@@ -184,8 +241,10 @@ namespace YaRot
             }
             else
             {
-                dial.Width = 100; dial.Height = 100; dial.Margin = new Thickness(4);
-                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? "108,150,195,*,232,215,112" : "108,150,195,*,0,215,112"), Margin = new Thickness(0, 0, 4, 0) };
+                double dh = StripH - 8;
+                dial.Width = dh; dial.Height = dh; dial.Margin = new Thickness(4);
+                string c0 = ((int)StripH).ToString();
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? c0 + ",150,195,*,232,215,112" : c0 + ",150,195,*,0,215,112"), Margin = new Thickness(0, 0, 4, 0), MinWidth = S.ModRelays ? 1380 : 1150, Background = Brushes.Transparent };
                 void Col(Control c, int i, bool sep = false)
                 {
                     Grid.SetColumn(c, i);
@@ -223,7 +282,15 @@ namespace YaRot
                 bSet.Width = 72; bHelp.Width = 28; bHelp.Padding = new Thickness(0, 3);
                 Col(c5, 6);
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
-                content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(0, 3, 0, 0), Child = g, Background = Pal.B(Pal.Back) };
+                // se la striscia è più stretta del contenuto si scorre di lato; maniglie: bordo interno (altezza), destro e sinistro (larghezza)
+                var sv = new ScrollViewer { Content = g, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto, VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled };
+                bool top = S.StripEdgeH == "alto";
+                var layer = new Grid();
+                layer.Children.Add(sv);
+                layer.Children.Add(Grip(new Cursor(StandardCursorType.SizeNorthSouth), top ? WindowEdge.South : WindowEdge.North, double.NaN, 5, HorizontalAlignment.Stretch, top ? VerticalAlignment.Bottom : VerticalAlignment.Top));
+                layer.Children.Add(Grip(new Cursor(StandardCursorType.SizeWestEast), WindowEdge.East, 6, double.NaN, HorizontalAlignment.Right, VerticalAlignment.Stretch));
+                layer.Children.Add(Grip(new Cursor(StandardCursorType.SizeWestEast), WindowEdge.West, 6, double.NaN, HorizontalAlignment.Left, VerticalAlignment.Stretch));
+                content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(0, top ? 0 : 3, 0, top ? 3 : 0), Child = layer, Background = Pal.B(Pal.Back) };
             }
             Content = content;
             OnRefresh();
@@ -262,7 +329,7 @@ namespace YaRot
             var tgt = M.CommandedAntennaAz;
             lblTarget.Text = tgt.HasValue ? $"→ {tgt.Value:0.0}°" + (S.Antenna.Offset != 0 && rot.GeoAz.HasValue ? $" · rotore {rot.GeoAz.Value:0}°" : "") : "";
             var (min, max, _, _) = rot.Range;
-            lblRotor.Text = rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (rot.Error != "" ? " · " + rot.Error : "") : "rotore scollegato" + (rot.Error != "" ? " · " + rot.Error : "");
+            lblRotor.Text = rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (rot.Error != "" ? " · " + rot.Error : "") : L.T("rotore scollegato") + (rot.Error != "" ? " · " + rot.Error : "");
             lblRotor.Foreground = Pal.B(rot.Error != "" ? Pal.Red : rot.Connected ? Pal.Green : Pal.Muted);
             string alert = M.AlertText;
             overlap.IsVisible = alert != "";

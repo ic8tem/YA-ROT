@@ -113,10 +113,12 @@ namespace YaRot
             var edgeV = U.Combo(new[] { "destra", "sinistra" }, S.StripEdgeV, 100);
             var dialKm = Text(S.DialRadiusKm <= 0 ? "0" : N(S.DialRadiusKm), 90);
             var showKm = U.Check("Scrivi la distanza in km nell'orologio", S.DialShowKm);
+            var stripH = Text(S.StripHPx.ToString(), 70); var stripW = Text(S.StripWPx.ToString(), 70);
             sp.Children.Add(U.Card("Vista all'avvio",
                 U.Field("Vista", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"),
                 U.Field("Striscia orizzontale sul bordo", edgeH),
                 U.Field("Striscia verticale sul bordo", edgeV),
+                U.Field("Striscia orizzontale: altezza e larghezza (px)", U.Row(stripH, U.Lbl("×", 12), stripW), "Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola"),
                 U.Field("Orologio: raggio della mappa (km)", dialKm, "0 = mondo intero; si cambia anche con la rotellina sull'orologio"),
                 showKm));
             var mSat = U.Check("Satelliti (TLE CelesTrak, frequenze SatNOGS)", S.ModSatellites);
@@ -131,6 +133,8 @@ namespace YaRot
             {
                 S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
                 S.StripEdgeH = edgeH.SelectedItem as string ?? "basso"; S.StripEdgeV = edgeV.SelectedItem as string ?? "destra";
+                int sh = (int)D(stripH, 108), sw = (int)D(stripW, 0);
+                if (sh != S.StripHPx || sw != S.StripWPx) { S.StripHPx = Math.Max(80, Math.Min(260, sh)); S.StripWPx = sw < 300 ? 0 : sw; if (S.StripWPx == 0) S.StripXPx = -1; }
                 double k = D(dialKm, 0); S.DialRadiusKm = k < 100 ? 0 : k; S.DialShowKm = showKm.IsChecked == true;
                 S.ModSatellites = mSat.IsChecked == true; S.ModSky = mSky.IsChecked == true; S.ModProp = mProp.IsChecked == true;
                 S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true; S.ModRelays = mRel.IsChecked == true;

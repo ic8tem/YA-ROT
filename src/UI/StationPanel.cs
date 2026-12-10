@@ -43,9 +43,9 @@ namespace YaRot
         void Show()
         {
             bool known = !double.IsNaN(_ground) && _groundLoc == Loc;
-            ground.Text = known ? $"{_ground:0} m sul livello del mare" : Locator.IsValid(Loc) ? "lettura…" : "scrivi un locatore valido";
+            ground.Text = known ? L.F("{0:0} m sul livello del mare", _ground) : L.T(Locator.IsValid(Loc) ? "lettura…" : "scrivi un locatore valido");
             double? a = U.Num(agl.Text);
-            asl.Text = known && a.HasValue ? $"antenna a {_ground + a.Value:0} m sul livello del mare (per Luna e satelliti)" : "";
+            asl.Text = known && a.HasValue ? L.F("antenna a {0:0} m sul livello del mare (per Luna e satelliti)", _ground + a.Value) : "";
         }
 
         async Task Read(bool force)
@@ -63,7 +63,7 @@ namespace YaRot
                 _ground = g; _groundLoc = l;
             }
             catch (OperationCanceledException) { return; }
-            catch (Exception ex) { ground.Text = "quota non letta (" + ex.Message + "): puoi scrivere l'altezza sul mare a mano"; return; }
+            catch (Exception ex) { ground.Text = L.F("quota non letta ({0}): puoi scrivere l'altezza sul mare a mano", ex.Message); return; }
             Dispatcher.UIThread.Post(Show);
         }
 
@@ -95,7 +95,7 @@ namespace YaRot
             var err = U.Lbl("", 12, false, Pal.Red);
             var ok = U.Pill("Fatto", () =>
             {
-                if (!panel.Save()) { err.Text = "Scrivi un locatore valido (4, 6, 8 o 10 caratteri)"; return; }
+                if (!panel.Save()) { err.Text = L.T("Scrivi un locatore valido (4, 6, 8 o 10 caratteri)"); return; }
                 s.FirstRunDone = true; s.Save(); Close();
             }, true);
             var later = U.Pill("Più tardi", () => Close());

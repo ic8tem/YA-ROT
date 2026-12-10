@@ -73,7 +73,7 @@ namespace YaRot
         {
             why = "";
             geoTarget = Geo.Norm360(geoTarget);
-            if (BlockedGeo(geoTarget)) { why = $"{geoTarget:0}° è dentro un settore vietato"; return null; }
+            if (BlockedGeo(geoTarget)) { why = L.F("{0:0}° è dentro un settore vietato", geoTarget); return null; }
             var (min, max, _, _) = Range;
             double off = _s.Rotor.AzOffset;
             double baseRot = geoTarget - off;                      // in coordinate del rotore
@@ -89,9 +89,9 @@ namespace YaRot
                 var plain = cand.Where(c => c >= 0 && c < 360).ToList();
                 if (plain.Count > 0) cand = plain;
             }
-            if (cand.Count == 0) { why = $"{geoTarget:0}° è fuori dall'escursione del rotore ({min:0}…{max:0}°)"; return null; }
+            if (cand.Count == 0) { why = L.F("{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)", geoTarget, min, max); return null; }
             var ok = cand.Where(c => !CrossesSector(cur, c, off)).OrderBy(c => Math.Abs(c - cur)).ToList();
-            if (ok.Count == 0) { why = $"per arrivare a {geoTarget:0}° l'antenna dovrebbe passare in un settore vietato"; return null; }
+            if (ok.Count == 0) { why = L.F("per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato", geoTarget); return null; }
             return ok[0];
         }
 
@@ -159,7 +159,7 @@ namespace YaRot
                         if (Error != "") Error = "";
                         Changed?.Invoke();
                     }
-                    else if (++fails >= 3) { Error = "il controllore non risponde"; Changed?.Invoke(); }
+                    else if (++fails >= 3) { Error = L.T("il controllore non risponde"); Changed?.Invoke(); }
                 }
                 catch (Exception ex)
                 {
@@ -175,7 +175,7 @@ namespace YaRot
         /// <summary>Gira verso un azimut geografico (ed elevazione, se il rotore ce l'ha). Restituisce il motivo se non si può.</summary>
         public string GoTo(double geoAz, double? el = null)
         {
-            if (!Connected) return "rotore non collegato";
+            if (!Connected) return L.T("rotore non collegato");
             double? rot = Plan(geoAz, out string why);
             if (rot == null) return why;
             var (_, _, minEl, maxEl) = Range;
