@@ -42,6 +42,11 @@ namespace YaRot
             ShowInTaskbar = true;
             Background = Pal.B(Pal.Back);
             Rebuild();
+            // tasto destro sulla striscia: le stesse azioni dei pulsanti, compresa l'uscita
+            MenuItem Mi(string t, Action a) { var mi = new MenuItem { Header = L.T(t) }; mi.Click += (_, _) => a(); return mi; }
+            ContextMenu = new ContextMenu { ItemsSource = new object[] {
+                Mi("Mappa", () => M.ShowMapWindow(false)), Mi("Impostazioni", M.OpenSettings), Mi("Aiuto", () => HelpWindow.Open(S, this)),
+                Mi("Misure di serie della striscia", ResetSize), new Separator(), Mi("Chiudi YA-ROT", M.Quit) } };
             Opened += (_, _) => Dock();
             // dopo uno spostamento o un ridimensionamento a mano si salvano misure e posizione, poi si riaggancia al bordo
             _settle.Tick += (_, _) => { _settle.Stop(); Settle(); };
@@ -244,7 +249,7 @@ namespace YaRot
                 double dh = StripH - 8;
                 dial.Width = dh; dial.Height = dh; dial.Margin = new Thickness(4);
                 string c0 = ((int)StripH).ToString();
-                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? c0 + ",150,195,*,232,215,112" : c0 + ",150,195,*,0,215,112"), Margin = new Thickness(0, 0, 4, 0), MinWidth = S.ModRelays ? 1380 : 1150, Background = Brushes.Transparent };
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? c0 + ",150,195,*,232,215" : c0 + ",150,195,*,0,215"), Margin = new Thickness(0, 0, 4, 0), MinWidth = S.ModRelays ? 1260 : 1030, Background = Brushes.Transparent };
                 void Col(Control c, int i, bool sep = false)
                 {
                     Grid.SetColumn(c, i);
@@ -280,13 +285,16 @@ namespace YaRot
                 bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3);
                 c5.Children.Add(U.Row(bMap, bHelp)); c5.Children.Add(U.Row(bTurn, bEdge)); c5.Children.Add(U.Row(bSet, bClose));
                 bSet.Width = 72; bHelp.Width = 28; bHelp.Padding = new Thickness(0, 3);
-                Col(c5, 6);
+                // i pulsanti Mappa, ?, Verticale, bordo, Impostazioni e × restano sempre visibili a destra, fuori dallo scorrimento
+                var right = new Border { Child = c5, Padding = new Thickness(0, 0, 8, 0), Background = Pal.B(Pal.Back) };
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
                 // se la striscia è più stretta del contenuto si scorre di lato; maniglie: bordo interno (altezza), destro e sinistro (larghezza)
                 var sv = new ScrollViewer { Content = g, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto, VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled };
                 bool top = S.StripEdgeH == "alto";
                 var layer = new Grid();
-                layer.Children.Add(sv);
+                var main = new DockPanel();
+                DockPanel.SetDock(right, Avalonia.Controls.Dock.Right); main.Children.Add(right); main.Children.Add(sv);
+                layer.Children.Add(main);
                 layer.Children.Add(Grip(new Cursor(StandardCursorType.SizeNorthSouth), top ? WindowEdge.South : WindowEdge.North, double.NaN, 5, HorizontalAlignment.Stretch, top ? VerticalAlignment.Bottom : VerticalAlignment.Top));
                 layer.Children.Add(Grip(new Cursor(StandardCursorType.SizeWestEast), WindowEdge.East, 6, double.NaN, HorizontalAlignment.Right, VerticalAlignment.Stretch));
                 layer.Children.Add(Grip(new Cursor(StandardCursorType.SizeWestEast), WindowEdge.West, 6, double.NaN, HorizontalAlignment.Left, VerticalAlignment.Stretch));

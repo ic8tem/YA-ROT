@@ -112,6 +112,7 @@ namespace YaRot
                 Udp.Stop();
                 Rot.Dispose();
             };
+            Closed += (_, _) => (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
         }
 
         // ============================================================ interfaccia
