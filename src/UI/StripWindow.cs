@@ -79,14 +79,22 @@ namespace YaRot
                     double full = wa.Width / k;
                     double w = S.StripWPx >= 300 ? Math.Min(S.StripWPx, full) : full;
                     Width = w; Height = StripH;
-                    int off = (Instance.N - 1) * (int)Math.Round(StripH * k);   // le altre istanze si impilano
-                    int y = S.StripEdgeH == "alto" ? wa.Y + off : wa.Bottom - (int)Math.Round(StripH * k) - off;
-                    int x = wa.X;
-                    if (w < full && S.StripXPx >= 0) x = Math.Max(wa.X, Math.Min(wa.Right - (int)Math.Round(w * k), wa.X + S.StripXPx));
-                    Position = new PixelPoint(x, y);
+                    Position = DockPos(wa, k, w);
                 }
                 finally { Dispatcher.UIThread.Post(() => _docking = false, DispatcherPriority.Background); }
             }
+        }
+
+        /// <summary>Posizione della striscia orizzontale: agganciata al bordo alto o basso, oppure libera dove l'ha lasciata l'utente.</summary>
+        PixelPoint DockPos(PixelRect wa, double k, double w)
+        {
+            int hp = (int)Math.Round(StripH * k), wp = (int)Math.Round(w * k);
+            int off = (Instance.N - 1) * hp;   // le altre istanze si impilano
+            int y = S.StripYPx >= 0 ? wa.Y + S.StripYPx : S.StripEdgeH == "alto" ? wa.Y + off : wa.Bottom - hp - off;
+            y = Math.Max(wa.Y, Math.Min(wa.Bottom - hp, y));
+            int x = wa.X;
+            if (wp < wa.Width && S.StripXPx >= 0) x = Math.Max(wa.X, Math.Min(wa.Right - wp, wa.X + S.StripXPx));
+            return new PixelPoint(x, y);
         }
 
         /// <summary>Misure scelte a mano: altezza e larghezza in pixel, bordo sinistro, bordo alto o basso secondo dove si è lasciata.</summary>
@@ -97,24 +105,25 @@ namespace YaRot
             if (scr == null) return;
             var wa = scr.WorkingArea; double k = scr.Scaling;
             double full = wa.Width / k;
-            if (Math.Abs(Bounds.Height - StripH) < 1 && (S.StripWPx == 0 ? Bounds.Width >= full - 4 : Math.Abs(Bounds.Width - S.StripWPx) < 1)
-                && (S.StripWPx == 0 || Position.X - wa.X == S.StripXPx)
-                && Math.Abs(Position.Y - (S.StripEdgeH == "alto" ? wa.Y + (Instance.N - 1) * (int)Math.Round(StripH * k) : wa.Bottom - (int)Math.Round(StripH * k) * Instance.N)) <= 2) return;   // niente di cambiato
             int h = (int)Math.Round(Math.Max(80, Math.Min(260, Bounds.Height)));
             int w = (int)Math.Round(Bounds.Width);
             bool rebuild = Math.Abs(h - StripH) > 2;
+            int hp = (int)Math.Round(h * k);
             S.StripHPx = h;
             S.StripWPx = w >= full - 4 ? 0 : Math.Max(300, w);
             S.StripXPx = S.StripWPx == 0 ? -1 : Math.Max(0, Position.X - wa.X);
-            double cy = Position.Y + h * k / 2;
-            S.StripEdgeH = cy < wa.Y + wa.Height / 2.0 ? "alto" : "basso";
+            // vicino al bordo alto o basso (entro 40 px) si aggancia, altrimenti resta dove l'hai lasciata
+            int snap = (int)Math.Round(40 * k);
+            if (Position.Y - wa.Y <= snap) { S.StripEdgeH = "alto"; S.StripYPx = -1; }
+            else if (wa.Bottom - (Position.Y + hp) <= snap) { S.StripEdgeH = "basso"; S.StripYPx = -1; }
+            else S.StripYPx = Position.Y - wa.Y;
             M.S.Save();
             if (rebuild) Rebuild();
             Dock();
         }
 
         /// <summary>Torna alle misure di serie: tutta la larghezza, 108 px.</summary>
-        public void ResetSize() { S.StripHPx = 108; S.StripWPx = 0; S.StripXPx = -1; M.S.Save(); Rebuild(); Dock(); }
+        public void ResetSize() { S.StripHPx = 108; S.StripWPx = 0; S.StripXPx = -1; S.StripYPx = -1; M.S.Save(); Rebuild(); Dock(); }
 
         Control Grip(Cursor cur, WindowEdge edge, double w, double h, HorizontalAlignment ha, VerticalAlignment va)
         {
@@ -211,8 +220,8 @@ namespace YaRot
             var bEdge = U.Pill("⇅", () =>
             {
                 if (Vertical) S.StripEdgeV = S.StripEdgeV == "sinistra" ? "destra" : "sinistra";
-                else S.StripEdgeH = S.StripEdgeH == "alto" ? "basso" : "alto";
-                Dock();
+                else { S.StripEdgeH = S.StripEdgeH == "alto" ? "basso" : "alto"; S.StripYPx = -1; }
+                M.S.Save(); Rebuild(); Dock();
             }, false, null, "Sposta la striscia sull'altro bordo dello schermo");
 
             Control content;
