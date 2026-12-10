@@ -1,5 +1,13 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.2.0**:
+- **strisce compatte**, sempre in primo piano: orizzontale (108 px, in basso o in alto) o verticale (200 px, a destra o a sinistra), meno del 15% di uno schermo 1366×768; la finestra con la mappa grande diventa facoltativa;
+- **orologio azimutale cliccabile** con mappa stilizzata: un clic punta l'antenna, la rotellina cambia il raggio in km;
+- **fino a 4 antenne sullo stesso rotore**, con offset 0…359°, lobo e dipolo bidirezionale; «Punta con» sceglie quale puntare;
+- **zone di puntamento** per continente (dal cty.dat): di serie le aree più popolose, elenco completo di capitali e città a scelta (50 MHz), isole del Pacifico;
+- **propagazione**: MUF(3000)/foF2 di KC2G e ovale aurorale NOAA sulla mappa;
+- **moduli spegnibili**: quello che non usi non compare e non scarica niente.
+
 **Novità della 0.1.1**: locatore fino a 10 caratteri (precisione di circa 20 m, per puntare anche i dischi); azimut, elevazione e distanze al decimo; scarto d'inseguimento fino a 0,1°; al primo avvio il programma legge la quota del suolo al QTH (Copernicus DEM GLO-90) e chiede l'altezza dell'antenna sul suolo.
 
 Prima versione pubblica (0.1.0, sperimentale):
