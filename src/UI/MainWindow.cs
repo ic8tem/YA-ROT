@@ -83,6 +83,7 @@ namespace YaRot
 
             Opened += async (_, _) =>
             {
+                if (TestMapSwitch) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; }
                 if (!S.FirstRunDone && !Screenshots)
                 {
                     await new FirstRunWindow(S, Http).ShowDialog(this);
