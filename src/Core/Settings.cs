@@ -207,7 +207,8 @@ namespace YaRot
 
         public string Call3File => string.IsNullOrWhiteSpace(Call3Path) ? Path.Combine(DataDir, "CALL3.TXT") : Call3Path;
 
-        static readonly JsonSerializerOptions Opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true };
+        // NaN (quota del suolo non ancora letta) e infiniti si scrivono come "NaN": prima il salvataggio falliva in silenzio
+        static readonly JsonSerializerOptions Opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true, NumberHandling = System.Text.Json.Serialization.JsonNumberHandling.AllowNamedFloatingPointLiterals };
         static string FilePath => Path.Combine(DataDir, "YA-ROT" + Instance.Suffix + ".json");
 
         public static AppSettings Load()
@@ -253,6 +254,8 @@ namespace YaRot
             if (Antennas.Count > 4) Antennas = Antennas.Take(4).ToList();
             foreach (var a in Antennas) { a.Offset = Geo.Norm360(a.Offset); a.BeamWidth = Math.Max(1, Math.Min(360, a.BeamWidth)); }
             ActiveAntenna = Math.Max(0, Math.Min(Antennas.Count - 1, ActiveAntenna));
+            if (!double.IsFinite(WinW) || WinW < 400) WinW = 900;
+            if (!double.IsFinite(WinH) || WinH < 300) WinH = 600;
             if (View != "verticale" && View != "mappa") View = "orizzontale";
         }
 

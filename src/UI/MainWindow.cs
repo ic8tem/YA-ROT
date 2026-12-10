@@ -107,7 +107,7 @@ namespace YaRot
                 _quit = true;
                 var st = _strip; _strip = null;
                 try { st?.Close(); } catch { }
-                S.WinW = Width; S.WinH = Height;
+                if (double.IsFinite(Width) && Width > 0) S.WinW = Width; if (double.IsFinite(Height) && Height > 0) S.WinH = Height;
                 S.Save();
                 Udp.Stop();
                 Rot.Dispose();
