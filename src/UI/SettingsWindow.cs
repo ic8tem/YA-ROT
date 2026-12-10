@@ -535,7 +535,7 @@ namespace YaRot
             var parkExit = U.Check("Parcheggia alla chiusura di YA-ROT", S.ParkOnExit);
             sp.Children.Add(U.Card("Parcheggio automatico",
                 U.Field("Dopo minuti di fermo (0 = mai)", parkMin, "Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata"),
-                parkExit, U.Pill("Taratura guidata…", () => { var m = MainWindow.Instance; if (m != null) CalibrationWindow.Open(m); })));
+                parkExit, U.Pill("Taratura guidata…", () => { var m = MainWindow.Current; if (m != null) CalibrationWindow.Open(m); })));
             var n1 = U.Check("Invia la posizione dell'antenna a N1MM Logger+", S.N1mmSend);
             var n1a = Text(S.N1mmSendAddress, 120); var n1p = Text(S.N1mmSendPort.ToString(), 70); var n1n = Text(S.N1mmRotorName, 110);
             sp.Children.Add(U.Card("N1MM Logger+ in tutte e due le direzioni",
@@ -548,7 +548,7 @@ namespace YaRot
             sp.Children.Add(U.Card("Beacon",
                 U.Field("Indirizzo dell'elenco (vuoto = IARU Regione 1)", burl, Beacons.DefaultUrl),
                 U.Lbl("I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.", 11.5, false, Pal.Muted),
-                U.Pill("Apri la finestra dei beacon", () => { var m = MainWindow.Instance; if (m != null) BeaconWindow.Open(m); })));
+                U.Pill("Apri la finestra dei beacon", () => { var m = MainWindow.Current; if (m != null) BeaconWindow.Open(m); })));
             _save.Add(() =>
             {
                 S.Memories = (mem.Text ?? "").Split('\n').Select(l => l.Trim()).Where(l => l != "")

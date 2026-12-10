@@ -35,6 +35,7 @@ jobs:
           timeout 120 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-mappa && echo "uscita: 0" || echo "uscita: $?"
           cat pub/YA-ROT/Dati/prova-mappa.txt 2>/dev/null || echo "prova-mappa.txt mancante"
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || echo "nessun errore"
+          cat pub/YA-ROT/Dati/log/*.log 2>/dev/null | tail -60 || true
       - uses: actions/upload-artifact@v4
         with:
           name: schermate

@@ -5,6 +5,7 @@ using Avalonia.Controls;
 using Avalonia.Layout;
 using Avalonia.Media;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
 
 namespace YaRot
 {
@@ -31,7 +32,7 @@ namespace YaRot
         /// <summary>Si alza ogni secondo e a ogni lettura del rotore: le strisce si aggiornano.</summary>
         public event Action Refreshed;
         public Horizon Hz = Horizon.Load();
-        public static MainWindow Instance;
+        public static MainWindow Current;
         public static readonly HttpClient Http = MakeHttp();
 
         AzMap Map;
@@ -65,7 +66,7 @@ namespace YaRot
 
         public MainWindow(AppSettings s)
         {
-            Instance = this;
+            Current = this;
             DiagLog.Startup(Version);
             try
             {
@@ -117,6 +118,12 @@ namespace YaRot
                 {
                     await Task.Delay(4000);
                     File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), "striscia aperta, clic su Mappa\n");
+                    ShowMapWindow(true);   // come il pulsante «Mappa» della striscia: tutte e due aperte
+                    await Task.Delay(2500);
+                    File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), $"striscia e mappa aperte: striscia {(_strip?.IsVisible == true)} mappa {IsVisible}\n");
+                    _strip?.TestClick();
+                    TestClick(this);
+                    await Task.Delay(1500);
                     ShowMapWindow(false);
                     await Task.Delay(4000);
                     File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), $"dopo 4 s: finestra visibile={IsVisible}, larghezza={Bounds.Width}\n");
@@ -433,6 +440,14 @@ namespace YaRot
         }
 
         public void Quit() { _quit = true; Close(); }
+
+        /// <summary>Prova automatica: clic simulato sulla prima pillola di zona di una finestra.</summary>
+        public static void TestClick(Control root)
+        {
+            var b = root.GetVisualDescendants().OfType<Button>().FirstOrDefault(x => x.Content is string t && t.Contains("°") || x.Content is string t2 && (t2 == "K2" || t2 == "DL" || t2 == "I0"));
+            File.AppendAllText(Path.Combine(AppSettings.DataDir, "prova-mappa.txt"), $"clic su «{b?.Content}» in {root.GetType().Name}\n");
+            b?.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+        }
         void OnKeyHelp(object s, Avalonia.Input.KeyEventArgs e) => HandleKey(e, this);
 
         /// <summary>
@@ -698,6 +713,7 @@ namespace YaRot
         /// </summary>
         public bool GoTarget(double target, double? el, string why)
         {
+            DiagLog.Write("punta", $"{Geo.Norm360(target):0.0}° ({why}) · rotore {(Rot.Connected ? "collegato" : "scollegato")} · finestra mappa {(IsVisible ? "visibile" : "nascosta")} · striscia {(_strip != null ? "aperta" : "chiusa")}");
             RelaySectors(target);
             if (!Rot.Connected && S.ModRelays && S.Relay.SectorsWithoutRotor && S.Relay.Relays.Any(r => r.Sector != ""))
             { Log($"→ {Geo.Norm360(target):0.0}° ({why}): antenna fissa scelta con i relè", true); return true; }

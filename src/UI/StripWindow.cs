@@ -251,6 +251,8 @@ namespace YaRot
             return b;
         }
 
+        public void TestClick() => MainWindow.TestClick(this);
+
         public void CloseForSwitch() { Switching = true; Close(); }
 
         public void Redock() { Rebuild(); Dock(); }

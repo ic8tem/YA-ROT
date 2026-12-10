@@ -241,7 +241,7 @@ namespace YaRot
         public static List<Beacon> Filtered(AppSettings s, string q = "")
         {
             if (!Locator.TryParse(s.Locator, out var me)) return new List<Beacon>();
-            Beacons.Compute(me, MainWindow.Instance?.Hz, s.HorizonClosedDeg);
+            Beacons.Compute(me, MainWindow.Current?.Hz, s.HorizonClosedDeg);
             var bands = new HashSet<string>((s.BeaconBands ?? "").Split(',', ' ').Where(x => x != ""));
             q = (q ?? "").Trim().ToUpperInvariant();
             return Beacons.All.Where(b => bands.Contains(b.Band) && (!s.BeaconOnlyReach || b.Reachable) && (s.BeaconMaxKm <= 0 || b.Km <= s.BeaconMaxKm)

@@ -50,7 +50,12 @@ namespace YaRot
             };
             if (accent || back.HasValue) b.Classes.Add("accento");
             if (tip != null) ToolTip.SetTip(b, L.T(tip));
-            if (click != null) b.Click += (s, e) => click();
+            if (click != null) b.Click += (s, e) =>
+            {
+                DiagLog.Write("clic", text + (tip != null ? " · " + tip : ""));
+                try { click(); }
+                catch (Exception ex) { ErrorLog.Write("pulsante «" + text + "»", ex); }
+            };
             return b;
         }
 
