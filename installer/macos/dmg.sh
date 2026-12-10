@@ -53,6 +53,8 @@ EN: drag the YA-ROT folder to Applications. First launch: right-click YA-ROT.app
 (the app is not signed by Apple). Settings and models stay in the YA-ROT/Dati folder.
 EOT
 mkdir -p "$OUT"
-hdiutil create -volname "YA-ROT $VER" -srcfolder "$W" -ov -format UDZO "$OUT/YA-ROT-$VER-$NOME.dmg"
+# dimensione esplicita: con il calcolo automatico hdiutil a volte si ferma con "No space left on device"
+SZ=$(du -sm "$W" | cut -f1)
+hdiutil create -volname "YA-ROT $VER" -srcfolder "$W" -ov -format UDZO -size $((SZ * 2 + 60))m "$OUT/YA-ROT-$VER-$NOME.dmg"
 (cd "$W" && ditto -c -k --keepParent "YA-ROT" "$OUT/YA-ROT-$VER-$NOME-app.zip")
 ls -l "$OUT"
