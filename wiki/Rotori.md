@@ -11,7 +11,14 @@
 | DCU-1 / Rotor-EZ | Hy-Gain DCU-1, Rotor-EZ, RotorCard | 0–360° |
 | rotctld | qualsiasi rotore supportato da Hamlib, anche su un altro PC | letta dal rotore |
 
-I protocolli sono riscritti in C# dai driver di [Hamlib](https://github.com/Hamlib/Hamlib). L'escursione predefinita è quella dichiarata dal driver; con rotctld la legge dal rotore configurato.
+I protocolli sono riscritti in C# dai driver di [Hamlib](https://github.com/Hamlib/Hamlib).
+
+**Risoluzione dei comandi**:
+- al grado: GS-232, DCU-1, Prosistel D;
+- al decimo di grado: Prosistel Combi-Track, EasyComm e rotctld;
+- SPID Rot2Prog: quella del controllore (per esempio 0,5° o 0,1°).
+
+Per i dischi scegli un protocollo al decimo e abbassa lo «scarto per inseguire» (fino a 0,1°). L'escursione predefinita è quella dichiarata dal driver; con rotctld la legge dal rotore configurato.
 
 ## Prosistel
 - **Comandi**: STX, ID, comando, CR. A 9600 baud, 8N1.

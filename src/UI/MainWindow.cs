@@ -194,8 +194,8 @@ namespace YaRot
 
             // mappa
             Map = new AzMap { S = S, Data = Data, Hz = Hz, Margin = new Thickness(6) };
-            Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 6));
-            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 6)); Go(az, null, "mappa"); };
+            Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8));
+            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); Go(az, null, "mappa"); };
             Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
             root.Children.Add(Map);
 
@@ -235,9 +235,9 @@ namespace YaRot
         {
             if (lblAz == null) return;
             var az = Rot.GeoAz;
-            lblAz.Text = az.HasValue ? $"{az.Value:0}°" : "---°";
+            lblAz.Text = az.HasValue ? $"{az.Value:0.0}°" : "---°";
             bool hasEl = Rot.HasElevation;
-            lblEl.Text = hasEl ? (Rot.El.HasValue ? $"el {Rot.El.Value:0}°" : "el --") : "";
+            lblEl.Text = hasEl ? (Rot.El.HasValue ? $"el {Rot.El.Value:0.0}°" : "el --") : "";
             elRow.IsVisible = hasEl;
             var (min, max, _, _) = Rot.Range;
             string raw = Rot.RotorAz.HasValue && Math.Abs(Geo.Norm360(Rot.RotorAz.Value + S.Rotor.AzOffset) - Rot.RotorAz.Value) > 0.5 ? $" · rotore {Rot.RotorAz.Value:0}°" : "";
@@ -277,7 +277,7 @@ namespace YaRot
             string r = Rot.GoTo(az, el);
             if (r != "") { Alert("Non giro verso " + U.F(az, "0") + "°: " + r); return false; }
             _alert = "";
-            string info = $"→ {az:0}°" + (el.HasValue && Rot.HasElevation ? $" el {el.Value:0}°" : "") + $" ({why})";
+            string info = $"→ {az:0.0}°" + (el.HasValue && Rot.HasElevation ? $" el {el.Value:0.0}°" : "") + $" ({why})";
             if (S.ShowHorizon && Hz.Valid && Hz.At(az) >= S.HorizonClosedDeg)
                 info += $" · attenzione: orizzonte chiuso a {Hz.At(az):0.0}° in quella direzione";
             Log(info, true);
@@ -306,7 +306,7 @@ namespace YaRot
             Map.Marker = p; Map.MarkerLabel = call != "" ? call : grid;
             string hz = Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "";
             string blocked = Rot.BlockedGeo(az) ? " · DENTRO UN SETTORE VIETATO" : "";
-            lblSearch.Text = $"{(call != "" ? call + " · " : "")}{grid}\n{km:0} km · az {az:0}° (lungo {Geo.Norm360(az + 180):0}°){hz}{blocked}";
+            lblSearch.Text = $"{(call != "" ? call + " · " : "")}{grid}\n{km:0.0} km · az {az:0.0}° (lungo {Geo.Norm360(az + 180):0.0}°){hz}{blocked}";
             Map.Refresh();
         }
 
@@ -485,7 +485,7 @@ namespace YaRot
                 double az = Geo.Azimuth(me, p), km = Geo.DistKm(me, p);
                 Map.Dx = p; Map.DxLabel = c.Call != "" ? c.Call : grid;
                 SetPoint(p, az, km, c.Call, grid);
-                lblRemote.Text += $" → {az:0}° {km:0} km";
+                lblRemote.Text += $" → {az:0.0}° {km:0.0} km";
                 bool follow = c.Source == "PstRotator" || S.Udp.FollowStatusFiles;   // QRA da PstRotator-UDP: si gira sempre
                 if (S.Udp.AcceptRemote && follow && Rot.Connected) Go(az, null, c.Source + " " + Map.DxLabel);
                 return;
@@ -551,7 +551,7 @@ namespace YaRot
             try
             {
                 Width = 1100; Height = 720;
-                S.Locator = "JN70CN"; S.Sectors = new List<Sector> { new Sector { From = 125, To = 150, Note = "esempio" } };
+                S.Locator = "JN70CN83CL"; S.Sectors = new List<Sector> { new Sector { From = 125, To = 150, Note = "esempio" } };
                 if (S.Continental.HighDetail) await Data.LoadHighAsync(Http);
                 Map.Rebuild();
                 Map.AntennaAz = 40; Map.TargetAz = 40;

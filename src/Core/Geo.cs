@@ -54,7 +54,7 @@ namespace YaRot
             {
                 bool digits = (k / 2) % 2 == 1;
                 if (digits) { w /= 10; h /= 10; sb.Append((char)('0' + Math.Min(9, (int)(x / w)))); sb.Append((char)('0' + Math.Min(9, (int)(y / h)))); }
-                else { w /= 24; h /= 24; sb.Append((char)('a' + Math.Min(23, (int)(x / w)))); sb.Append((char)('a' + Math.Min(23, (int)(y / h)))); }
+                else { w /= 24; h /= 24; sb.Append((char)('A' + Math.Min(23, (int)(x / w)))); sb.Append((char)('A' + Math.Min(23, (int)(y / h)))); }
                 x %= w; y %= h;
             }
             return sb.ToString();

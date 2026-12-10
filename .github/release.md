@@ -1,6 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
-Prima versione pubblica (sperimentale):
+**Novità della 0.1.1**: locatore fino a 10 caratteri (precisione di circa 20 m, per puntare anche i dischi); azimut, elevazione e distanze al decimo; scarto d'inseguimento fino a 0,1°.
+
+Prima versione pubblica (0.1.0, sperimentale):
 - mappa azimutale equidistante continentale e mondiale, linea grigia, Sole e Luna, lobo dell'antenna a scelta;
 - rotori Prosistel, Yaesu GS-232A/B, SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ e Hamlib rotctld;
 - escursione dal driver o a mano (360, 450, 500, 540°), overlap con avviso, settori vietati;

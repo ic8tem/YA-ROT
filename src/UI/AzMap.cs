@@ -472,7 +472,7 @@ namespace YaRot
         {
             base.OnPointerMoved(e);
             if (At(e.GetPosition(this), out double az, out var g, out double km))
-                _hover = $"{Locator.FromLatLon(g.Lat, g.Lon, 6)} · {km:0} km · {az:0}°" + (Hz != null && Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "");
+                _hover = $"{Locator.FromLatLon(g.Lat, g.Lon, 8)} · {km:0.0} km · {az:0.0}°" + (Hz != null && Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "");
             else _hover = "";
             InvalidateVisual();
         }

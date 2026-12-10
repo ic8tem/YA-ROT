@@ -1,6 +1,6 @@
 # Primo avvio
 
-1. Apri **Impostazioni › Stazione**. Scrivi il tuo **locatore**: bastano 6 caratteri, ma ne puoi scrivere fino a 10. Poi l'altezza dell'antenna e il tema dei colori.
+1. Apri **Impostazioni › Stazione**. Scrivi il tuo **locatore**: bastano 6 caratteri, ma ne puoi scrivere fino a 10 (per esempio `JN70CN83CL`, precisione di circa 20 m): con 10 caratteri le direzioni sono abbastanza precise anche per puntare un disco. Azimut e distanze si leggono al decimo. Poi l'altezza dell'antenna e il tema dei colori.
 2. In **Impostazioni › Rotore** scegli il protocollo e la porta COM (vedi [[Rotori]]).
 3. Premi **Salva**, poi **Collega** nella fascia in alto.
 

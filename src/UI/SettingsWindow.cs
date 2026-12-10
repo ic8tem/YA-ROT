@@ -69,7 +69,7 @@ namespace YaRot
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, S.Schema))], 220);
             var auto = U.Check("Collega il rotore all'avvio", S.AutoConnect);
             sp.Children.Add(U.Field("Nominativo", call));
-            sp.Children.Add(U.Field("Locatore (4-10 caratteri)", loc, "Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti"));
+            sp.Children.Add(U.Field("Locatore (fino a 10 caratteri)", loc, "Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri (es. JN70CN83CL) la posizione è precisa a circa 20 m: utile per puntare i dischi"));
             sp.Children.Add(U.Field("Quota antenna s.l.m. (m)", h, "Per Luna e satelliti (correzione topocentrica)"));
             sp.Children.Add(U.Field("Antenna sul suolo (m)", agl, "Per il calcolo dell'orizzonte dal terreno"));
             sp.Children.Add(U.Field("Frequenza di lavoro (MHz)", f, "Per i flussi indicativi delle radiosorgenti"));
@@ -147,7 +147,7 @@ namespace YaRot
                 r.Host = (host.Text ?? "").Trim(); r.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
                 r.PollMs = int.TryParse(poll.Text, out int pm) ? Math.Max(200, pm) : 1000;
                 r.AzOffset = D(off, 0); r.ParkAz = Geo.Norm360(D(park, 0));
-                r.TrackStepAz = Math.Max(0.5, D(stAz, 3)); r.TrackStepEl = Math.Max(0.5, D(stEl, 3));
+                r.TrackStepAz = Math.Max(0.1, D(stAz, 3)); r.TrackStepEl = Math.Max(0.1, D(stEl, 3));
                 string after = $"{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
                 RotorChanged = before != after;
             });
