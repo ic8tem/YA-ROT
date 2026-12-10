@@ -78,13 +78,14 @@ namespace YaRot
             var sp = new StackPanel { Spacing = 4 };
             var call = Text(S.Call, 140);
             var station = new StationPanel(S, Http);
-            var h = Text(N(S.HeightM), 80);
+            // vuoto = automatica (suolo Copernicus + antenna sul suolo); se la scrivi tu, vale quella
+            var h = Text(S.HeightManual ? N(S.HeightM) : "", 80); h.Watermark = L.F("auto {0}", N(Math.Round(S.HeightM)));
             var f = Text(N(S.FreqMHz), 100);
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, S.Schema))], 220);
             var auto = U.Check("Collega il rotore all'avvio", S.AutoConnect);
             sp.Children.Add(U.Field("Nominativo", call));
             sp.Children.Add(station);
-            sp.Children.Add(U.Field("Antenna s.l.m. a mano (m)", h, "Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna"));
+            sp.Children.Add(U.Field("Antenna s.l.m. a mano (m)", h, "Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo"));
             sp.Children.Add(U.Field("Frequenza di lavoro (MHz)", f, "Per i flussi indicativi delle radiosorgenti"));
             sp.Children.Add(U.Field("Tema", theme));
             var langs = L.All.Select(x => x[1]).ToList();
@@ -94,8 +95,11 @@ namespace YaRot
             _save.Add(() =>
             {
                 S.Call = (call.Text ?? "").Trim().ToUpperInvariant();
-                S.HeightM = D(h, S.HeightM);
-                station.Save();   // se la quota del suolo è nota, l'altezza sul mare diventa suolo + antenna
+                var manual = U.Num(h.Text);
+                S.HeightManual = manual.HasValue;
+                if (manual.HasValue) S.HeightM = manual.Value;
+                station.Save();   // senza valore a mano, se la quota del suolo è nota l'altezza sul mare diventa suolo + antenna
+                DiagLog.Write("stazione", $"antenna s.l.m. {S.HeightM:0.#} m ({(S.HeightManual ? "a mano" : "suolo + antenna")})");
                 S.FreqMHz = D(f, S.FreqMHz);
                 S.Schema = Math.Max(0, theme.SelectedIndex); S.AutoConnect = auto.IsChecked == true;
                 if (lang.SelectedIndex >= 0) S.Language = L.All[lang.SelectedIndex][0];

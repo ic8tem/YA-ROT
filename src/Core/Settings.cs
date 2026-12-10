@@ -120,6 +120,7 @@ namespace YaRot
     {
         public string Locator = "JN70CN";
         public double HeightM = 10;
+        public bool HeightManual = false;          // altezza dell'antenna s.l.m. scritta a mano: vale quella, non suolo + antenna (IC8TEM 10/12/2026)
         public string Call = "";
         public int Schema = 0;
         public string MapMode = "continentale";   // continentale | mondiale

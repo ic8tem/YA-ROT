@@ -45,7 +45,8 @@ namespace YaRot
             bool known = !double.IsNaN(_ground) && _groundLoc == Loc;
             ground.Text = known ? L.F("{0:0} m sul livello del mare", _ground) : L.T(Locator.IsValid(Loc) ? "lettura…" : "scrivi un locatore valido");
             double? a = U.Num(agl.Text);
-            asl.Text = known && a.HasValue ? L.F("antenna a {0:0} m sul livello del mare (per Luna e satelliti)", _ground + a.Value) : "";
+            asl.Text = S.HeightManual ? L.F("antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)", S.HeightM)
+                     : known && a.HasValue ? L.F("antenna a {0:0} m sul livello del mare (per Luna e satelliti)", _ground + a.Value) : "";
         }
 
         async Task Read(bool force)
@@ -76,7 +77,7 @@ namespace YaRot
             if (_groundLoc == Loc && !double.IsNaN(_ground))
             {
                 S.GroundAslM = _ground; S.GroundLocator = Loc;
-                S.HeightM = _ground + S.AntennaAglM;
+                if (!S.HeightManual) S.HeightM = _ground + S.AntennaAglM;   // l'altezza scritta a mano vale sempre
             }
             return true;
         }
