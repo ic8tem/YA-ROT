@@ -894,9 +894,7 @@ namespace YaRot
                 await Task.Delay(4000);   // lettura della quota del suolo
                 await Shot(fr, dir, "05-primo-avvio");
                 fr.Close();
-                var w = new SettingsWindow(S, Http, Rot, Hz, _log);
-                w.Show(this);
-                    // relè: scheda d'esempio (non c'è, quindi resta «non raggiungibile»)
+                // relè: scheda d'esempio (non c'è, quindi resta «non raggiungibile»)
                 S.ModRelays = true;
                 string[] rn = { "Yagi 144", "Dipolo 20 m", "Verticale nord", "Verticale sud", "Blocco TX", "Preamp 144", "", "" };
                 for (int i = 0; i < rn.Length; i++) S.Relay.Relays[i].Name = rn[i];
