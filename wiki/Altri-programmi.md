@@ -1,0 +1,29 @@
+# Altri programmi: AirScout, FT8, log
+
+![Impostazioni, UDP e FT8](immagini/14-impostazioni-udp-ft8.png)
+
+| Programma | Porta | Cosa fa |
+|---|---|---|
+| **AirScout** | UDP 9872 | segue gli aerei per l'aircraft scatter, anche **senza rotore di elevazione** |
+| **Win-Test** (anche AirScout in modo Win-Test) | UDP 9871 | SETAZIMUTH |
+| **PstRotator UDP** (log, tracker, SatDump…) | UDP 12000 | `<PST><AZIMUTH>…</AZIMUTH></PST>`, ELEVATION, STOP, QRA; risponde ad AZ? ed EL? sulla porta 12001 |
+| **N1MM Logger+** | UDP 12040 | messaggi del rotore (goazi, stop) |
+| **WSJT-X, JTDX, MSHV** | UDP 2237 (spento di serie) | DX Call e DX Grid dal messaggio Status |
+| **WSJT-X, JTDX, NBMODES-IC8TEM, MSHV** | file di stato | `wsjtx_status.txt` e `mshv_status.txt` |
+
+## AirScout
+In AirScout apri **Options › Track**:
+1. come uscita UDP scegli **«AirScout»** (porta 9872) oppure **«Win-Test»** (porta 9871);
+2. attiva il tracking.
+
+AirScout manda anche l'azimut da solo, quindi YA-ROT gira l'antenna dietro all'aereo anche se non hai il modulo di elevazione.
+
+## Programmi FT8
+Quando in WSJT-X, JTDX, NBMODES-IC8TEM o MSHV fai doppio clic su una decodifica, il programma scrive nel suo file di stato il nominativo e il locatore del DX.
+- YA-ROT legge il file ogni secondo, mostra la stazione in verde sulla mappa e, con **«Gira verso la stazione scelta»**, gira l'antenna. Settori vietati ed escursione restano rispettati.
+- Se il locatore manca, lo cerca nel [[CALL3.TXT]].
+- I file di WSJT-X, JTDX e NBMODES si trovano da soli nella cartella temporanea. Per **MSHV** aggiungi nelle impostazioni la cartella del suo `mshv_status.txt`.
+
+L'ascolto UDP sulla porta 2237 è spento di serie, per non togliere i pacchetti ad altri programmi. Se lo accendi, puoi usare un indirizzo multicast come 224.0.0.1 per condividere la porta.
+
+Con **«Accetta i comandi»** spento, YA-ROT mostra cosa arriva ma non muove l'antenna.

@@ -1,0 +1,27 @@
+# Installazione
+
+Scarica il pacchetto giusto dalla pagina [Releases](https://github.com/ic8tem/YA-ROT/releases).
+
+| Sistema | Cosa scaricare |
+|---|---|
+| Windows 10/11 | `YA-ROT-<versione>-windows-x64-setup.exe`, oppure lo zip `-portatile` |
+| Windows 7 SP1, 8, 8.1 | `-windows7-x64-setup.exe` o `-windows7-x86-setup.exe` |
+| Mac Apple Silicon / Intel | `-mac-apple-silicon.dmg` / `-mac-intel.dmg` |
+| Debian, Ubuntu, Mint | `ya-rot_<versione>_amd64.deb` |
+| Fedora, openSUSE | `.x86_64.rpm` |
+| Arch, Manjaro | `.pkg.tar.zst` |
+| Qualsiasi Linux | `.AppImage` o `-linux-x64.tar.gz` |
+| Raspberry Pi | `_arm64.deb` (64 bit) o `_armhf.deb` (32 bit) |
+
+- **Windows**: l'installatore mette il programma in `C:\YA-ROT` e non chiede diritti di amministratore.
+- **Mac**: trascina la cartella YA-ROT in Applicazioni. Al primo avvio fai tasto destro su YA-ROT.app › Apri, perché il programma non è firmato da Apple.
+- **Linux**: i pacchetti installano in `/opt/YA-ROT` con la voce nel menu. Per usare la porta seriale aggiungi il tuo utente al gruppo `dialout`:
+
+```
+sudo usermod -aG dialout $USER
+```
+
+## Compilare dai sorgenti
+Serve il .NET 8 SDK.
+- Windows: `compila.bat`, oppure `avvia.bat` che compila al primo avvio. Per Windows 7: `compila_win7.bat`.
+- Linux, Raspberry, Mac: `./compila.sh`.

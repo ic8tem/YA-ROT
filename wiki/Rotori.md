@@ -1,0 +1,31 @@
+# Rotori
+
+![Impostazioni, rotore](immagini/11-impostazioni-rotore.png)
+
+| Protocollo | Rotori e interfacce | Escursione predefinita |
+|---|---|---|
+| Prosistel | controllori D (solo azimut, ID A) e Combi-Track (az+el, ID A e B, decimi di grado) | 0–360° |
+| GS-232A / GS-232B | Yaesu GS-232, k3ng, ERC, molte interfacce Arduino | 0–450° |
+| SPID Rot2Prog / Rot1Prog | Alfa SPID | −180…540° |
+| EasyComm I / II | interfacce SatNOGS e Arduino | 0–360° |
+| DCU-1 / Rotor-EZ | Hy-Gain DCU-1, Rotor-EZ, RotorCard | 0–360° |
+| rotctld | qualsiasi rotore supportato da Hamlib, anche su un altro PC | letta dal rotore |
+
+I protocolli sono riscritti in C# dai driver di [Hamlib](https://github.com/Hamlib/Hamlib). L'escursione predefinita è quella dichiarata dal driver; con rotctld la legge dal rotore configurato.
+
+## Prosistel
+- **Comandi**: STX, ID, comando, CR. A 9600 baud, 8N1.
+- **ID**: A per l'azimut; per l'elevazione B (Combi-Track) oppure E (unità D separata).
+- **Moltiplicatore**: 1 per i modelli D, 10 per il Combi-Track.
+- **STOP**: si manda un angolo speciale. Hamlib usa 997; i commenti del driver citano anche 977 (arresto dolce) e 999 (rapido). Controlla sul manuale del tuo controllore.
+
+## Se la porta non si apre
+Il programma ti dice il motivo:
+- **«già usata da un altro programma»**: chiudi PstRotator, il software di log o Omni-Rig;
+- **«non esiste»**: il numero della COM è sbagliato oppure il cavo è scollegato.
+
+
+## Lettura e correzione
+- **Lettura posizione**: ogni quanti millisecondi si interroga il controllore (predefinito 1000).
+- **Correzione azimut**: si somma all'azimut letto. Serve se il nord del rotore non coincide con il nord vero.
+- **Scarto per inseguire**: in inseguimento il rotore si muove solo quando lo scarto supera questo valore. Così non si consuma il motore.

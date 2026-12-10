@@ -53,6 +53,7 @@ namespace YaRot
             S = s;
             Rot = new RotorController(S);
             Title = "YA-ROT " + Version + " – controllo rotore e mappa azimutale";
+            try { Icon = new WindowIcon(Avalonia.Platform.AssetLoader.Open(new Uri("avares://YA-ROT/assets/ya-rot-256.png"))); } catch { }
             Width = S.WinW; Height = S.WinH; MinWidth = 680; MinHeight = 460;
             BuildUi();
 
@@ -73,8 +74,10 @@ namespace YaRot
                 var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
                 timer.Tick += (_, _) => Tick();
                 timer.Start();
-                await Data.LoadAsync(Http, S.Map.HighDetail);
-                _ = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, false);
+                var maps = Data.LoadAsync(Http, S.Map.HighDetail);
+                var sats = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, false);
+                if (Screenshots) { await Task.WhenAll(maps, sats); await TakeScreenshots(); }
+                else await maps;
             };
             Closing += (_, _) =>
             {
@@ -526,6 +529,52 @@ namespace YaRot
             _log.Add(line); if (_log.Count > 500) _log.RemoveAt(0);
             if (status && lblStatus != null) lblStatus.Text = line;
             try { File.AppendAllText(Path.Combine(AppSettings.DataDir, "registro.txt"), line + "\n"); } catch { }
+        }
+
+        // ============================================================ immagini per README e wiki (--schermate)
+
+        public static bool Screenshots;
+
+        static async Task Shot(Visual v, string dir, string name)
+        {
+            await Task.Delay(900);
+            var ps = new PixelSize(Math.Max(1, (int)v.Bounds.Width), Math.Max(1, (int)v.Bounds.Height));
+            using var bmp = new Avalonia.Media.Imaging.RenderTargetBitmap(ps, new Vector(96, 96));
+            bmp.Render(v);
+            bmp.Save(Path.Combine(dir, name + ".png"));
+        }
+
+        async Task TakeScreenshots()
+        {
+            string dir = Path.Combine(AppSettings.DataDir, "schermate");
+            Directory.CreateDirectory(dir);
+            try
+            {
+                Width = 1100; Height = 720;
+                S.Locator = "JN70CN"; S.Sectors = new List<Sector> { new Sector { From = 125, To = 150, Note = "esempio" } };
+                if (S.Continental.HighDetail) await Data.LoadHighAsync(Http);
+                Map.Rebuild();
+                Map.AntennaAz = 40; Map.TargetAz = 40;
+                txtSearch.Text = "JN61FW"; Search();
+                await Shot(this, dir, "01-mappa-continentale");
+                cbMode.SelectedItem = "Luna"; Tick();
+                SetMode("mondiale"); Map.AntennaAz = 40;
+                await Shot(this, dir, "02-mappa-mondiale-luna");
+                cbMode.SelectedItem = "Satellite"; FillObjects(); _lastPassCalc = DateTime.MinValue; Tick();
+                await Task.Delay(3000); Tick();
+                await Shot(this, dir, "03-satellite");
+                SetMode("continentale"); cbMode.SelectedItem = "Nessuno"; Tick();
+                Map.Overlap = true; Map.AntennaAz = 60;
+                await Shot(Map, dir, "04-overlap");
+                Map.Overlap = false;
+                var w = new SettingsWindow(S, Http, Rot, Hz, _log);
+                w.Show(this);
+                string[] names = { "stazione", "rotore", "mappe", "limiti-orizzonte", "udp-ft8", "dati" };
+                for (int i = 0; i < names.Length; i++) { w.Tabs.SelectedIndex = i; await Shot(w, dir, $"1{i}-impostazioni-{names[i]}"); }
+                w.Close();
+            }
+            catch (Exception ex) { File.WriteAllText(Path.Combine(dir, "errore.txt"), ex.ToString()); }
+            (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
         }
 
         // ============================================================ impostazioni

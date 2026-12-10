@@ -1,0 +1,51 @@
+# YA-ROT - wiki: compila la versione linux-x64, la avvia sotto Xvfb con --schermate (immagini vere della finestra) e
+# pubblica le pagine di wiki/ con le immagini nella sezione Wiki di GitHub. A ogni push su main che tocca wiki/ o src/.
+# La prima volta la Wiki va attivata creando una pagina qualsiasi dal sito (poi questa la sostituisce).
+name: wiki
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'wiki/**', 'src/**', '.github/workflows/wiki.yml' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Compila linux-x64
+        run: dotnet publish YA-ROT.csproj -c Release -r linux-x64 --self-contained true -p:Version=$(tr -d ' \r\n' < VERSION) -o pub/YA-ROT
+      - name: Immagini della finestra (Xvfb)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb fonts-dejavu-core fonts-noto-core > /dev/null
+          chmod +x pub/YA-ROT/YA-ROT
+          timeout 600 xvfb-run -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --schermate || true
+          ls -la pub/YA-ROT/Dati/schermate || true
+          cat pub/YA-ROT/Dati/schermate/errore.txt 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: schermate
+          path: pub/YA-ROT/Dati/schermate/*
+      - name: Pubblica il wiki
+        run: |
+          if ! git clone "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.wiki.git" wikirepo; then
+            echo "::warning::Wiki non ancora attiva: creane la prima pagina dal sito (Wiki > Create the first page), poi rilancia questo workflow"
+            exit 0
+          fi
+          cp wiki/*.md wikirepo/
+          mkdir -p wikirepo/immagini
+          cp pub/YA-ROT/Dati/schermate/*.png wikirepo/immagini/ 2>/dev/null || true
+          cp assets/ya-rot-256.png wikirepo/immagini/ya-rot.png
+          cd wikirepo
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A
+          git diff --cached --quiet && { echo "wiki gia' aggiornato"; exit 0; }
+          git commit -q -m "Wiki aggiornato da ${GITHUB_SHA::7}"
+          git push origin HEAD

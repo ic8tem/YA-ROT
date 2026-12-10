@@ -18,6 +18,7 @@ namespace YaRot
         public bool Saved, RotorChanged;
         public Horizon Horizon;
         CancellationTokenSource _hzCts;
+        public TabControl Tabs;
 
         public SettingsWindow(AppSettings s, HttpClient http, RotorController rot, Horizon hz, List<string> log)
         {
@@ -27,7 +28,7 @@ namespace YaRot
             Background = Pal.B(Pal.Back);
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
 
-            var tabs = new TabControl { Padding = new Thickness(4) };
+            var tabs = Tabs = new TabControl { Padding = new Thickness(4) };
             tabs.ItemsSource = new[]
             {
                 Tab("Stazione", Station()),

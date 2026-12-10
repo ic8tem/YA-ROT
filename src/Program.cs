@@ -11,6 +11,7 @@ namespace YaRot
             CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
             AppDomain.CurrentDomain.UnhandledException += (s, e) => ErrorLog.Write("eccezione non gestita", e.ExceptionObject as Exception);
             TaskScheduler.UnobservedTaskException += (s, e) => { ErrorLog.Write("task", e.Exception); e.SetObserved(); };
+            MainWindow.Screenshots = args.Contains("--schermate");   // immagini per README e wiki (Dati/schermate), poi si chiude
             BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
         }
 

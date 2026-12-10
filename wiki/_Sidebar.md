@@ -1,0 +1,11 @@
+**YA-ROT**
+- [[Home]]
+- [[Installazione]]
+- [[Primo avvio|Primo-avvio]]
+- [[La mappa|Mappa]]
+- [[Rotori]]
+- [[Limiti e overlap|Limiti-e-overlap]]
+- [[Inseguimento]]
+- [[Altri programmi|Altri-programmi]]
+- [[CALL3.TXT]]
+- [[Dati e file|Dati-e-file]]

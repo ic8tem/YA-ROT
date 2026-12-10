@@ -24,6 +24,7 @@
     <PublishSingleFile Condition="'$(RuntimeIdentifier)' != ''">true</PublishSingleFile>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
     <DebugType>embedded</DebugType>
+    <ApplicationIcon>assets/ya-rot.ico</ApplicationIcon>
     <NoWarn>$(NoWarn);CS0618;CS0168;CS0219;CS0414;CS0649;CS0169;CA1416;NU1603</NoWarn>
   </PropertyGroup>
   <ItemGroup>
@@ -34,5 +35,10 @@
     <PackageReference Include="System.IO.Ports" Version="8.0.0" />
     <!-- SGP4 per i satelliti (MIT, parzivail/SGP.NET, usato anche da SkyRoof di VE3NEA) -->
     <PackageReference Include="SGP.NET" Version="1.4.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="assets/ya-rot-256.png" />
+    <None Include="COPYING" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="README.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

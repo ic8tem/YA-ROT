@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=YA-ROT
+GenericName=Antenna rotator control
+GenericName[it]=Controllo del rotore d'antenna
+Comment=Antenna rotator control with azimuthal map (IC8TEM)
+Comment[it]=Controllo del rotore d'antenna con mappa azimutale (IC8TEM)
+Exec=/opt/YA-ROT/YA-ROT
+Icon=ya-rot
+Terminal=false
+Categories=HamRadio;Science;Engineering;
+Keywords=antenna;rotator;rotore;azimuth;ham;radio;satellite;moon;

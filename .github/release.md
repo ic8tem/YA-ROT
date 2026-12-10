@@ -1,0 +1,37 @@
+**YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
+
+Prima versione pubblica (sperimentale):
+- mappa azimutale equidistante continentale e mondiale, linea grigia, Sole e Luna, lobo dell'antenna a scelta;
+- rotori Prosistel, Yaesu GS-232A/B, SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ e Hamlib rotctld;
+- escursione dal driver o a mano (360, 450, 500, 540°), overlap con avviso, settori vietati;
+- inseguimento di Luna, Sole, satelliti (TLE CelesTrak, frequenze SatNOGS con Doppler) e radiosorgenti, anche senza elevazione;
+- comandi da PstRotator UDP, N1MM, Win-Test, AirScout, WSJT-X/JTDX/MSHV/NBMODES (UDP e file di stato);
+- CALL3.TXT con le fonti di LIVETROPOVHF; orizzonte dal terreno (Copernicus DEM GLO-90) solo informativo.
+
+| Sistema | Installatore | Zip / archivio (senza installare) |
+|---|---|---|
+| Windows 10/11 64 bit | [YA-ROT-@VER@-windows-x64-setup.exe](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows-x64-setup.exe) | [YA-ROT-@VER@-windows-x64-portatile.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows-x64-portatile.zip) |
+| Windows 10/11 32 bit | [YA-ROT-@VER@-windows-x86-setup.exe](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows-x86-setup.exe) | [YA-ROT-@VER@-windows-x86-portatile.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows-x86-portatile.zip) |
+| Windows su ARM (Snapdragon) | [YA-ROT-@VER@-windows-arm64-setup.exe](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows-arm64-setup.exe) | [YA-ROT-@VER@-windows-arm64-portatile.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows-arm64-portatile.zip) |
+| Windows 7 SP1, 8, 8.1 - 64 bit | [YA-ROT-@VER@-windows7-x64-setup.exe](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows7-x64-setup.exe) | [YA-ROT-@VER@-windows7-x64-portatile.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows7-x64-portatile.zip) |
+| Windows 7 SP1, 8, 8.1 - 32 bit | [YA-ROT-@VER@-windows7-x86-setup.exe](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows7-x86-setup.exe) | [YA-ROT-@VER@-windows7-x86-portatile.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-windows7-x86-portatile.zip) |
+| macOS Apple Silicon (M1-M4) | [YA-ROT-@VER@-mac-apple-silicon.dmg](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-mac-apple-silicon.dmg) | [YA-ROT-@VER@-mac-apple-silicon-app.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-mac-apple-silicon-app.zip) |
+| macOS Intel | [YA-ROT-@VER@-mac-intel.dmg](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-mac-intel.dmg) | [YA-ROT-@VER@-mac-intel-app.zip](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-mac-intel-app.zip) |
+| Debian, Ubuntu, Mint (x86_64) | [ya-rot_@VER@_amd64.deb](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot_@VER@_amd64.deb) | [YA-ROT-@VER@-linux-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-x64.tar.gz) |
+| Fedora, openSUSE (x86_64) | [ya-rot-@VER@.x86_64.rpm](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@.x86_64.rpm) | [YA-ROT-@VER@-linux-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-x64.tar.gz) |
+| Arch, Manjaro, EndeavourOS (x86_64) | [ya-rot-@VER@-1-x86_64.pkg.tar.zst](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@-1-x86_64.pkg.tar.zst) | [YA-ROT-@VER@-linux-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-x64.tar.gz) |
+| Slackware (x86_64) | [ya-rot-@VER@-x86_64-1_ic8tem.txz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@-x86_64-1_ic8tem.txz) | [YA-ROT-@VER@-linux-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-x64.tar.gz) |
+| Qualsiasi Linux x86_64 (AppImage) | [YA-ROT-@VER@-x86_64.AppImage](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-x86_64.AppImage) | [YA-ROT-@VER@-linux-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-x64.tar.gz) |
+| Raspberry Pi OS 64 bit (e altri Linux ARM64) | [ya-rot_@VER@_arm64.deb](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot_@VER@_arm64.deb) | [YA-ROT-@VER@-raspberry-pi-64bit.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-raspberry-pi-64bit.tar.gz) |
+| Raspberry Pi OS 32 bit (armv7l) | [ya-rot_@VER@_armhf.deb](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot_@VER@_armhf.deb) | [YA-ROT-@VER@-raspberry-pi-32bit.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-raspberry-pi-32bit.tar.gz) |
+| Linux ARM64 rpm (Fedora ARM...) | [ya-rot-@VER@.aarch64.rpm](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@.aarch64.rpm) | [YA-ROT-@VER@-linux-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-arm64.tar.gz) |
+| Linux ARMv7 rpm (armv7hl) | [ya-rot-@VER@.armv7hl.rpm](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@.armv7hl.rpm) | [YA-ROT-@VER@-linux-armv7l.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-armv7l.tar.gz) |
+| Arch Linux ARM (aarch64) | [ya-rot-@VER@-1-aarch64.pkg.tar.zst](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@-1-aarch64.pkg.tar.zst) | [YA-ROT-@VER@-linux-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-arm64.tar.gz) |
+| Slackware ARM64 | [ya-rot-@VER@-aarch64-1_ic8tem.txz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/ya-rot-@VER@-aarch64-1_ic8tem.txz) | [YA-ROT-@VER@-linux-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-arm64.tar.gz) |
+| Qualsiasi Linux ARM64 (AppImage) | [YA-ROT-@VER@-aarch64.AppImage](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-aarch64.AppImage) | [YA-ROT-@VER@-linux-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-linux-arm64.tar.gz) |
+| Alpine / musl x64 | - | [YA-ROT-@VER@-alpine-x64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-alpine-x64.tar.gz) |
+| Alpine / musl ARM64 | - | [YA-ROT-@VER@-alpine-arm64.tar.gz](https://github.com/ic8tem/YA-ROT/releases/download/v@VER@/YA-ROT-@VER@-alpine-arm64.tar.gz) |
+
+**Installatori:** Windows `setup.exe` in `C:\YA-ROT` senza diritti di amministratore (menu Start, desktop, disinstallazione da App installate; impostazioni e dati restano in `C:\YA-ROT\Dati`); `.deb`, `.rpm`, Arch (`sudo pacman -U ./ya-rot-...pkg.tar.zst`) e Slackware (da root `installpkg ya-rot-...txz`) in `/opt/YA-ROT` con il comando `ya-rot` e la voce nel menu (si aggiornano con il gestore dei pacchetti); AppImage: si rende eseguibile e si avvia, al primo avvio copia il programma in `~/YA-ROT` (si aggiorna scaricando il nuovo AppImage); `.dmg` per Mac: trascina la cartella YA-ROT in Applicazioni.
+
+Manuale: [wiki](https://github.com/ic8tem/YA-ROT/wiki).

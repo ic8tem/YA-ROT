@@ -123,7 +123,10 @@ namespace YaRot
             get
             {
                 if (_dataDir != null) return _dataDir;
-                string d = Path.Combine(AppDir, "Dati");
+                string baseDir = AppDir;
+                int app = baseDir.IndexOf(".app" + Path.DirectorySeparatorChar + "Contents", StringComparison.Ordinal);
+                if (app > 0) baseDir = Path.GetDirectoryName(baseDir.Substring(0, app + 4)) ?? baseDir;   // macOS: Dati accanto a YA-ROT.app
+                string d = Path.Combine(baseDir, "Dati");
                 try
                 {
                     Directory.CreateDirectory(d);

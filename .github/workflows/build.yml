@@ -1,0 +1,230 @@
+# YA-ROT - compilazione e pacchetti per Windows, Linux e Mac (ripreso da YA-NEC, stessi nomi dei pacchetti).
+# A ogni push su main: compilazione di controllo su Linux (.NET 8 e Windows 7 / .NET 6).
+# Con un tag vX.Y.Z, un push sul ramo release o avviandolo a mano: tutti i pacchetti, gli installatori e la Release (versione dal file VERSION).
+name: build
+
+on:
+  push:
+    branches: [ main, release ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  controllo:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            6.0.x
+            8.0.x
+      - name: Compila (.NET 8)
+        run: dotnet build YA-ROT.csproj -c Release
+      - name: Compila per Windows 7 (.NET 6)
+        run: |
+          rm -rf /tmp/w7 && mkdir /tmp/w7 && git archive HEAD | tar -x -C /tmp/w7
+          dotnet build /tmp/w7/YA-ROT.csproj -c Release -p:Windows7=true
+
+  pacchetti:
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { rid: win-x64,          nome: win-x64,          w7: false, os: ubuntu-latest }
+          - { rid: win-x86,          nome: win-x86,          w7: false, os: ubuntu-latest }
+          - { rid: win-arm64,        nome: win-arm64,        w7: false, os: ubuntu-latest }
+          - { rid: win-x64,          nome: win7-x64,         w7: true,  os: ubuntu-latest }
+          - { rid: win-x86,          nome: win7-x86,         w7: true,  os: ubuntu-latest }
+          - { rid: linux-x64,        nome: linux-x64,        w7: false, os: ubuntu-latest }
+          - { rid: linux-arm64,      nome: linux-arm64,      w7: false, os: ubuntu-latest }
+          - { rid: linux-arm,        nome: linux-arm,        w7: false, os: ubuntu-latest }
+          - { rid: linux-musl-x64,   nome: linux-musl-x64,   w7: false, os: ubuntu-latest }
+          - { rid: linux-musl-arm64, nome: linux-musl-arm64, w7: false, os: ubuntu-latest }
+          - { rid: osx-arm64,        nome: osx-arm64,        w7: false, os: macos-latest }
+          - { rid: osx-x64,          nome: osx-x64,          w7: false, os: macos-latest }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            6.0.x
+            8.0.x
+      - name: Versione
+        shell: bash
+        run: echo "VER=$(tr -d ' \r\n' < VERSION)" >> $GITHUB_ENV
+      - name: Compila
+        shell: bash
+        run: dotnet publish YA-ROT.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Windows7=${{ matrix.w7 }} -p:Version=$VER -o pub/YA-ROT
+      - name: Pacchetto
+        shell: bash
+        run: |
+          case "${{ matrix.rid }}" in win-*) ;; *) chmod +x pub/YA-ROT/YA-ROT ;; esac
+          if [[ "${{ matrix.rid }}" == osx-* ]]; then codesign --force -s - pub/YA-ROT/YA-ROT; for f in pub/YA-ROT/lib/*.dylib; do codesign --force -s - "$f" || true; done; fi
+          mkdir -p dist
+          Z="YA-ROT-$VER-${{ matrix.nome }}.zip"
+          (cd pub && zip -qr -y "../dist/$Z" YA-ROT)
+          (cd dist && shasum -a 256 "$Z" | awk -v n="$Z" '{print $1"  "n}' > "$Z.sha256")
+          ls -l dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.nome }}
+          path: dist/*
+
+  # Installatori costruiti dagli zip appena compilati.
+  # Windows: setup.exe con Inno Setup (C:\YA-ROT, senza amministratore); Linux: .deb e .rpm (/opt/YA-ROT); Mac: .dmg.
+  installatori-windows:
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    needs: [ pacchetti ]
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: zip
+          pattern: win*
+          merge-multiple: true
+      - name: Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+      - name: setup.exe per ogni pacchetto Windows
+        shell: pwsh
+        run: |
+          $ver = (Get-Content VERSION -Raw).Trim()
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          New-Item -ItemType Directory -Force dist | Out-Null
+          foreach ($n in 'win-x64','win-x86','win-arm64','win7-x64','win7-x86') {
+            $z = "zip\YA-ROT-$ver-$n.zip"
+            Expand-Archive $z -DestinationPath "x\$n" -Force
+            $arch = ($n -split '-')[1]
+            $nuovo = $n -replace '^win7-','windows7-' -replace '^win-','windows-'
+            $extra = @(); if ($n -like 'win7*') { $extra += '/DYWin7' }
+            & $iscc "/DYVer=$ver" "/DYArch=$arch" "/DYNome=$nuovo" "/DYSrc=$PWD\x\$n\YA-ROT" "/DYOut=$PWD\dist" "/DYIcona=$PWD\assets\ya-rot.ico" @extra installer\windows\ya-rot.iss
+            if ($LASTEXITCODE -ne 0) { exit 1 }
+            Copy-Item $z "dist\YA-ROT-$ver-$nuovo-portatile.zip"
+          }
+          Get-ChildItem dist | ForEach-Object { $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(); "$h  $($_.Name)" | Out-File -Encoding ascii "$($_.FullName).sha256" }
+          Get-ChildItem dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installatori-windows
+          path: dist/*
+
+  # Come YA-MS e YA-NEC. Pacchetti per architettura, ciascuno sul suo runner (l'AppImage ARM64 si costruisce su un processore ARM).
+  installatori-linux:
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    needs: [ pacchetti ]
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { gruppo: x64, os: ubuntu-latest }
+          - { gruppo: arm, os: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: zip
+          pattern: linux-*
+          merge-multiple: true
+      - name: .deb, .rpm, Arch, Slackware, AppImage e tar.gz
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq rpm >/dev/null
+          VER=$(tr -d ' \r\n' < VERSION)
+          mkdir -p dist
+          estrai() { rm -rf "x-$1" && mkdir "x-$1" && unzip -q "zip/YA-ROT-$VER-$1.zip" -d "x-$1"; }
+          targz() {   # targz <rid> <nome1> [nome2]: tar.gz portatile con installa.sh e l'icona
+            rm -rf pkg && mkdir pkg && cp -a "x-$1/YA-ROT" pkg/YA-ROT
+            cp installer/linux/installa.sh pkg/YA-ROT/installa.sh; cp assets/ya-rot-256.png pkg/YA-ROT/ya-rot.png
+            chmod +x pkg/YA-ROT/installa.sh pkg/YA-ROT/YA-ROT
+            shift; for n in "$@"; do tar -C pkg -czf "dist/YA-ROT-$VER-$n.tar.gz" YA-ROT; done
+          }
+          if [ "${{ matrix.gruppo }}" = "x64" ]; then
+            # anche ARM a 32 bit (armhf / armv7hl) qui: rpmbuild --target armv7hl collaudato su x86_64
+            estrai linux-x64; estrai linux-musl-x64; estrai linux-arm
+            bash installer/linux/pacchetti.sh "$PWD/x-linux-x64/YA-ROT" "$VER" amd64 x86_64 "$PWD/dist"
+            bash installer/linux/pacchetti.sh "$PWD/x-linux-arm/YA-ROT" "$VER" armhf armv7hl "$PWD/dist"
+            bash installer/linux/make-txz.sh x86_64 "$VER" "dist/ya-rot_${VER}_amd64.deb" dist
+            bash installer/linux/make-arch.sh x86_64 "$VER" "dist/ya-rot_${VER}_amd64.deb" dist
+            bash installer/linux/make-appimage.sh x86_64 "$VER" "$PWD/x-linux-x64/YA-ROT" dist
+            targz linux-x64 linux-x64
+            targz linux-musl-x64 alpine-x64
+            targz linux-arm linux-armv7l raspberry-pi-32bit
+          else
+            estrai linux-arm64; estrai linux-musl-arm64
+            bash installer/linux/pacchetti.sh "$PWD/x-linux-arm64/YA-ROT" "$VER" arm64 aarch64 "$PWD/dist"
+            bash installer/linux/make-txz.sh aarch64 "$VER" "dist/ya-rot_${VER}_arm64.deb" dist
+            bash installer/linux/make-arch.sh aarch64 "$VER" "dist/ya-rot_${VER}_arm64.deb" dist
+            bash installer/linux/make-appimage.sh aarch64 "$VER" "$PWD/x-linux-arm64/YA-ROT" dist
+            targz linux-arm64 linux-arm64 raspberry-pi-64bit
+            targz linux-musl-arm64 alpine-arm64
+          fi
+          (cd dist && for f in *; do sha256sum "$f" > "$f.sha256"; done; ls -l)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installatori-linux-${{ matrix.gruppo }}
+          path: dist/*
+
+  installatori-mac:
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch'
+    needs: [ pacchetti ]
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: zip
+          pattern: osx-*
+          merge-multiple: true
+      - name: .dmg
+        run: |
+          VER=$(tr -d ' \r\n' < VERSION)
+          for t in "osx-arm64 mac-apple-silicon" "osx-x64 mac-intel"; do
+            set -- $t
+            rm -rf x && mkdir x && ditto -x -k "zip/YA-ROT-$VER-$1.zip" x
+            bash installer/macos/dmg.sh "$PWD/x/YA-ROT" "$VER" "$2" "$PWD/dist"
+          done
+          (cd dist && for f in *.dmg *-app.zip; do shasum -a 256 "$f" > "$f.sha256"; done; ls -l)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installatori-mac
+          path: dist/*
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release'
+    needs: [ pacchetti, installatori-windows, installatori-linux, installatori-mac ]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versione
+        run: echo "VER=$(tr -d ' \r\n' < VERSION)" >> $GITHUB_ENV
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Descrizioni per winget, Scoop, Chocolatey e Homebrew (da inviare ai registri solo se IC8TEM lo decide)
+        run: |
+          python3 installer/gestori/genera.py "$VER" dist gestori
+          (cd gestori && zip -qr "../dist/YA-ROT-$VER-gestori-winget-scoop-chocolatey-homebrew.zip" .)
+      - name: Note della versione (tabella dei download con la versione giusta)
+        run: sed -i "s/@VER@/$VER/g" .github/release.md
+      # softprops fissato alla sua impronta (v2.6.2): un tag spostato da altri non cambia il codice che pubblica la release
+      - uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65
+        with:
+          name: YA-ROT ${{ env.VER }}
+          tag_name: v${{ env.VER }}
+          target_commitish: ${{ github.sha }}
+          body_path: .github/release.md
+          files: dist/*
