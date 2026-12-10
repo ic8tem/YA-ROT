@@ -304,6 +304,14 @@ namespace YaRot
                 return b;
             }
             bool beaconMode = S.StripPanel == "beacon", cityMode = S.StripPanel == "citta" && S.CitiesShow;
+            // 6 pulsanti di puntamento a scelta, sempre per primi
+            for (int i = 0; i < 6; i++)
+            {
+                var pb = M.PresetPill(i, true);
+                pb.FontSize = 11.5; pb.Padding = new Thickness(8, 1); pb.Margin = new Thickness(0, 0, 4, 4); pb.MinHeight = 23;
+                if (Vertical) pb.Width = Math.Floor((StripVW - 18) / 2) - 4;
+                wp.Children.Add(pb);
+            }
             // memorie personali (prima di tutto)
             if (!beaconMode)
                 for (int i = 0; i < S.Memories.Count; i++)

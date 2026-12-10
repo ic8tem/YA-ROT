@@ -81,7 +81,7 @@ namespace YaRot
             // vuoto = automatica (suolo Copernicus + antenna sul suolo); se la scrivi tu, vale quella
             var h = Text(S.HeightManual ? N(S.HeightM) : "", 80); h.Watermark = L.F("auto {0}", N(Math.Round(S.HeightM)));
             var f = Text(N(S.FreqMHz), 100);
-            var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, S.Schema))], 220);
+            var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, S.Schema))], 220); theme.ItemTemplate = U.TrTemplate;
             var auto = U.Check("Collega il rotore all'avvio", S.AutoConnect);
             sp.Children.Add(U.Field("Nominativo", call));
             sp.Children.Add(station);
@@ -171,7 +171,7 @@ namespace YaRot
                 var bi = U.Check("bidir.", a.Bidirectional);
                 var col = U.Combo(colors, colors.Contains(a.Color) ? a.Color : colors[i], 100);
                 rows.Add((use, name, off, bw, bi, col));
-                sp.Children.Add(U.Card(i == 0 ? "Antenna 1 (riferimento del rotore)" : "Antenna " + (i + 1),
+                sp.Children.Add(U.Card(i == 0 ? "Antenna 1 (riferimento del rotore)" : L.F("Antenna {0}", i + 1),
                     U.Row(use, name, U.Lbl("offset°", 11.5), off, U.Lbl("lobo°", 11.5), bw, bi, col)));
             }
             _save.Add(() =>
@@ -207,7 +207,7 @@ namespace YaRot
             sp.Children.Add(U.Card("Zone di puntamento",
                 U.Field("Elenco", set),
                 U.Field("Il mio continente", cont, "Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore"),
-                U.Lbl("Riconosciuto: " + (Zones.ContNames.TryGetValue(auto, out var an) ? an : auto) + ". Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».", 11.5, false, Pal.Muted)));
+                U.Lbl(L.F("Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».", L.T(Zones.ContNames.TryGetValue(auto, out var an) ? an : auto)), 11.5, false, Pal.Muted)));
             // le spunte mostrano l'elenco in uso: tutte con l'elenco completo, quelle scelte con «le mie», altrimenti quelle di serie
             var shown = S.ZoneSet == "completo" ? Zones.All.Select(Zones.Key).ToList()
                       : S.ZoneSet == "mio" && S.ZonesShown.Count > 0 ? S.ZonesShown : Zones.Defaults(S.Continent != "" ? S.Continent : auto);
@@ -462,7 +462,7 @@ namespace YaRot
             var sf = U.Check("Leggi i file di stato dei programmi FT8", u.StatusFilesEnabled);
             var follow = U.Check("Gira verso la stazione scelta (doppio clic su una decodifica)", u.FollowStatusFiles);
             var files = new TextBox { AcceptsReturn = true, Height = 70, FontSize = 12, Text = string.Join("\n", u.StatusFiles), Watermark = "percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)" };
-            var found = U.Lbl("Trovati: " + string.Join(", ", StatusFileWatcher.DefaultCandidates().Concat(u.StatusFiles).Where(File.Exists).DefaultIfEmpty("nessuno per ora")), 11.5, false, Pal.Muted);
+            var found = U.Lbl(L.F("Trovati: {0}", string.Join(", ", StatusFileWatcher.DefaultCandidates().Concat(u.StatusFiles).Where(File.Exists).DefaultIfEmpty(L.T("nessuno per ora")))), 11.5, false, Pal.Muted);
             sp.Children.Add(U.Card("Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)",
                 U.Field("UDP: indirizzo e porta", U.Row(ws, wsA, wsP), "Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1"),
                 U.Field("", U.Row(fw, fwA, fwP)),
@@ -642,7 +642,7 @@ namespace YaRot
             sp.Children.Add(U.Card("Aggiornamento",
                 U.Lbl(L.F("Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.", MainWindow.Version), 11.5, false, Pal.Muted),
                 autoUpd, U.Row(U.Pill("Controlla adesso", () => _ = Updater.CheckAsync(true), true), U.Pill("Pagina dei download", UpdateWindow.OpenPage)), updState));
-            sp.Children.Add(U.Lbl("Tutti i file stanno in " + AppSettings.DataDir + " (mai in AppData).", 11.5, false, Pal.Muted));
+            sp.Children.Add(U.Lbl(L.F("Tutti i file stanno in {0} (mai in AppData).", AppSettings.DataDir), 11.5, false, Pal.Muted));
             _save.Add(() =>
             {
                 S.Call3Path = (path.Text ?? "").Trim().Trim('"');

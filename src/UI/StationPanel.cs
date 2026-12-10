@@ -113,7 +113,7 @@ namespace YaRot
             var stopSide = U.Combo(stops, s.Rotor.NorthPassing ? stops[1] : stops[0], 300); stopSide.ItemTemplate = U.TrTemplate;
             string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
             var view = U.Combo(views, s.View == "verticale" ? views[1] : s.View == "mappa" ? views[2] : views[0], 220); view.ItemTemplate = U.TrTemplate;
-            var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220);
+            var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220); theme.ItemTemplate = U.TrTemplate;
             var err = U.Lbl("", 12, false, Pal.Red);
             var ok = U.Pill("Fatto", () =>
             {

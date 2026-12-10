@@ -436,10 +436,17 @@ namespace YaRot
                 }
             }
             bool cities = cityWrap.Children.Count > 0;
+            var presets = new WrapPanel();
+            for (int i = 0; i < 6; i++)
+            {
+                var b = PresetPill(i, false);
+                b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
+                presets.Children.Add(b);
+            }
             var addMem = U.Pill("★ +", AddMemory, false, null, "Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)");
             addMem.Margin = new Thickness(0, 0, 4, 4); addMem.Padding = new Thickness(9, 2);
             mem.Children.Add(addMem);
-            return U.Card("Zone di puntamento", U.Lbl("Memorie", 11.5, true, Pal.Muted), mem,
+            return U.Card("Zone di puntamento", U.Lbl("Puntamenti rapidi", 11.5, true, Pal.Muted), presets, U.Lbl("Memorie", 11.5, true, Pal.Muted), mem,
                 U.Row(U.Pill("Beacon…", () => BeaconWindow.Open(this), false, null, "Beacon 50 MHz … 47 GHz (B)"), U.Pill("Taratura…", () => CalibrationWindow.Open(this), false, null, "Taratura guidata del rotore (T)")),
                 U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
                 U.Lbl("DX", 11.5, true, Pal.Muted), Wrap(Zones.Dx(cont, S.ZonesShown)), cbOther,
@@ -595,6 +602,50 @@ namespace YaRot
         // ============================================================ memorie create dalla finestra
 
         /// <summary>Nuova memoria: il punto scelto sulla mappa o nella ricerca, altrimenti l'azimut attuale dell'antenna.</summary>
+        /// <summary>Punto da memorizzare: quello scelto sulla mappa o nella ricerca, altrimenti l'azimut attuale dell'antenna.</summary>
+        Memory CurrentPoint()
+        {
+            if (_pt.HasValue && (_ptGrid != "" || _ptCall != ""))
+                return new Memory { Name = _ptCall != "" ? _ptCall : _ptGrid, Target = _ptGrid != "" ? _ptGrid : Locator.FromLatLon(_pt.Value.Lat, _pt.Value.Lon, 6) };
+            if (AntennaAz.HasValue)
+                return new Memory { Name = AntennaAz.Value.ToString("0", CultureInfo.InvariantCulture) + "°", Target = AntennaAz.Value.ToString("0.0", CultureInfo.InvariantCulture) };
+            return null;
+        }
+
+        // ============================================================ 6 pulsanti di puntamento a scelta (0.7.0)
+
+        public void StorePreset(int i)
+        {
+            var m = CurrentPoint();
+            if (m == null) { Alert(L.T("Per riempire il pulsante scegli un punto sulla mappa o collega il rotore")); return; }
+            S.Presets[i] = m; S.Save();
+            Log(L.F("pulsante {0}: {1} ({2})", i + 1, m.Name, m.Target), true);
+            BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
+        }
+
+        public void ClearPreset(int i)
+        {
+            S.Presets[i] = new Memory(); S.Save();
+            BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
+        }
+
+        /// <summary>Pulsante n. i: pieno punta, vuoto memorizza il punto attuale; tasto destro: salva qui / svuota.</summary>
+        public Button PresetPill(int i, bool compact)
+        {
+            var p = S.Presets[i];
+            bool empty = string.IsNullOrWhiteSpace(p.Target);
+            var maz = empty ? null : MemoryAz(p);
+            string text = empty ? $"{i + 1} +" : $"{i + 1} {p.Name}" + (compact && maz.HasValue ? $" {maz.Value:0}°" : "");
+            string tip = empty ? L.T("Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale")
+                               : (maz.HasValue ? $"{maz.Value:0.0}° · " : "") + p.Target + " · " + L.T("tasto destro: salva qui o svuota");
+            var b = U.Pill(text, () => { if (empty) StorePreset(i); else GoMemory(S.Presets[i]); }, false, null, tip);
+            if (empty) b.Opacity = 0.65;
+            var save = new MenuItem { Header = L.T("Salva qui il punto attuale") }; save.Click += (_, _) => StorePreset(i);
+            var clr = new MenuItem { Header = L.T("Svuota il pulsante"), IsEnabled = !empty }; clr.Click += (_, _) => ClearPreset(i);
+            b.ContextMenu = new ContextMenu { ItemsSource = new[] { save, clr } };
+            return b;
+        }
+
         public void AddMemory()
         {
             Memory m;
@@ -664,7 +715,8 @@ namespace YaRot
                     if (k >= Avalonia.Input.Key.D1 && k <= Avalonia.Input.Key.D9 || k >= Avalonia.Input.Key.NumPad1 && k <= Avalonia.Input.Key.NumPad9)
                     {
                         int n = k >= Avalonia.Input.Key.NumPad1 ? k - Avalonia.Input.Key.NumPad1 : k - Avalonia.Input.Key.D1;
-                        if (S.Memories.Count > 0) { if (n < S.Memories.Count) GoMemory(S.Memories[n]); }
+                        if (ctrl) { if (n < 6 && !string.IsNullOrWhiteSpace(S.Presets[n].Target)) GoMemory(S.Presets[n]); }   // Ctrl+1…6: pulsanti a scelta
+                        else if (S.Memories.Count > 0) { if (n < S.Memories.Count) GoMemory(S.Memories[n]); }
                         else
                         {
                             var zz = Zones.Home(Continent, S.ZonesShown).Concat(Zones.Dx(Continent, S.ZonesShown)).ToList();

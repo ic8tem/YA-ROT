@@ -258,3 +258,210 @@ hai già l'ultima versione ({0})	you already have the latest version ({0})
 versione {0} disponibile su {1}	version {0} available at {1}
 versione {0} scaricata e controllata (firma valida): pronta da installare	version {0} downloaded and checked (valid signature): ready to install
 controllo non riuscito: {0}	check failed: {0}
+personali	personal
+nessun beacon: premi «Aggiorna elenco»	no beacons: press «Update list»
+{0} beacon	{0} beacons
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	the site replied {0}: open the page in your browser, save it and use «Import file…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	no beacons recognised in the page: give another address or import a file
+{0} beacon scaricati	{0} beacons downloaded
+Scarico l'elenco delle città (Natural Earth)…	Downloading the city list (Natural Earth)…
+Elenco delle città non disponibile: {0}	City list not available: {0}
+rotctld: collegato {0}	rotctld: connected {0}
+rotctld: scollegato {0}	rotctld: disconnected {0}
+spento durante le prove automatiche	off during automatic tests
+lo controlla la prima istanza di YA-ROT	checked by the first YA-ROT instance
+aggiornamento automatico spento nelle impostazioni	automatic update switched off in the settings
+aggiornato: l'ultima versione è la {0} ({1})	updated: the latest version is {0} ({1})
+versione {0}: mancano impronta o firma del pacchetto, non si installa	version {0}: package hash or signature missing, not installing
+scarico la versione {0} ({1})	downloading version {0} ({1})
+pacchetto troppo grande, non si scarica	package too large, not downloading
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	version {0}: SHA-256 hash differs, package discarded
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	version {0}: INVALID SIGNATURE, package discarded
+GitHub non risponde ({0}): riprovo alle {1}	GitHub not responding ({0}): retrying at {1}
+il setup scaricato è cambiato: scartato	the downloaded setup has changed: discarded
+aggiornato da {0} a {1} il {2}	updated from {0} to {1} on {2}
+installazione avviata: {0}	installation started: {0}
+il setup non è partito: {0}	the setup did not start: {0}
+riavvio non riuscito: {0}	restart failed: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	version {0} installed: YA-ROT closes and reopens
+installazione della {0} non riuscita, rimessa la {1}: {2}	installation of {0} failed, {1} restored: {2}
+Europa	Europe
+Nord America	North America
+Sud America	South America
+Africa	Africa
+Asia	Asia
+Oceania	Oceania
+nord passante	north passing
+Raggio {0} km (rotellina)	Radius {0} km (mouse wheel)
+Beacon	Beacons
+Cerca nominativo o locatore	Search callsign or locator
+solo raggiungibili	reachable only
+entro	within
+Aggiorna elenco	Update list
+scarico l'elenco…	downloading the list…
+elenco non scaricato	list not downloaded
+Importa file…	Import file…
+Importa beacon (CSV, testo o pagina HTML)	Import beacons (CSV, text or HTML page)
+{0} beacon importati nei personali	{0} beacons imported into the personal list
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU Region 1 list, 50 MHz … 47 GHz
+Bande	Bands
+Punta	Point
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Empty list: press «Update list» or import a file.
+Nessun beacon con questi filtri.	No beacons with these filters.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Click a beacon on the map or in the list; «Point» turns the antenna.
+orizzonte	horizon
+dietro l'orizzonte o oltre la portata tipica	behind the horizon or beyond typical range
+Locatore	Locator
+Oriz.	Hor.
+taratura del rotore	rotator calibration
+Calcola	Calculate
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	The rotator does not read its position: connect it (a controller that answers is needed).
+Il Sole è sotto l'orizzonte	The Sun is below the horizon
+La Luna è sotto l'orizzonte	The Moon is below the horizon
+Scrivi il riferimento (locatore o azimut)	Enter the reference (locator or azimuth)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Reference {0:0.0}° · read {1:0.0}° · proposed correction {2:+0.0;-0.0;0.0}° (now {3:+0.0;-0.0;0.0}°)
+Applica	Apply
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimuth correction saved: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. True north
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Point the antenna exactly at the reference (signal peak for a beacon, shadow or solar noise for the Sun), then press «Calculate».
+Riferimento	Reference
+Escursione in uso: {0:0}…{1:0}°	Range in use: {0:0}…{1:0}°
+2. Fondi corsa	2. End stops
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Drive the rotator to an end stop with the controller's buttons and read the azimuth above; if the real range is different, enter it in Settings › Limits and horizon after unticking «Range from the driver».
+Apri i limiti	Open the limits
+Parcheggio attuale: {0:0.0}°	Current park position: {0:0.0}°
+3. Parcheggio	3. Park
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Where the antenna rests when not in use (wind, night, program closing).
+Usa la posizione attuale	Use the current position
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotator: read {0:0.0}° · with correction {1:0.0}°
+Rotore: posizione non letta	Rotator: position not read
+Azimut scritto	Typed azimuth
+Rotori	Rotators
+Memorie	Memories
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT closes and reopens updated; settings and data are kept.
+Riavvia adesso	Restart now
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	New memory: the point chosen on the map or the antenna's current azimuth (right-click a memory to remove it)
+Beacon…	Beacons…
+Beacon 50 MHz … 47 GHz (B)	Beacons 50 MHz … 47 GHz (B)
+Taratura…	Calibration…
+Taratura guidata del rotore (T)	Guided rotator calibration (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld listening on TCP port {0}
+(la 4533 la usa il rotore)	(4533 is used by the rotator)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Can be moved around the screen (same size, no snapping to the edges)
+Vuoi anche la finestra ancorata a lato dello schermo?	Do you also want the window docked at the side of the screen?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	A compact strip always on top with azimuth, zones and memories; the map stays the main window.
+Sì, verticale	Yes, vertical
+Sì, orizzontale	Yes, horizontal
+No, solo la mappa	No, map only
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	To create a memory choose a point on the map or connect the rotator
+memoria aggiunta: ★ {0} ({1})	memory added: ★ {0} ({1})
+memoria tolta: ★ {0}	memory removed: ★ {0}
+tasto destro: togli	right-click: remove
+Togli la memoria «{0}»	Remove memory «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Memory «{0}»: enter an azimuth or a locator
+parcheggio dopo {0} minuti di fermo	park after {0} minutes idle
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipole 20 m
+Verticale nord	Vertical north
+Verticale sud	Vertical south
+Blocco TX	TX inhibit
+Preamp 144	Preamp 144
+Memorie e altro	Memories and more
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	If you enter it this value wins, even when the ground height is known; empty = ground (Copernicus) + antenna above ground
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	The side window moves freely around the screen (same size, no snapping to the edges)
+Con la mappa, anche la finestra a lato	With the map, also the side window
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Only with the «Map window» view: the strip stays open next to the map
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Icon with the azimuth in the notification area (Windows), status area (Linux) or menu bar (Mac)
+Antenna 1 (riferimento del rotore)	Antenna 1 (rotator reference)
+Antenna {0}	Antenna {0}
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Recognised: {0}. Zones of your continent go in the regional row, the others among the DX; the rest in «Other zones…».
+Mostra le città della mia nazione come pillole	Show the cities of my country as pills
+Automatica (dal locatore)	Automatic (from the locator)
+Città della mia nazione	Cities of my country
+Quante (le più popolose)	How many (most populous)
+Nazione	Country
+L'elenco delle città (Natural Earth) si scarica al primo uso.	The city list (Natural Earth) is downloaded on first use.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Recognised from the locator: {0}. Cities less than 25 km from the station are not shown.
+Fine corsa	End stop
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Single-turn rotators (360°): with the end stop at North, going from 283° to 87° passes through South; with the end stop at South («north passing») it passes through North. It matters for forbidden sectors and the chosen path
+PstRotator (UDP)	PstRotator (UDP)
+Server rotctld (Hamlib)	rotctld server (Hamlib)
+Accetta anche dagli altri PC della rete	Also accept from other PCs on the network
+Controllo esterno rotctld (TCP)	External control via rotctld (TCP)
+Porta TCP	TCP port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG and other Hamlib programs see YA-ROT as a rotctld rotator: they read the position and command it
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (or this PC's address), port 4533. In other programs choose the Hamlib rotator «NET rotctl» (model 2).
+Trovati: {0}	Found: {0}
+nessuno per ora	none so far
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	one per line: name ; azimuth or locator\nM. Faito bridge ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Pointing memories
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★ buttons on the map and strips, before the zones; keys 1…9 recall the first nine. The target is an azimuth in degrees or a locator (up to 10 characters).
+Parcheggia alla chiusura di YA-ROT	Park when YA-ROT closes
+Parcheggio automatico	Automatic parking
+Dopo minuti di fermo (0 = mai)	After minutes idle (0 = never)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Not while tracking; the park position is chosen in Rotator or in the guided calibration
+Taratura guidata…	Guided calibration…
+Invia la posizione dell'antenna a N1MM Logger+	Send the antenna position to N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ in both directions
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM commands YA-ROT on the port in Settings › UDP and FT8; here YA-ROT sends back the read azimuth every second, like N1MM's rotator server (default port 13010).
+Indirizzo e porta	Address and port
+Nome del rotore in N1MM	Rotator name in N1MM
+Mappa grande e monitor 4K	Large map and 4K monitors
+Grandezza delle scritte (×)	Text size (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automatic; text already grows with the window, here you add a factor from 0.7 to 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	List address (empty = IARU Region 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Personal beacons are added in Dati/beacon-personali.csv (callsign;MHz;locator;notes) or with «Import file…» in the beacon window.
+Apri la finestra dei beacon	Open the beacon window
+Tutti i file stanno in {0} (mai in AppData).	All files are in {0} (never in AppData).
+Apri il file di log	Open the log file
+Dati/log, un file al giorno	Dati/log, one file per day
+Striscia orizzontale	Horizontal strip
+Striscia verticale	Vertical strip
+Finestra con la mappa	Map window
+Nessuna	None
+Orizzontale	Horizontal
+Le più popolose (di serie)	Most populous (default)
+Elenco completo di capitali e città (per es. 50 MHz)	Full list of capitals and cities (e.g. 50 MHz)
+Le mie zone (spunta qui sotto)	My zones (tick below)
+Sud passante (fine corsa a Nord, di serie)	South passing (end stop at North, default)
+Nord passante (fine corsa a Sud)	North passing (end stop at South)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Map centre and the point from which azimuth, Moon, Sun and satellites are calculated. With 10 characters the position is accurate to about 20 m: useful for pointing dishes
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenna at {0:0} m above sea level, entered by hand: this value applies (for Moon and satellites)
+Posizione e antenna	Position and antenna
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Single-turn rotators (360°): with the end stop at South («north passing») going from 283° to 87° passes through North
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. The other details (ID, elevation, rotctld, limits) are in Settings › Rotator.
+Aspetto	Appearance
+Taratura del rotore	Rotator calibration
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	No beacons: open «Beacons» to download the list or change the filters
+Nessuna città: attivale in Impostazioni › Zone	No cities: enable them in Settings › Zones
+Città	Cities
+Imp.	Sett.
+Sposta la striscia sull'altro bordo dello schermo	Move the strip to the other edge of the screen
+Finestra dei beacon (B)	Beacon window (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	New memory: the point chosen on the map or the current azimuth (right-click a memory to remove it)
+Chiaro	Light
+Notte	Night
+Nero	Black
+Pastello azzurro	Pastel blue
+Pastello arancione	Pastel orange
+Pastello acquamarina	Pastel aquamarine
+Pastello verde	Pastel green
+Pastello rosa	Pastel pink
+Pastello lilla	Pastel lilac
+Pastello indaco	Pastel indigo
+Pastello marrone	Pastel brown
+Scia meteorica	Meteor trail
+Chiaro (IP-TRX-CTRL)	Light (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Night (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Black (IP-TRX-CTRL)
+Blu	Blue
+Viola	Purple
+Verde	Green
+Notte rossa (shack)	Red night (shack)
+Notte attenuata	Dimmed night
+Finestra dei beacon…	Beacon window…
+Nascondi la striscia	Hide the strip
+Mostra la striscia	Show the strip
+Impostazioni…	Settings…
+nessuno per ora	none so far

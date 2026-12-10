@@ -1,5 +1,5 @@
 // YA-ROT - aggiornamento automatico con avviso (IC8TEM 10/12/2026), come in YA-GT e YA-NEC:
-//  - 15 secondi dopo l'avvio e poi ogni 30 minuti si legge l'ultima versione pubblicata (api.github.com/repos/ic8tem/YA-ROT/releases/latest,
+//  - 15 secondi dopo l'avvio e poi ogni 5 minuti si legge l'ultima versione pubblicata (api.github.com/repos/ic8tem/YA-ROT/releases/latest,
 //    con If-None-Match: la risposta 304 non conta nel limite di GitHub); se GitHub non risponde si tace e si riprova dopo un'ora;
 //  - Windows: si scarica il setup della propria versione (-windows-x64-setup.exe, -windows7-x64-setup.exe…) con l'impronta .sha256 e la
 //    firma .sig (ECDSA P-256 / SHA-256, r||s in base64, fatta nella release con la chiave privata del segreto UPDATE_SIGNING_KEY);
@@ -90,7 +90,7 @@ namespace YaRot
             if (Instance.N > 1) { Set(L.T("lo controlla la prima istanza di YA-ROT")); return; }
             if (!enabled) { Set(L.T("aggiornamento automatico spento nelle impostazioni")); return; }
             _timer?.Dispose();
-            _timer = new Timer(_ => { _ = CheckAsync(false); }, null, TimeSpan.FromSeconds(15), TimeSpan.FromMinutes(30));
+            _timer = new Timer(_ => { _ = CheckAsync(false); }, null, TimeSpan.FromSeconds(15), TimeSpan.FromMinutes(5));   // 0.7.0: ogni 5 minuti (con ETag: 12 richieste l'ora, sotto il limite di 60 di GitHub)
         }
 
         public static void Stop() { try { _timer?.Dispose(); } catch { } _timer = null; }
@@ -238,8 +238,8 @@ namespace YaRot
                 if (manual) Set(L.F("controllo non riuscito: {0}", ex.Message));
                 else
                 {
-                    _quietUntil = DateTime.UtcNow.AddHours(1);
-                    Set(L.F("GitHub non risponde ({0}): riprovo alle {1}", ex.Message, DateTime.Now.AddHours(1).ToString("HH:mm", CultureInfo.InvariantCulture)));
+                    _quietUntil = DateTime.UtcNow.AddMinutes(15);
+                    Set(L.F("GitHub non risponde ({0}): riprovo alle {1}", ex.Message, DateTime.Now.AddMinutes(15).ToString("HH:mm", CultureInfo.InvariantCulture)));
                 }
             }
             finally { Interlocked.Exchange(ref _busy, 0); }

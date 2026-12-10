@@ -199,3 +199,262 @@ Misure di serie della striscia	Listens standardstorlek
 Chiudi YA-ROT	Stäng YA-ROT
 Striscia orizzontale: altezza e larghezza (px)	Vågrät list: höjd och bredd (px)
 Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Höjd 80 till 260 px; bredd 0 = hela skärmen. Kan också ändras genom att dra i kanterna (dubbelklick på en kant = standardstorlek); listen flyttas genom att dra den
+personali	personliga
+nessun beacon: premi «Aggiorna elenco»	inga fyrar: tryck på «Uppdatera listan»
+{0} beacon	{0} fyrar
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	webbplatsen svarade {0}: öppna sidan i webbläsaren, spara den och använd «Importera fil…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	inga fyrar kändes igen på sidan: ange en annan adress eller importera en fil
+{0} beacon scaricati	{0} fyrar hämtade
+Scarico l'elenco delle città (Natural Earth)…	Hämtar listan över städer (Natural Earth)…
+Elenco delle città non disponibile: {0}	Listan över städer är inte tillgänglig: {0}
+rotctld: collegato {0}	rotctld: ansluten {0}
+rotctld: scollegato {0}	rotctld: frånkopplad {0}
+spento durante le prove automatiche	av under automatiska tester
+lo controlla la prima istanza di YA-ROT	kontrolleras av den första instansen av YA-ROT
+aggiornamento automatico spento nelle impostazioni	automatisk uppdatering avstängd i inställningarna
+hai già l'ultima versione ({0})	du har redan den senaste versionen ({0})
+aggiornato: l'ultima versione è la {0} ({1})	uppdaterad: den senaste versionen är {0} ({1})
+versione {0} disponibile su {1}	version {0} tillgänglig på {1}
+versione {0}: mancano impronta o firma del pacchetto, non si installa	version {0}: paketets kontrollsumma eller signatur saknas, installeras inte
+scarico la versione {0} ({1})	hämtar version {0} ({1})
+pacchetto troppo grande, non si scarica	paketet är för stort, hämtas inte
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	version {0}: SHA-256-kontrollsumman skiljer sig, paketet kasserat
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	version {0}: OGILTIG SIGNATUR, paketet kasserat
+versione {0} scaricata e controllata (firma valida): pronta da installare	version {0} hämtad och kontrollerad (giltig signatur): klar att installera
+controllo non riuscito: {0}	kontrollen misslyckades: {0}
+GitHub non risponde ({0}): riprovo alle {1}	GitHub svarar inte ({0}): nytt försök kl. {1}
+il setup scaricato è cambiato: scartato	den hämtade installationen har ändrats: kasserad
+aggiornato da {0} a {1} il {2}	uppdaterad från {0} till {1} den {2}
+installazione avviata: {0}	installationen startad: {0}
+il setup non è partito: {0}	installationen startade inte: {0}
+riavvio non riuscito: {0}	omstarten misslyckades: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	version {0} installerad: YA-ROT stängs och öppnas igen
+installazione della {0} non riuscita, rimessa la {1}: {2}	installationen av {0} misslyckades, {1} återställd: {2}
+Europa	Europa
+Nord America	Nordamerika
+Sud America	Sydamerika
+Africa	Afrika
+Asia	Asien
+Oceania	Oceanien
+nord passante	genom norr
+Raggio {0} km (rotellina)	Radie {0} km (mushjulet)
+Beacon	Fyrar
+Cerca nominativo o locatore	Sök anropssignal eller lokator
+solo raggiungibili	bara nåbara
+entro	inom
+Aggiorna elenco	Uppdatera listan
+scarico l'elenco…	hämtar listan…
+elenco non scaricato	listan inte hämtad
+Importa file…	Importera fil…
+Importa beacon (CSV, testo o pagina HTML)	Importera fyrar (CSV, text eller HTML-sida)
+{0} beacon importati nei personali	{0} fyrar importerade till den personliga listan
+elenco IARU Regione 1, 50 MHz … 47 GHz	IARU Region 1-lista, 50 MHz … 47 GHz
+Bande	Band
+Punta	Rikta
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Tom lista: tryck på «Uppdatera listan» eller importera en fil.
+Nessun beacon con questi filtri.	Inga fyrar med dessa filter.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klicka på en fyr på kartan eller i listan; «Rikta» vrider antennen.
+orizzonte	horisont
+dietro l'orizzonte o oltre la portata tipica	bakom horisonten eller bortom normal räckvidd
+Locatore	Lokator
+Oriz.	Hor.
+taratura del rotore	kalibrering av rotorn
+Calcola	Beräkna
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotorn läser inte sin position: anslut den (en styrenhet som svarar behövs).
+Il Sole è sotto l'orizzonte	Solen är under horisonten
+La Luna è sotto l'orizzonte	Månen är under horisonten
+Scrivi il riferimento (locatore o azimut)	Ange referensen (lokator eller azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Referens {0:0.0}° · läst {1:0.0}° · föreslagen korrigering {2:+0.0;-0.0;0.0}° (nu {3:+0.0;-0.0;0.0}°)
+Applica	Verkställ
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Azimutkorrigering sparad: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Geografisk nord
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Rikta antennen exakt mot referensen (signalmax för en fyr, skugga eller solbrus för solen) och tryck sedan på «Beräkna».
+Riferimento	Referens
+Escursione in uso: {0:0}…{1:0}°	Använt vridområde: {0:0}…{1:0}°
+2. Fondi corsa	2. Ändlägen
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Kör rotorn till ett ändläge med styrenhetens knappar och läs azimuten ovan; om det verkliga området är annorlunda, ange det i Inställningar › Gränser och horisont och avmarkera «Vridområde från drivrutinen».
+Apri i limiti	Öppna gränserna
+Parcheggio attuale: {0:0.0}°	Nuvarande parkeringsläge: {0:0.0}°
+3. Parcheggio	3. Parkering
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Läget där antennen står när du inte använder den (vind, natt, när programmet stängs).
+Usa la posizione attuale	Använd nuvarande läge
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: läst {0:0.0}° · med korrigering {1:0.0}°
+Rotore: posizione non letta	Rotor: positionen inte läst
+Azimut scritto	Inskriven azimut
+Rotori	Rotorer
+Memorie	Minnen
+È disponibile YA-ROT {0}	YA-ROT {0} finns tillgänglig
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Hämtad och kontrollerad (giltig signatur). Installationen stänger YA-ROT och öppnar det uppdaterat igen; inställningar och data finns kvar.
+Installa adesso	Installera nu
+YA-ROT {0} installato	YA-ROT {0} installerad
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT stängs och öppnas uppdaterat igen; inställningar och data finns kvar.
+Riavvia adesso	Starta om nu
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	På det här systemet uppdaterar man manuellt: öppna nedladdningssidan.
+Apri la pagina	Öppna sidan
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nytt minne: punkten som valts på kartan eller antennens nuvarande azimut (högerklicka på ett minne för att ta bort det)
+Beacon…	Fyrar…
+Beacon 50 MHz … 47 GHz (B)	Fyrar 50 MHz … 47 GHz (B)
+Taratura…	Kalibrering…
+Taratura guidata del rotore (T)	Guidad kalibrering av rotorn (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld lyssnar på TCP-port {0}
+(la 4533 la usa il rotore)	(4533 används av rotorn)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Kan flyttas på skärmen (samma storlek, utan att fästa vid kanterna)
+Vuoi anche la finestra ancorata a lato dello schermo?	Vill du också ha fönstret förankrat vid skärmens sida?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	En kompakt list alltid överst med azimut, zoner och minnen; kartan förblir huvudfönstret.
+Sì, verticale	Ja, lodrät
+Sì, orizzontale	Ja, vågrät
+No, solo la mappa	Nej, bara kartan
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	För att skapa ett minne, välj en punkt på kartan eller anslut rotorn
+memoria aggiunta: ★ {0} ({1})	minne tillagt: ★ {0} ({1})
+memoria tolta: ★ {0}	minne borttaget: ★ {0}
+tasto destro: togli	högerklick: ta bort
+Togli la memoria «{0}»	Ta bort minnet «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Minne «{0}»: ange en azimut eller en lokator
+parcheggio dopo {0} minuti di fermo	parkering efter {0} minuters stillestånd
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipol 20 m
+Verticale nord	Vertikal nord
+Verticale sud	Vertikal syd
+Blocco TX	TX-spärr
+Preamp 144	Förförstärkare 144
+Memorie e altro	Minnen och mer
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Om du anger den gäller detta värde, även om markhöjden är känd; tomt = mark (Copernicus) + antenn över mark
+Per i flussi indicativi delle radiosorgenti	För radiokällornas ungefärliga flöden
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Sidofönstret flyttas fritt på skärmen (samma storlek, utan att fästa vid kanterna)
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Listerna tar mindre än 15% av en 1366×768-skärm och ligger alltid överst
+Con la mappa, anche la finestra a lato	Med kartan även sidofönstret
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Bara med vyn «Fönster med kartan»: listen förblir öppen bredvid kartan
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = hela världen; ändras också med mushjulet på urtavlan
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikon med azimuten i meddelandefältet (Windows), statusfältet (Linux) eller menyraden (Mac)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Upp till 4 antenner på samma rotor. Förskjutningen är vinkeln som antennen är vriden i förhållande till rotorns riktning (0…359°): en dipol monterad 120° från yagin har förskjutning 120. «Rikta med» väljer antennen som riktas.
+Antenna 1 (riferimento del rotore)	Antenn 1 (rotorns referens)
+Antenna {0}	Antenn {0}
+offset°	förskjutning°
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Från cty.dat (AD1C) efter anropssignal; utan anropssignal från lokatorns position
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Igenkänd: {0}. Zonerna på din kontinent hamnar i den regionala raden, de andra bland DX; resten i «Andra zoner…».
+Mostra le città della mia nazione come pillole	Visa städerna i mitt land som knappar
+Automatica (dal locatore)	Automatiskt (från lokatorn)
+Città della mia nazione	Städer i mitt land
+Quante (le più popolose)	Hur många (de folkrikaste)
+Nazione	Land
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Listan över städer (Natural Earth) hämtas vid första användningen.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Igenkänt från lokatorn: {0}. Städer närmare än 25 km från stationen visas inte.
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; för elevation B (Combi-Track) eller E (separat D-enhet)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 för D-modellerna, 10 för Combi-Track (tiondels grad)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib använder 997; drivrutinens kommentarer nämner 977 (mjukt stopp) och 999 (snabbt): kontrollera i styrenhetens handbok
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokoll omskrivna från Hamlibs drivrutiner; med «rotctld» kan alla rotorer som Hamlib stöder användas
+Fine corsa	Ändläge
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Rotorer med ett varv (360°): med ändläget i norr går vägen från 283° till 87° via söder; med ändläget i söder («genom norr») via norr. Det gäller förbjudna sektorer och vald väg
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Sann azimut = läst + korrigering (snett monterad antenn, rotorns norr förskjuten)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Vid följning (månen, satelliter, AirScout…) rör sig rotorn bara när avvikelsen överstiger dessa värden
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Två allmänna konfigurationer av azimutkartan, valda med knapparna upptill. Med mushjulet ändrar man radien för den kontinentala.
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Hög detaljnivå (Natural Earth 1:10M, cirka 25 MB att hämta en gång)
+Distanza dal centro al bordo della mappa	Avstånd från mitten till kartans kant
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Fält (JN) eller rutor (JN70); rutor ritas upp till cirka 7000 km radie
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Vridområde från rotorns drivrutin (som Hamlib; med rotctld anger den konfigurerade rotorn det)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geografiska grader från…till medurs. Ett kommando mot en förbjuden sektor, eller som skulle behöva korsa den, avvisas med en varning.
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Höjder från Copernicus DEM GLO-90 (ESA) via Open-Meteo, inom 50 km, standardrefraktion. Programmet varnar när du riktar dit horisonten är skymd, men hindrar dig inte från att vrida.
+PstRotator (UDP)	PstRotator (UDP)
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Meddelanden <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, frågor AZ? och EL? (svar på port+1): används av många loggprogram, följare och SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	I AirScout: Options › Track › UDP «AirScout» (port 9872) eller «Win-Test» (9871). YA-ROT följer flygplan även utan elevationsrotor
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: välj under Options › Track UDP-utgången «AirScout» eller «Win-Test» och slå på tracking: YA-ROT vrider i azimut även utan elevationsmodul.
+Server rotctld (Hamlib)	rotctld-server (Hamlib)
+Accetta anche dagli altri PC della rete	Acceptera även från andra datorer i nätverket
+Controllo esterno rotctld (TCP)	Extern styrning via rotctld (TCP)
+Porta TCP	TCP-port
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG och andra Hamlib-program ser YA-ROT som en rotctld-rotor: de läser positionen och styr den
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	I Gpredict: Edit › Preferences › Interfaces › Rotators, värd localhost (eller den här datorns adress), port 4533. I andra program välj Hamlib-rotorn «NET rotctl» (modell 2).
+Trovati: {0}	Hittade: {0}
+nessuno per ora	inga än
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	För att dela porten med andra program, använd en multicastadress, till exempel 224.0.0.1
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Filerna wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) söks automatiskt i den tillfälliga mappen; för MSHV lägg till sökvägen till dess mshv_status.txt här.
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (nätverk, som i PstRotator), UDP port 12345, USB 9600 baud; Modbus för generiska RTU/TCP-kort
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) eller 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	De från kortets webbsida (från fabrik admin / admin)
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenn: reläet slår till när du riktar med den antennen. Sektor: det slår till när azimuten ligger i sektorn. Band: det slår till med frekvensen som läses från FT8-programmen. TX: sändspärr medan rotorn vrider.
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	en per rad: namn ; azimut eller lokator\nM. Faito-bron ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Riktningsminnen
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	★-knappar på kartan och i listerna, före zonerna; tangenterna 1…9 hämtar de nio första. Målet är en azimut i grader eller en lokator (upp till 10 tecken).
+Parcheggia alla chiusura di YA-ROT	Parkera när YA-ROT stängs
+Parcheggio automatico	Automatisk parkering
+Dopo minuti di fermo (0 = mai)	Efter minuters stillestånd (0 = aldrig)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Inte under följning; parkeringsläget väljs under Rotor eller i den guidade kalibreringen
+Taratura guidata…	Guidad kalibrering…
+Invia la posizione dell'antenna a N1MM Logger+	Skicka antennens position till N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ i båda riktningarna
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM styr YA-ROT på porten i Inställningar › UDP och FT8; här skickar YA-ROT varje sekund tillbaka den lästa azimuten, som N1MM:s rotorserver (standardport 13010).
+Indirizzo e porta	Adress och port
+Nome del rotore in N1MM	Rotorns namn i N1MM
+Mappa grande e monitor 4K	Stor karta och 4K-skärmar
+Grandezza delle scritte (×)	Textstorlek (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automatisk; texten växer redan med fönstret, här läggs en faktor från 0.7 till 2.5 till
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Listans adress (tom = IARU Region 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Personliga fyrar läggs till i Dati/beacon-personali.csv (anropssignal;MHz;lokator;anteckningar) eller med «Importera fil…» i fyrfönstret.
+Apri la finestra dei beacon	Öppna fyrfönstret
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Samma källor som LIVETROPOVHF och MSHV-IC8TEM: WSJT-X Improved, W7GJ:s EME-CALL3, JTDX:s grid_data.bin, plus raderna från den tidigare filen. Manuella rader och blocken från LIVETROPOVHF/NBMODES ligger kvar överst. Du kan använda LIVETROPOVHF:s CALL3.TXT genom att ange dess sökväg här.
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Standard: CelesTraks grupp «amateur»; frekvenserna kommer från SatNOGS DB
+Controlla da solo le versioni nuove e avvisami	Sök själv efter nya versioner och meddela mig
+Aggiornamento	Uppdatering
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Installerad version: {0}. I Windows hämtas den nya installationen, kontrolleras med kontrollsumma och digital signatur och installeras efter din bekräftelse; inställningar och data finns kvar.
+Controlla adesso	Kontrollera nu
+Pagina dei download	Nedladdningssida
+Tutti i file stanno in {0} (mai in AppData).	Alla filer ligger i {0} (aldrig i AppData).
+Apri il file di log	Öppna loggfilen
+Dati/log, un file al giorno	Dati/log, en fil per dag
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Senaste meddelanden (nyaste överst); hela loggen finns i Dati/registro.txt.
+Striscia orizzontale	Vågrät list
+Striscia verticale	Lodrät list
+Finestra con la mappa	Fönster med kartan
+Nessuna	Ingen
+Orizzontale	Vågrät
+Le più popolose (di serie)	De folkrikaste (standard)
+Elenco completo di capitali e città (per es. 50 MHz)	Fullständig lista över huvudstäder och städer (t.ex. 50 MHz)
+Le mie zone (spunta qui sotto)	Mina zoner (markera nedan)
+Sud passante (fine corsa a Nord, di serie)	Genom söder (ändläge i norr, standard)
+Nord passante (fine corsa a Sud)	Genom norr (ändläge i söder)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Kartans mitt och punkten från vilken azimut, månen, solen och satelliter beräknas. Med 10 tecken är positionen exakt till cirka 20 m: användbart för att rikta paraboler
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Markhöjd från Copernicus DEM GLO-90 (ESA, 90 m) via Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Antennens höjd (elektriska mitt) över marken
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antenn på {0:0} m över havet, inskriven för hand: detta värde gäller (för månen och satelliter)
+Posizione e antenna	Position och antenn
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Ange din lokator: programmet läser markhöjden vid ditt QTH från Copernicus DEM. Ange sedan hur högt över marken antennen sitter.
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Rotorer med ett varv (360°): med ändläget i söder («genom norr») går vägen från 283° till 87° via norr
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Övriga detaljer (ID, elevation, rotctld, gränser) finns i Inställningar › Rotor.
+Aspetto	Utseende
+Taratura del rotore	Kalibrering av rotorn
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Inga fyrar: öppna «Fyrar» för att hämta listan eller ändra filtren
+Nessuna città: attivale in Impostazioni › Zone	Inga städer: slå på dem i Inställningar › Zoner
+Città	Städer
+Imp.	Inst.
+Sposta la striscia sull'altro bordo dello schermo	Flytta listen till skärmens andra kant
+Finestra dei beacon (B)	Fyrfönster (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nytt minne: punkten som valts på kartan eller den nuvarande azimuten (högerklicka på ett minne för att ta bort det)
+Chiaro	Ljus
+Notte	Natt
+Nero	Svart
+Pastello azzurro	Pastell himmelsblå
+Pastello arancione	Pastell orange
+Pastello acquamarina	Pastell akvamarin
+Pastello verde	Pastell grön
+Pastello rosa	Pastell rosa
+Pastello lilla	Pastell lila
+Pastello indaco	Pastell indigo
+Pastello marrone	Pastell brun
+Scia meteorica	Meteorspår
+Chiaro (IP-TRX-CTRL)	Ljus (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Natt (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Svart (IP-TRX-CTRL)
+Blu	Blå
+Viola	Violett
+Verde	Grön
+Notte rossa (shack)	Röd natt (shack)
+Notte attenuata	Dämpad natt
+Finestra dei beacon…	Fyrfönster…
+Nascondi la striscia	Dölj listen
+Mostra la striscia	Visa listen
+Impostazioni…	Inställningar…
+aggiornamento	uppdatering
+nessuno per ora	inga än

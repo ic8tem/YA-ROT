@@ -184,6 +184,7 @@ namespace YaRot
         public int AutoParkMin = 0;                // parcheggio dopo N minuti di fermo (0 = spento)
         public bool ParkOnExit = false;            // parcheggio alla chiusura
         public List<Memory> Memories = new List<Memory>();   // memorie di puntamento personali
+        public List<Memory> Presets = new List<Memory>();    // 0.7.0: 6 pulsanti di puntamento a scelta (vuoti = da riempire con un clic)
         public bool N1mmSend = false; public string N1mmSendAddress = "127.0.0.1"; public int N1mmSendPort = 13010; public string N1mmRotorName = "YA-ROT";
         public int StripVWPx = 200, StripVHPx = 0, StripVXPx = -1, StripVYPx = -1;   // striscia verticale regolabile (0/-1 = di serie)
         public double MapTextScale = 1.0;          // grandezza delle scritte della mappa (si somma all'adattamento automatico ai monitor grandi)
@@ -272,7 +273,9 @@ namespace YaRot
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
             ZonesShown ??= new List<string>();
-            Memories ??= new List<Memory>(); StripVWPx = Math.Max(150, Math.Min(400, StripVWPx)); MapTextScale = Math.Max(0.7, Math.Min(2.5, MapTextScale));
+            Memories ??= new List<Memory>();
+            Presets ??= new List<Memory>(); while (Presets.Count < 6) Presets.Add(new Memory()); if (Presets.Count > 6) Presets.RemoveRange(6, Presets.Count - 6);
+            for (int i = 0; i < 6; i++) Presets[i] ??= new Memory(); StripVWPx = Math.Max(150, Math.Min(400, StripVWPx)); MapTextScale = Math.Max(0.7, Math.Min(2.5, MapTextScale));
             Relay ??= new RelaySettings(); Relay.Relays ??= new List<RelayDef>();
             Relay.Channels = Relay.Channels > 8 ? 16 : 8;
             while (Relay.Relays.Count < 16) Relay.Relays.Add(new RelayDef { Name = "Relè " + (Relay.Relays.Count + 1) });

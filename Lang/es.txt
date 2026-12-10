@@ -254,3 +254,213 @@ hai già l'ultima versione ({0})	ya tienes la última versión ({0})
 versione {0} disponibile su {1}	versión {0} disponible en {1}
 versione {0} scaricata e controllata (firma valida): pronta da installare	versión {0} descargada y comprobada (firma válida): lista para instalar
 controllo non riuscito: {0}	comprobación fallida: {0}
+personali	personales
+nessun beacon: premi «Aggiorna elenco»	no hay balizas: pulsa «Actualizar lista»
+{0} beacon	{0} balizas
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	el sitio respondió {0}: abre la página en el navegador, guárdala y usa «Importar archivo…»
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	no se reconoció ninguna baliza en la página: indica otra dirección o importa un archivo
+{0} beacon scaricati	{0} balizas descargadas
+Scarico l'elenco delle città (Natural Earth)…	Descargando la lista de ciudades (Natural Earth)…
+Elenco delle città non disponibile: {0}	Lista de ciudades no disponible: {0}
+rotctld: collegato {0}	rotctld: conectado {0}
+rotctld: scollegato {0}	rotctld: desconectado {0}
+spento durante le prove automatiche	apagado durante las pruebas automáticas
+lo controlla la prima istanza di YA-ROT	lo comprueba la primera instancia de YA-ROT
+aggiornamento automatico spento nelle impostazioni	actualización automática desactivada en los ajustes
+aggiornato: l'ultima versione è la {0} ({1})	actualizado: la última versión es la {0} ({1})
+versione {0}: mancano impronta o firma del pacchetto, non si installa	versión {0}: faltan la huella o la firma del paquete, no se instala
+scarico la versione {0} ({1})	descargando la versión {0} ({1})
+pacchetto troppo grande, non si scarica	paquete demasiado grande, no se descarga
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	versión {0}: huella SHA-256 distinta, paquete descartado
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	versión {0}: FIRMA NO VÁLIDA, paquete descartado
+GitHub non risponde ({0}): riprovo alle {1}	GitHub no responde ({0}): reintento a las {1}
+il setup scaricato è cambiato: scartato	el setup descargado ha cambiado: descartado
+aggiornato da {0} a {1} il {2}	actualizado de {0} a {1} el {2}
+installazione avviata: {0}	instalación iniciada: {0}
+il setup non è partito: {0}	el setup no arrancó: {0}
+riavvio non riuscito: {0}	reinicio fallido: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	versión {0} instalada: YA-ROT se cierra y se vuelve a abrir
+installazione della {0} non riuscita, rimessa la {1}: {2}	instalación de la {0} fallida, restaurada la {1}: {2}
+Europa	Europa
+Nord America	Norteamérica
+Sud America	Sudamérica
+Africa	África
+Asia	Asia
+Oceania	Oceanía
+nord passante	paso por el norte
+Raggio {0} km (rotellina)	Radio {0} km (rueda)
+Beacon	Balizas
+Cerca nominativo o locatore	Buscar indicativo o locator
+solo raggiungibili	solo alcanzables
+entro	dentro de
+Aggiorna elenco	Actualizar lista
+scarico l'elenco…	descargando la lista…
+elenco non scaricato	lista no descargada
+Importa file…	Importar archivo…
+Importa beacon (CSV, testo o pagina HTML)	Importar balizas (CSV, texto o página HTML)
+{0} beacon importati nei personali	{0} balizas importadas en la lista personal
+elenco IARU Regione 1, 50 MHz … 47 GHz	lista IARU Región 1, 50 MHz … 47 GHz
+Bande	Bandas
+Punta	Apuntar
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Lista vacía: pulsa «Actualizar lista» o importa un archivo.
+Nessun beacon con questi filtri.	Ninguna baliza con estos filtros.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Haz clic en una baliza del mapa o de la lista; «Apuntar» gira la antena.
+orizzonte	horizonte
+dietro l'orizzonte o oltre la portata tipica	detrás del horizonte o más allá del alcance típico
+Locatore	Locator
+Oriz.	Hor.
+taratura del rotore	calibración del rotor
+Calcola	Calcular
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	El rotor no lee su posición: conéctalo (hace falta un controlador que responda).
+Il Sole è sotto l'orizzonte	El Sol está bajo el horizonte
+La Luna è sotto l'orizzonte	La Luna está bajo el horizonte
+Scrivi il riferimento (locatore o azimut)	Escribe la referencia (locator o azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Referencia {0:0.0}° · leído {1:0.0}° · corrección propuesta {2:+0.0;-0.0;0.0}° (ahora {3:+0.0;-0.0;0.0}°)
+Applica	Aplicar
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Corrección de azimut guardada: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Norte verdadero
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Apunta la antena exactamente a la referencia (máximo de señal para una baliza, sombra o ruido solar para el Sol) y luego pulsa «Calcular».
+Riferimento	Referencia
+Escursione in uso: {0:0}…{1:0}°	Recorrido en uso: {0:0}…{1:0}°
+2. Fondi corsa	2. Topes
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Lleva el rotor a un tope con los mandos del controlador y lee el azimut arriba; si el recorrido real es distinto, escríbelo en Ajustes › Límites y horizonte quitando «Recorrido del driver».
+Apri i limiti	Abrir los límites
+Parcheggio attuale: {0:0.0}°	Posición de aparcamiento actual: {0:0.0}°
+3. Parcheggio	3. Aparcamiento
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	La posición en la que queda la antena cuando no la usas (viento, noche, cierre del programa).
+Usa la posizione attuale	Usar la posición actual
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotor: leído {0:0.0}° · con la corrección {1:0.0}°
+Rotore: posizione non letta	Rotor: posición no leída
+Azimut scritto	Azimut escrito
+Rotori	Rotores
+Memorie	Memorias
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT se cierra y se vuelve a abrir actualizado; ajustes y datos se conservan.
+Riavvia adesso	Reiniciar ahora
+az°	az°
+el°	el°
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nueva memoria: el punto elegido en el mapa o el azimut actual de la antena (clic derecho en una memoria para quitarla)
+Beacon…	Balizas…
+Beacon 50 MHz … 47 GHz (B)	Balizas 50 MHz … 47 GHz (B)
+Taratura…	Calibración…
+Taratura guidata del rotore (T)	Calibración guiada del rotor (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld escuchando en el puerto TCP {0}
+(la 4533 la usa il rotore)	(el 4533 lo usa el rotor)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Se puede mover por la pantalla (mismo tamaño, sin anclarse a los bordes)
+Vuoi anche la finestra ancorata a lato dello schermo?	¿Quieres también la ventana anclada al lado de la pantalla?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Una franja compacta siempre visible con azimut, zonas y memorias; el mapa sigue siendo la ventana principal.
+Sì, verticale	Sí, vertical
+Sì, orizzontale	Sí, horizontal
+No, solo la mappa	No, solo el mapa
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Para crear una memoria elige un punto en el mapa o conecta el rotor
+memoria aggiunta: ★ {0} ({1})	memoria añadida: ★ {0} ({1})
+memoria tolta: ★ {0}	memoria quitada: ★ {0}
+tasto destro: togli	clic derecho: quitar
+Togli la memoria «{0}»	Quitar la memoria «{0}»
+Memoria «{0}»: scrivi un azimut o un locatore	Memoria «{0}»: escribe un azimut o un locator
+parcheggio dopo {0} minuti di fermo	aparcamiento tras {0} minutos parado
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipolo 20 m
+Verticale nord	Vertical norte
+Verticale sud	Vertical sur
+Blocco TX	Bloqueo TX
+Preamp 144	Preamplificador 144
+Memorie e altro	Memorias y más
+auto {0}	auto {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Si la escribes vale este valor, aunque se conozca la altura del suelo; vacío = suelo (Copernicus) + antena sobre el suelo
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	La ventana lateral se mueve libremente por la pantalla (mismo tamaño, sin anclarse a los bordes)
+Con la mappa, anche la finestra a lato	Con el mapa, también la ventana lateral
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Solo con la vista «Ventana con el mapa»: la franja queda abierta junto al mapa
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Icono con el azimut en el área de notificación (Windows), el área de estado (Linux) o la barra de menús (Mac)
+Antenna 1 (riferimento del rotore)	Antena 1 (referencia del rotor)
+Antenna {0}	Antena {0}
+offset°	desfase°
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Reconocido: {0}. Las zonas de tu continente van en la fila regional, las demás entre las DX; el resto en «Otras zonas…».
+Mostra le città della mia nazione come pillole	Mostrar las ciudades de mi país como botones
+Automatica (dal locatore)	Automático (del locator)
+Città della mia nazione	Ciudades de mi país
+Quante (le più popolose)	Cuántas (las más pobladas)
+Nazione	País
+L'elenco delle città (Natural Earth) si scarica al primo uso.	La lista de ciudades (Natural Earth) se descarga en el primer uso.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Reconocido por el locator: {0}. Las ciudades a menos de 25 km de la estación no se muestran.
+Fine corsa	Tope
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Rotores de una vuelta (360°): con el tope al Norte, para ir de 283° a 87° se pasa por el Sur; con el tope al Sur («paso por el norte») se pasa por el Norte. Cuenta para los sectores prohibidos y el camino elegido
+PstRotator (UDP)	PstRotator (UDP)
+Server rotctld (Hamlib)	Servidor rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Aceptar también desde otros PC de la red
+Controllo esterno rotctld (TCP)	Control externo rotctld (TCP)
+Porta TCP	Puerto TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG y los demás programas Hamlib ven YA-ROT como un rotor rotctld: leen la posición y lo controlan
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	En Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o la dirección de este PC), puerto 4533. En otros programas elige el rotor Hamlib «NET rotctl» (modelo 2).
+Trovati: {0}	Encontrados: {0}
+nessuno per ora	ninguno por ahora
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	una por línea: nombre ; azimut o locator\nPuente M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Memorias de apuntado
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Botones ★ en el mapa y en las franjas, antes de las zonas; las teclas 1…9 recuperan las nueve primeras. El objetivo es un azimut en grados o un locator (hasta 10 caracteres).
+Parcheggia alla chiusura di YA-ROT	Aparcar al cerrar YA-ROT
+Parcheggio automatico	Aparcamiento automático
+Dopo minuti di fermo (0 = mai)	Tras minutos parado (0 = nunca)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	No durante el seguimiento; la posición de aparcamiento se elige en Rotor o en la calibración guiada
+Taratura guidata…	Calibración guiada…
+Invia la posizione dell'antenna a N1MM Logger+	Enviar la posición de la antena a N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ en los dos sentidos
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM controla YA-ROT en el puerto de Ajustes › UDP y FT8; aquí YA-ROT devuelve cada segundo el azimut leído, como el servidor de rotores de N1MM (puerto 13010 por defecto).
+Indirizzo e porta	Dirección y puerto
+Nome del rotore in N1MM	Nombre del rotor en N1MM
+Mappa grande e monitor 4K	Mapa grande y monitores 4K
+Grandezza delle scritte (×)	Tamaño del texto (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = automático; el texto ya crece con la ventana, aquí se añade un factor de 0.7 a 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Dirección de la lista (vacía = IARU Región 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Las balizas personales se añaden en Dati/beacon-personali.csv (indicativo;MHz;locator;notas) o con «Importar archivo…» en la ventana de balizas.
+Apri la finestra dei beacon	Abrir la ventana de balizas
+Tutti i file stanno in {0} (mai in AppData).	Todos los archivos están en {0} (nunca en AppData).
+Apri il file di log	Abrir el archivo de log
+Dati/log, un file al giorno	Dati/log, un archivo al día
+Striscia orizzontale	Franja horizontal
+Striscia verticale	Franja vertical
+Finestra con la mappa	Ventana con el mapa
+Nessuna	Ninguna
+Orizzontale	Horizontal
+Le più popolose (di serie)	Las más pobladas (por defecto)
+Elenco completo di capitali e città (per es. 50 MHz)	Lista completa de capitales y ciudades (p. ej. 50 MHz)
+Le mie zone (spunta qui sotto)	Mis zonas (marca abajo)
+Sud passante (fine corsa a Nord, di serie)	Paso por el sur (tope al Norte, por defecto)
+Nord passante (fine corsa a Sud)	Paso por el norte (tope al Sur)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Centro del mapa y punto desde el que se calculan azimut, Luna, Sol y satélites. Con 10 caracteres la posición es precisa a unos 20 m: útil para apuntar parábolas
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antena a {0:0} m sobre el nivel del mar, escrita a mano: vale este valor (para Luna y satélites)
+Posizione e antenna	Posición y antena
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Rotores de una vuelta (360°): con el tope al Sur («paso por el norte») para ir de 283° a 87° se pasa por el Norte
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baudios. Los demás detalles (ID, elevación, rotctld, límites) están en Ajustes › Rotor.
+Aspetto	Aspecto
+Taratura del rotore	Calibración del rotor
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	No hay balizas: abre «Balizas» para descargar la lista o cambiar los filtros
+Nessuna città: attivale in Impostazioni › Zone	No hay ciudades: actívalas en Ajustes › Zonas
+Città	Ciudades
+Imp.	Ajust.
+Sposta la striscia sull'altro bordo dello schermo	Mover la franja al otro borde de la pantalla
+Finestra dei beacon (B)	Ventana de balizas (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nueva memoria: el punto elegido en el mapa o el azimut actual (clic derecho en una memoria para quitarla)
+Chiaro	Claro
+Notte	Noche
+Nero	Negro
+Pastello azzurro	Pastel celeste
+Pastello arancione	Pastel naranja
+Pastello acquamarina	Pastel aguamarina
+Pastello verde	Pastel verde
+Pastello rosa	Pastel rosa
+Pastello lilla	Pastel lila
+Pastello indaco	Pastel índigo
+Pastello marrone	Pastel marrón
+Scia meteorica	Estela de meteoro
+Chiaro (IP-TRX-CTRL)	Claro (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Noche (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Negro (IP-TRX-CTRL)
+Blu	Azul
+Viola	Violeta
+Verde	Verde
+Notte rossa (shack)	Noche roja (shack)
+Notte attenuata	Noche atenuada
+Finestra dei beacon…	Ventana de balizas…
+Nascondi la striscia	Ocultar la franja
+Mostra la striscia	Mostrar la franja
+Impostazioni…	Ajustes…
+nessuno per ora	ninguno por ahora
