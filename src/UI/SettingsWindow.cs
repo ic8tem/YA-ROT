@@ -473,7 +473,7 @@ namespace YaRot
             var rows = new StackPanel { Spacing = 3 };
             var head = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,50") };
             string[] hd = { "N.", "Nome", "Antenna", "Settore (°)", "Bande (MHz)", "TX" };
-            for (int i = 0; i < hd.Length; i++) { var t = U.Lbl(hd[i], 11.5, true, Pal.Muted); Grid.SetColumn(t, i); head.Children.Add(t); }
+            for (int i = 0; i < hd.Length; i++) { var t = U.Lbl(hd[i], 11.5, true, Pal.Muted);   // U.Lbl traduce Grid.SetColumn(t, i); head.Children.Add(t); }
             rows.Children.Add(head);
             var antNames = new List<string> { "—" }; antNames.AddRange(S.Antennas.Select(a => a.Name));
             var saves = new List<Action>();

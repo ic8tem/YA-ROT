@@ -194,3 +194,6 @@ Apre la finestra con la mappa grande	Opens the window with the large map
 Striscia orizzontale o verticale	Horizontal or vertical strip
 Chiude YA-ROT	Closes YA-ROT
 TX bloccata: il rotore gira	TX blocked: rotator turning
+Nome	Name
+Settore (°)	Sector (°)
+Bande (MHz)	Bands (MHz)

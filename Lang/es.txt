@@ -154,3 +154,6 @@ Apre la finestra con la mappa grande	Abre la ventana con el mapa grande
 Striscia orizzontale o verticale	Barra horizontal o vertical
 Chiude YA-ROT	Cierra YA-ROT
 TX bloccata: il rotore gira	TX bloqueada: el rotor gira
+Nome	Nombre
+Settore (°)	Sector (°)
+Bande (MHz)	Bandas (MHz)

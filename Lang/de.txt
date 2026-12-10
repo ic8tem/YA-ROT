@@ -154,3 +154,6 @@ Apre la finestra con la mappa grande	Öffnet das Fenster mit der großen Karte
 Striscia orizzontale o verticale	Waagerechte oder senkrechte Leiste
 Chiude YA-ROT	Schließt YA-ROT
 TX bloccata: il rotore gira	TX gesperrt: Rotor dreht
+Nome	Name
+Settore (°)	Sektor (°)
+Bande (MHz)	Bänder (MHz)

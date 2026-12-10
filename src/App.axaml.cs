@@ -14,7 +14,7 @@ namespace YaRot
             {
                 var s = AppSettings.Load();
                 Pal.Load(s.Schema);
-                L.Init(s.Language);
+                L.Init(MainWindow.Screenshots ? "it" : s.Language);   // le schermate del wiki sono in italiano
                 d.MainWindow = new MainWindow(s);
             }
             base.OnFrameworkInitializationCompleted();
