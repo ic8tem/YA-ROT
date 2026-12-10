@@ -16,6 +16,7 @@ namespace YaRot
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime d)
             {
                 var s = AppSettings.Load();
+                if (CommandLine.ForceSetup) { s.FirstRunDone = false; DiagLog.Write("avvio", "--force-setup: prima configurazione di nuovo"); }
                 Pal.Load(s.Schema);
                 // il programma si chiude solo con «Chiudi YA-ROT» / × / chiusura della finestra principale: nascondere la mappa e
                 // chiudere la striscia per passare alla mappa non deve mai far credere ad Avalonia che non ci siano più finestre

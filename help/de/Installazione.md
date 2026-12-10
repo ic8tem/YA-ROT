@@ -20,3 +20,15 @@ Lade das passende Paket von der Releases-Seite (github.com/ic8tem/YA-ROT/release
 ## Automatische Aktualisierung
 
 YA-ROT sucht alle 5 Minuten nach einer neuen Version. Nach der Installation schließt es sich und startet von selbst neu (Windows, Linux und Mac); es wartet, bis die alte Kopie fertig ist, Parken inklusive.
+
+## Befehlszeilenparameter
+
+Zum Beispiel im Terminal: `YA-ROT --help`.
+
+- `--help`, `-h`: Liste der Parameter
+- `--version`, `-v`: nur die Version
+- `--view-cfg`: wo Einstellungen, Logs und Datendateien liegen, Rotor und gefundene serielle Ports
+- `--force-setup`: Ersteinrichtung beim Start erneut öffnen (Einstellungen bleiben und sind vorausgefüllt)
+- `--instance N`, `-i N`: Instanz Nummer N mit eigenen Einstellungen und UDP-Ports
+
+Unter Windows erscheint der Text im Eingabeaufforderungsfenster, aus dem das Programm gestartet wird. Die Ersteinrichtung lässt sich auch unter Einstellungen › Station › «Ersteinrichtung wiederholen…» wiederholen.

@@ -32,6 +32,10 @@ Serve il [.NET 8 SDK](https://dotnet.microsoft.com/download).
 
 Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno nella cartella `Dati` accanto al programma, mai in AppData.
 
+## Parametri da riga di comando
+
+`--help`, `--version`, `--view-cfg` (dove stanno impostazioni e log), `--force-setup` (riapre la prima configurazione), `--istanza N`.
+
 ## Riconoscimenti
 
 - Protocolli dei rotori: [Hamlib](https://github.com/Hamlib/Hamlib) (driver Prosistel di IZ7CRX, gs232a, spid, easycomm, rotorez).

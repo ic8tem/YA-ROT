@@ -32,6 +32,8 @@ jobs:
           cat pub/YA-ROT/Dati/schermate/beacon.txt 2>/dev/null || true
           head -c 3000 pub/YA-ROT/Dati/beacon.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
+          # parametri da riga di comando (0.7.3)
+          ./pub/YA-ROT/YA-ROT --version; ./pub/YA-ROT/YA-ROT --help; ./pub/YA-ROT/YA-ROT --view-cfg
           # prova: avvio normale con la striscia e clic su Mappa (segnalazione di un utente)
           rm -f pub/YA-ROT/Dati/YA-ROT.json pub/YA-ROT/Dati/errori.txt
           sudo apt-get install -y -qq libhamlib-utils > /dev/null || true

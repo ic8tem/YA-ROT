@@ -20,3 +20,15 @@ Téléchargez le bon paquet sur la page Releases (github.com/ic8tem/YA-ROT/relea
 ## Mise à jour automatique
 
 YA-ROT cherche une nouvelle version toutes les 5 minutes. Après l'installation, il se ferme et se rouvre tout seul (Windows, Linux et Mac), en attendant que l'ancienne copie ait terminé, parking compris.
+
+## Options de ligne de commande
+
+Par exemple depuis un terminal : `YA-ROT --help`.
+
+- `--help`, `-h` : liste des options
+- `--version`, `-v` : seulement la version
+- `--view-cfg` : emplacement des réglages, journaux et fichiers de données, rotor et ports série trouvés
+- `--force-setup` : rouvre la configuration initiale au démarrage (les réglages restent et sont pré-remplis)
+- `--instance N`, `-i N` : instance numéro N, avec ses réglages et ports UDP
+
+Sous Windows le texte apparaît dans la fenêtre d'invite de commandes d'où le programme est lancé. La configuration initiale se refait aussi dans Réglages › Station › «Refaire la configuration initiale…».

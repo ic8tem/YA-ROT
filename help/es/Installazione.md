@@ -20,3 +20,15 @@ Descarga el paquete adecuado de la página Releases (github.com/ic8tem/YA-ROT/re
 ## Actualización automática
 
 YA-ROT busca una versión nueva cada 5 minutos. Tras la instalación se cierra y se vuelve a abrir solo (Windows, Linux y Mac), esperando a que la copia antigua termine, aparcamiento incluido.
+
+## Parámetros de línea de comandos
+
+Por ejemplo desde un terminal: `YA-ROT --help`.
+
+- `--help`, `-h`: lista de parámetros
+- `--version`, `-v`: solo la versión
+- `--view-cfg`: dónde están ajustes, logs y archivos de datos, rotor y puertos serie encontrados
+- `--force-setup`: vuelve a abrir la configuración inicial al arrancar (los ajustes se conservan y aparecen rellenados)
+- `--instance N`, `-i N`: instancia número N, con sus ajustes y puertos UDP
+
+En Windows el texto aparece en la ventana del símbolo del sistema desde la que se lanza el programa. La configuración inicial también se repite en Ajustes › Estación › «Repetir la configuración inicial…».

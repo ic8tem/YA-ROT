@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.3**:
+- **parametri da riga di comando** (proposta di IU5HIU Simona): `--help` (elenco dei parametri), `--version`, `--view-cfg` (dove stanno impostazioni, log, file di dati e porte seriali trovate) e `--force-setup` (riapre la prima configurazione all'avvio, con le impostazioni già compilate); restano `--istanza N` / `-i N`. Su Windows l'uscita compare nella finestra del prompt da cui si lancia.
+
 **Novità della 0.7.2**:
 - **corretto su Linux (KDE)**: dopo la prima configurazione la domanda sulla finestra a lato poteva aprirsi dietro la mappa e bloccarla, così i pulsanti Impostazioni e Collega non rispondevano. Ora la vista si sceglie di nuovo nella finestra di benvenuto (mappa, mappa con striscia a lato, solo striscia) e i dialoghi si portano sempre davanti;
 - **«Rifai la prima configurazione…»** in Impostazioni › Stazione, con il percorso del file delle impostazioni;

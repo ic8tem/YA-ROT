@@ -25,3 +25,15 @@ You need the .NET 8 SDK.
 ## Automatic update
 
 YA-ROT checks for a new version every 5 minutes. After installing it closes and reopens by itself (Windows, Linux and Mac), waiting for the old copy to finish, parking included.
+
+## Command-line options
+
+Run for example from a terminal: `YA-ROT --help`.
+
+- `--help`, `-h`: list of options
+- `--version`, `-v`: version only
+- `--view-cfg`: where settings, logs and data files are, rotator and serial ports found
+- `--force-setup`: reopen the first setup at start (settings are kept and pre-filled)
+- `--instance N`, `-i N`: instance number N, with its own settings and UDP ports
+
+On Windows the text appears in the command prompt window the program is started from. The first setup can also be redone from Settings › Station › «Redo the first setup…».

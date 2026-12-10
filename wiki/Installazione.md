@@ -29,3 +29,15 @@ Serve il .NET 8 SDK.
 ## Aggiornamento automatico
 
 YA-ROT controlla ogni 5 minuti se c'è una versione nuova. Dopo l'installazione si chiude e si riapre da solo (Windows, Linux e Mac), aspettando che la copia vecchia abbia finito, parcheggio compreso.
+
+## Parametri da riga di comando
+
+Si avvia per esempio da terminale con `YA-ROT --help`.
+
+- `--help`, `-h`: elenco dei parametri
+- `--version`, `-v`: solo la versione
+- `--view-cfg`: dove stanno impostazioni, log e file di dati, rotore e porte seriali trovate
+- `--force-setup`: riapre la prima configurazione all'avvio (le impostazioni restano e sono già compilate)
+- `--istanza N`, `-i N`: istanza numero N, con impostazioni e porte UDP sue
+
+Su Windows il testo compare nella finestra del prompt dei comandi da cui si lancia il programma. La prima configurazione si rifà anche da Impostazioni › Stazione › «Rifai la prima configurazione…».
