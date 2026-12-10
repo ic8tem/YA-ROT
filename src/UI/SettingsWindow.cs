@@ -32,6 +32,9 @@ namespace YaRot
             tabs.ItemsSource = new[]
             {
                 Tab("Stazione", Station()),
+                Tab("Viste e moduli", ViewsTab()),
+                Tab("Antenne", AntennasTab()),
+                Tab("Zone", ZonesTab()),
                 Tab("Rotore", RotorTab()),
                 Tab("Mappe", Maps()),
                 Tab("Limiti e orizzonte", Limits(hz)),
@@ -83,6 +86,119 @@ namespace YaRot
                 station.Save();   // se la quota del suolo è nota, l'altezza sul mare diventa suolo + antenna
                 S.FreqMHz = D(f, S.FreqMHz);
                 S.Schema = Math.Max(0, theme.SelectedIndex); S.AutoConnect = auto.IsChecked == true;
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ viste e moduli
+
+        Control ViewsTab()
+        {
+            var sp = new StackPanel { Spacing = 6 };
+            string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
+            var view = U.Combo(views, S.View == "verticale" ? views[1] : S.View == "mappa" ? views[2] : views[0], 220);
+            var edgeH = U.Combo(new[] { "basso", "alto" }, S.StripEdgeH, 100);
+            var edgeV = U.Combo(new[] { "destra", "sinistra" }, S.StripEdgeV, 100);
+            var dialKm = Text(S.DialRadiusKm <= 0 ? "0" : N(S.DialRadiusKm), 90);
+            var showKm = U.Check("Scrivi la distanza in km nell'orologio", S.DialShowKm);
+            sp.Children.Add(U.Card("Vista all'avvio",
+                U.Field("Vista", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"),
+                U.Field("Striscia orizzontale sul bordo", edgeH),
+                U.Field("Striscia verticale sul bordo", edgeV),
+                U.Field("Orologio: raggio della mappa (km)", dialKm, "0 = mondo intero; si cambia anche con la rotellina sull'orologio"),
+                showKm));
+            var mSat = U.Check("Satelliti (TLE CelesTrak, frequenze SatNOGS)", S.ModSatellites);
+            var mSky = U.Check("Luna, Sole e radiosorgenti", S.ModSky);
+            var mProp = U.Check("Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA", S.ModProp);
+            var mUdp = U.Check("Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)", S.ModUdp);
+            var mHz = U.Check("Orizzonte dal terreno", S.ModHorizon);
+            var alpha = Text(S.OverlayAlpha.ToString(), 60);
+            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz));
+            _save.Add(() =>
+            {
+                S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
+                S.StripEdgeH = edgeH.SelectedItem as string ?? "basso"; S.StripEdgeV = edgeV.SelectedItem as string ?? "destra";
+                double k = D(dialKm, 0); S.DialRadiusKm = k < 100 ? 0 : k; S.DialShowKm = showKm.IsChecked == true;
+                S.ModSatellites = mSat.IsChecked == true; S.ModSky = mSky.IsChecked == true; S.ModProp = mProp.IsChecked == true;
+                S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true;
+                S.OverlayAlpha = (int)Math.Max(10, Math.Min(100, D(alpha, 70)));
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ antenne sul rotore
+
+        Control AntennasTab()
+        {
+            var sp = new StackPanel { Spacing = 6 };
+            sp.Children.Add(U.Lbl("Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.", 12, false, Pal.Muted));
+            string[] colors = { "#1F6FD1", "#D97B00", "#139650", "#7C3AED", "#B22222", "#008CA0" };
+            var rows = new List<(CheckBox use, TextBox name, TextBox off, TextBox bw, CheckBox bi, ComboBox col)>();
+            for (int i = 0; i < 4; i++)
+            {
+                var a = i < S.Antennas.Count ? S.Antennas[i] : new AntennaDef { Name = "Antenna " + (i + 1), Color = colors[i] };
+                var use = U.Check("", i < S.Antennas.Count); use.IsEnabled = i > 0;
+                var name = Text(a.Name, 150); var off = Text(N(a.Offset), 55); var bw = Text(N(a.BeamWidth), 50);
+                var bi = U.Check("bidir.", a.Bidirectional);
+                var col = U.Combo(colors, colors.Contains(a.Color) ? a.Color : colors[i], 100);
+                rows.Add((use, name, off, bw, bi, col));
+                sp.Children.Add(U.Card(i == 0 ? "Antenna 1 (riferimento del rotore)" : "Antenna " + (i + 1),
+                    U.Row(use, name, U.Lbl("offset°", 11.5), off, U.Lbl("lobo°", 11.5), bw, bi, col)));
+            }
+            _save.Add(() =>
+            {
+                var list = new List<AntennaDef>();
+                foreach (var r in rows)
+                {
+                    if (!(r.use.IsChecked == true) && list.Count > 0) continue;
+                    list.Add(new AntennaDef
+                    {
+                        Name = string.IsNullOrWhiteSpace(r.name.Text) ? "Antenna " + (list.Count + 1) : r.name.Text.Trim(),
+                        Offset = Geo.Norm360(D(r.off, 0)), BeamWidth = Math.Max(1, Math.Min(360, D(r.bw, 32))),
+                        Bidirectional = r.bi.IsChecked == true, Color = r.col.SelectedItem as string ?? "#1F6FD1"
+                    });
+                }
+                S.Antennas = list;
+                S.ActiveAntenna = Math.Min(S.ActiveAntenna, list.Count - 1);
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ zone
+
+        Control ZonesTab()
+        {
+            var sp = new StackPanel { Spacing = 6 };
+            string[] sets = { "Le più popolose (di serie)", "Elenco completo di capitali e città (per es. 50 MHz)", "Le mie zone (spunta qui sotto)" };
+            var set = U.Combo(sets, S.ZoneSet == "completo" ? sets[1] : S.ZoneSet == "mio" ? sets[2] : sets[0], 360);
+            var conts = new List<string> { "Automatico (dal nominativo o dal locatore)" };
+            conts.AddRange(Zones.ContNames.Select(k => k.Key + " – " + k.Value));
+            var cont = U.Combo(conts, S.Continent == "" ? conts[0] : conts.FirstOrDefault(c => c.StartsWith(S.Continent)) ?? conts[0], 300);
+            string auto = Zones.ContinentOf(S.Call, Locator.TryParse(S.Locator, out var me) ? me : null);
+            sp.Children.Add(U.Card("Zone di puntamento",
+                U.Field("Elenco", set),
+                U.Field("Il mio continente", cont, "Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore"),
+                U.Lbl("Riconosciuto: " + (Zones.ContNames.TryGetValue(auto, out var an) ? an : auto) + ". Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».", 11.5, false, Pal.Muted)));
+            var shown = S.ZonesShown.Count > 0 ? S.ZonesShown : Zones.Defaults(S.Continent != "" ? S.Continent : auto);
+            var checks = new List<(Zone z, CheckBox c)>();
+            foreach (var g in Zones.All.GroupBy(z => z.Cont))
+            {
+                var wp = new WrapPanel();
+                foreach (var z in g)
+                {
+                    var c = U.Check(z.Prefix + " " + z.City, shown.Contains(Zones.Key(z)));
+                    c.Width = 170; checks.Add((z, c)); wp.Children.Add(c);
+                }
+                sp.Children.Add(U.Card(Zones.ContNames[g.Key], wp));
+            }
+            _save.Add(() =>
+            {
+                S.ZoneSet = set.SelectedIndex == 1 ? "completo" : set.SelectedIndex == 2 ? "mio" : "popolose";
+                S.Continent = cont.SelectedIndex <= 0 ? "" : (cont.SelectedItem as string ?? "").Substring(0, 2);
+                var mine = checks.Where(x => x.c.IsChecked == true).Select(x => Zones.Key(x.z)).ToList();
+                var def = Zones.Defaults(S.Continent != "" ? S.Continent : auto);
+                S.ZonesShown = mine.OrderBy(x => x).SequenceEqual(def.OrderBy(x => x)) ? new List<string>() : mine;
+                if (S.ZonesShown.Count > 0 && S.ZoneSet == "popolose") S.ZoneSet = "mio";
             });
             return sp;
         }

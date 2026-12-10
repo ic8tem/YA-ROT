@@ -71,6 +71,16 @@ namespace YaRot
 
     public sealed class Preset { public string Name = ""; public double Az; }
 
+    /// <summary>Un'antenna sul rotore: offset rispetto alla direzione del rotore (0…359°), lobo e colore.</summary>
+    public sealed class AntennaDef
+    {
+        public string Name = "Antenna";
+        public double Offset;              // l'antenna punta a (direzione del rotore + offset)
+        public double BeamWidth = 32;      // apertura a −3 dB
+        public bool Bidirectional;         // dipolo: due lobi opposti
+        public string Color = "#1F6FD1";
+    }
+
     public sealed class AppSettings
     {
         public string Locator = "JN70CN";
@@ -86,6 +96,24 @@ namespace YaRot
         public double GroundAslM = double.NaN;     // quota del suolo al QTH (Copernicus DEM GLO-90), NaN = non ancora letta
         public string GroundLocator = "";          // locatore per cui è stata letta la quota del suolo
         public bool FirstRunDone = false;
+        // viste: striscia orizzontale, striscia verticale o finestra con la mappa
+        public string View = "orizzontale";        // orizzontale | verticale | mappa
+        public string StripEdgeH = "basso";        // basso | alto
+        public string StripEdgeV = "destra";       // destra | sinistra
+        public double DialRadiusKm = 0;            // mappa stilizzata nell'orologio azimutale: 0 = mondo intero
+        public bool DialShowKm = true;             // scrive la distanza della direzione puntata
+        // antenne sul rotore (fino a 4)
+        public List<AntennaDef> Antennas = new List<AntennaDef>();
+        public int ActiveAntenna = 0;
+        // propagazione (da YA-GT)
+        public bool ShowKc2g = false, ShowAurora = false;
+        public string Kc2gMetric = "mufd";         // mufd | fof2
+        public int OverlayAlpha = 70;
+        public string Continent = "";              // vuoto = dal cty.dat o dal locatore
+        // moduli: quello che non serve si spegne e non scarica niente (programma snello)
+        public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true;
+        public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio
+        public List<string> ZonesShown = new List<string>();   // vuoto = zone di serie (le più popolose del proprio continente e le DX)
         public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
         public double HorizonClosedDeg = 1.0;      // oltre questa elevazione l'orizzonte si considera chiuso
         public List<Sector> Sectors = new List<Sector>();
@@ -107,6 +135,7 @@ namespace YaRot
         public bool AutoConnect = false;
 
         [JsonIgnore] public MapProfile Map => MapMode == "mondiale" ? World : Continental;
+        [JsonIgnore] public AntennaDef Antenna => Antennas[Math.Max(0, Math.Min(Antennas.Count - 1, ActiveAntenna))];
 
         // ------------------------------------------------------------ percorsi
 
@@ -171,6 +200,13 @@ namespace YaRot
             World.RadiusKm = Math.Max(1000, Math.Min(20015, World.RadiusKm));
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
+            ZonesShown ??= new List<string>();
+            Antennas ??= new List<AntennaDef>();
+            if (Antennas.Count == 0) Antennas.Add(new AntennaDef { Name = "Antenna principale", BeamWidth = BeamWidth });
+            if (Antennas.Count > 4) Antennas = Antennas.Take(4).ToList();
+            foreach (var a in Antennas) { a.Offset = Geo.Norm360(a.Offset); a.BeamWidth = Math.Max(1, Math.Min(360, a.BeamWidth)); }
+            ActiveAntenna = Math.Max(0, Math.Min(Antennas.Count - 1, ActiveAntenna));
+            if (View != "verticale" && View != "mappa") View = "orizzontale";
         }
 
         public void Save()

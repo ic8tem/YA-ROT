@@ -1,0 +1,261 @@
+// YA-ROT - striscia compatta (bozzetto approvato da IC8TEM il 10/12/2026): orizzontale in basso o in alto (108 px) oppure
+// verticale a destra o a sinistra (200 px), sempre in primo piano, meno del 15% di uno schermo 1366×768.
+// Contiene l'orologio azimutale cliccabile con la mappa stilizzata, l'azimut, i comandi, le zone e l'inseguimento.
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Input;
+using Avalonia.Layout;
+using Avalonia.Media;
+using Avalonia.Threading;
+
+namespace YaRot
+{
+    public sealed class StripWindow : Window
+    {
+        readonly MainWindow M;
+        AppSettings S => M.S;
+        public bool Switching { get; private set; }
+
+        AzDial dial;
+        TextBlock lblAz, lblTarget, lblRotor, lblOverlap, lblTrack, lblRemote;
+        Border overlap;
+        TextBox txtAz;
+        ComboBox cbAnt, cbMode, cbObj, cbOther;
+        CheckBox chkTrack;
+        bool _filling;
+
+        const double StripH = 108, StripW = 200;
+
+        public StripWindow(MainWindow m)
+        {
+            M = m;
+            Title = "YA-ROT";
+            Icon = m.Icon;
+            Topmost = true;
+            CanResize = false;
+            SystemDecorations = SystemDecorations.None;
+            ShowInTaskbar = true;
+            Background = Pal.B(Pal.Back);
+            Rebuild();
+            Opened += (_, _) => Dock();
+            m.Refreshed += OnRefresh;
+            Closed += (_, _) => m.Refreshed -= OnRefresh;
+        }
+
+        bool Vertical => S.View == "verticale";
+
+        void Dock()
+        {
+            var scr = Screens.ScreenFromVisual(this) ?? Screens.Primary;
+            if (scr == null) return;
+            var wa = scr.WorkingArea; double k = scr.Scaling;
+            if (Vertical)
+            {
+                Width = StripW; Height = wa.Height / k;
+                int x = S.StripEdgeV == "sinistra" ? wa.X : wa.Right - (int)Math.Round(StripW * k);
+                Position = new PixelPoint(x, wa.Y);
+            }
+            else
+            {
+                Width = wa.Width / k; Height = StripH;
+                int y = S.StripEdgeH == "alto" ? wa.Y : wa.Bottom - (int)Math.Round(StripH * k);
+                Position = new PixelPoint(wa.X, y);
+            }
+        }
+
+        public void CloseForSwitch() { Switching = true; Close(); }
+
+        public void Redock() { Rebuild(); Dock(); }
+
+        void Switch(string view)
+        {
+            S.View = view;
+            Rebuild();
+            Dock();
+        }
+
+        // ------------------------------------------------------------ costruzione
+
+        public void Rebuild()
+        {
+            Background = Pal.B(Pal.Back);
+            dial = new AzDial { S = S, Data = M.Data };
+            dial.Clicked += az => M.GoTarget(az, null, "orologio");
+            lblAz = new TextBlock { Text = "---°", FontSize = Vertical ? 28 : 30, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Accent) };
+            lblTarget = U.Lbl("", 11.5, false, Pal.Muted); lblTarget.TextWrapping = TextWrapping.NoWrap; lblTarget.TextTrimming = TextTrimming.CharacterEllipsis;
+            lblRotor = U.Lbl("", 11, false, Pal.Muted); lblRotor.TextWrapping = TextWrapping.NoWrap; lblRotor.TextTrimming = TextTrimming.CharacterEllipsis;
+            lblOverlap = new TextBlock { FontSize = 11, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextTrimming = TextTrimming.CharacterEllipsis };
+            overlap = new Border { Background = Pal.B(Pal.Orange), CornerRadius = new CornerRadius(8), Padding = new Thickness(7, 1), Child = lblOverlap, IsVisible = false, HorizontalAlignment = HorizontalAlignment.Left };
+            txtAz = U.Box("", 62, "az°");
+            txtAz.KeyDown += (_, e) => { if (e.Key == Key.Enter) GoTyped(); };
+            var vai = U.Pill("Vai", GoTyped, true);
+            var stop = U.Pill("STOP", M.StopRotor, false, Pal.Red);
+            var minus = U.Pill("−10", () => M.Nudge(-10)); var plus = U.Pill("+10", () => M.Nudge(10));
+            cbAnt = new ComboBox { ItemsSource = S.Antennas.Select(a => a.Name).ToList(), SelectedIndex = S.ActiveAntenna, FontSize = 12, MinHeight = 24 };
+            cbAnt.SelectionChanged += (_, _) => { if (!_filling && cbAnt.SelectedIndex >= 0) M.SetActiveAntenna(cbAnt.SelectedIndex); };
+
+            // zone
+            Zones.Set = S.ZoneSet;
+            string cont = M.Continent;
+            var zones = Zones.Home(cont, S.ZonesShown).Concat(Zones.Dx(cont, S.ZonesShown)).ToList();
+            Locator.TryParse(S.Locator, out var me);
+            var wp = new WrapPanel { ClipToBounds = true };
+            foreach (var z in zones)
+            {
+                var zz = z;
+                var b = U.Pill($"{z.Prefix} {Geo.Azimuth(me, z.Pos):0}°", () => M.GoZone(zz), false, null, $"{z.City} · {Geo.DistKm(me, z.Pos):0} km");
+                b.FontSize = 11.5; b.Padding = new Thickness(8, 1); b.Margin = new Thickness(0, 0, 4, 4); b.MinHeight = 23;
+                if (Vertical) b.Width = 84;
+                wp.Children.Add(b);
+            }
+            var others = Zones.Others(cont, S.ZonesShown);
+            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = "Altre zone…", FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0, MinHeight = 23 };
+            cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { M.GoZone(z); cbOther.SelectedItem = null; } };
+
+            // inseguimento
+            cbMode = new ComboBox { ItemsSource = M.TrackModes, SelectedItem = M.TrackMode, FontSize = 12, MinHeight = 24, Width = 110 };
+            cbMode.SelectionChanged += (_, _) => { if (!_filling) { M.SetTrackMode(cbMode.SelectedItem as string ?? "Nessuno"); FillObj(); } };
+            cbObj = new ComboBox { FontSize = 11.5, MinHeight = 23, MaxDropDownHeight = 400, IsVisible = false };
+            cbObj.SelectionChanged += (_, _) => { if (!_filling && cbObj.SelectedItem != null) M.TrackObject = cbObj.SelectedItem; };
+            chkTrack = U.Check("insegui", M.TrackOn, v => { if (!_filling) M.SetTrackOn(v); });
+            lblTrack = U.Lbl("", 11, false, Pal.Muted); lblTrack.TextWrapping = TextWrapping.NoWrap; lblTrack.TextTrimming = TextTrimming.CharacterEllipsis;
+            lblRemote = U.Lbl("", 11, false, Pal.Muted); lblRemote.TextWrapping = TextWrapping.NoWrap; lblRemote.TextTrimming = TextTrimming.CharacterEllipsis;
+            FillObj();
+
+            var bMap = U.Pill("Mappa", () => M.ShowMapWindow(true), false, null, "Apre la finestra con la mappa grande");
+            var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
+            var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
+            var bClose = U.Pill("×", () => M.Quit(), false, null, "Chiude YA-ROT");
+            var bEdge = U.Pill("⇅", () =>
+            {
+                if (Vertical) S.StripEdgeV = S.StripEdgeV == "sinistra" ? "destra" : "sinistra";
+                else S.StripEdgeH = S.StripEdgeH == "alto" ? "basso" : "alto";
+                Dock();
+            }, false, null, "Sposta la striscia sull'altro bordo dello schermo");
+
+            Control content;
+            if (Vertical)
+            {
+                dial.Height = 180;
+                var head = new Border
+                {
+                    Background = Pal.B(Pal.Track), Padding = new Thickness(8, 4),
+                    Child = new DockPanel { Children = { DockRight(U.Row(bEdge, bClose)), new TextBlock { Text = "YA-ROT", FontWeight = FontWeight.Bold, FontSize = 13, Foreground = Pal.B(Pal.BarFore), VerticalAlignment = VerticalAlignment.Center } } }
+                };
+                head.PointerPressed += (_, e) => { if (e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
+                var body = new StackPanel { Spacing = 5, Margin = new Thickness(8, 6) };
+                body.Children.Add(dial);
+                body.Children.Add(lblAz); body.Children.Add(lblTarget); body.Children.Add(overlap);
+                body.Children.Add(U.Row(txtAz, vai));
+                body.Children.Add(U.Row(stop, minus, plus));
+                body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
+                body.Children.Add(U.Lbl("Zone", 11, true, Pal.Muted)); body.Children.Add(wp); body.Children.Add(cbOther);
+                body.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
+                body.Children.Add(U.Row(cbMode, chkTrack)); body.Children.Add(cbObj); body.Children.Add(lblTrack); body.Children.Add(lblRemote);
+                body.Children.Add(lblRotor);
+                cbAnt.Width = 182; cbOther.Width = 182; cbObj.Width = 182;
+                var foot = U.Row(bMap, bTurn, bSet); foot.Margin = new Thickness(8, 4);
+                var dp = new DockPanel();
+                DockPanel.SetDock(head, Avalonia.Controls.Dock.Top); dp.Children.Add(head);
+                DockPanel.SetDock(foot, Avalonia.Controls.Dock.Bottom); dp.Children.Add(foot);
+                dp.Children.Add(new ScrollViewer { Content = body, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled });
+                content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(3, 0, 0, 0), Child = dp };
+            }
+            else
+            {
+                dial.Width = 100; dial.Height = 100; dial.Margin = new Thickness(4);
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions("108,150,195,*,215,112"), Margin = new Thickness(0, 0, 4, 0) };
+                void Col(Control c, int i, bool sep = false)
+                {
+                    Grid.SetColumn(c, i);
+                    if (sep) { c.Margin = new Thickness(10, 0, 0, 0); }
+                    g.Children.Add(c);
+                }
+                Col(dial, 0);
+                var c1 = new StackPanel { Spacing = 1, Margin = new Thickness(2, 6, 4, 0) };
+                c1.Children.Add(lblAz); c1.Children.Add(lblTarget); c1.Children.Add(lblRotor); c1.Children.Add(overlap);
+                Col(c1, 1);
+                var c2 = new StackPanel { Spacing = 5, Margin = new Thickness(6, 8, 6, 0) };
+                c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, plus)); c2.Children.Add(cbAnt); cbAnt.Width = 180;
+                Col(c2, 2);
+                var c3 = new DockPanel { Margin = new Thickness(10, 6, 6, 4) };
+                var zt = U.Row(U.Lbl("Zone", 11, true, Pal.Muted), cbOther); cbOther.Width = 150;
+                DockPanel.SetDock(zt, Avalonia.Controls.Dock.Top); c3.Children.Add(zt);
+                wp.MaxHeight = 56; wp.Margin = new Thickness(0, 4, 0, 0);
+                c3.Children.Add(wp);
+                Col(c3, 3);
+                var c4 = new StackPanel { Spacing = 3, Margin = new Thickness(8, 6, 4, 0) };
+                c4.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
+                c4.Children.Add(U.Row(cbMode, chkTrack)); c4.Children.Add(cbObj); cbObj.Width = 200;
+                c4.Children.Add(lblTrack); c4.Children.Add(lblRemote);
+                Col(c4, 4);
+                var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
+                bMap.Width = 104; bTurn.Width = 104; bSet.Width = 104;
+                c5.Children.Add(bMap); c5.Children.Add(bTurn); c5.Children.Add(U.Row(bSet));
+                c5.Children.Add(U.Row(bEdge, bClose));
+                bSet.Width = 104;
+                Col(c5, 5);
+                g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
+                content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(0, 3, 0, 0), Child = g, Background = Pal.B(Pal.Back) };
+            }
+            Content = content;
+            OnRefresh();
+        }
+
+        static Control DockRight(Control c) { DockPanel.SetDock(c, Avalonia.Controls.Dock.Right); return c; }
+
+        void FillObj()
+        {
+            _filling = true;
+            try
+            {
+                var items = M.TrackObjects;
+                cbObj.IsVisible = items != null;
+                if (items != null) { cbObj.ItemsSource = items; cbObj.SelectedItem = M.TrackObject; }
+            }
+            finally { _filling = false; }
+        }
+
+        void GoTyped()
+        {
+            var a = U.Num(txtAz.Text);
+            if (a.HasValue) M.GoTarget(a.Value, null, "a mano");
+        }
+
+        // ------------------------------------------------------------ aggiornamento
+
+        void OnRefresh()
+        {
+            if (!Dispatcher.UIThread.CheckAccess()) { Dispatcher.UIThread.Post(OnRefresh); return; }
+            if (lblAz == null) return;
+            var rot = M.Rot;
+            var aaz = M.AntennaAz ?? (MainWindow.Screenshots ? 40 : null);
+            lblAz.Text = aaz.HasValue ? $"{aaz.Value:0.0}°" : "---°";
+            var tgt = M.CommandedAntennaAz;
+            lblTarget.Text = tgt.HasValue ? $"→ {tgt.Value:0.0}°" + (S.Antenna.Offset != 0 && rot.GeoAz.HasValue ? $" · rotore {rot.GeoAz.Value:0}°" : "") : "";
+            var (min, max, _, _) = rot.Range;
+            lblRotor.Text = rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (rot.Error != "" ? " · " + rot.Error : "") : "rotore scollegato" + (rot.Error != "" ? " · " + rot.Error : "");
+            lblRotor.Foreground = Pal.B(rot.Error != "" ? Pal.Red : rot.Connected ? Pal.Green : Pal.Muted);
+            string alert = M.AlertText;
+            overlap.IsVisible = alert != "";
+            lblOverlap.Text = rot.InOverlap ? $"OVERLAP {(rot.RotorAz ?? rot.CommandedRotorAz ?? 0):0}°" + (alert.Contains('\n') ? " · " + alert.Split('\n')[1] : "") : alert;
+            overlap.Background = Pal.B(rot.InOverlap ? Pal.Orange : Pal.Red);
+            ToolTip.SetTip(overlap, alert);
+            dial.Heading = rot.GeoAz ?? (MainWindow.Screenshots ? 40 : null); dial.TargetAz = tgt ?? (MainWindow.Screenshots ? 302 : null); dial.Overlap = rot.InOverlap;
+            dial.InvalidateVisual();
+            _filling = true;
+            try
+            {
+                if (cbAnt.SelectedIndex != S.ActiveAntenna) cbAnt.SelectedIndex = S.ActiveAntenna;
+                if ((cbMode.SelectedItem as string) != M.TrackMode) { cbMode.SelectedItem = M.TrackMode; }
+                if (chkTrack.IsChecked != M.TrackOn) chkTrack.IsChecked = M.TrackOn;
+            }
+            finally { _filling = false; }
+            if (cbObj.IsVisible != (M.TrackObjects != null)) FillObj();
+            string tt = M.TrackText;
+            lblTrack.Text = tt.Split('\n')[0];
+            ToolTip.SetTip(lblTrack, tt);
+            lblRemote.Text = M.RemoteText;
+        }
+    }
+}

@@ -17,6 +17,8 @@ namespace YaRot
         public AppSettings S;
         public MapData Data;
         public Horizon Hz;
+        public Kc2gData Kc2g;
+        public AuroraData Aurora;
 
         // stato da disegnare (lo aggiorna la finestra principale)
         public double? AntennaAz, TargetAz;
@@ -216,9 +218,10 @@ namespace YaRot
 
         void EnsureNight()
         {
-            if (!S.ShowGrayline || _proj == null) { _night = null; return; }
+            bool aurora = S.ModProp && S.ShowAurora && Aurora != null && Aurora.Valid;
+            if ((!S.ShowGrayline && !aurora) || _proj == null) { _night = null; return; }
             var now = DateTime.UtcNow;
-            string k = _key;
+            string k = _key + "|" + S.ShowGrayline + "|" + aurora + "|" + (Aurora?.Version ?? 0);
             if (_night != null && k == _nightKey && (now - _nightTime).TotalSeconds < 60) return;
             _nightKey = k; _nightTime = now;
             const int N = 220;
@@ -230,11 +233,27 @@ namespace YaRot
                     double ux = (i + 0.5) / N * 2 - 1, uy = (j + 0.5) / N * 2 - 1;
                     if (ux * ux + uy * uy > 1.0) continue;
                     _proj.Inverse(ux, uy, out var p, out _, out _);
-                    double e = Sky.SunElevationAt(sub, p.Lat, p.Lon);
-                    double a = e >= 0 ? 0 : e <= -12 ? 0.40 : 0.40 * (-e / 12.0);
+                    double a = 0, cr = 8, cg = 14, cb = 42;
+                    if (S.ShowGrayline)
+                    {
+                        double e = Sky.SunElevationAt(sub, p.Lat, p.Lon);
+                        a = e >= 0 ? 0 : e <= -12 ? 0.40 : 0.40 * (-e / 12.0);
+                    }
+                    if (aurora)
+                    {
+                        double v = Aurora.At(p.Lat, p.Lon);
+                        if (v >= 4)
+                        {
+                            double aa = Math.Min(1, v / 50.0) * S.OverlayAlpha / 100.0;   // verde dell'aurora sopra la notte
+                            cr = (cr * a * (1 - aa) + 40 * aa) / Math.Max(1e-6, a * (1 - aa) + aa);
+                            cg = (cg * a * (1 - aa) + 230 * aa) / Math.Max(1e-6, a * (1 - aa) + aa);
+                            cb = (cb * a * (1 - aa) + 90 * aa) / Math.Max(1e-6, a * (1 - aa) + aa);
+                            a = a + aa * (1 - a);
+                        }
+                    }
                     if (a <= 0) continue;
                     byte A = (byte)(a * 255);
-                    byte r = (byte)(8 * a), g = (byte)(14 * a), b = (byte)(42 * a);   // premoltiplicato
+                    byte r = (byte)(cr * a), g = (byte)(cg * a), b = (byte)(cb * a);   // premoltiplicato
                     px[j * N + i] = (A << 24) | (r << 16) | (g << 8) | b;
                 }
             var bmp = new WriteableBitmap(new PixelSize(N, N), new Vector(96, 96), PixelFormat.Bgra8888, AlphaFormat.Premul);
@@ -314,6 +333,7 @@ namespace YaRot
                 if (_coast != null) ctx.DrawGeometry(null, Pal.P(CoastC, 0.9), _coast);
                 foreach (var (p, t) in _gridLabels) DrawCentered(ctx, Txt(t, 10, Pal.A(170, Pal.Accent)), p);
 
+                DrawKc2g(ctx);
                 DrawRings(ctx);
                 DrawHorizon(ctx);
                 DrawSectors(ctx);
@@ -335,6 +355,28 @@ namespace YaRot
                 var r = new Rect(Bounds.Width - t.Width - 18, 4, t.Width + 12, t.Height + 4);
                 ctx.DrawRectangle(Pal.B(Pal.Orange), null, r, 6, 6);
                 ctx.DrawText(t, new Point(r.X + 6, r.Y + 2));
+            }
+        }
+
+        void DrawKc2g(DrawingContext ctx)
+        {
+            if (!S.ModProp || !S.ShowKc2g || Kc2g == null || Kc2g.Contours.Count == 0 || _proj == null) return;
+            double jump = _R * 0.3;
+            byte alpha = (byte)(Math.Max(20, Math.Min(100, S.OverlayAlpha)) * 2.55);
+            foreach (var c in Kc2g.Contours)
+            {
+                var col = Color.FromArgb(alpha, (byte)(c.Color >> 16), (byte)(c.Color >> 8), (byte)c.Color);
+                var g = Lines(c.Lines.Select(l => l.Select(p => (p.Lat, p.Lon)).ToList()), jump);
+                ctx.DrawGeometry(null, Pal.P(col, 1.6), g);
+                // etichetta sul primo punto visibile della curva
+                foreach (var l in c.Lines)
+                {
+                    var mid = l[l.Length / 2];
+                    double ang = _proj.Project(mid.Lat, mid.Lon, out double x, out double y);
+                    if (ang > _proj.MaxAngle * 0.95) continue;
+                    ctx.DrawText(Txt(c.Label, 9.5, Color.FromRgb((byte)(c.Color >> 16), (byte)(c.Color >> 8), (byte)c.Color), true), Px(x, y));
+                    break;
+                }
             }
         }
 
@@ -379,15 +421,20 @@ namespace YaRot
             if (TargetAz.HasValue)
                 ctx.DrawLine(Pal.P(Pal.Orange, 1.6, Pal.Dash), new Point(_cx, _cy), PolarPx(TargetAz.Value, _R));
             if (!AntennaAz.HasValue) return;
-            double az = AntennaAz.Value;
-            if (S.ShowLobe)
+            for (int i = 0; i < S.Antennas.Count; i++)
             {
-                double bw = S.BeamWidth;
-                ctx.DrawGeometry(Pal.B(Pal.A(52, Pal.Accent)), Pal.P(Pal.A(120, Pal.Accent), 1), Wedge(az - bw / 2, az + bw / 2, 0, _R));
+                var a = S.Antennas[i];
+                Color c; try { c = Color.Parse(a.Color); } catch { c = Pal.Accent; }
+                bool act = i == S.ActiveAntenna;
+                double az = AntennaAz.Value + a.Offset, bw = a.BeamWidth;
+                foreach (var dir in a.Bidirectional ? new[] { az, az + 180 } : new[] { az })
+                {
+                    if (S.ShowLobe) ctx.DrawGeometry(Pal.B(Pal.A(act ? 52 : 30, c)), Pal.P(Pal.A(act ? 120 : 70, c), 1), Wedge(dir - bw / 2, dir + bw / 2, 0, _R));
+                    ctx.DrawLine(Pal.P(act && Overlap ? Pal.Orange : c, act ? 2.4 : 1.4), new Point(_cx, _cy), PolarPx(dir, _R));
+                }
+                if (S.Antennas.Count > 1) ctx.DrawText(Txt(a.Name, 10, c, true), PolarPx(az, _R * 0.55));
             }
-            var col = Overlap ? Pal.Orange : Pal.Accent;
-            ctx.DrawLine(Pal.P(col, 2.4), new Point(_cx, _cy), PolarPx(az, _R));
-            ctx.DrawEllipse(Pal.B(col), null, new Point(_cx, _cy), 4, 4);
+            ctx.DrawEllipse(Pal.B(Overlap ? Pal.Orange : Pal.Accent), null, new Point(_cx, _cy), 4, 4);
         }
 
         void Dot(DrawingContext ctx, LatLon p, Color c, double r, string label)
