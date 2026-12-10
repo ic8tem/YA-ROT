@@ -148,6 +148,7 @@ namespace YaRot
                     if (owner != null) await w.ShowDialog(owner); else { w.Show(); return; }
                     if (w.Install) UpdateWindow.OpenPage();
                 });
+                StartTray();
                 var applied = Updater.CleanAfterStart();
                 if (applied != null) Log(applied, true);
                 Updater.Start(S.AutoUpdate);
@@ -169,6 +170,7 @@ namespace YaRot
                 S.Save();
                 Udp.Stop();
                 ParkBeforeExit();
+                try { _tray?.Dispose(); } catch { }
                 Rot.Dispose();
                 try { _n1mmOut?.Dispose(); } catch { }
             };
@@ -398,12 +400,14 @@ namespace YaRot
             var mem = new WrapPanel();
             for (int i = 0; i < S.Memories.Count; i++)
             {
-                var m = S.Memories[i]; var az = MemoryAz(m);
-                var b = U.Pill("★ " + m.Name, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (az.HasValue ? $"{az.Value:0.0}°" : m.Target));
+                var b = MemoryPill(S.Memories[i], i, "★ " + S.Memories[i].Name);
                 b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                 mem.Children.Add(b);
             }
-            return U.Card("Zone di puntamento", S.Memories.Count > 0 ? U.Lbl("Memorie", 11.5, true, Pal.Muted) : null, S.Memories.Count > 0 ? mem : null,
+            var addMem = U.Pill("★ +", AddMemory, false, null, "Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)");
+            addMem.Margin = new Thickness(0, 0, 4, 4); addMem.Padding = new Thickness(9, 2);
+            mem.Children.Add(addMem);
+            return U.Card("Zone di puntamento", U.Lbl("Memorie", 11.5, true, Pal.Muted), mem,
                 U.Row(U.Pill("Beacon…", () => BeaconWindow.Open(this), false, null, "Beacon 50 MHz … 47 GHz (B)"), U.Pill("Taratura…", () => CalibrationWindow.Open(this), false, null, "Taratura guidata del rotore (T)")),
                 U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
                 U.Lbl("DX", 11.5, true, Pal.Muted), Wrap(Zones.Dx(cont, S.ZonesShown)), cbOther);
@@ -422,6 +426,7 @@ namespace YaRot
         public void ShowStrip()
         {
             DiagLog.Write("vista", "striscia " + (S.View == "verticale" ? "verticale" : "orizzontale"));
+            _lastTitleAz = "";
             if (S.View == "mappa") S.View = "orizzontale";
             try { _strip?.Close(); } catch { }
             _strip = new StripWindow(this);
@@ -440,6 +445,96 @@ namespace YaRot
         }
 
         public void Quit() { _quit = true; Close(); }
+
+        // ============================================================ icona nell'area di notifica (Windows, Linux, macOS)
+
+        Tray _tray;
+        string _lastTitleAz = "";
+        public bool HasAlert => _alert != "";
+        public bool StripVisible => _strip != null && _strip.IsVisible;
+
+        public string TrayText
+        {
+            get
+            {
+                var az = AntennaAz; var t = CommandedAntennaAz;
+                string l1 = "YA-ROT · " + (az.HasValue ? az.Value.ToString("0.0", CultureInfo.InvariantCulture) + "°" : "---") + (t.HasValue ? " → " + t.Value.ToString("0", CultureInfo.InvariantCulture) + "°" : "");
+                string l2 = Rot.Connected ? $"{Rot.RotorName} {S.Rotor.Port}" + (S.Rotor.NorthPassing ? " · " + L.T("nord passante") : "") : L.T("rotore scollegato");
+                string l3 = _alert != "" ? "⚠ " + _alert : Rot.InOverlap ? "OVERLAP" : "";
+                var txt = l1 + "\n" + l2 + (l3 != "" ? "\n" + l3 : "");
+                return txt.Length > 120 ? txt.Substring(0, 120) : txt;   // Windows tronca i suggerimenti lunghi
+            }
+        }
+
+        void StartTray()
+        {
+            try { _tray?.Dispose(); } catch { }
+            _tray = null;
+            if (!S.ModTray || Screenshots || TestMapSwitch) return;
+            try { _tray = new Tray(this); } catch (Exception ex) { ErrorLog.Write("icona nell'area di notifica", ex); }
+        }
+
+        /// <summary>Clic sull'icona: porta davanti la striscia o la mappa (e la riapre se era nascosta).</summary>
+        public void ToggleFromTray()
+        {
+            if (S.View == "mappa") { ShowMapWindow(true); return; }
+            if (_strip == null) ShowStrip();
+            else { if (!_strip.IsVisible) _strip.Show(); _strip.Activate(); }
+        }
+
+        /// <summary>Con l'icona attiva la striscia si può nascondere e riprendere senza chiudere il programma.</summary>
+        public void ToggleStrip()
+        {
+            if (_strip == null) { ShowStrip(); return; }
+            if (_strip.IsVisible) { _strip.Hide(); DiagLog.Write("vista", "striscia nascosta (resta l'icona)"); }
+            else { _strip.Show(); _strip.Activate(); }
+        }
+
+        /// <summary>Azimut nel titolo: si legge sul pulsante della barra delle applicazioni.</summary>
+        void UpdateTitles()
+        {
+            var az = AntennaAz;
+            string a = az.HasValue ? Math.Round(az.Value).ToString("0", CultureInfo.InvariantCulture) + "° · " : "";
+            if (a == _lastTitleAz) return;
+            _lastTitleAz = a;
+            Title = a + "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale");
+            if (_strip != null) _strip.Title = a + "YA-ROT" + Instance.Tag;
+        }
+
+        // ============================================================ memorie create dalla finestra
+
+        /// <summary>Nuova memoria: il punto scelto sulla mappa o nella ricerca, altrimenti l'azimut attuale dell'antenna.</summary>
+        public void AddMemory()
+        {
+            Memory m;
+            if (_pt.HasValue && (_ptGrid != "" || _ptCall != ""))
+                m = new Memory { Name = _ptCall != "" ? _ptCall : _ptGrid, Target = _ptGrid != "" ? _ptGrid : Locator.FromLatLon(_pt.Value.Lat, _pt.Value.Lon, 6) };
+            else if (AntennaAz.HasValue)
+                m = new Memory { Name = AntennaAz.Value.ToString("0", CultureInfo.InvariantCulture) + "°", Target = AntennaAz.Value.ToString("0.0", CultureInfo.InvariantCulture) };
+            else { Alert(L.T("Per creare una memoria scegli un punto sulla mappa o collega il rotore")); return; }
+            if (S.Memories.Any(x => x.Target == m.Target)) return;
+            S.Memories.Add(m); S.Save();
+            Log(L.F("memoria aggiunta: ★ {0} ({1})", m.Name, m.Target), true);
+            BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
+        }
+
+        public void RemoveMemory(Memory m)
+        {
+            S.Memories.Remove(m); S.Save();
+            Log(L.F("memoria tolta: ★ {0}", m.Name), true);
+            BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
+        }
+
+        /// <summary>Pillola di una memoria, con il tasto destro per toglierla.</summary>
+        public Button MemoryPill(Memory m, int i, string text)
+        {
+            var maz = MemoryAz(m);
+            var b = U.Pill(text, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (maz.HasValue ? $"{maz.Value:0.0}°" : m.Target) + " · " + L.T("tasto destro: togli"));
+            var del = new MenuItem { Header = L.F("Togli la memoria «{0}»", m.Name) };
+            del.Click += (_, _) => RemoveMemory(m);
+            b.ContextMenu = new ContextMenu { ItemsSource = new[] { del } };
+            return b;
+        }
 
         /// <summary>Prova automatica: clic simulato sulla prima pillola di zona di una finestra.</summary>
         public static void TestClick(Control root)
@@ -1029,6 +1124,8 @@ namespace YaRot
             }
             RelayTick(now);
             SafetyTick(now);
+            _tray?.Update();
+            UpdateTitles();
             UpdateAlert();
             Refreshed?.Invoke();
             string udp = Udp.Active.Count > 0 ? "UDP: " + string.Join(", ", Udp.Active) : "UDP spento";
@@ -1163,6 +1260,7 @@ namespace YaRot
             if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
             StartRelays();
             BuildUi();
+            StartTray();
             if (S.View == "mappa") { if (_strip != null) ShowMapWindow(false); }
             else if (_strip == null) ShowStrip();
             else _strip.Redock();

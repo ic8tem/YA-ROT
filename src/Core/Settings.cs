@@ -149,7 +149,7 @@ namespace YaRot
         public int OverlayAlpha = 70;
         public string Continent = "";              // vuoto = dal cty.dat o dal locatore
         // moduli: quello che non serve si spegne e non scarica niente (programma snello)
-        public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false;
+        public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false, ModTray = true;
         public RelaySettings Relay = new RelaySettings();
         public string Language = "";               // vuoto = quella del sistema
         public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio

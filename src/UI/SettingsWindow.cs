@@ -131,9 +131,10 @@ namespace YaRot
             var mProp = U.Check("Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA", S.ModProp);
             var mUdp = U.Check("Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)", S.ModUdp);
             var mHz = U.Check("Orizzonte dal terreno", S.ModHorizon);
+            var mTray = U.Check("Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)", S.ModTray);
             var mRel = U.Check("Scheda relè (KMTronic, Modbus)", S.ModRelays);
             var alpha = Text(S.OverlayAlpha.ToString(), 60);
-            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel));
+            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel, mTray));
             _save.Add(() =>
             {
                 S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
@@ -142,7 +143,7 @@ namespace YaRot
                 if (sh != S.StripHPx || sw != S.StripWPx) { S.StripHPx = Math.Max(80, Math.Min(260, sh)); S.StripWPx = sw < 300 ? 0 : sw; if (S.StripWPx == 0) S.StripXPx = -1; }
                 double k = D(dialKm, 0); S.DialRadiusKm = k < 100 ? 0 : k; S.DialShowKm = showKm.IsChecked == true;
                 S.ModSatellites = mSat.IsChecked == true; S.ModSky = mSky.IsChecked == true; S.ModProp = mProp.IsChecked == true;
-                S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true; S.ModRelays = mRel.IsChecked == true;
+                S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true; S.ModRelays = mRel.IsChecked == true; S.ModTray = mTray.IsChecked == true;
                 S.OverlayAlpha = (int)Math.Max(10, Math.Min(100, D(alpha, 70)));
             });
             return sp;

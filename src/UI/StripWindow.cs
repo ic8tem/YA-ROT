@@ -303,7 +303,10 @@ namespace YaRot
                 for (int i = 0; i < S.Memories.Count; i++)
                 {
                     var m = S.Memories[i]; var maz = M.MemoryAz(m);
-                    wp.Children.Add(Small("★" + m.Name + (maz.HasValue ? $" {maz.Value:0}°" : ""), () => M.GoMemory(m), false, (i < 9 ? $"[{i + 1}] " : "") + m.Target));
+                    var mb = M.MemoryPill(m, i, "★" + m.Name + (maz.HasValue ? $" {maz.Value:0}°" : ""));
+                    mb.FontSize = 11.5; mb.Padding = new Thickness(8, 1); mb.Margin = new Thickness(0, 0, 4, 4); mb.MinHeight = 23;
+                    if (Vertical) mb.Width = Math.Floor((StripVW - 18) / 2) - 4;
+                    wp.Children.Add(mb);
                 }
             // beacon raggiungibili al posto delle zone
             if (beaconMode)
@@ -332,7 +335,8 @@ namespace YaRot
             panelSwitch = U.Row(
                 Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode),
                 Small2("Beacon", () => { S.StripPanel = "beacon"; S.Save(); Rebuild(); }, beaconMode),
-                Small2("…", () => BeaconWindow.Open(M), false));
+                Small2("…", () => BeaconWindow.Open(M), false),
+                Small2("★+", M.AddMemory, false));
             panelSwitch.Spacing = 3;
             cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { M.GoZone(z); cbOther.SelectedItem = null; } };
 
@@ -473,7 +477,7 @@ namespace YaRot
         StackPanel panelSwitch;
         static Button Small2(string t, Action a, bool on)
         {
-            var b = U.Pill(t, a, on, null, t == "…" ? "Finestra dei beacon (B)" : null);
+            var b = U.Pill(t, a, on, null, t == "…" ? "Finestra dei beacon (B)" : t == "★+" ? "Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)" : null);
             b.FontSize = 11; b.Padding = new Thickness(7, 0); b.MinHeight = 20; b.Height = 20;
             return b;
         }
