@@ -1,11 +1,19 @@
+<img src="immagini/ya-rot.png" width="48">
+
 **YA-ROT**
 - [[Home]]
 - [[Installazione]]
 - [[Primo avvio|Primo-avvio]]
+- [[Strisce e moduli|Strisce]]
 - [[La mappa|Mappa]]
+- [[Zone]]
+- [[Antenne]]
 - [[Rotori]]
 - [[Limiti e overlap|Limiti-e-overlap]]
 - [[Inseguimento]]
+- [[Propagazione]]
 - [[Altri programmi|Altri-programmi]]
 - [[CALL3.TXT]]
 - [[Dati e file|Dati-e-file]]
+
+[⬇ Scarica](https://github.com/ic8tem/YA-ROT/releases)

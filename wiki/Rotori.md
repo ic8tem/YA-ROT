@@ -1,6 +1,6 @@
 # Rotori
 
-![Impostazioni, rotore](immagini/11-impostazioni-rotore.png)
+![Impostazioni, rotore](immagini/14-impostazioni-rotore.png)
 
 | Protocollo | Rotori e interfacce | Escursione predefinita |
 |---|---|---|

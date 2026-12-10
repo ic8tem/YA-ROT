@@ -190,10 +190,9 @@ namespace YaRot
                 c4.Children.Add(lblTrack); c4.Children.Add(lblRemote);
                 Col(c4, 4);
                 var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
-                bMap.Width = 104; bTurn.Width = 104; bSet.Width = 104;
-                c5.Children.Add(bMap); c5.Children.Add(bTurn); c5.Children.Add(U.Row(bSet));
-                c5.Children.Add(U.Row(bEdge, bClose));
-                bSet.Width = 104;
+                bMap.Width = 72; bTurn.Width = 72; bSet.Width = 104; bEdge.Width = 28; bClose.Width = 28;
+                bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3);
+                c5.Children.Add(U.Row(bMap, bEdge)); c5.Children.Add(U.Row(bTurn, bClose)); c5.Children.Add(bSet);
                 Col(c5, 5);
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
                 content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(0, 3, 0, 0), Child = g, Background = Pal.B(Pal.Back) };

@@ -1,0 +1,26 @@
+# Zone di puntamento
+
+Pulsanti pronti con prefisso e azimut: un clic e l'antenna punta lì.
+
+YA-ROT riconosce il tuo **continente** dal **cty.dat** (AD1C) in base al nominativo; senza nominativo usa il locatore.
+- **riga regionale**: le zone del tuo continente;
+- **DX**: le grandi direzioni degli altri continenti;
+- **Altre zone…**: tutte le altre, comprese le isole del Pacifico (KH6 Hawaii, 3D2 Figi, FK Nuova Caledonia, 5W Samoa).
+
+![Impostazioni, zone](immagini/13-impostazioni-zone.png)
+
+## Tre elenchi
+- **Le più popolose** (di serie): le grandi aree abitate del tuo continente più le direzioni DX.
+- **Elenco completo di capitali e città**: tutte le zone, utile per esempio sui **50 MHz**.
+- **Le mie zone**: spunti tu quelle da vedere.
+
+| Continente | Di serie | Altre |
+|---|---|---|
+| Europa | UA3A Mosca, UA1A San Pietroburgo, DL Berlino, SV1 Atene, EA4 Madrid, I0 Roma | G Londra, F Parigi, SM5 Stoccolma, OH Helsinki, SP Varsavia, CT1 Lisbona |
+| Nord America | K2 New York, K6 California, K9 Chicago, XE1 Città del Messico, K5 Dallas, VE3 Toronto | K4 Miami, K1 Boston, K7 Seattle, VE2 Montréal, KL7 Anchorage |
+| Sud America | PY2 San Paolo, LU·A Buenos Aires, PY1 Rio de Janeiro, OA Lima, HK Bogotá, CE Santiago | LU·X Patagonia, YV Caracas, CX Montevideo, HC Quito |
+| Africa | SU Il Cairo, 5N Lagos, 9Q Kinshasa, ZS6 Johannesburg, 5Z Nairobi, CN Casablanca | ZS1 Città del Capo, 6W Dakar |
+| Asia | JA1 Tokyo, VU2 Nuova Delhi, BY4 Shanghai, BY1 Pechino, S2 Dacca, HL Seul | HZ Arabia, 4X Tel Aviv, A6 Dubai, HS Bangkok, 9V Singapore, UA9 Novosibirsk, UA0 Vladivostok |
+| Oceania e Pacifico | YB Giacarta, DU Manila, VK2 Sydney, VK3 Melbourne, ZL1 Auckland, VK4 Brisbane | VK6 Perth, ZL2 Wellington, KH6 Hawaii, 3D2 Figi, FK Nuova Caledonia, 5W Samoa |
+
+Agli altri continenti si propongono come DX: UA3A, DL, I0, G, K2, K6, PY2, LU·A, LU·X, ZS1, HZ, BY1, JA1, VK2, ZL1.

@@ -1,27 +1,30 @@
-![YA-ROT](immagini/ya-rot.png)
+<p align="center"><img src="immagini/ya-rot.png" width="120"></p>
 
-# YA-ROT
+<h1 align="center">YA-ROT</h1>
+<p align="center"><b>Il rotore d'antenna, sempre sotto gli occhi.</b><br>
+Una striscia sottile sul bordo dello schermo, una mappa azimutale quando serve.<br>
+Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Costantino IC8TEM</p>
 
-Controllo del rotore d'antenna con **mappa azimutale**, per Windows (anche 7), Linux, Raspberry e Mac. A cura di Costantino IC8TEM, licenza GPL-3.0.
+<p align="center"><a href="https://github.com/ic8tem/YA-ROT/releases"><b>⬇ Scarica l'ultima versione</b></a></p>
+
+![Striscia orizzontale](immagini/06-striscia-orizzontale.png)
+
+| | |
+|---|---|
+| 🧭 **Striscia compatta** | Meno del 15% di uno schermo 1366×768, sempre in primo piano: WSJT-X e il log restano liberi. → [[Strisce e moduli|Strisce]] |
+| 🖱️ **Clicca e gira** | Sull'orologio azimutale o sulla mappa: un clic e l'antenna punta lì. |
+| 🌍 **Zone pronte** | Le aree più popolose del tuo continente e le grandi direzioni DX, dal cty.dat. → [[Zone]] |
+| 📡 **Più antenne, un rotore** | Yagi e dipolo sullo stesso palo, ognuno con il suo offset e il suo lobo. → [[Antenne]] |
+| 🌙 **Luna, Sole, satelliti** | Inseguimento anche senza rotore di elevazione, frequenze SatNOGS con Doppler. → [[Inseguimento]] |
+| ✈️ **AirScout e FT8** | Gli aerei di AirScout e le stazioni scelte in WSJT-X, JTDX, MSHV, NBMODES. → [[Altri programmi|Altri-programmi]] |
+| ⚠️ **Overlap e limiti** | Sa quanto gira il tuo rotore, ti avvisa in overlap, rispetta i settori vietati. → [[Limiti e overlap|Limiti-e-overlap]] |
+| 🌐 **Propagazione** | MUF di KC2G e ovale aurorale NOAA sulla mappa. → [[Propagazione]] |
 
 ![Mappa continentale](immagini/01-mappa-continentale.png)
 
-## Cosa fa
-- Mappa azimutale equidistante centrata sul tuo QTH, con due configurazioni: **continentale** e **mondiale**.
-- Comanda i rotori Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 e, con **rotctld**, tutti quelli di Hamlib.
-- Conosce l'escursione del rotore (360, 450, 540°…) e ti avvisa quando sei in **overlap**. Rispetta i **settori vietati**.
-- Insegue **Luna, Sole, satelliti e radiosorgenti**, anche se non hai il rotore di elevazione.
-- Riceve comandi da **AirScout**, PstRotator UDP, N1MM, Win-Test e dai programmi **FT8**: scegli una stazione e l'antenna gira.
-
 ## Pagine
-- [[Installazione]]
-- [[Primo avvio|Primo-avvio]]
-- [[La mappa|Mappa]]
-- [[Rotori]]
-- [[Limiti, overlap e orizzonte|Limiti-e-overlap]]
-- [[Inseguimento: Luna, Sole, satelliti, radiosorgenti|Inseguimento]]
-- [[Altri programmi: AirScout, FT8, log|Altri-programmi]]
-- [[CALL3.TXT]]
-- [[Dati e file|Dati-e-file]]
+- [[Installazione]] · [[Primo avvio|Primo-avvio]] · [[Strisce e moduli|Strisce]]
+- [[La mappa|Mappa]] · [[Zone]] · [[Antenne]] · [[Rotori]] · [[Limiti, overlap e orizzonte|Limiti-e-overlap]]
+- [[Inseguimento]] · [[Propagazione]] · [[Altri programmi|Altri-programmi]] · [[CALL3.TXT]] · [[Dati e file|Dati-e-file]]
 
-Le immagini di questa wiki sono vere schermate di YA-ROT, compilato e avviato su Linux da GitHub a ogni modifica.
+<sub>Le immagini sono schermate vere di YA-ROT, compilato e avviato su Linux da GitHub a ogni modifica.</sub>

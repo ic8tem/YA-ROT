@@ -1,6 +1,6 @@
 # Limiti, overlap e orizzonte
 
-![Impostazioni, limiti e orizzonte](immagini/13-impostazioni-limiti-orizzonte.png)
+![Impostazioni, limiti e orizzonte](immagini/16-impostazioni-limiti-orizzonte.png)
 
 ## Escursione del rotore
 Con la spunta **«Escursione dal driver»** valgono i limiti del protocollo, come in Hamlib. Se il tuo rotore gira di più o di meno (450, 500, 540°…), togli la spunta e scrivi i valori a mano.

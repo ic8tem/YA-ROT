@@ -10,7 +10,7 @@ La mappa è **azimutale equidistante** e centrata sul tuo locatore. Ogni retta c
 
 Le due configurazioni si regolano in **Impostazioni › Mappe**: raggio, cerchi di distanza, griglia, scritte, confini, dettaglio, meridiani e paralleli.
 
-![Impostazioni, mappe](immagini/12-impostazioni-mappe.png)
+![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
 
 ## Cosa c'è sulla mappa
 - **Lobo dell'antenna**: lo spicchio azzurro. L'apertura la scegli nel riquadro *Lobo dell'antenna*; per una 10 elementi sui 2 m è circa 30–35°.

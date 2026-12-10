@@ -1,6 +1,6 @@
 # Altri programmi: AirScout, FT8, log
 
-![Impostazioni, UDP e FT8](immagini/14-impostazioni-udp-ft8.png)
+![Impostazioni, UDP e FT8](immagini/17-impostazioni-udp-ft8.png)
 
 | Programma | Porta | Cosa fa |
 |---|---|---|

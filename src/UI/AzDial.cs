@@ -123,7 +123,7 @@ namespace YaRot
             {
                 string km = S.DialRadiusKm <= 0 ? "mondo" : RadiusKm >= 1000 ? (RadiusKm / 1000).ToString("0.#", CultureInfo.InvariantCulture) + " Mm" : RadiusKm.ToString("0") + " km";
                 var ft = Txt(km, 9.5, Pal.Muted);
-                ctx.DrawText(ft, new Point(_cx + _R * 0.45, _cy + _R * 0.80));
+                ctx.DrawText(ft, new Point(_cx + _R * 0.62, _cy + _R * 0.62));
             }
             if (_hoverAz.HasValue)
             {
