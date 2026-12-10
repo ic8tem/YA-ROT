@@ -1,0 +1,156 @@
+# YA-ROT — uk — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Довідка
+Cerca	Пошук
+Esporta PDF	Експорт у PDF
+manuale	посібник
+Manuale d'uso	Посібник користувача
+Indice	Зміст
+controllo rotore e mappa azimutale	керування поворотним пристроєм і азимутальна карта
+Continentale	Континент
+Mondiale	Світ
+Collega	Під'єднати
+Striscia	Смуга
+Impostazioni	Налаштування
+Vai	Пуск
+Park	Паркування
+Antenna	Антена
+Antenne sul rotore	Антени на поворотці
+Punta con	Наводити антеною
+Lobo	Пелюстка
+mostra	показати
+Cerca una stazione	Знайти станцію
+Ruota	Повернути
+Lungo	Довгий
+Salva	Зберегти
+Insegui con il rotore	Супроводжувати поворотним пристроєм
+Inseguimento	Супровід
+Da altri programmi	З інших програм
+Accetta i comandi (UDP, AirScout, FT8)	Приймати команди (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Повертати на станцію, вибрану в програмах FT8
+Relè	Реле
+Propagazione	Проходження
+Ovale aurorale NOAA (OVATION)	Авроральний овал NOAA (OVATION)
+Sole e Luna	Сонце і Місяць
+linea grigia	сіра лінія
+Sole/Luna	Сонце/Місяць
+Zone di puntamento	Зони наведення
+Passa alla striscia compatta	Перейти на компактну смугу
+Aiuto (F1)	Довідка (F1)
+nominativo o locatore	позивний або локатор
+percorso lungo	довгий шлях
+Percorso lungo: azimut opposto	Довгий шлях: зворотний азимут
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Зберегти позивний і локатор у CALL3.TXT (ручні записи)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Знову завантажити елементи орбіт (CelesTrak) і частоти (SatNOGS)
+impostazioni	налаштування
+Stazione	Станція
+Viste e moduli	Вигляди та модулі
+Antenne	Антени
+Zone	Зони
+Rotore	Поворотка
+Mappe	Карти
+Limiti e orizzonte	Межі та горизонт
+UDP e FT8	UDP і FT8
+Dati	Дані
+Registro	Журнал
+Annulla	Скасувати
+Collega il rotore all'avvio	Під'єднувати поворотку під час запуску
+Nominativo	Позивний
+Antenna s.l.m. a mano (m)	Антена над рівнем моря вручну (м)
+Frequenza di lavoro (MHz)	Робоча частота (МГц)
+Tema	Тема
+Lingua	Мова
+Scrivi la distanza in km nell'orologio	Писати відстань у км на годиннику
+Vista all'avvio	Вигляд під час запуску
+Vista	Вигляд
+Striscia orizzontale sul bordo	Горизонтальна смуга біля краю
+Striscia verticale sul bordo	Вертикальна смуга біля краю
+Orologio: raggio della mappa (km)	Годинник: радіус карти (км)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Супутники (TLE CelesTrak, частоти SatNOGS)
+Luna, Sole e radiosorgenti	Місяць, Сонце і радіоджерела
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Проходження: MUF/foF2 від KC2G і авроральний овал NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Команди UDP і програми FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Горизонт за рельєфом
+Scheda relè (KMTronic, Modbus)	Плата реле (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Модулі (вимкнене не показується і нічого не завантажує)
+Opacità della propagazione (%)	Непрозорість проходження (%)
+bidir.	двонапр.
+lobo°	пелюстка°
+Elenco	Список
+Il mio continente	Мій континент
+Il rotore ha anche l'elevazione	Поворотка має й кут місця
+Prosistel: ID azimut / elev.	Prosistel: ID азимут / кут місця
+Prosistel: moltiplicatore	Prosistel: множник
+Prosistel: valore di STOP	Prosistel: значення STOP
+rotctld: indirizzo e porta	rotctld: адреса і порт
+Porta seriale	Послідовний порт
+Aggiorna	Оновити
+Velocità	Швидкість
+Protocollo	Протокол
+Lettura posizione (ms)	Опитування положення (мс)
+Correzione azimut (°)	Поправка азимута (°)
+Posizione di parcheggio (°)	Положення паркування (°)
+Scarto per inseguire az / el (°)	Поріг супроводу аз / км (°)
+Scritte dei locatori	Підписи локаторів
+Confini di stato	Державні кордони
+Meridiani e paralleli ogni 10°	Меридіани й паралелі через 10°
+Raggio (km)	Радіус (км)
+Cerchi di distanza ogni (km)	Кола відстані через (км)
+Griglia dei locatori	Сітка локаторів
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Використовувати overlap: понад 360° вибирається найкоротший поворот
+Escursione del rotore	Діапазон повороту
+Azimut minimo / massimo (°)	Азимут мінімум / максимум (°)
+Elevazione min / max (°)	Кут місця мін / макс (°)
+Mostra i settori sulla mappa	Показувати сектори на карті
+Settori vietati (l'antenna non ci punta e non ci passa)	Заборонені сектори (антена туди не наводиться і не проходить крізь них)
+Mostra sulla mappa dove l'orizzonte è chiuso	Показувати на карті, де горизонт закритий
+Calcola dal terreno	Обчислити за рельєфом
+Orizzonte dal terreno (facoltativo, solo informativo)	Горизонт за рельєфом (за бажанням, лише для відома)
+Chiuso oltre (° di elevazione)	Закритий вище (° кута місця)
+N1MM Logger+ (rotore)	N1MM Logger+ (поворотка)
+Comandi dai programmi (porte UDP)	Команди від програм (порти UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Слухати WSJT-X / JTDX / MSHV через UDP
+Ripeti i pacchetti verso	Пересилати пакети на
+Leggi i file di stato dei programmi FT8	Читати файли стану програм FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Повертати на вибрану станцію (подвійне клацання на декоді)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Програми FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: адреса і порт
+Prova la scheda	Перевірити плату
+Prova in corso…	Перевірка…
+Scheda raggiungibile	Плата доступна
+Nessuna risposta	Немає відповіді
+Scheda	Плата
+Tipo	Тип
+canali	каналів
+Indirizzo IP e porta	IP-адреса і порт
+Utente e password	Користувач і пароль
+Porta seriale e baud	Послідовний порт і швидкість
+Indirizzo Modbus	Адреса Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Блокування TX: увімкнено, поки поворотка обертається (під'єднайте до PTT-inhibit підсилювача)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Взаємне блокування: увімкнено лише одне реле антени або сектора (спершу вимикає, потім вмикає)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Нерухомі секторні антени й без поворотки: наведення вибирає реле сектора
+Spegni tutti i relè all'avvio	Вимикати всі реле під час запуску
+Relè e regole	Реле і правила
+Aggiorna CALL3.TXT	Оновити CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (позивний → локатор)
+Percorso (vuoto = Dati/CALL3.TXT)	Шлях (порожньо = Dati/CALL3.TXT)
+Satelliti	Супутники
+Elementi kepleriani (URL)	Елементи орбіт (URL)
+Riscarica dopo (ore)	Завантажувати знову через (год)
+Inseguimento: ogni (s)	Супровід: кожні (с)
+Aiuto su questa pagina (F1)	Довідка до цієї сторінки (F1)
+Vale dal prossimo avvio del programma	Діє з наступного запуску програми
+Locatore (fino a 10 caratteri)	Локатор (до 10 знаків)
+Suolo al QTH	Земля в QTH
+Rileggi	Прочитати знову
+Antenna sul suolo (m)	Антена над землею (м)
+primo avvio	перший запуск
+Fatto	Готово
+Più tardi	Пізніше
+Benvenuto in YA-ROT	Ласкаво просимо до YA-ROT
+es. JN70CN83CL	напр. JN70CN83CL
+insegui	стежити
+Mappa	Карта
+Apre la finestra con la mappa grande	Відкриває вікно з великою картою
+Striscia orizzontale o verticale	Горизонтальна або вертикальна смуга
+Chiude YA-ROT	Закриває YA-ROT
+TX bloccata: il rotore gira	TX заблоковано: поворотка обертається

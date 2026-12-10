@@ -1,0 +1,156 @@
+# YA-ROT — pl — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Pomoc
+Cerca	Szukaj
+Esporta PDF	Eksportuj PDF
+manuale	instrukcja
+Manuale d'uso	Instrukcja obsługi
+Indice	Spis treści
+controllo rotore e mappa azimutale	sterowanie rotorem i mapa azymutalna
+Continentale	Kontynentalna
+Mondiale	Świat
+Collega	Połącz
+Striscia	Pasek
+Impostazioni	Ustawienia
+Vai	Idź
+Park	Parkuj
+Antenna	Antena
+Antenne sul rotore	Anteny na rotorze
+Punta con	Kieruj anteną
+Lobo	Wiązka
+mostra	pokaż
+Cerca una stazione	Znajdź stację
+Ruota	Obróć
+Lungo	Długa
+Salva	Zapisz
+Insegui con il rotore	Śledź rotorem
+Inseguimento	Śledzenie
+Da altri programmi	Z innych programów
+Accetta i comandi (UDP, AirScout, FT8)	Przyjmuj polecenia (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Obracaj w stronę stacji wybranej w programach FT8
+Relè	Przekaźniki
+Propagazione	Propagacja
+Ovale aurorale NOAA (OVATION)	Owal zorzy NOAA (OVATION)
+Sole e Luna	Słońce i Księżyc
+linea grigia	linia szarości
+Sole/Luna	Słońce/Księżyc
+Zone di puntamento	Strefy kierunkowe
+Passa alla striscia compatta	Przełącz na kompaktowy pasek
+Aiuto (F1)	Pomoc (F1)
+nominativo o locatore	znak lub lokator
+percorso lungo	długa ścieżka
+Percorso lungo: azimut opposto	Długa ścieżka: azymut przeciwny
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Zapisz znak i lokator w CALL3.TXT (wpisy ręczne)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Pobierz ponownie elementy keplerowskie (CelesTrak) i częstotliwości (SatNOGS)
+impostazioni	ustawienia
+Stazione	Stacja
+Viste e moduli	Widoki i moduły
+Antenne	Anteny
+Zone	Strefy
+Rotore	Rotor
+Mappe	Mapy
+Limiti e orizzonte	Limity i horyzont
+UDP e FT8	UDP i FT8
+Dati	Dane
+Registro	Dziennik
+Annulla	Anuluj
+Collega il rotore all'avvio	Połącz rotor przy starcie
+Nominativo	Znak wywoławczy
+Antenna s.l.m. a mano (m)	Antena n.p.m. ręcznie (m)
+Frequenza di lavoro (MHz)	Częstotliwość pracy (MHz)
+Tema	Motyw
+Lingua	Język
+Scrivi la distanza in km nell'orologio	Pokaż odległość w km na zegarze
+Vista all'avvio	Widok przy starcie
+Vista	Widok
+Striscia orizzontale sul bordo	Pasek poziomy przy krawędzi
+Striscia verticale sul bordo	Pasek pionowy przy krawędzi
+Orologio: raggio della mappa (km)	Zegar: promień mapy (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satelity (TLE CelesTrak, częstotliwości SatNOGS)
+Luna, Sole e radiosorgenti	Księżyc, Słońce i radioźródła
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Propagacja: MUF/foF2 z KC2G i owal zorzy NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Polecenia UDP i programy FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Horyzont z terenu
+Scheda relè (KMTronic, Modbus)	Karta przekaźników (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moduły (wyłączone nie są widoczne i niczego nie pobierają)
+Opacità della propagazione (%)	Krycie propagacji (%)
+bidir.	dwukier.
+lobo°	wiązka°
+Elenco	Lista
+Il mio continente	Mój kontynent
+Il rotore ha anche l'elevazione	Rotor ma też elewację
+Prosistel: ID azimut / elev.	Prosistel: ID azymut / elew.
+Prosistel: moltiplicatore	Prosistel: mnożnik
+Prosistel: valore di STOP	Prosistel: wartość STOP
+rotctld: indirizzo e porta	rotctld: adres i port
+Porta seriale	Port szeregowy
+Aggiorna	Aktualizuj
+Velocità	Prędkość
+Protocollo	Protokół
+Lettura posizione (ms)	Odczyt pozycji (ms)
+Correzione azimut (°)	Korekta azymutu (°)
+Posizione di parcheggio (°)	Pozycja parkowania (°)
+Scarto per inseguire az / el (°)	Próg śledzenia az / el (°)
+Scritte dei locatori	Etykiety lokatorów
+Confini di stato	Granice państw
+Meridiani e paralleli ogni 10°	Południki i równoleżniki co 10°
+Raggio (km)	Promień (km)
+Cerchi di distanza ogni (km)	Okręgi odległości co (km)
+Griglia dei locatori	Siatka lokatorów
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Użyj overlapu: powyżej 360° wybiera najkrótszy obrót
+Escursione del rotore	Zakres obrotu rotora
+Azimut minimo / massimo (°)	Azymut minimalny / maksymalny (°)
+Elevazione min / max (°)	Elewacja min / maks (°)
+Mostra i settori sulla mappa	Pokaż sektory na mapie
+Settori vietati (l'antenna non ci punta e non ci passa)	Sektory zabronione (antena nie kieruje się tam i nie przechodzi przez nie)
+Mostra sulla mappa dove l'orizzonte è chiuso	Pokaż na mapie, gdzie horyzont jest zasłonięty
+Calcola dal terreno	Oblicz z terenu
+Orizzonte dal terreno (facoltativo, solo informativo)	Horyzont z terenu (opcjonalny, tylko informacyjny)
+Chiuso oltre (° di elevazione)	Zasłonięty powyżej (° elewacji)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotor)
+Comandi dai programmi (porte UDP)	Polecenia z programów (porty UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Słuchaj WSJT-X / JTDX / MSHV przez UDP
+Ripeti i pacchetti verso	Przekazuj pakiety do
+Leggi i file di stato dei programmi FT8	Czytaj pliki stanu programów FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Obracaj w stronę wybranej stacji (dwuklik na dekodzie)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Programy FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adres i port
+Prova la scheda	Testuj kartę
+Prova in corso…	Test w toku…
+Scheda raggiungibile	Karta osiągalna
+Nessuna risposta	Brak odpowiedzi
+Scheda	Karta
+Tipo	Typ
+canali	kanały
+Indirizzo IP e porta	Adres IP i port
+Utente e password	Użytkownik i hasło
+Porta seriale e baud	Port szeregowy i baud
+Indirizzo Modbus	Adres Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Blokada TX: włączona, gdy rotor się obraca (podłącz do PTT-inhibit wzmacniacza)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Blokada wzajemna: tylko jeden przekaźnik anteny lub sektora (najpierw wyłącza, potem włącza)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Stałe anteny sektorowe także bez rotora: kierowanie wybiera przekaźnik sektora
+Spegni tutti i relè all'avvio	Wyłącz wszystkie przekaźniki przy starcie
+Relè e regole	Przekaźniki i reguły
+Aggiorna CALL3.TXT	Aktualizuj CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (znak → lokator)
+Percorso (vuoto = Dati/CALL3.TXT)	Ścieżka (pusta = Dati/CALL3.TXT)
+Satelliti	Satelity
+Elementi kepleriani (URL)	Elementy keplerowskie (URL)
+Riscarica dopo (ore)	Pobierz ponownie po (godz.)
+Inseguimento: ogni (s)	Śledzenie: co (s)
+Aiuto su questa pagina (F1)	Pomoc dla tej strony (F1)
+Vale dal prossimo avvio del programma	Obowiązuje od następnego uruchomienia programu
+Locatore (fino a 10 caratteri)	Lokator (do 10 znaków)
+Suolo al QTH	Teren w QTH
+Rileggi	Odczytaj ponownie
+Antenna sul suolo (m)	Antena nad ziemią (m)
+primo avvio	pierwsze uruchomienie
+Fatto	Gotowe
+Più tardi	Później
+Benvenuto in YA-ROT	Witaj w YA-ROT
+es. JN70CN83CL	np. JN70CN83CL
+insegui	śledź
+Mappa	Mapa
+Apre la finestra con la mappa grande	Otwiera okno z dużą mapą
+Striscia orizzontale o verticale	Pasek poziomy lub pionowy
+Chiude YA-ROT	Zamyka YA-ROT
+TX bloccata: il rotore gira	TX zablokowany: rotor się obraca

@@ -1,0 +1,76 @@
+# YA-ROT — id — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Bantuan
+Cerca	Cari
+Esporta PDF	Ekspor PDF
+Manuale d'uso	Panduan pengguna
+Indice	Daftar isi
+controllo rotore e mappa azimutale	kendali rotator dan peta azimut
+Continentale	Kontinental
+Mondiale	Dunia
+Collega	Hubungkan
+Striscia	Strip
+Impostazioni	Pengaturan
+Vai	Pergi
+Park	Parkir
+Antenna	Antena
+Punta con	Arahkan dengan
+Lobo	Lobus
+Cerca una stazione	Cari stasiun
+Ruota	Putar
+Salva	Simpan
+Insegui con il rotore	Lacak dengan rotator
+Inseguimento	Pelacakan
+Da altri programmi	Dari program lain
+Relè	Relai
+Propagazione	Propagasi
+Sole e Luna	Matahari dan Bulan
+Zone di puntamento	Zona arah
+Passa alla striscia compatta	Beralih ke strip ringkas
+Aiuto (F1)	Bantuan (F1)
+nominativo o locatore	callsign atau lokator
+impostazioni	pengaturan
+Stazione	Stasiun
+Viste e moduli	Tampilan dan modul
+Antenne	Antena
+Zone	Zona
+Rotore	Rotator
+Mappe	Peta
+Limiti e orizzonte	Batas dan cakrawala
+UDP e FT8	UDP dan FT8
+Dati	Data
+Registro	Log
+Annulla	Batal
+Collega il rotore all'avvio	Hubungkan rotator saat mulai
+Nominativo	Callsign
+Tema	Tema
+Lingua	Bahasa
+Vista	Tampilan
+Orizzonte dal terreno	Cakrawala dari medan
+Elenco	Daftar
+Il mio continente	Benua saya
+Porta seriale	Port serial
+Aggiorna	Perbarui
+Protocollo	Protokol
+Prova la scheda	Uji papan
+Prova in corso…	Sedang menguji…
+Scheda raggiungibile	Papan dapat dijangkau
+Nessuna risposta	Tidak ada jawaban
+Scheda	Papan
+Tipo	Jenis
+Spegni tutti i relè all'avvio	Matikan semua relai saat mulai
+Relè e regole	Relai dan aturan
+Satelliti	Satelit
+Aiuto su questa pagina (F1)	Bantuan untuk halaman ini (F1)
+Vale dal prossimo avvio del programma	Berlaku mulai program dijalankan berikutnya
+Locatore (fino a 10 caratteri)	Lokator (hingga 10 karakter)
+Rileggi	Baca ulang
+Antenna sul suolo (m)	Antena di atas tanah (m)
+primo avvio	mulai pertama
+Fatto	Selesai
+Più tardi	Nanti
+Benvenuto in YA-ROT	Selamat datang di YA-ROT
+insegui	lacak
+Mappa	Peta
+Apre la finestra con la mappa grande	Membuka jendela dengan peta besar
+Chiude YA-ROT	Menutup YA-ROT
+TX bloccata: il rotore gira	TX diblokir: rotator berputar

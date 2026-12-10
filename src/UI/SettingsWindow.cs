@@ -23,7 +23,7 @@ namespace YaRot
         public SettingsWindow(AppSettings s, HttpClient http, RotorController rot, Horizon hz, List<string> log)
         {
             S = s; Http = http; Rot = rot;
-            Title = "YA-ROT – impostazioni";
+            Title = "YA-ROT – " + L.T("impostazioni");
             Width = 640; Height = 560; MinWidth = 560; MinHeight = 420;
             Background = Pal.B(Pal.Back);
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
@@ -39,12 +39,20 @@ namespace YaRot
                 Tab("Mappe", Maps()),
                 Tab("Limiti e orizzonte", Limits(hz)),
                 Tab("UDP e FT8", UdpTab()),
+                Tab("Relè", RelayTab()),
                 Tab("Dati", DataTab()),
                 Tab("Registro", LogTab(log)),
             };
+            Action openHelp = () =>
+            {
+                string[] pages = { "Primo-avvio", "Strisce", "Antenne", "Zone", "Rotori", "Mappa", "Limiti-e-overlap", "Altri-programmi", "Rele", "Dati-e-file", "Dati-e-file" };
+                HelpWindow.Open(S, this, pages[Math.Max(0, Math.Min(pages.Length - 1, tabs.SelectedIndex))]);
+            };
+            var help = U.Pill("?", openHelp, false, null, "Aiuto su questa pagina (F1)");
+            KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.F1) openHelp(); };
             var ok = U.Pill("Salva", () => { foreach (var a in _save) a(); Saved = true; Close(); }, true);
             var cancel = U.Pill("Annulla", () => Close());
-            var bottom = U.Row(ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
+            var bottom = U.Row(help, ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
             var dp = new DockPanel();
             DockPanel.SetDock(bottom, Dock.Bottom); dp.Children.Add(bottom);
             dp.Children.Add(tabs);
@@ -54,7 +62,7 @@ namespace YaRot
 
         static TabItem Tab(string name, Control content) => new TabItem
         {
-            Header = new TextBlock { Text = name, FontSize = 13 },
+            Header = new TextBlock { Text = L.T(name), FontSize = 13 },
             Content = new ScrollViewer { Content = new Border { Padding = new Thickness(10, 6), Child = content } }
         };
 
@@ -78,6 +86,9 @@ namespace YaRot
             sp.Children.Add(U.Field("Antenna s.l.m. a mano (m)", h, "Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna"));
             sp.Children.Add(U.Field("Frequenza di lavoro (MHz)", f, "Per i flussi indicativi delle radiosorgenti"));
             sp.Children.Add(U.Field("Tema", theme));
+            var langs = L.All.Select(x => x[1]).ToList();
+            var lang = U.Combo(langs, L.All[Math.Max(0, L.IndexOf(L.Code))][1], 220);
+            sp.Children.Add(U.Field("Lingua", lang, "Vale dal prossimo avvio del programma"));
             sp.Children.Add(auto);
             _save.Add(() =>
             {
@@ -86,6 +97,7 @@ namespace YaRot
                 station.Save();   // se la quota del suolo è nota, l'altezza sul mare diventa suolo + antenna
                 S.FreqMHz = D(f, S.FreqMHz);
                 S.Schema = Math.Max(0, theme.SelectedIndex); S.AutoConnect = auto.IsChecked == true;
+                if (lang.SelectedIndex >= 0) S.Language = L.All[lang.SelectedIndex][0];
             });
             return sp;
         }
@@ -112,15 +124,16 @@ namespace YaRot
             var mProp = U.Check("Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA", S.ModProp);
             var mUdp = U.Check("Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)", S.ModUdp);
             var mHz = U.Check("Orizzonte dal terreno", S.ModHorizon);
+            var mRel = U.Check("Scheda relè (KMTronic, Modbus)", S.ModRelays);
             var alpha = Text(S.OverlayAlpha.ToString(), 60);
-            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz));
+            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel));
             _save.Add(() =>
             {
                 S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
                 S.StripEdgeH = edgeH.SelectedItem as string ?? "basso"; S.StripEdgeV = edgeV.SelectedItem as string ?? "destra";
                 double k = D(dialKm, 0); S.DialRadiusKm = k < 100 ? 0 : k; S.DialShowKm = showKm.IsChecked == true;
                 S.ModSatellites = mSat.IsChecked == true; S.ModSky = mSky.IsChecked == true; S.ModProp = mProp.IsChecked == true;
-                S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true;
+                S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true; S.ModRelays = mRel.IsChecked == true;
                 S.OverlayAlpha = (int)Math.Max(10, Math.Min(100, D(alpha, 70)));
             });
             return sp;
@@ -419,6 +432,87 @@ namespace YaRot
                 u.StatusFilesEnabled = sf.IsChecked == true; u.FollowStatusFiles = follow.IsChecked == true; u.FollowWsjtDx = u.FollowStatusFiles;
                 u.StatusFiles = (files.Text ?? "").Split('\n').Select(x => x.Trim().Trim('"')).Where(x => x != "")
                     .Select(x => Directory.Exists(x) ? Path.Combine(x, File.Exists(Path.Combine(x, "mshv_status.txt")) ? "mshv_status.txt" : "wsjtx_status.txt") : x).ToList();
+            });
+            return sp;
+        }
+
+        // ------------------------------------------------------------ relè
+
+        Control RelayTab()
+        {
+            var r = S.Relay;
+            var sp = new StackPanel { Spacing = 6 };
+            string[] types = { "KMTronic WEB", "KMTronic UDP", "KMTronic USB", "Modbus RTU", "Modbus TCP" };
+            var type = U.Combo(types, r.Type, 160);
+            var ch = U.Combo(new[] { "8", "16" }, r.Channels > 8 ? "16" : "8", 70);
+            var host = Text(r.Host, 140); var port = Text(r.Port.ToString(), 60);
+            var user = Text(r.User, 90); var pwd = new TextBox { Text = r.Password, Width = 90, PasswordChar = '•', FontSize = 12.5 };
+            var ports = new List<string>(); try { ports.AddRange(SerialPort.GetPortNames().OrderBy(x => x)); } catch { }
+            if (!ports.Contains(r.SerialPort)) ports.Insert(0, r.SerialPort);
+            var com = U.Combo(ports, r.SerialPort, 110);
+            var baud = Text(r.Baud.ToString(), 70); var addr = Text(r.ModbusAddress.ToString(), 50);
+            var testLbl = U.Lbl("", 11.5, false, Pal.Muted);
+            var test = U.Pill("Prova la scheda", async () =>
+            {
+                var tmp = new RelaySettings { Type = type.SelectedItem as string ?? r.Type, Channels = ch.SelectedIndex == 1 ? 16 : 8, Host = (host.Text ?? "").Trim(), Port = int.TryParse(port.Text, out int pp) ? pp : 80,
+                    User = user.Text ?? "", Password = pwd.Text ?? "", SerialPort = com.SelectedItem as string ?? r.SerialPort, Baud = int.TryParse(baud.Text, out int bb) ? bb : 9600, ModbusAddress = int.TryParse(addr.Text, out int aa) ? aa : 1 };
+                testLbl.Text = L.T("Prova in corso…");
+                using var b = new RelayBoard(tmp);
+                await Task.Run(b.PollAsync);
+                testLbl.Text = b.Online ? L.T("Scheda raggiungibile") + ": " + string.Join(" ", b.State.Take(tmp.Channels).Select((x, i) => (i + 1) + (x ? "●" : "○"))) : L.T("Nessuna risposta") + (b.Error != "" ? ": " + b.Error : "");
+                testLbl.Foreground = Pal.B(b.Online ? Pal.Green : Pal.Red);
+            }, true);
+            sp.Children.Add(U.Card("Scheda",
+                U.Field("Tipo", U.Row(type, U.Lbl("canali", 12), ch), "KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche"),
+                U.Field("Indirizzo IP e porta", U.Row(host, port), "KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502"),
+                U.Field("Utente e password", U.Row(user, pwd), "Quelli della pagina web della scheda (in fabbrica admin / admin)"),
+                U.Field("Porta seriale e baud", U.Row(com, baud)),
+                U.Field("Indirizzo Modbus", addr),
+                U.Row(test, testLbl)));
+
+            var rows = new StackPanel { Spacing = 3 };
+            var head = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,50") };
+            string[] hd = { "N.", "Nome", "Antenna", "Settore (°)", "Bande (MHz)", "TX" };
+            for (int i = 0; i < hd.Length; i++) { var t = U.Lbl(hd[i], 11.5, true, Pal.Muted); Grid.SetColumn(t, i); head.Children.Add(t); }
+            rows.Children.Add(head);
+            var antNames = new List<string> { "—" }; antNames.AddRange(S.Antennas.Select(a => a.Name));
+            var saves = new List<Action>();
+            for (int i = 0; i < 16; i++)
+            {
+                var d = r.Relays[i];
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,50") };
+                var n = U.Lbl((i + 1).ToString(), 12, true);
+                var name = Text(d.Name, 124);
+                var ant = U.Combo(antNames, d.Antenna >= 0 && d.Antenna < S.Antennas.Count ? S.Antennas[d.Antenna].Name : "—", 104);
+                var sec = Text(d.Sector, 84); sec.Watermark = "30-60";
+                var bands = Text(d.Bands, 84); bands.Watermark = "14 144";
+                var tx = new CheckBox { IsChecked = d.TxBlock };
+                ToolTip.SetTip(tx, L.T("Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)"));
+                Control[] cells = { n, name, ant, sec, bands, tx };
+                for (int c = 0; c < cells.Length; c++) { Grid.SetColumn(cells[c], c); g.Children.Add(cells[c]); }
+                rows.Children.Add(g);
+                int k = i;
+                saves.Add(() =>
+                {
+                    var o = r.Relays[k];
+                    o.Name = (name.Text ?? "").Trim(); o.Antenna = ant.SelectedIndex - 1; o.Sector = (sec.Text ?? "").Trim(); o.Bands = (bands.Text ?? "").Trim(); o.TxBlock = tx.IsChecked == true;
+                });
+            }
+            var inter = U.Check("Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)", r.Interlock);
+            var noRot = U.Check("Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore", r.SectorsWithoutRotor);
+            var off = U.Check("Spegni tutti i relè all'avvio", r.OffAtStart);
+            sp.Children.Add(U.Card("Relè e regole",
+                U.Lbl("Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.", 11.5, false, Pal.Muted),
+                rows, inter, noRot, off));
+            _save.Add(() =>
+            {
+                r.Type = type.SelectedItem as string ?? r.Type; r.Channels = ch.SelectedIndex == 1 ? 16 : 8;
+                r.Host = (host.Text ?? "").Trim(); r.Port = int.TryParse(port.Text, out int p) && p > 0 ? p : 80;
+                r.User = user.Text ?? ""; r.Password = pwd.Text ?? "";
+                r.SerialPort = (com.SelectedItem as string ?? r.SerialPort).Trim();
+                r.Baud = int.TryParse(baud.Text, out int b) && b > 0 ? b : 9600; r.ModbusAddress = int.TryParse(addr.Text, out int a) ? a : 1;
+                foreach (var sv in saves) sv();
+                r.Interlock = inter.IsChecked == true; r.SectorsWithoutRotor = noRot.IsChecked == true; r.OffAtStart = off.IsChecked == true;
             });
             return sp;
         }

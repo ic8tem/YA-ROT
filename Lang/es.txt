@@ -1,0 +1,156 @@
+# YA-ROT — es — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Ayuda
+Cerca	Buscar
+Esporta PDF	Exportar PDF
+manuale	manual
+Manuale d'uso	Manual de uso
+Indice	Índice
+controllo rotore e mappa azimutale	control del rotor y mapa azimutal
+Continentale	Continental
+Mondiale	Mundial
+Collega	Conectar
+Striscia	Barra
+Impostazioni	Ajustes
+Vai	Ir
+Park	Aparcar
+Antenna	Antena
+Antenne sul rotore	Antenas en el rotor
+Punta con	Apuntar con
+Lobo	Lóbulo
+mostra	mostrar
+Cerca una stazione	Buscar una estación
+Ruota	Girar
+Lungo	Largo
+Salva	Guardar
+Insegui con il rotore	Seguir con el rotor
+Inseguimento	Seguimiento
+Da altri programmi	Desde otros programas
+Accetta i comandi (UDP, AirScout, FT8)	Aceptar órdenes (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Girar hacia la estación elegida en los programas FT8
+Relè	Relés
+Propagazione	Propagación
+Ovale aurorale NOAA (OVATION)	Óvalo auroral NOAA (OVATION)
+Sole e Luna	Sol y Luna
+linea grigia	línea gris
+Sole/Luna	Sol/Luna
+Zone di puntamento	Zonas de apuntamiento
+Passa alla striscia compatta	Pasar a la barra compacta
+Aiuto (F1)	Ayuda (F1)
+nominativo o locatore	indicativo o localizador
+percorso lungo	camino largo
+Percorso lungo: azimut opposto	Camino largo: azimut opuesto
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Guardar indicativo y localizador en CALL3.TXT (entradas manuales)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Volver a descargar los elementos keplerianos (CelesTrak) y las frecuencias (SatNOGS)
+impostazioni	ajustes
+Stazione	Estación
+Viste e moduli	Vistas y módulos
+Antenne	Antenas
+Zone	Zonas
+Rotore	Rotor
+Mappe	Mapas
+Limiti e orizzonte	Límites y horizonte
+UDP e FT8	UDP y FT8
+Dati	Datos
+Registro	Registro
+Annulla	Cancelar
+Collega il rotore all'avvio	Conectar el rotor al iniciar
+Nominativo	Indicativo
+Antenna s.l.m. a mano (m)	Antena s.n.m. a mano (m)
+Frequenza di lavoro (MHz)	Frecuencia de trabajo (MHz)
+Tema	Tema
+Lingua	Idioma
+Scrivi la distanza in km nell'orologio	Escribir la distancia en km en el reloj
+Vista all'avvio	Vista al iniciar
+Vista	Vista
+Striscia orizzontale sul bordo	Barra horizontal en el borde
+Striscia verticale sul bordo	Barra vertical en el borde
+Orologio: raggio della mappa (km)	Reloj: radio del mapa (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satélites (TLE de CelesTrak, frecuencias de SatNOGS)
+Luna, Sole e radiosorgenti	Luna, Sol y radiofuentes
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Propagación: MUF/foF2 de KC2G y óvalo auroral NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Órdenes UDP y programas FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Horizonte del terreno
+Scheda relè (KMTronic, Modbus)	Placa de relés (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Módulos (lo que apagas no se ve y no descarga nada)
+Opacità della propagazione (%)	Opacidad de la propagación (%)
+bidir.	bidir.
+lobo°	lóbulo°
+Elenco	Lista
+Il mio continente	Mi continente
+Il rotore ha anche l'elevazione	El rotor también tiene elevación
+Prosistel: ID azimut / elev.	Prosistel: ID azimut / elev.
+Prosistel: moltiplicatore	Prosistel: multiplicador
+Prosistel: valore di STOP	Prosistel: valor de STOP
+rotctld: indirizzo e porta	rotctld: dirección y puerto
+Porta seriale	Puerto serie
+Aggiorna	Actualizar
+Velocità	Velocidad
+Protocollo	Protocolo
+Lettura posizione (ms)	Lectura de posición (ms)
+Correzione azimut (°)	Corrección de azimut (°)
+Posizione di parcheggio (°)	Posición de aparcamiento (°)
+Scarto per inseguire az / el (°)	Umbral de seguimiento az / el (°)
+Scritte dei locatori	Rótulos de los localizadores
+Confini di stato	Fronteras
+Meridiani e paralleli ogni 10°	Meridianos y paralelos cada 10°
+Raggio (km)	Radio (km)
+Cerchi di distanza ogni (km)	Círculos de distancia cada (km)
+Griglia dei locatori	Cuadrícula de localizadores
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Usar el overlap: con más de 360° elige el giro más corto
+Escursione del rotore	Recorrido del rotor
+Azimut minimo / massimo (°)	Azimut mínimo / máximo (°)
+Elevazione min / max (°)	Elevación mín / máx (°)
+Mostra i settori sulla mappa	Mostrar los sectores en el mapa
+Settori vietati (l'antenna non ci punta e non ci passa)	Sectores prohibidos (la antena no apunta ni pasa por ellos)
+Mostra sulla mappa dove l'orizzonte è chiuso	Mostrar en el mapa dónde el horizonte está cerrado
+Calcola dal terreno	Calcular desde el terreno
+Orizzonte dal terreno (facoltativo, solo informativo)	Horizonte del terreno (opcional, solo informativo)
+Chiuso oltre (° di elevazione)	Cerrado por encima de (° de elevación)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotor)
+Comandi dai programmi (porte UDP)	Órdenes de los programas (puertos UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Escuchar WSJT-X / JTDX / MSHV por UDP
+Ripeti i pacchetti verso	Reenviar los paquetes a
+Leggi i file di stato dei programmi FT8	Leer los archivos de estado de los programas FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Girar hacia la estación elegida (doble clic en una decodificación)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Programas FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: dirección y puerto
+Prova la scheda	Probar la placa
+Prova in corso…	Probando…
+Scheda raggiungibile	Placa accesible
+Nessuna risposta	Sin respuesta
+Scheda	Placa
+Tipo	Tipo
+canali	canales
+Indirizzo IP e porta	Dirección IP y puerto
+Utente e password	Usuario y contraseña
+Porta seriale e baud	Puerto serie y baudios
+Indirizzo Modbus	Dirección Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Bloqueo TX: activo mientras gira el rotor (conéctalo al PTT-inhibit del amplificador)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Enclavamiento: un solo relé de antena o de sector activo (primero apaga, luego enciende)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Antenas fijas por sectores también sin rotor: apuntar elige el relé del sector
+Spegni tutti i relè all'avvio	Apagar todos los relés al iniciar
+Relè e regole	Relés y reglas
+Aggiorna CALL3.TXT	Actualizar CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (indicativo → localizador)
+Percorso (vuoto = Dati/CALL3.TXT)	Ruta (vacía = Dati/CALL3.TXT)
+Satelliti	Satélites
+Elementi kepleriani (URL)	Elementos keplerianos (URL)
+Riscarica dopo (ore)	Volver a descargar tras (horas)
+Inseguimento: ogni (s)	Seguimiento: cada (s)
+Aiuto su questa pagina (F1)	Ayuda sobre esta página (F1)
+Vale dal prossimo avvio del programma	Se aplica en el próximo inicio del programa
+Locatore (fino a 10 caratteri)	Localizador (hasta 10 caracteres)
+Suolo al QTH	Suelo en el QTH
+Rileggi	Volver a leer
+Antenna sul suolo (m)	Antena sobre el suelo (m)
+primo avvio	primer inicio
+Fatto	Hecho
+Più tardi	Más tarde
+Benvenuto in YA-ROT	Bienvenido a YA-ROT
+es. JN70CN83CL	p. ej. JN70CN83CL
+insegui	seguir
+Mappa	Mapa
+Apre la finestra con la mappa grande	Abre la ventana con el mapa grande
+Striscia orizzontale o verticale	Barra horizontal o vertical
+Chiude YA-ROT	Cierra YA-ROT
+TX bloccata: il rotore gira	TX bloqueada: el rotor gira

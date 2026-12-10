@@ -22,6 +22,11 @@ namespace YaRot
         readonly AuroraData Aurora = new AuroraData();
         DateTime _lastOverlay = DateTime.MinValue;
         StripWindow _strip;
+        public RelayBoard Relays;
+        DateTime _lastRelayPoll = DateTime.MinValue, _rotMoved = DateTime.MinValue;
+        double? _lastRotAz;
+        public string Band = "";
+        public double FreqMHz;
         bool _quit;
         /// <summary>Si alza ogni secondo e a ogni lettura del rotore: le strisce si aggiornano.</summary>
         public event Action Refreshed;
@@ -31,6 +36,8 @@ namespace YaRot
         AzMap Map;
         TextBlock lblAz, lblEl, lblTarget, lblAlert, lblStatus, lblRotor, lblSearch, lblTrack, lblRemote, lblSky;
         Border alertBox;
+        readonly List<Button> _relayButtons = new List<Button>();
+        TextBlock lblRelay;
         TextBox txtAz, txtEl, txtSearch;
         Button btnConnect, btnCont, btnWorld;
         ComboBox cbMode, cbObject, cbBeam, cbAnt, cbOther;
@@ -59,7 +66,7 @@ namespace YaRot
         {
             S = s;
             Rot = new RotorController(S);
-            Title = "YA-ROT " + Version + " – controllo rotore e mappa azimutale";
+            Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale");
             try { Icon = new WindowIcon(Avalonia.Platform.AssetLoader.Open(new Uri("avares://YA-ROT/assets/ya-rot-256.png"))); } catch { }
             Width = S.WinW; Height = S.WinH; MinWidth = 680; MinHeight = 460;
             BuildUi();
@@ -72,6 +79,7 @@ namespace YaRot
             StatusFiles.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
             Data.Changed += () => Dispatcher.UIThread.Post(() => Map?.Rebuild());
             Sats.Changed += () => Dispatcher.UIThread.Post(FillObjects);
+            Refreshed += UpdateRelayButtons;
 
             Opened += async (_, _) =>
             {
@@ -83,6 +91,7 @@ namespace YaRot
                 if (S.ModUdp) Udp.Start(S.Udp);
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
                 if (S.AutoConnect) Rot.Connect();
+                StartRelays();
                 if (!Screenshots && S.View != "mappa") ShowStrip();
                 var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
                 timer.Tick += (_, _) => Tick();
@@ -122,7 +131,7 @@ namespace YaRot
                 btnWorld = U.Pill("Mondiale", () => SetMode("mondiale")),
                 btnConnect = U.Pill("Collega", ToggleConnect, true),
                 U.Pill("Striscia", () => { S.View = S.View == "verticale" ? "verticale" : "orizzontale"; ShowStrip(); }, false, null, "Passa alla striscia compatta"),
-                U.Pill("Impostazioni", OpenSettings));
+                U.Pill("Impostazioni", OpenSettings), U.Pill("?", () => HelpWindow.Open(S, this), false, null, "Aiuto (F1)"));
             DockPanel.SetDock(right, Dock.Right); tl.Children.Add(right);
             lblRotor = new TextBlock { FontSize = 12.5, Foreground = Pal.B(Pal.BarMuted), VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis };
             tl.Children.Add(lblRotor);
@@ -147,6 +156,7 @@ namespace YaRot
             lblAlert = new TextBlock { FontSize = 12.5, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextWrapping = TextWrapping.Wrap };
             alertBox = new Border { Background = Pal.B(Pal.Orange), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 4), Child = lblAlert, IsVisible = false };
             txtAz = U.Box("", 62, "az°"); txtEl = U.Box("", 52, "el°");
+            KeyDown -= OnKeyHelp; KeyDown += OnKeyHelp;
             txtAz.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter) GoTyped(); };
             txtEl.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter) GoTyped(); };
             elRow = U.Row(U.Lbl("El", 12.5), txtEl);
@@ -197,6 +207,24 @@ namespace YaRot
 
             // zone di puntamento
             side.Children.Add(ZonesCard());
+
+            // relè (modulo)
+            _relayButtons.Clear();
+            if (S.ModRelays)
+            {
+                var wp = new WrapPanel();
+                for (int i = 1; i <= RelayCount; i++)
+                {
+                    int ch = i;
+                    var b = new Button { Content = ch.ToString(), Width = 28, Height = 24, Padding = new Thickness(0), FontSize = 11.5, Margin = new Thickness(0, 0, 3, 3), CornerRadius = new CornerRadius(5), HorizontalContentAlignment = HorizontalAlignment.Center };
+                    b.Click += (_, _) => ToggleRelay(ch);
+                    ToolTip.SetTip(b, S.Relay.Relays[ch - 1].Name);
+                    _relayButtons.Add(b); wp.Children.Add(b);
+                }
+                lblRelay = U.Lbl("", 11.5, false, Pal.Muted);
+                side.Children.Add(U.Card("Relè", wp, lblRelay));
+                UpdateRelayButtons();
+            }
 
             // propagazione (modulo)
             if (S.ModProp)
@@ -337,6 +365,142 @@ namespace YaRot
         }
 
         public void Quit() { _quit = true; Close(); }
+        void OnKeyHelp(object s, Avalonia.Input.KeyEventArgs e) { if (e.Key == Avalonia.Input.Key.F1) HelpWindow.Open(S, this); }
+
+        /// <summary>Colori dei pulsanti dei relè (verde = acceso) e stato della scheda; lo usano anche le strisce.</summary>
+        public static void PaintRelay(Button b, bool on)
+        {
+            b.Background = Pal.B(on ? Pal.Green : Pal.Pill);
+            b.Foreground = Pal.B(on ? Pal.Rgb(255, 255, 255) : Pal.Fore);
+            b.BorderBrush = Pal.B(on ? Pal.Green : Pal.PillBorder);
+            b.BorderThickness = new Thickness(1);
+        }
+
+        public string RelayStatus => Relays == null ? "" :
+            (Relays.Online ? "● " : "○ ") + S.Relay.Type + (S.Relay.Type.Contains("USB") || S.Relay.Type == "Modbus RTU" ? " " + S.Relay.SerialPort : " " + S.Relay.Host) +
+            (Relays.Error != "" ? " · " + Relays.Error : "") + (TxBlocked ? " · " + L.T("TX bloccata: il rotore gira") : "");
+
+        void UpdateRelayButtons()
+        {
+            if (Relays == null) return;
+            for (int i = 0; i < _relayButtons.Count; i++) PaintRelay(_relayButtons[i], Relays.State[i]);
+            if (lblRelay != null) { lblRelay.Text = RelayStatus; lblRelay.Foreground = Pal.B(TxBlocked ? Pal.Red : Relays.Online ? Pal.Green : Pal.Muted); }
+        }
+
+        // ============================================================ relè
+
+        public int RelayCount => S.Relay.Channels > 8 ? 16 : 8;
+
+        void StartRelays()
+        {
+            try { Relays?.Dispose(); } catch { }
+            Relays = null;
+            if (!S.ModRelays) return;
+            Relays = new RelayBoard(S.Relay);
+            Relays.Changed += () => Dispatcher.UIThread.Post(() => Refreshed?.Invoke());
+            _ = Task.Run(async () =>
+            {
+                if (S.Relay.OffAtStart) for (int i = 1; i <= RelayCount; i++) await Relays.SetAsync(i, false);
+                await Relays.PollAsync();
+                Dispatcher.UIThread.Post(RelayAntenna);
+            });
+        }
+
+        /// <summary>Clic su un pulsante: acceso/spento; con l'interblocco si spengono gli altri relè d'antenna e di settore.</summary>
+        public void ToggleRelay(int ch)
+        {
+            if (Relays == null || ch < 1 || ch > RelayCount) return;
+            bool on = !Relays.State[ch - 1];
+            var d = S.Relay.Relays[ch - 1];
+            var list = new List<(int, bool)> { (ch, on) };
+            if (on && S.Relay.Interlock && (d.Antenna >= 0 || d.Sector != ""))
+                for (int i = 1; i <= RelayCount; i++)
+                {
+                    var o = S.Relay.Relays[i - 1];
+                    if (i != ch && (o.Antenna >= 0 || o.Sector != "") && Relays.State[i - 1]) list.Add((i, false));
+                }
+            SetRelays(list, "a mano");
+        }
+
+        void SetRelays(List<(int ch, bool on)> list, string why)
+        {
+            if (Relays == null || list.Count == 0) return;
+            var todo = list.Where(x => Relays.State[x.ch - 1] != x.on).ToList();
+            if (todo.Count == 0) return;
+            // prima si spegne, poi si accende: due antenne non restano mai accese insieme
+            todo = todo.OrderBy(x => x.on).ToList();
+            _ = Task.Run(async () => { foreach (var (ch, on) in todo) await Relays.SetAsync(ch, on); });
+            Log("relè " + string.Join(", ", todo.Select(x => $"{x.ch} {(x.on ? "ON" : "OFF")}")) + $" ({why})", false);
+        }
+
+        static bool InSector(string sec, double az)
+        {
+            var p = (sec ?? "").Replace('–', '-').Split('-');
+            if (p.Length != 2 || !U.Num(p[0]).HasValue || !U.Num(p[1]).HasValue) return false;
+            return new Sector { From = U.Num(p[0]).Value, To = U.Num(p[1]).Value }.Contains(az);
+        }
+
+        void RelayAntenna()
+        {
+            if (Relays == null) return;
+            var l = new List<(int, bool)>();
+            for (int i = 1; i <= RelayCount; i++) { var d = S.Relay.Relays[i - 1]; if (d.Antenna >= 0) l.Add((i, d.Antenna == S.ActiveAntenna)); }
+            SetRelays(l, "antenna " + S.Antenna.Name);
+        }
+
+        void RelaySectors(double az)
+        {
+            if (Relays == null) return;
+            az = Geo.Norm360(az);
+            var withSec = Enumerable.Range(1, RelayCount).Where(i => S.Relay.Relays[i - 1].Sector != "").ToList();
+            if (withSec.Count == 0 || !withSec.Any(i => InSector(S.Relay.Relays[i - 1].Sector, az))) return;
+            SetRelays(withSec.Select(i => (i, InSector(S.Relay.Relays[i - 1].Sector, az))).ToList(), $"settore {az:0}°");
+        }
+
+        void SetFreq(double mhz, string source)
+        {
+            FreqMHz = mhz;
+            string band = ((int)Math.Floor(mhz)).ToString(CultureInfo.InvariantCulture);
+            if (mhz >= 1.8 && mhz < 2) band = "1.8";
+            if (band == Band) return;
+            Band = band;
+            if (Relays == null) return;
+            var l = new List<(int, bool)>();
+            for (int i = 1; i <= RelayCount; i++)
+            {
+                var b = (S.Relay.Relays[i - 1].Bands ?? "").Split(new[] { ' ', ',', ';' }, StringSplitOptions.RemoveEmptyEntries);
+                if (b.Length > 0) l.Add((i, b.Any(x => x == band || x == ((int)Math.Floor(mhz)).ToString(CultureInfo.InvariantCulture))));
+            }
+            SetRelays(l, $"banda {band} MHz da {source}");
+        }
+
+        /// <summary>Il rotore si sta muovendo: posizione cambiata da poco o lontana dalla comandata.</summary>
+        public bool RotorMoving
+        {
+            get
+            {
+                if (!Rot.Connected) return false;
+                if ((DateTime.UtcNow - _rotMoved).TotalSeconds < 2.5) return true;
+                return Rot.CanRead && Rot.RotorAz.HasValue && Rot.CommandedRotorAz.HasValue && Math.Abs(Rot.RotorAz.Value - Rot.CommandedRotorAz.Value) > 2;
+            }
+        }
+
+        public bool TxBlocked => Relays != null && Enumerable.Range(1, RelayCount).Any(i => S.Relay.Relays[i - 1].TxBlock && Relays.State[i - 1]);
+
+        void RelayTick(DateTime now)
+        {
+            if (Rot.RotorAz.HasValue)
+            {
+                if (_lastRotAz.HasValue && Math.Abs(Rot.RotorAz.Value - _lastRotAz.Value) > 0.4) _rotMoved = now;
+                _lastRotAz = Rot.RotorAz;
+            }
+            if (Relays == null) return;
+            if ((now - _lastRelayPoll).TotalMilliseconds >= Math.Max(500, S.Relay.PollMs)) { _lastRelayPoll = now; _ = Task.Run(Relays.PollAsync); }
+            bool mv = RotorMoving;
+            var l = new List<(int, bool)>();
+            for (int i = 1; i <= RelayCount; i++) if (S.Relay.Relays[i - 1].TxBlock) l.Add((i, mv));
+            SetRelays(l, mv ? "blocco TX: il rotore gira" : "rotore fermo");
+        }
 
         void UpdateAlert()
         {
@@ -360,6 +524,9 @@ namespace YaRot
         /// </summary>
         public bool GoTarget(double target, double? el, string why)
         {
+            RelaySectors(target);
+            if (!Rot.Connected && S.ModRelays && S.Relay.SectorsWithoutRotor && S.Relay.Relays.Any(r => r.Sector != ""))
+            { Log($"→ {Geo.Norm360(target):0.0}° ({why}): antenna fissa scelta con i relè", true); return true; }
             var a = S.Antenna;
             var cand = new List<double> { Geo.Norm360(target - a.Offset) };
             if (a.Bidirectional) cand.Add(Geo.Norm360(target - a.Offset + 180));
@@ -377,6 +544,7 @@ namespace YaRot
         public void SetActiveAntenna(int i)
         {
             S.ActiveAntenna = Math.Max(0, Math.Min(S.Antennas.Count - 1, i));
+            RelayAntenna();
             if (cbAnt != null && cbAnt.SelectedIndex != S.ActiveAntenna) cbAnt.SelectedIndex = S.ActiveAntenna;
             if (cbBeam != null)
             {
@@ -612,6 +780,7 @@ namespace YaRot
 
         async void OnRemote(RemoteCommand c)
         {
+            if (c.FreqMHz > 0) { SetFreq(c.FreqMHz, c.Source); if (!c.Az.HasValue && c.Call == "" && c.Grid == "" && !c.Stop && !c.Park) return; }
             string what = c.Stop ? "STOP" : c.Park ? "park" : c.Az.HasValue ? $"az {c.Az.Value:0}°" + (c.El.HasValue ? $" el {c.El.Value:0}°" : "") : (c.Call + " " + c.Grid).Trim();
             lblRemote.Text = $"{DateTime.UtcNow:HH:mm:ss} {c.Source}: {what}";
             if (!Locator.TryParse(S.Locator, out var me)) return;
@@ -668,6 +837,7 @@ namespace YaRot
                     Dispatcher.UIThread.Post(() => { Map.Rebuild(); if (Kc2g.Status != "") Log(Kc2g.Status, false); if (Aurora.Status != "") Log(Aurora.Status, false); });
                 });
             }
+            RelayTick(now);
             UpdateAlert();
             Refreshed?.Invoke();
             string udp = Udp.Active.Count > 0 ? "UDP: " + string.Join(", ", Udp.Active) : "UDP spento";
@@ -680,7 +850,7 @@ namespace YaRot
             string line = $"{DateTime.UtcNow:HH:mm:ss} {s}";
             _log.Add(line); if (_log.Count > 500) _log.RemoveAt(0);
             if (status && lblStatus != null) lblStatus.Text = line;
-            try { File.AppendAllText(Path.Combine(AppSettings.DataDir, "registro.txt"), line + "\n"); } catch { }
+            try { File.AppendAllText(Path.Combine(AppSettings.DataDir, "registro" + Instance.Suffix + ".txt"), line + "\n"); } catch { }
         }
 
         // ============================================================ immagini per README e wiki (--schermate)
@@ -726,9 +896,27 @@ namespace YaRot
                 fr.Close();
                 var w = new SettingsWindow(S, Http, Rot, Hz, _log);
                 w.Show(this);
-                string[] names = { "stazione", "viste-moduli", "antenne", "zone", "rotore", "mappe", "limiti-orizzonte", "udp-ft8", "dati" };
-                for (int i = 0; i < names.Length; i++) { w.Tabs.SelectedIndex = i; await Shot(w, dir, $"1{i}-impostazioni-{names[i]}"); }
+                    // relè: scheda d'esempio (non c'è, quindi resta «non raggiungibile»)
+                S.ModRelays = true;
+                string[] rn = { "Yagi 144", "Dipolo 20 m", "Verticale nord", "Verticale sud", "Blocco TX", "Preamp 144", "", "" };
+                for (int i = 0; i < rn.Length; i++) S.Relay.Relays[i].Name = rn[i];
+                S.Relay.Relays[0].Antenna = 0; S.Relay.Relays[1].Antenna = 1; S.Relay.Relays[2].Sector = "300-60"; S.Relay.Relays[3].Sector = "120-240";
+                S.Relay.Relays[4].TxBlock = true; S.Relay.Relays[5].Bands = "144";
+                var w = new SettingsWindow(S, Http, Rot, Hz, _log);
+                w.Show(this);
+                string[] names = { "stazione", "viste-moduli", "antenne", "zone", "rotore", "mappe", "limiti-orizzonte", "udp-ft8", "rele", "dati" };
+                for (int i = 0; i < names.Length; i++) { w.Tabs.SelectedIndex = i; await Shot(w, dir, $"{10 + i}-impostazioni-{names[i]}"); }
                 w.Close();
+                StartRelays(); BuildUi();
+                if (Relays != null) { Relays.State[0] = true; Relays.State[2] = true; }
+                UpdateRelayButtons();
+                await Shot(this, dir, "07-rele-mappa");
+                // aiuto e manuale PDF
+                HelpWindow.Open(S, this, "Rele");
+                await Task.Delay(800);
+                var hw = Avalonia.Application.Current?.ApplicationLifetime is Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime lt ? lt.Windows.OfType<HelpWindow>().FirstOrDefault() : null;
+                if (hw != null) { await Shot(hw, dir, "08-aiuto"); hw.Close(); }
+                HelpPdf.Write(Path.Combine(dir, "YA-ROT-manuale.pdf"), HelpText.Load(L.Code));
                 // strisce compatte, con un dipolo dei 20 m a 120° sullo stesso rotore
                 S.Antennas.Add(new AntennaDef { Name = "Dipolo 20 m", Offset = 120, BeamWidth = 78, Bidirectional = true, Color = "#D97B00" });
                 Map.AntennaAz = 40; Map.Refresh();
@@ -739,6 +927,8 @@ namespace YaRot
                     var st = new StripWindow(this);
                     st.Show();
                     await Task.Delay(1500);
+                    if (Relays != null) { Relays.State[0] = true; Relays.State[2] = true; }
+                    st.UpdateNow();
                     await Shot(st, dir, "06-striscia-" + v);
                     st.CloseForSwitch();
                 }
@@ -762,6 +952,7 @@ namespace YaRot
             Udp.Stop();
             if (S.ModUdp) Udp.Start(S.Udp);
             if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
+            StartRelays();
             BuildUi();
             if (S.View == "mappa") { if (_strip != null) ShowMapWindow(false); }
             else if (_strip == null) ShowStrip();

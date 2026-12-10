@@ -19,6 +19,7 @@ namespace YaRot
         public double? Az, El;
         public bool Stop, Park;
         public string Grid = "", Call = "";
+        public double FreqMHz;   // frequenza della radio (dai programmi FT8), 0 = sconosciuta
     }
 
     public sealed class Listeners : IDisposable
@@ -156,6 +157,7 @@ namespace YaRot
         // ------------------------------------------------------------ WSJT-X / JTDX / MSHV (QDataStream big-endian)
 
         string _lastDx = "", _lastGrid = "";
+        double _lastFreq;
 
         void OnWsjt(byte[] data, IPEndPoint from, UdpClient sock, string name)
         {
@@ -167,7 +169,7 @@ namespace YaRot
             if (U32() != 0xADBCCBDA) return;
             U32(); uint type = U32(); string id = Str();
             if (type != 1) return;   // solo Status
-            p += 8;                  // frequenza
+            ulong dial = (ulong)U32() << 32 | U32();
             Str();                   // modo
             string dx = Str().Trim().ToUpperInvariant();
             Str(); Str();            // rapporto, modo TX
@@ -175,6 +177,7 @@ namespace YaRot
             p += 8;                  // Rx DF, Tx DF
             Str(); Str();            // DE call, DE grid
             string grid = p < data.Length ? Str().Trim().ToUpperInvariant() : "";
+            if (dial > 0 && Math.Abs(dial / 1e6 - _lastFreq) > 0.0005) { _lastFreq = dial / 1e6; Command?.Invoke(new RemoteCommand { Source = string.IsNullOrEmpty(id) ? "WSJT-X" : id, FreqMHz = _lastFreq }); }
             if (dx == _lastDx && grid == _lastGrid) return;
             _lastDx = dx; _lastGrid = grid;
             if (dx == "") return;
@@ -190,6 +193,7 @@ namespace YaRot
     public sealed class StatusFileWatcher
     {
         readonly Dictionary<string, (DateTime t, string dx, string grid)> _seen = new Dictionary<string, (DateTime, string, string)>();
+        readonly Dictionary<string, double> _freq = new Dictionary<string, double>();
         public event Action<RemoteCommand> Command;
 
         public static IEnumerable<string> DefaultCandidates()
@@ -217,6 +221,11 @@ namespace YaRot
                     string dx = p.Length > 2 ? p[2].Trim().ToUpperInvariant() : "";
                     string grid = p.Length > 5 ? p[5].Trim().ToUpperInvariant() : "";
                     if (grid == "N/A") grid = "";
+                    if (p.Length > 0 && double.TryParse(p[0].Trim(), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double mhz) && mhz > 0)
+                    {
+                        if (!_freq.TryGetValue(f, out double of) || Math.Abs(of - mhz) > 0.0005)
+                        { _freq[f] = mhz; Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), FreqMHz = mhz }); }
+                    }
                     bool first = !_seen.ContainsKey(f);
                     bool changed = !first && (old.dx != dx || old.grid != grid);
                     _seen[f] = (t, dx, grid);

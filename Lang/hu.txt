@@ -1,0 +1,156 @@
+# YA-ROT — hu — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Súgó
+Cerca	Keresés
+Esporta PDF	PDF exportálása
+manuale	kézikönyv
+Manuale d'uso	Felhasználói kézikönyv
+Indice	Tartalom
+controllo rotore e mappa azimutale	forgatóvezérlés és azimutális térkép
+Continentale	Kontinentális
+Mondiale	Világ
+Collega	Csatlakozás
+Striscia	Sáv
+Impostazioni	Beállítások
+Vai	Mehet
+Park	Parkolás
+Antenna	Antenna
+Antenne sul rotore	Antennák a forgatón
+Punta con	Irányítás antennával
+Lobo	Nyaláb
+mostra	mutat
+Cerca una stazione	Állomás keresése
+Ruota	Forgatás
+Lungo	Hosszú
+Salva	Mentés
+Insegui con il rotore	Követés a forgatóval
+Inseguimento	Követés
+Da altri programmi	Más programokból
+Accetta i comandi (UDP, AirScout, FT8)	Parancsok fogadása (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Forgatás az FT8 programokban választott állomás felé
+Relè	Relék
+Propagazione	Terjedés
+Ovale aurorale NOAA (OVATION)	NOAA sarki fény ovális (OVATION)
+Sole e Luna	Nap és Hold
+linea grigia	szürke vonal
+Sole/Luna	Nap/Hold
+Zone di puntamento	Irányzónák
+Passa alla striscia compatta	Váltás a kompakt sávra
+Aiuto (F1)	Súgó (F1)
+nominativo o locatore	hívójel vagy lokátor
+percorso lungo	hosszú út
+Percorso lungo: azimut opposto	Hosszú út: ellentétes azimut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Hívójel és lokátor mentése a CALL3.TXT-be (kézi bejegyzések)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Pályaelemek (CelesTrak) és frekvenciák (SatNOGS) újratöltése
+impostazioni	beállítások
+Stazione	Állomás
+Viste e moduli	Nézetek és modulok
+Antenne	Antennák
+Zone	Zónák
+Rotore	Forgató
+Mappe	Térképek
+Limiti e orizzonte	Korlátok és horizont
+UDP e FT8	UDP és FT8
+Dati	Adatok
+Registro	Napló
+Annulla	Mégse
+Collega il rotore all'avvio	Forgató csatlakoztatása induláskor
+Nominativo	Hívójel
+Antenna s.l.m. a mano (m)	Antenna tengerszint felett kézzel (m)
+Frequenza di lavoro (MHz)	Munkafrekvencia (MHz)
+Tema	Téma
+Lingua	Nyelv
+Scrivi la distanza in km nell'orologio	Távolság km-ben az órán
+Vista all'avvio	Nézet induláskor
+Vista	Nézet
+Striscia orizzontale sul bordo	Vízszintes sáv a szélen
+Striscia verticale sul bordo	Függőleges sáv a szélen
+Orologio: raggio della mappa (km)	Óra: térkép sugara (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Műholdak (CelesTrak TLE, SatNOGS frekvenciák)
+Luna, Sole e radiosorgenti	Hold, Nap és rádióforrások
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Terjedés: KC2G MUF/foF2 és NOAA sarki fény ovális
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP parancsok és FT8 programok (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Horizont a terepből
+Scheda relè (KMTronic, Modbus)	Relékártya (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Modulok (ami ki van kapcsolva, nem látszik és nem tölt le semmit)
+Opacità della propagazione (%)	Terjedés átlátszatlansága (%)
+bidir.	kétir.
+lobo°	nyaláb°
+Elenco	Lista
+Il mio continente	Saját kontinens
+Il rotore ha anche l'elevazione	A forgatónak elevációja is van
+Prosistel: ID azimut / elev.	Prosistel: azimut / elev. ID
+Prosistel: moltiplicatore	Prosistel: szorzó
+Prosistel: valore di STOP	Prosistel: STOP érték
+rotctld: indirizzo e porta	rotctld: cím és port
+Porta seriale	Soros port
+Aggiorna	Frissítés
+Velocità	Sebesség
+Protocollo	Protokoll
+Lettura posizione (ms)	Pozíció lekérdezése (ms)
+Correzione azimut (°)	Azimut korrekció (°)
+Posizione di parcheggio (°)	Parkolási helyzet (°)
+Scarto per inseguire az / el (°)	Követési küszöb az / el (°)
+Scritte dei locatori	Lokátor feliratok
+Confini di stato	Országhatárok
+Meridiani e paralleli ogni 10°	Hosszúsági és szélességi körök 10°-onként
+Raggio (km)	Sugár (km)
+Cerchi di distanza ogni (km)	Távolságkörök (km-enként)
+Griglia dei locatori	Lokátorháló
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Overlap használata: 360° felett a legrövidebb fordulatot választja
+Escursione del rotore	Forgatási tartomány
+Azimut minimo / massimo (°)	Azimut minimum / maximum (°)
+Elevazione min / max (°)	Eleváció min / max (°)
+Mostra i settori sulla mappa	Szektorok megjelenítése a térképen
+Settori vietati (l'antenna non ci punta e non ci passa)	Tiltott szektorok (az antenna nem néz oda és nem halad át rajtuk)
+Mostra sulla mappa dove l'orizzonte è chiuso	A térképen jelölje, ahol a horizont zárt
+Calcola dal terreno	Számítás a terepből
+Orizzonte dal terreno (facoltativo, solo informativo)	Horizont a terepből (opcionális, csak tájékoztató)
+Chiuso oltre (° di elevazione)	Zárt felette (° eleváció)
+N1MM Logger+ (rotore)	N1MM Logger+ (forgató)
+Comandi dai programmi (porte UDP)	Parancsok programokból (UDP portok)
+Ascolta WSJT-X / JTDX / MSHV in UDP	WSJT-X / JTDX / MSHV figyelése UDP-n
+Ripeti i pacchetti verso	Csomagok továbbítása ide
+Leggi i file di stato dei programmi FT8	FT8 programok állapotfájljainak olvasása
+Gira verso la stazione scelta (doppio clic su una decodifica)	Forgatás a választott állomás felé (dupla kattintás egy dekódon)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 programok (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: cím és port
+Prova la scheda	Kártya tesztelése
+Prova in corso…	Tesztelés…
+Scheda raggiungibile	A kártya elérhető
+Nessuna risposta	Nincs válasz
+Scheda	Kártya
+Tipo	Típus
+canali	csatorna
+Indirizzo IP e porta	IP-cím és port
+Utente e password	Felhasználó és jelszó
+Porta seriale e baud	Soros port és baud
+Indirizzo Modbus	Modbus cím
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX tiltás: bekapcsolva, amíg a forgató forog (kösd az erősítő PTT-inhibit bemenetére)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Reteszelés: csak egy antenna- vagy szektorrelé be (előbb ki, aztán be)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Fix szektorantennák forgató nélkül is: az irányítás a szektor reléjét választja
+Spegni tutti i relè all'avvio	Minden relé kikapcsolása induláskor
+Relè e regole	Relék és szabályok
+Aggiorna CALL3.TXT	CALL3.TXT frissítése
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (hívójel → lokátor)
+Percorso (vuoto = Dati/CALL3.TXT)	Útvonal (üres = Dati/CALL3.TXT)
+Satelliti	Műholdak
+Elementi kepleriani (URL)	Pályaelemek (URL)
+Riscarica dopo (ore)	Újratöltés ennyi idő után (óra)
+Inseguimento: ogni (s)	Követés: (s)-onként
+Aiuto su questa pagina (F1)	Súgó ehhez az oldalhoz (F1)
+Vale dal prossimo avvio del programma	A program következő indításától érvényes
+Locatore (fino a 10 caratteri)	Lokátor (legfeljebb 10 karakter)
+Suolo al QTH	Talaj a QTH-nál
+Rileggi	Újraolvasás
+Antenna sul suolo (m)	Antenna a talaj felett (m)
+primo avvio	első indítás
+Fatto	Kész
+Più tardi	Később
+Benvenuto in YA-ROT	Üdvözöl a YA-ROT
+es. JN70CN83CL	pl. JN70CN83CL
+insegui	követ
+Mappa	Térkép
+Apre la finestra con la mappa grande	Megnyitja a nagy térképes ablakot
+Striscia orizzontale o verticale	Vízszintes vagy függőleges sáv
+Chiude YA-ROT	Bezárja a YA-ROT-ot
+TX bloccata: il rotore gira	TX tiltva: a forgató forog

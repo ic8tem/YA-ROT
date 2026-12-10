@@ -1,0 +1,76 @@
+# YA-ROT — ur — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	مدد
+Cerca	تلاش
+Esporta PDF	PDF برآمد کریں
+Manuale d'uso	صارف کی رہنمائی
+Indice	فہرست
+controllo rotore e mappa azimutale	روٹیٹر کنٹرول اور سمتی نقشہ
+Continentale	براعظمی
+Mondiale	دنیا
+Collega	جوڑیں
+Striscia	پٹی
+Impostazioni	ترتیبات
+Vai	جائیں
+Park	پارک
+Antenna	اینٹینا
+Punta con	اس سے رخ کریں
+Lobo	لوب
+Cerca una stazione	اسٹیشن تلاش کریں
+Ruota	گھمائیں
+Salva	محفوظ کریں
+Insegui con il rotore	روٹیٹر سے تعاقب
+Inseguimento	تعاقب
+Da altri programmi	دوسرے پروگراموں سے
+Relè	ریلے
+Propagazione	پھیلاؤ
+Sole e Luna	سورج اور چاند
+Zone di puntamento	سمت کے علاقے
+Passa alla striscia compatta	مختصر پٹی پر جائیں
+Aiuto (F1)	مدد (F1)
+nominativo o locatore	کال سائن یا لوکیٹر
+impostazioni	ترتیبات
+Stazione	اسٹیشن
+Viste e moduli	مناظر اور ماڈیول
+Antenne	اینٹینے
+Zone	علاقے
+Rotore	روٹیٹر
+Mappe	نقشے
+Limiti e orizzonte	حدود اور افق
+UDP e FT8	UDP اور FT8
+Dati	ڈیٹا
+Registro	لاگ
+Annulla	منسوخ
+Collega il rotore all'avvio	آغاز پر روٹیٹر جوڑیں
+Nominativo	کال سائن
+Tema	تھیم
+Lingua	زبان
+Vista	منظر
+Orizzonte dal terreno	زمین سے افق
+Elenco	فہرست
+Il mio continente	میرا براعظم
+Porta seriale	سیریل پورٹ
+Aggiorna	تازہ کریں
+Protocollo	پروٹوکول
+Prova la scheda	بورڈ جانچیں
+Prova in corso…	جانچ جاری…
+Scheda raggiungibile	بورڈ دستیاب ہے
+Nessuna risposta	کوئی جواب نہیں
+Scheda	بورڈ
+Tipo	قسم
+Spegni tutti i relè all'avvio	آغاز پر تمام ریلے بند کریں
+Relè e regole	ریلے اور قواعد
+Satelliti	سیارچے
+Aiuto su questa pagina (F1)	اس صفحے کی مدد (F1)
+Vale dal prossimo avvio del programma	اگلی بار شروع ہونے پر لاگو
+Locatore (fino a 10 caratteri)	لوکیٹر (10 حروف تک)
+Rileggi	دوبارہ پڑھیں
+Antenna sul suolo (m)	زمین سے اینٹینا (m)
+primo avvio	پہلا آغاز
+Fatto	ہو گیا
+Più tardi	بعد میں
+Benvenuto in YA-ROT	YA-ROT میں خوش آمدید
+insegui	تعاقب
+Mappa	نقشہ
+Apre la finestra con la mappa grande	بڑے نقشے والی ونڈو کھولتا ہے
+Chiude YA-ROT	YA-ROT بند کرتا ہے
+TX bloccata: il rotore gira	TX بند: روٹیٹر گھوم رہا ہے

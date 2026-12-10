@@ -1,0 +1,156 @@
+# YA-ROT — sk — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Pomocník
+Cerca	Hľadať
+Esporta PDF	Exportovať PDF
+manuale	príručka
+Manuale d'uso	Používateľská príručka
+Indice	Obsah
+controllo rotore e mappa azimutale	ovládanie rotátora a azimutálna mapa
+Continentale	Kontinentálna
+Mondiale	Svet
+Collega	Pripojiť
+Striscia	Lišta
+Impostazioni	Nastavenia
+Vai	Choď
+Park	Parkovať
+Antenna	Anténa
+Antenne sul rotore	Antény na rotátore
+Punta con	Smerovať anténou
+Lobo	Lalok
+mostra	zobraziť
+Cerca una stazione	Nájsť stanicu
+Ruota	Otočiť
+Lungo	Dlhá
+Salva	Uložiť
+Insegui con il rotore	Sledovať rotátorom
+Inseguimento	Sledovanie
+Da altri programmi	Z iných programov
+Accetta i comandi (UDP, AirScout, FT8)	Prijímať príkazy (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Otočiť k stanici vybranej v programoch FT8
+Relè	Relé
+Propagazione	Šírenie
+Ovale aurorale NOAA (OVATION)	Polárny ovál NOAA (OVATION)
+Sole e Luna	Slnko a Mesiac
+linea grigia	sivá línia
+Sole/Luna	Slnko/Mesiac
+Zone di puntamento	Smerové zóny
+Passa alla striscia compatta	Prepnúť na kompaktnú lištu
+Aiuto (F1)	Pomocník (F1)
+nominativo o locatore	značka alebo lokátor
+percorso lungo	dlhá cesta
+Percorso lungo: azimut opposto	Dlhá cesta: opačný azimut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Uložiť značku a lokátor do CALL3.TXT (ručné záznamy)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Znova stiahnuť Keplerove prvky (CelesTrak) a frekvencie (SatNOGS)
+impostazioni	nastavenia
+Stazione	Stanica
+Viste e moduli	Zobrazenia a moduly
+Antenne	Antény
+Zone	Zóny
+Rotore	Rotátor
+Mappe	Mapy
+Limiti e orizzonte	Limity a horizont
+UDP e FT8	UDP a FT8
+Dati	Dáta
+Registro	Záznam
+Annulla	Zrušiť
+Collega il rotore all'avvio	Pripojiť rotátor pri spustení
+Nominativo	Značka
+Antenna s.l.m. a mano (m)	Anténa n. m. ručne (m)
+Frequenza di lavoro (MHz)	Pracovná frekvencia (MHz)
+Tema	Téma
+Lingua	Jazyk
+Scrivi la distanza in km nell'orologio	Písať vzdialenosť v km do hodín
+Vista all'avvio	Zobrazenie pri spustení
+Vista	Zobrazenie
+Striscia orizzontale sul bordo	Vodorovná lišta pri okraji
+Striscia verticale sul bordo	Zvislá lišta pri okraji
+Orologio: raggio della mappa (km)	Hodiny: polomer mapy (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satelity (TLE CelesTrak, frekvencie SatNOGS)
+Luna, Sole e radiosorgenti	Mesiac, Slnko a rádiové zdroje
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Šírenie: MUF/foF2 z KC2G a polárny ovál NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Príkazy UDP a programy FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Horizont z terénu
+Scheda relè (KMTronic, Modbus)	Reléová doska (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moduly (čo vypnete, sa nezobrazí a nič nesťahuje)
+Opacità della propagazione (%)	Krytie šírenia (%)
+bidir.	obojsm.
+lobo°	lalok°
+Elenco	Zoznam
+Il mio continente	Môj kontinent
+Il rotore ha anche l'elevazione	Rotátor má aj eleváciu
+Prosistel: ID azimut / elev.	Prosistel: ID azimut / elev.
+Prosistel: moltiplicatore	Prosistel: násobiteľ
+Prosistel: valore di STOP	Prosistel: hodnota STOP
+rotctld: indirizzo e porta	rotctld: adresa a port
+Porta seriale	Sériový port
+Aggiorna	Aktualizovať
+Velocità	Rýchlosť
+Protocollo	Protokol
+Lettura posizione (ms)	Čítanie polohy (ms)
+Correzione azimut (°)	Korekcia azimutu (°)
+Posizione di parcheggio (°)	Parkovacia poloha (°)
+Scarto per inseguire az / el (°)	Prah sledovania az / el (°)
+Scritte dei locatori	Popisy lokátorov
+Confini di stato	Štátne hranice
+Meridiani e paralleli ogni 10°	Poludníky a rovnobežky po 10°
+Raggio (km)	Polomer (km)
+Cerchi di distanza ogni (km)	Kružnice vzdialenosti po (km)
+Griglia dei locatori	Mriežka lokátorov
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Použiť overlap: nad 360° volí najkratšie otočenie
+Escursione del rotore	Rozsah rotátora
+Azimut minimo / massimo (°)	Azimut minimum / maximum (°)
+Elevazione min / max (°)	Elevácia min / max (°)
+Mostra i settori sulla mappa	Zobraziť sektory na mape
+Settori vietati (l'antenna non ci punta e non ci passa)	Zakázané sektory (anténa tam nemieri a neprechádza nimi)
+Mostra sulla mappa dove l'orizzonte è chiuso	Zobraziť na mape, kde je horizont uzavretý
+Calcola dal terreno	Vypočítať z terénu
+Orizzonte dal terreno (facoltativo, solo informativo)	Horizont z terénu (voliteľné, len informatívne)
+Chiuso oltre (° di elevazione)	Uzavretý nad (° elevácie)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotátor)
+Comandi dai programmi (porte UDP)	Príkazy z programov (porty UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Počúvať WSJT-X / JTDX / MSHV cez UDP
+Ripeti i pacchetti verso	Preposielať pakety na
+Leggi i file di stato dei programmi FT8	Čítať stavové súbory programov FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Otočiť k vybranej stanici (dvojklik na dekódovanie)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Programy FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adresa a port
+Prova la scheda	Otestovať dosku
+Prova in corso…	Prebieha test…
+Scheda raggiungibile	Doska dostupná
+Nessuna risposta	Žiadna odpoveď
+Scheda	Doska
+Tipo	Typ
+canali	kanály
+Indirizzo IP e porta	IP adresa a port
+Utente e password	Používateľ a heslo
+Porta seriale e baud	Sériový port a baud
+Indirizzo Modbus	Adresa Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Blokovanie TX: zapnuté, keď sa rotátor otáča (pripojte na PTT-inhibit zosilňovača)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Vzájomné blokovanie: zapnuté len jedno relé antény alebo sektora (najprv vypne, potom zapne)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Pevné sektorové antény aj bez rotátora: smerovanie vyberie relé sektora
+Spegni tutti i relè all'avvio	Vypnúť všetky relé pri spustení
+Relè e regole	Relé a pravidlá
+Aggiorna CALL3.TXT	Aktualizovať CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (značka → lokátor)
+Percorso (vuoto = Dati/CALL3.TXT)	Cesta (prázdna = Dati/CALL3.TXT)
+Satelliti	Satelity
+Elementi kepleriani (URL)	Keplerove prvky (URL)
+Riscarica dopo (ore)	Znova stiahnuť po (hod.)
+Inseguimento: ogni (s)	Sledovanie: každých (s)
+Aiuto su questa pagina (F1)	Pomocník k tejto stránke (F1)
+Vale dal prossimo avvio del programma	Platí od ďalšieho spustenia programu
+Locatore (fino a 10 caratteri)	Lokátor (do 10 znakov)
+Suolo al QTH	Terén v QTH
+Rileggi	Znova načítať
+Antenna sul suolo (m)	Anténa nad zemou (m)
+primo avvio	prvé spustenie
+Fatto	Hotovo
+Più tardi	Neskôr
+Benvenuto in YA-ROT	Vitajte v YA-ROT
+es. JN70CN83CL	napr. JN70CN83CL
+insegui	sledovať
+Mappa	Mapa
+Apre la finestra con la mappa grande	Otvorí okno s veľkou mapou
+Striscia orizzontale o verticale	Vodorovná alebo zvislá lišta
+Chiude YA-ROT	Zatvorí YA-ROT
+TX bloccata: il rotore gira	TX zablokované: rotátor sa otáča

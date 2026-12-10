@@ -1,0 +1,45 @@
+# YA-ROT — pt-br — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+controllo rotore e mappa azimutale	controle do rotor e mapa azimutal
+Collega	Conectar
+Impostazioni	Configurações
+Park	Estacionar
+Ruota	Girar
+Salva	Salvar
+Insegui con il rotore	Rastrear com o rotor
+Inseguimento	Rastreamento
+Gira verso la stazione scelta nei programmi FT8	Girar para a estação escolhida nos programas FT8
+linea grigia	linha cinza
+Passa alla striscia compatta	Mudar para a barra compacta
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Salvar indicativo e locator no CALL3.TXT (entradas manuais)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Baixar novamente os elementos keplerianos (CelesTrak) e as frequências (SatNOGS)
+impostazioni	configurações
+Registro	Log
+Collega il rotore all'avvio	Conectar o rotor ao iniciar
+Antenna s.l.m. a mano (m)	Antena acima do mar, manual (m)
+Scrivi la distanza in km nell'orologio	Mostrar a distância em km no relógio
+Striscia orizzontale sul bordo	Barra horizontal na borda
+Striscia verticale sul bordo	Barra vertical na borda
+Moduli (quello che spegni non si vede e non scarica niente)	Módulos (o que você desliga não aparece e não baixa nada)
+Il mio continente	Meu continente
+Porta seriale	Porta serial
+Griglia dei locatori	Grade de locators
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Usar o overlap: acima de 360° escolhe o giro mais curto
+Calcola dal terreno	Calcular a partir do terreno
+Ripeti i pacchetti verso	Reencaminhar os pacotes para
+Leggi i file di stato dei programmi FT8	Ler os arquivos de status dos programas FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Girar para a estação escolhida (clique duplo numa decodificação)
+Prova in corso…	Testando…
+Utente e password	Usuário e senha
+Porta seriale e baud	Porta serial e baud
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Bloqueio TX: ligado enquanto o rotor gira (conecte ao PTT-inhibit do amplificador)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Intertravamento: um só relé de antena ou de setor ligado (primeiro desliga, depois liga)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Antenas fixas por setores também sem rotor: apontar escolhe o relé do setor
+Percorso (vuoto = Dati/CALL3.TXT)	Caminho (vazio = Dati/CALL3.TXT)
+Riscarica dopo (ore)	Baixar novamente após (horas)
+Inseguimento: ogni (s)	Rastreamento: a cada (s)
+Vale dal prossimo avvio del programma	Vale a partir da próxima inicialização do programa
+Rileggi	Ler novamente
+primo avvio	primeira inicialização
+Benvenuto in YA-ROT	Bem-vindo ao YA-ROT
+insegui	rastrear
+TX bloccata: il rotore gira	TX bloqueado: o rotor está girando

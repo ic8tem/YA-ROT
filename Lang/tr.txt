@@ -1,0 +1,156 @@
+# YA-ROT — tr — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Yardım
+Cerca	Ara
+Esporta PDF	PDF olarak dışa aktar
+manuale	kılavuz
+Manuale d'uso	Kullanım kılavuzu
+Indice	İçindekiler
+controllo rotore e mappa azimutale	rotor kontrolü ve azimut haritası
+Continentale	Kıtasal
+Mondiale	Dünya
+Collega	Bağlan
+Striscia	Şerit
+Impostazioni	Ayarlar
+Vai	Git
+Park	Park
+Antenna	Anten
+Antenne sul rotore	Rotordaki antenler
+Punta con	Yönlendirilen anten
+Lobo	Lob
+mostra	göster
+Cerca una stazione	İstasyon bul
+Ruota	Döndür
+Lungo	Uzun
+Salva	Kaydet
+Insegui con il rotore	Rotorla izle
+Inseguimento	İzleme
+Da altri programmi	Diğer programlardan
+Accetta i comandi (UDP, AirScout, FT8)	Komutları kabul et (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	FT8 programlarında seçilen istasyona dön
+Relè	Röleler
+Propagazione	Yayılım
+Ovale aurorale NOAA (OVATION)	NOAA kutup ışığı ovali (OVATION)
+Sole e Luna	Güneş ve Ay
+linea grigia	gri hat
+Sole/Luna	Güneş/Ay
+Zone di puntamento	Yön bölgeleri
+Passa alla striscia compatta	Kompakt şeride geç
+Aiuto (F1)	Yardım (F1)
+nominativo o locatore	çağrı işareti veya lokatör
+percorso lungo	uzun yol
+Percorso lungo: azimut opposto	Uzun yol: ters azimut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Çağrı işaretini ve lokatörü CALL3.TXT'ye kaydet (elle girişler)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Yörünge elemanlarını (CelesTrak) ve frekansları (SatNOGS) yeniden indir
+impostazioni	ayarlar
+Stazione	İstasyon
+Viste e moduli	Görünümler ve modüller
+Antenne	Antenler
+Zone	Bölgeler
+Rotore	Rotor
+Mappe	Haritalar
+Limiti e orizzonte	Sınırlar ve ufuk
+UDP e FT8	UDP ve FT8
+Dati	Veriler
+Registro	Kayıt
+Annulla	İptal
+Collega il rotore all'avvio	Başlangıçta rotoru bağla
+Nominativo	Çağrı işareti
+Antenna s.l.m. a mano (m)	Antenin deniz seviyesinden yüksekliği, elle (m)
+Frequenza di lavoro (MHz)	Çalışma frekansı (MHz)
+Tema	Tema
+Lingua	Dil
+Scrivi la distanza in km nell'orologio	Saatte mesafeyi km olarak yaz
+Vista all'avvio	Başlangıç görünümü
+Vista	Görünüm
+Striscia orizzontale sul bordo	Yatay şerit kenarı
+Striscia verticale sul bordo	Dikey şerit kenarı
+Orologio: raggio della mappa (km)	Saat: harita yarıçapı (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Uydular (CelesTrak TLE, SatNOGS frekansları)
+Luna, Sole e radiosorgenti	Ay, Güneş ve radyo kaynakları
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Yayılım: KC2G MUF/foF2 ve NOAA kutup ışığı ovali
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP komutları ve FT8 programları (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Araziden ufuk
+Scheda relè (KMTronic, Modbus)	Röle kartı (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Modüller (kapattığın görünmez ve hiçbir şey indirmez)
+Opacità della propagazione (%)	Yayılım opaklığı (%)
+bidir.	çift yön
+lobo°	lob°
+Elenco	Liste
+Il mio continente	Kıtam
+Il rotore ha anche l'elevazione	Rotorun yükseliş ekseni de var
+Prosistel: ID azimut / elev.	Prosistel: azimut / yükseliş ID
+Prosistel: moltiplicatore	Prosistel: çarpan
+Prosistel: valore di STOP	Prosistel: STOP değeri
+rotctld: indirizzo e porta	rotctld: adres ve port
+Porta seriale	Seri port
+Aggiorna	Güncelle
+Velocità	Hız
+Protocollo	Protokol
+Lettura posizione (ms)	Konum okuma (ms)
+Correzione azimut (°)	Azimut düzeltmesi (°)
+Posizione di parcheggio (°)	Park konumu (°)
+Scarto per inseguire az / el (°)	İzleme eşiği az / el (°)
+Scritte dei locatori	Lokatör etiketleri
+Confini di stato	Ülke sınırları
+Meridiani e paralleli ogni 10°	Her 10°'de meridyenler ve paraleller
+Raggio (km)	Yarıçap (km)
+Cerchi di distanza ogni (km)	Mesafe çemberleri (km'de bir)
+Griglia dei locatori	Lokatör ızgarası
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Overlap kullan: 360°'nin üzerinde en kısa dönüşü seçer
+Escursione del rotore	Rotor dönüş aralığı
+Azimut minimo / massimo (°)	Azimut en az / en çok (°)
+Elevazione min / max (°)	Yükseliş en az / en çok (°)
+Mostra i settori sulla mappa	Sektörleri haritada göster
+Settori vietati (l'antenna non ci punta e non ci passa)	Yasak sektörler (anten oraya dönmez ve içinden geçmez)
+Mostra sulla mappa dove l'orizzonte è chiuso	Ufkun kapalı olduğu yerleri haritada göster
+Calcola dal terreno	Araziden hesapla
+Orizzonte dal terreno (facoltativo, solo informativo)	Araziden ufuk (isteğe bağlı, yalnızca bilgi)
+Chiuso oltre (° di elevazione)	Şunun üzerinde kapalı (° yükseliş)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotor)
+Comandi dai programmi (porte UDP)	Programlardan komutlar (UDP portları)
+Ascolta WSJT-X / JTDX / MSHV in UDP	WSJT-X / JTDX / MSHV'yi UDP ile dinle
+Ripeti i pacchetti verso	Paketleri şuraya ilet
+Leggi i file di stato dei programmi FT8	FT8 programlarının durum dosyalarını oku
+Gira verso la stazione scelta (doppio clic su una decodifica)	Seçilen istasyona dön (bir çözümlemeye çift tıkla)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 programları (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adres ve port
+Prova la scheda	Kartı test et
+Prova in corso…	Test ediliyor…
+Scheda raggiungibile	Kart erişilebilir
+Nessuna risposta	Yanıt yok
+Scheda	Kart
+Tipo	Tür
+canali	kanal
+Indirizzo IP e porta	IP adresi ve port
+Utente e password	Kullanıcı ve parola
+Porta seriale e baud	Seri port ve baud
+Indirizzo Modbus	Modbus adresi
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX engeli: rotor dönerken açık (amplifikatörün PTT-inhibit girişine bağla)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Kilitleme: yalnızca bir anten veya sektör rölesi açık (önce kapatır, sonra açar)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Rotorsuz sabit sektör antenleri: yönlendirme sektör rölesini seçer
+Spegni tutti i relè all'avvio	Başlangıçta tüm röleleri kapat
+Relè e regole	Röleler ve kurallar
+Aggiorna CALL3.TXT	CALL3.TXT'yi güncelle
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (çağrı işareti → lokatör)
+Percorso (vuoto = Dati/CALL3.TXT)	Yol (boş = Dati/CALL3.TXT)
+Satelliti	Uydular
+Elementi kepleriani (URL)	Yörünge elemanları (URL)
+Riscarica dopo (ore)	Şu süre sonra yeniden indir (saat)
+Inseguimento: ogni (s)	İzleme: her (sn)
+Aiuto su questa pagina (F1)	Bu sayfa için yardım (F1)
+Vale dal prossimo avvio del programma	Programın bir sonraki açılışında geçerli olur
+Locatore (fino a 10 caratteri)	Lokatör (en çok 10 karakter)
+Suolo al QTH	QTH'de zemin
+Rileggi	Yeniden oku
+Antenna sul suolo (m)	Antenin yerden yüksekliği (m)
+primo avvio	ilk açılış
+Fatto	Tamam
+Più tardi	Sonra
+Benvenuto in YA-ROT	YA-ROT'a hoş geldiniz
+es. JN70CN83CL	örn. JN70CN83CL
+insegui	izle
+Mappa	Harita
+Apre la finestra con la mappa grande	Büyük haritalı pencereyi açar
+Striscia orizzontale o verticale	Yatay veya dikey şerit
+Chiude YA-ROT	YA-ROT'u kapatır
+TX bloccata: il rotore gira	TX engelli: rotor dönüyor

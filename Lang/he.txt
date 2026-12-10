@@ -1,0 +1,76 @@
+# YA-ROT — he — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	עזרה
+Cerca	חיפוש
+Esporta PDF	ייצוא PDF
+Manuale d'uso	מדריך למשתמש
+Indice	תוכן עניינים
+controllo rotore e mappa azimutale	בקרת רוטור ומפה אזימוטלית
+Continentale	יבשתית
+Mondiale	עולם
+Collega	התחבר
+Striscia	רצועה
+Impostazioni	הגדרות
+Vai	סע
+Park	חנייה
+Antenna	אנטנה
+Punta con	כוון עם
+Lobo	אונה
+Cerca una stazione	חיפוש תחנה
+Ruota	סובב
+Salva	שמור
+Insegui con il rotore	עקוב עם הרוטור
+Inseguimento	מעקב
+Da altri programmi	מתוכניות אחרות
+Relè	ממסרים
+Propagazione	התפשטות
+Sole e Luna	שמש וירח
+Zone di puntamento	אזורי כיוון
+Passa alla striscia compatta	מעבר לרצועה המקוצרת
+Aiuto (F1)	עזרה (F1)
+nominativo o locatore	אות קריאה או לוקטור
+impostazioni	הגדרות
+Stazione	תחנה
+Viste e moduli	תצוגות ומודולים
+Antenne	אנטנות
+Zone	אזורים
+Rotore	רוטור
+Mappe	מפות
+Limiti e orizzonte	גבולות ואופק
+UDP e FT8	UDP ו-FT8
+Dati	נתונים
+Registro	יומן
+Annulla	ביטול
+Collega il rotore all'avvio	חבר את הרוטור בהפעלה
+Nominativo	אות קריאה
+Tema	ערכת נושא
+Lingua	שפה
+Vista	תצוגה
+Orizzonte dal terreno	אופק מהשטח
+Elenco	רשימה
+Il mio continente	היבשת שלי
+Porta seriale	יציאה טורית
+Aggiorna	עדכן
+Protocollo	פרוטוקול
+Prova la scheda	בדוק את הלוח
+Prova in corso…	בודק…
+Scheda raggiungibile	הלוח זמין
+Nessuna risposta	אין תשובה
+Scheda	לוח
+Tipo	סוג
+Spegni tutti i relè all'avvio	כבה את כל הממסרים בהפעלה
+Relè e regole	ממסרים וכללים
+Satelliti	לוויינים
+Aiuto su questa pagina (F1)	עזרה לדף זה (F1)
+Vale dal prossimo avvio del programma	תקף מההפעלה הבאה
+Locatore (fino a 10 caratteri)	לוקטור (עד 10 תווים)
+Rileggi	קרא שוב
+Antenna sul suolo (m)	אנטנה מעל הקרקע (מ')
+primo avvio	הפעלה ראשונה
+Fatto	סיום
+Più tardi	מאוחר יותר
+Benvenuto in YA-ROT	ברוכים הבאים ל-YA-ROT
+insegui	עקוב
+Mappa	מפה
+Apre la finestra con la mappa grande	פותח את החלון עם המפה הגדולה
+Chiude YA-ROT	סוגר את YA-ROT
+TX bloccata: il rotore gira	שידור חסום: הרוטור מסתובב

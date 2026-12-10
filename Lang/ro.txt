@@ -1,0 +1,156 @@
+# YA-ROT — ro — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Ajutor
+Cerca	Căutare
+Esporta PDF	Exportă PDF
+manuale	manual
+Manuale d'uso	Manual de utilizare
+Indice	Cuprins
+controllo rotore e mappa azimutale	controlul rotorului și hartă azimutală
+Continentale	Continentală
+Mondiale	Mondială
+Collega	Conectează
+Striscia	Bandă
+Impostazioni	Setări
+Vai	Mergi
+Park	Parcare
+Antenna	Antenă
+Antenne sul rotore	Antene pe rotor
+Punta con	Orientează cu
+Lobo	Lob
+mostra	arată
+Cerca una stazione	Caută o stație
+Ruota	Rotește
+Lungo	Lung
+Salva	Salvează
+Insegui con il rotore	Urmărește cu rotorul
+Inseguimento	Urmărire
+Da altri programmi	Din alte programe
+Accetta i comandi (UDP, AirScout, FT8)	Acceptă comenzi (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Rotește spre stația aleasă în programele FT8
+Relè	Relee
+Propagazione	Propagare
+Ovale aurorale NOAA (OVATION)	Ovalul auroral NOAA (OVATION)
+Sole e Luna	Soare și Lună
+linea grigia	linia gri
+Sole/Luna	Soare/Lună
+Zone di puntamento	Zone de orientare
+Passa alla striscia compatta	Treci la banda compactă
+Aiuto (F1)	Ajutor (F1)
+nominativo o locatore	indicativ sau locator
+percorso lungo	drum lung
+Percorso lungo: azimut opposto	Drum lung: azimut opus
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Salvează indicativul și locatorul în CALL3.TXT (intrări manuale)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Descarcă din nou elementele kepleriene (CelesTrak) și frecvențele (SatNOGS)
+impostazioni	setări
+Stazione	Stație
+Viste e moduli	Vizualizări și module
+Antenne	Antene
+Zone	Zone
+Rotore	Rotor
+Mappe	Hărți
+Limiti e orizzonte	Limite și orizont
+UDP e FT8	UDP și FT8
+Dati	Date
+Registro	Jurnal
+Annulla	Anulează
+Collega il rotore all'avvio	Conectează rotorul la pornire
+Nominativo	Indicativ
+Antenna s.l.m. a mano (m)	Antenă deasupra mării manual (m)
+Frequenza di lavoro (MHz)	Frecvența de lucru (MHz)
+Tema	Temă
+Lingua	Limbă
+Scrivi la distanza in km nell'orologio	Scrie distanța în km în ceas
+Vista all'avvio	Vizualizare la pornire
+Vista	Vizualizare
+Striscia orizzontale sul bordo	Bandă orizontală pe margine
+Striscia verticale sul bordo	Bandă verticală pe margine
+Orologio: raggio della mappa (km)	Ceas: raza hărții (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Sateliți (TLE CelesTrak, frecvențe SatNOGS)
+Luna, Sole e radiosorgenti	Lună, Soare și radiosurse
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Propagare: MUF/foF2 de la KC2G și ovalul auroral NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Comenzi UDP și programe FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Orizont din teren
+Scheda relè (KMTronic, Modbus)	Placă de relee (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Module (ce oprești nu se vede și nu descarcă nimic)
+Opacità della propagazione (%)	Opacitatea propagării (%)
+bidir.	bidir.
+lobo°	lob°
+Elenco	Listă
+Il mio continente	Continentul meu
+Il rotore ha anche l'elevazione	Rotorul are și elevație
+Prosistel: ID azimut / elev.	Prosistel: ID azimut / elev.
+Prosistel: moltiplicatore	Prosistel: multiplicator
+Prosistel: valore di STOP	Prosistel: valoare STOP
+rotctld: indirizzo e porta	rotctld: adresă și port
+Porta seriale	Port serial
+Aggiorna	Actualizează
+Velocità	Viteză
+Protocollo	Protocol
+Lettura posizione (ms)	Citirea poziției (ms)
+Correzione azimut (°)	Corecție azimut (°)
+Posizione di parcheggio (°)	Poziție de parcare (°)
+Scarto per inseguire az / el (°)	Prag de urmărire az / el (°)
+Scritte dei locatori	Etichete locator
+Confini di stato	Granițe
+Meridiani e paralleli ogni 10°	Meridiane și paralele la fiecare 10°
+Raggio (km)	Rază (km)
+Cerchi di distanza ogni (km)	Cercuri de distanță la fiecare (km)
+Griglia dei locatori	Grila locatorilor
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Folosește overlap: peste 360° alege rotirea cea mai scurtă
+Escursione del rotore	Cursa rotorului
+Azimut minimo / massimo (°)	Azimut minim / maxim (°)
+Elevazione min / max (°)	Elevație min / max (°)
+Mostra i settori sulla mappa	Arată sectoarele pe hartă
+Settori vietati (l'antenna non ci punta e non ci passa)	Sectoare interzise (antena nu se orientează acolo și nu trece prin ele)
+Mostra sulla mappa dove l'orizzonte è chiuso	Arată pe hartă unde orizontul este închis
+Calcola dal terreno	Calculează din teren
+Orizzonte dal terreno (facoltativo, solo informativo)	Orizont din teren (opțional, doar informativ)
+Chiuso oltre (° di elevazione)	Închis peste (° elevație)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotor)
+Comandi dai programmi (porte UDP)	Comenzi de la programe (porturi UDP)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Ascultă WSJT-X / JTDX / MSHV prin UDP
+Ripeti i pacchetti verso	Retransmite pachetele către
+Leggi i file di stato dei programmi FT8	Citește fișierele de stare ale programelor FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Rotește spre stația aleasă (dublu clic pe o decodare)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Programe FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adresă și port
+Prova la scheda	Testează placa
+Prova in corso…	Test în curs…
+Scheda raggiungibile	Placă accesibilă
+Nessuna risposta	Niciun răspuns
+Scheda	Placă
+Tipo	Tip
+canali	canale
+Indirizzo IP e porta	Adresă IP și port
+Utente e password	Utilizator și parolă
+Porta seriale e baud	Port serial și baud
+Indirizzo Modbus	Adresă Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Blocare TX: pornit cât timp rotorul se rotește (leagă-l la PTT-inhibit al amplificatorului)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Interblocare: un singur releu de antenă sau sector pornit (întâi oprește, apoi pornește)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Antene fixe pe sectoare și fără rotor: orientarea alege releul sectorului
+Spegni tutti i relè all'avvio	Oprește toate releele la pornire
+Relè e regole	Relee și reguli
+Aggiorna CALL3.TXT	Actualizează CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (indicativ → locator)
+Percorso (vuoto = Dati/CALL3.TXT)	Cale (gol = Dati/CALL3.TXT)
+Satelliti	Sateliți
+Elementi kepleriani (URL)	Elemente kepleriene (URL)
+Riscarica dopo (ore)	Descarcă din nou după (ore)
+Inseguimento: ogni (s)	Urmărire: la fiecare (s)
+Aiuto su questa pagina (F1)	Ajutor pentru această pagină (F1)
+Vale dal prossimo avvio del programma	Se aplică la următoarea pornire a programului
+Locatore (fino a 10 caratteri)	Locator (până la 10 caractere)
+Suolo al QTH	Solul la QTH
+Rileggi	Citește din nou
+Antenna sul suolo (m)	Antenă deasupra solului (m)
+primo avvio	prima pornire
+Fatto	Gata
+Più tardi	Mai târziu
+Benvenuto in YA-ROT	Bun venit în YA-ROT
+es. JN70CN83CL	ex. JN70CN83CL
+insegui	urmărește
+Mappa	Hartă
+Apre la finestra con la mappa grande	Deschide fereastra cu harta mare
+Striscia orizzontale o verticale	Bandă orizontală sau verticală
+Chiude YA-ROT	Închide YA-ROT
+TX bloccata: il rotore gira	TX blocat: rotorul se rotește

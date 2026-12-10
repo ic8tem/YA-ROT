@@ -1,0 +1,156 @@
+# YA-ROT — ko — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	도움말
+Cerca	검색
+Esporta PDF	PDF로 내보내기
+manuale	설명서
+Manuale d'uso	사용 설명서
+Indice	목차
+controllo rotore e mappa azimutale	로테이터 제어와 방위 지도
+Continentale	대륙
+Mondiale	세계
+Collega	연결
+Striscia	스트립
+Impostazioni	설정
+Vai	이동
+Park	주차
+Antenna	안테나
+Antenne sul rotore	로테이터의 안테나
+Punta con	조준 안테나
+Lobo	빔
+mostra	표시
+Cerca una stazione	국 찾기
+Ruota	회전
+Lungo	롱
+Salva	저장
+Insegui con il rotore	로테이터로 추적
+Inseguimento	추적
+Da altri programmi	다른 프로그램에서
+Accetta i comandi (UDP, AirScout, FT8)	명령 수락 (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	FT8 프로그램에서 고른 국으로 회전
+Relè	릴레이
+Propagazione	전파
+Ovale aurorale NOAA (OVATION)	NOAA 오로라 타원 (OVATION)
+Sole e Luna	태양과 달
+linea grigia	그레이 라인
+Sole/Luna	태양/달
+Zone di puntamento	방향 구역
+Passa alla striscia compatta	컴팩트 스트립으로 전환
+Aiuto (F1)	도움말 (F1)
+nominativo o locatore	콜사인 또는 로케이터
+percorso lungo	롱 패스
+Percorso lungo: azimut opposto	롱 패스: 반대 방위
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	콜사인과 로케이터를 CALL3.TXT에 저장 (수동 항목)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	궤도 요소 (CelesTrak)와 주파수 (SatNOGS) 다시 받기
+impostazioni	설정
+Stazione	국
+Viste e moduli	보기와 모듈
+Antenne	안테나
+Zone	구역
+Rotore	로테이터
+Mappe	지도
+Limiti e orizzonte	한계와 지평선
+UDP e FT8	UDP와 FT8
+Dati	데이터
+Registro	기록
+Annulla	취소
+Collega il rotore all'avvio	시작할 때 로테이터 연결
+Nominativo	콜사인
+Antenna s.l.m. a mano (m)	안테나 해발 수동 (m)
+Frequenza di lavoro (MHz)	운용 주파수 (MHz)
+Tema	테마
+Lingua	언어
+Scrivi la distanza in km nell'orologio	시계에 거리 (km) 표시
+Vista all'avvio	시작 시 보기
+Vista	보기
+Striscia orizzontale sul bordo	가로 스트립 위치
+Striscia verticale sul bordo	세로 스트립 위치
+Orologio: raggio della mappa (km)	시계: 지도 반경 (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	위성 (CelesTrak TLE, SatNOGS 주파수)
+Luna, Sole e radiosorgenti	달, 태양, 전파원
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	전파: KC2G MUF/foF2와 NOAA 오로라 타원
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP 명령과 FT8 프로그램 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	지형 지평선
+Scheda relè (KMTronic, Modbus)	릴레이 보드 (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	모듈 (끈 것은 보이지 않고 아무것도 받지 않습니다)
+Opacità della propagazione (%)	전파 불투명도 (%)
+bidir.	양방향
+lobo°	빔°
+Elenco	목록
+Il mio continente	내 대륙
+Il rotore ha anche l'elevazione	로테이터에 앙각도 있음
+Prosistel: ID azimut / elev.	Prosistel: 방위 / 앙각 ID
+Prosistel: moltiplicatore	Prosistel: 배수
+Prosistel: valore di STOP	Prosistel: STOP 값
+rotctld: indirizzo e porta	rotctld: 주소와 포트
+Porta seriale	직렬 포트
+Aggiorna	업데이트
+Velocità	속도
+Protocollo	프로토콜
+Lettura posizione (ms)	위치 읽기 (ms)
+Correzione azimut (°)	방위 보정 (°)
+Posizione di parcheggio (°)	주차 위치 (°)
+Scarto per inseguire az / el (°)	추적 임계값 방위 / 앙각 (°)
+Scritte dei locatori	로케이터 이름
+Confini di stato	국경
+Meridiani e paralleli ogni 10°	10°마다 경선과 위선
+Raggio (km)	반경 (km)
+Cerchi di distanza ogni (km)	거리 원 간격 (km)
+Griglia dei locatori	로케이터 격자
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	오버랩 사용: 360°를 넘으면 가장 짧은 회전 선택
+Escursione del rotore	로테이터 회전 범위
+Azimut minimo / massimo (°)	방위 최소 / 최대 (°)
+Elevazione min / max (°)	앙각 최소 / 최대 (°)
+Mostra i settori sulla mappa	지도에 구역 표시
+Settori vietati (l'antenna non ci punta e non ci passa)	금지 구역 (안테나가 향하지도 지나가지도 않음)
+Mostra sulla mappa dove l'orizzonte è chiuso	지평선이 막힌 곳을 지도에 표시
+Calcola dal terreno	지형으로 계산
+Orizzonte dal terreno (facoltativo, solo informativo)	지형 지평선 (선택, 참고용)
+Chiuso oltre (° di elevazione)	막힘 기준 (앙각 °)
+N1MM Logger+ (rotore)	N1MM Logger+ (로테이터)
+Comandi dai programmi (porte UDP)	프로그램의 명령 (UDP 포트)
+Ascolta WSJT-X / JTDX / MSHV in UDP	UDP로 WSJT-X / JTDX / MSHV 수신
+Ripeti i pacchetti verso	패킷 전달 대상
+Leggi i file di stato dei programmi FT8	FT8 프로그램의 상태 파일 읽기
+Gira verso la stazione scelta (doppio clic su una decodifica)	고른 국으로 회전 (디코드 더블 클릭)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 프로그램 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: 주소와 포트
+Prova la scheda	보드 테스트
+Prova in corso…	테스트 중…
+Scheda raggiungibile	보드 연결됨
+Nessuna risposta	응답 없음
+Scheda	보드
+Tipo	종류
+canali	채널
+Indirizzo IP e porta	IP 주소와 포트
+Utente e password	사용자와 비밀번호
+Porta seriale e baud	직렬 포트와 보드레이트
+Indirizzo Modbus	Modbus 주소
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX 금지: 로테이터 회전 중 켜짐 (앰프의 PTT 금지 입력에 연결)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	인터록: 안테나/구역 릴레이는 하나만 켜짐 (먼저 끄고 켬)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	로테이터 없이도 고정 구역 안테나: 조준하면 구역 릴레이 선택
+Spegni tutti i relè all'avvio	시작할 때 모든 릴레이 끄기
+Relè e regole	릴레이와 규칙
+Aggiorna CALL3.TXT	CALL3.TXT 업데이트
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (콜사인 → 로케이터)
+Percorso (vuoto = Dati/CALL3.TXT)	경로 (비움 = Dati/CALL3.TXT)
+Satelliti	위성
+Elementi kepleriani (URL)	궤도 요소 (URL)
+Riscarica dopo (ore)	다시 받기 간격 (시간)
+Inseguimento: ogni (s)	추적: 간격 (초)
+Aiuto su questa pagina (F1)	이 페이지 도움말 (F1)
+Vale dal prossimo avvio del programma	다음 실행부터 적용
+Locatore (fino a 10 caratteri)	로케이터 (최대 10자)
+Suolo al QTH	QTH 지면
+Rileggi	다시 읽기
+Antenna sul suolo (m)	지상 안테나 높이 (m)
+primo avvio	첫 실행
+Fatto	완료
+Più tardi	나중에
+Benvenuto in YA-ROT	YA-ROT에 오신 것을 환영합니다
+es. JN70CN83CL	예: JN70CN83CL
+insegui	추적
+Mappa	지도
+Apre la finestra con la mappa grande	큰 지도 창 열기
+Striscia orizzontale o verticale	가로 또는 세로 스트립
+Chiude YA-ROT	YA-ROT 닫기
+TX bloccata: il rotore gira	TX 금지: 로테이터 회전 중

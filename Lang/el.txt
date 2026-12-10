@@ -1,0 +1,76 @@
+# YA-ROT — el — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Βοήθεια
+Cerca	Αναζήτηση
+Esporta PDF	Εξαγωγή PDF
+Manuale d'uso	Εγχειρίδιο χρήσης
+Indice	Περιεχόμενα
+controllo rotore e mappa azimutale	έλεγχος ρότορα και αζιμουθιακός χάρτης
+Continentale	Ηπειρωτικός
+Mondiale	Κόσμος
+Collega	Σύνδεση
+Striscia	Λωρίδα
+Impostazioni	Ρυθμίσεις
+Vai	Πήγαινε
+Park	Στάθμευση
+Antenna	Κεραία
+Punta con	Στόχευση με
+Lobo	Λοβός
+Cerca una stazione	Εύρεση σταθμού
+Ruota	Περιστροφή
+Salva	Αποθήκευση
+Insegui con il rotore	Παρακολούθηση με τον ρότορα
+Inseguimento	Παρακολούθηση
+Da altri programmi	Από άλλα προγράμματα
+Relè	Ρελέ
+Propagazione	Διάδοση
+Sole e Luna	Ήλιος και Σελήνη
+Zone di puntamento	Ζώνες στόχευσης
+Passa alla striscia compatta	Μετάβαση στη συμπαγή λωρίδα
+Aiuto (F1)	Βοήθεια (F1)
+nominativo o locatore	διακριτικό ή locator
+impostazioni	ρυθμίσεις
+Stazione	Σταθμός
+Viste e moduli	Προβολές και ενότητες
+Antenne	Κεραίες
+Zone	Ζώνες
+Rotore	Ρότορας
+Mappe	Χάρτες
+Limiti e orizzonte	Όρια και ορίζοντας
+UDP e FT8	UDP και FT8
+Dati	Δεδομένα
+Registro	Αρχείο καταγραφής
+Annulla	Άκυρο
+Collega il rotore all'avvio	Σύνδεση ρότορα κατά την εκκίνηση
+Nominativo	Διακριτικό
+Tema	Θέμα
+Lingua	Γλώσσα
+Vista	Προβολή
+Orizzonte dal terreno	Ορίζοντας από το έδαφος
+Elenco	Λίστα
+Il mio continente	Η ήπειρός μου
+Porta seriale	Σειριακή θύρα
+Aggiorna	Ενημέρωση
+Protocollo	Πρωτόκολλο
+Prova la scheda	Δοκιμή κάρτας
+Prova in corso…	Δοκιμή σε εξέλιξη…
+Scheda raggiungibile	Η κάρτα αποκρίνεται
+Nessuna risposta	Καμία απόκριση
+Scheda	Κάρτα
+Tipo	Τύπος
+Spegni tutti i relè all'avvio	Απενεργοποίηση όλων των ρελέ κατά την εκκίνηση
+Relè e regole	Ρελέ και κανόνες
+Satelliti	Δορυφόροι
+Aiuto su questa pagina (F1)	Βοήθεια για αυτή τη σελίδα (F1)
+Vale dal prossimo avvio del programma	Ισχύει από την επόμενη εκκίνηση
+Locatore (fino a 10 caratteri)	Locator (έως 10 χαρακτήρες)
+Rileggi	Νέα ανάγνωση
+Antenna sul suolo (m)	Κεραία πάνω από το έδαφος (m)
+primo avvio	πρώτη εκκίνηση
+Fatto	Τέλος
+Più tardi	Αργότερα
+Benvenuto in YA-ROT	Καλώς ήρθατε στο YA-ROT
+insegui	παρακολούθηση
+Mappa	Χάρτης
+Apre la finestra con la mappa grande	Ανοίγει το παράθυρο με τον μεγάλο χάρτη
+Chiude YA-ROT	Κλείνει το YA-ROT
+TX bloccata: il rotore gira	TX μπλοκαρισμένο: ο ρότορας γυρίζει

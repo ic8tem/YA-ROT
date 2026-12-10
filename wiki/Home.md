@@ -19,12 +19,15 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 | ✈️ **AirScout e FT8** | Gli aerei di AirScout e le stazioni scelte in WSJT-X, JTDX, MSHV, NBMODES. → [[Altri programmi|Altri-programmi]] |
 | ⚠️ **Overlap e limiti** | Sa quanto gira il tuo rotore, ti avvisa in overlap, rispetta i settori vietati. → [[Limiti e overlap|Limiti-e-overlap]] |
 | 🌐 **Propagazione** | MUF di KC2G e ovale aurorale NOAA sulla mappa. → [[Propagazione]] |
+| 🔌 **Scheda relè** | KMTronic 8/16 relè (rete o USB) e Modbus: antenne, settori, bande, blocco TX mentre gira. → [[Scheda relè|Rele]] |
+| ❓ **Aiuto e PDF** | Il manuale è dentro il programma (F1) e si esporta in PDF. → [[Aiuto e manuale PDF|Aiuto]] |
+| 🗣️ **37 lingue** | L'interfaccia parla la tua lingua: si sceglie in Impostazioni › Stazione. |
 
 ![Mappa continentale](immagini/01-mappa-continentale.png)
 
 ## Pagine
 - [[Installazione]] · [[Primo avvio|Primo-avvio]] · [[Strisce e moduli|Strisce]]
 - [[La mappa|Mappa]] · [[Zone]] · [[Antenne]] · [[Rotori]] · [[Limiti, overlap e orizzonte|Limiti-e-overlap]]
-- [[Inseguimento]] · [[Propagazione]] · [[Altri programmi|Altri-programmi]] · [[CALL3.TXT]] · [[Dati e file|Dati-e-file]]
+- [[Inseguimento]] · [[Propagazione]] · [[Altri programmi|Altri-programmi]] · [[Scheda relè|Rele]] · [[Aiuto e manuale PDF|Aiuto]] · [[CALL3.TXT]] · [[Dati e file|Dati-e-file]]
 
 <sub>Le immagini sono schermate vere di YA-ROT, compilato e avviato su Linux da GitHub a ogni modifica.</sub>

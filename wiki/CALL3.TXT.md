@@ -2,7 +2,7 @@
 
 Il CALL3.TXT associa i nominativi ai locatori. YA-ROT lo usa nella ricerca e per le stazioni scelte nei programmi FT8.
 
-![Impostazioni, dati](immagini/18-impostazioni-dati.png)
+![Impostazioni, dati](immagini/19-impostazioni-dati.png)
 
 - **Aggiorna** scarica e unisce le stesse fonti di LIVETROPOVHF e MSHV-IC8TEM, in quest'ordine:
   1. CALL3.TXT di **WSJT-X Improved**;

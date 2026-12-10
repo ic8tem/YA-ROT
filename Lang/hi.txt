@@ -1,0 +1,76 @@
+# YA-ROT — hi — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	सहायता
+Cerca	खोजें
+Esporta PDF	PDF निर्यात करें
+Manuale d'uso	उपयोगकर्ता पुस्तिका
+Indice	विषय-सूची
+controllo rotore e mappa azimutale	रोटेटर नियंत्रण और दिगंश मानचित्र
+Continentale	महाद्वीपीय
+Mondiale	विश्व
+Collega	कनेक्ट करें
+Striscia	पट्टी
+Impostazioni	सेटिंग्स
+Vai	जाएँ
+Park	पार्क
+Antenna	एंटीना
+Punta con	इससे दिशा दें
+Lobo	लोब
+Cerca una stazione	स्टेशन खोजें
+Ruota	घुमाएँ
+Salva	सहेजें
+Insegui con il rotore	रोटेटर से ट्रैक करें
+Inseguimento	ट्रैकिंग
+Da altri programmi	अन्य प्रोग्रामों से
+Relè	रिले
+Propagazione	प्रसार
+Sole e Luna	सूर्य और चंद्रमा
+Zone di puntamento	दिशा क्षेत्र
+Passa alla striscia compatta	संक्षिप्त पट्टी पर जाएँ
+Aiuto (F1)	सहायता (F1)
+nominativo o locatore	कॉलसाइन या लोकेटर
+impostazioni	सेटिंग्स
+Stazione	स्टेशन
+Viste e moduli	दृश्य और मॉड्यूल
+Antenne	एंटीना
+Zone	क्षेत्र
+Rotore	रोटेटर
+Mappe	मानचित्र
+Limiti e orizzonte	सीमाएँ और क्षितिज
+UDP e FT8	UDP और FT8
+Dati	डेटा
+Registro	लॉग
+Annulla	रद्द करें
+Collega il rotore all'avvio	शुरू होने पर रोटेटर कनेक्ट करें
+Nominativo	कॉलसाइन
+Tema	थीम
+Lingua	भाषा
+Vista	दृश्य
+Orizzonte dal terreno	भूभाग से क्षितिज
+Elenco	सूची
+Il mio continente	मेरा महाद्वीप
+Porta seriale	सीरियल पोर्ट
+Aggiorna	अपडेट करें
+Protocollo	प्रोटोकॉल
+Prova la scheda	बोर्ड जाँचें
+Prova in corso…	जाँच जारी…
+Scheda raggiungibile	बोर्ड उपलब्ध है
+Nessuna risposta	कोई उत्तर नहीं
+Scheda	बोर्ड
+Tipo	प्रकार
+Spegni tutti i relè all'avvio	शुरू होने पर सभी रिले बंद करें
+Relè e regole	रिले और नियम
+Satelliti	उपग्रह
+Aiuto su questa pagina (F1)	इस पृष्ठ के लिए सहायता (F1)
+Vale dal prossimo avvio del programma	प्रोग्राम के अगले प्रारंभ से लागू
+Locatore (fino a 10 caratteri)	लोकेटर (10 अक्षर तक)
+Rileggi	फिर से पढ़ें
+Antenna sul suolo (m)	ज़मीन से एंटीना की ऊँचाई (m)
+primo avvio	पहली बार शुरू
+Fatto	हो गया
+Più tardi	बाद में
+Benvenuto in YA-ROT	YA-ROT में आपका स्वागत है
+insegui	ट्रैक
+Mappa	मानचित्र
+Apre la finestra con la mappa grande	बड़े मानचित्र वाली विंडो खोलता है
+Chiude YA-ROT	YA-ROT बंद करता है
+TX bloccata: il rotore gira	TX अवरुद्ध: रोटेटर घूम रहा है

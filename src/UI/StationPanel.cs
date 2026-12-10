@@ -87,7 +87,7 @@ namespace YaRot
     {
         public FirstRunWindow(AppSettings s, HttpClient http)
         {
-            Title = "YA-ROT – primo avvio";
+            Title = "YA-ROT – " + L.T("primo avvio");
             Width = 520; SizeToContent = SizeToContent.Height;
             Background = Pal.B(Pal.Back);
             WindowStartupLocation = WindowStartupLocation.CenterOwner;

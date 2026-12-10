@@ -1,0 +1,76 @@
+# YA-ROT — lt — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Pagalba
+Cerca	Ieškoti
+Esporta PDF	Eksportuoti PDF
+Manuale d'uso	Naudotojo vadovas
+Indice	Turinys
+controllo rotore e mappa azimutale	rotatoriaus valdymas ir azimutinis žemėlapis
+Continentale	Žemyninis
+Mondiale	Pasaulis
+Collega	Prijungti
+Striscia	Juosta
+Impostazioni	Nustatymai
+Vai	Eiti
+Park	Parkuoti
+Antenna	Antena
+Punta con	Nukreipti antena
+Lobo	Spindulys
+Cerca una stazione	Rasti stotį
+Ruota	Pasukti
+Salva	Išsaugoti
+Insegui con il rotore	Sekti rotatoriumi
+Inseguimento	Sekimas
+Da altri programmi	Iš kitų programų
+Relè	Relės
+Propagazione	Sklidimas
+Sole e Luna	Saulė ir Mėnulis
+Zone di puntamento	Krypčių zonos
+Passa alla striscia compatta	Pereiti į kompaktišką juostą
+Aiuto (F1)	Pagalba (F1)
+nominativo o locatore	šaukinys arba lokatorius
+impostazioni	nustatymai
+Stazione	Stotis
+Viste e moduli	Rodiniai ir moduliai
+Antenne	Antenos
+Zone	Zonos
+Rotore	Rotatorius
+Mappe	Žemėlapiai
+Limiti e orizzonte	Ribos ir horizontas
+UDP e FT8	UDP ir FT8
+Dati	Duomenys
+Registro	Žurnalas
+Annulla	Atšaukti
+Collega il rotore all'avvio	Prijungti rotatorių paleidžiant
+Nominativo	Šaukinys
+Tema	Tema
+Lingua	Kalba
+Vista	Rodinys
+Orizzonte dal terreno	Horizontas iš reljefo
+Elenco	Sąrašas
+Il mio continente	Mano žemynas
+Porta seriale	Nuoseklusis prievadas
+Aggiorna	Atnaujinti
+Protocollo	Protokolas
+Prova la scheda	Išbandyti plokštę
+Prova in corso…	Tikrinama…
+Scheda raggiungibile	Plokštė atsako
+Nessuna risposta	Nėra atsakymo
+Scheda	Plokštė
+Tipo	Tipas
+Spegni tutti i relè all'avvio	Paleidžiant išjungti visas reles
+Relè e regole	Relės ir taisyklės
+Satelliti	Palydovai
+Aiuto su questa pagina (F1)	Šio puslapio pagalba (F1)
+Vale dal prossimo avvio del programma	Galioja nuo kito paleidimo
+Locatore (fino a 10 caratteri)	Lokatorius (iki 10 simbolių)
+Rileggi	Nuskaityti iš naujo
+Antenna sul suolo (m)	Antena virš žemės (m)
+primo avvio	pirmas paleidimas
+Fatto	Atlikta
+Più tardi	Vėliau
+Benvenuto in YA-ROT	Sveiki atvykę į YA-ROT
+insegui	sekti
+Mappa	Žemėlapis
+Apre la finestra con la mappa grande	Atidaro langą su dideliu žemėlapiu
+Chiude YA-ROT	Uždaro YA-ROT
+TX bloccata: il rotore gira	TX užblokuota: rotatorius sukasi

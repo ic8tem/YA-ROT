@@ -38,6 +38,9 @@
   </ItemGroup>
   <ItemGroup>
     <AvaloniaResource Include="assets/ya-rot-256.png" />
+    <EmbeddedResource Include="Lang/*.txt" LogicalName="YaRot.Lang.%(Filename).txt" />
+    <EmbeddedResource Include="wiki/*.md" Exclude="wiki/_*.md;wiki/Home*.md" LogicalName="help.it.%(Filename).md" />
+    <EmbeddedResource Include="help/en/*.md" LogicalName="help.en.%(Filename).md" />
     <None Include="COPYING" Link="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <None Include="README.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>

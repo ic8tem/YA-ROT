@@ -14,6 +14,7 @@ namespace YaRot
             {
                 var s = AppSettings.Load();
                 Pal.Load(s.Schema);
+                L.Init(s.Language);
                 d.MainWindow = new MainWindow(s);
             }
             base.OnFrameworkInitializationCompleted();

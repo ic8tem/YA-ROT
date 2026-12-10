@@ -1,0 +1,76 @@
+# YA-ROT — bn — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	সহায়তা
+Cerca	খুঁজুন
+Esporta PDF	PDF রপ্তানি
+Manuale d'uso	ব্যবহারকারী নির্দেশিকা
+Indice	সূচিপত্র
+controllo rotore e mappa azimutale	রোটেটর নিয়ন্ত্রণ ও দিগংশ মানচিত্র
+Continentale	মহাদেশীয়
+Mondiale	বিশ্ব
+Collega	সংযোগ
+Striscia	স্ট্রিপ
+Impostazioni	সেটিংস
+Vai	যান
+Park	পার্ক
+Antenna	অ্যান্টেনা
+Punta con	যা দিয়ে লক্ষ্য করবেন
+Lobo	লোব
+Cerca una stazione	স্টেশন খুঁজুন
+Ruota	ঘোরান
+Salva	সংরক্ষণ
+Insegui con il rotore	রোটেটর দিয়ে অনুসরণ
+Inseguimento	অনুসরণ
+Da altri programmi	অন্য প্রোগ্রাম থেকে
+Relè	রিলে
+Propagazione	প্রসারণ
+Sole e Luna	সূর্য ও চাঁদ
+Zone di puntamento	দিক অঞ্চল
+Passa alla striscia compatta	সংক্ষিপ্ত স্ট্রিপে যান
+Aiuto (F1)	সহায়তা (F1)
+nominativo o locatore	কলসাইন বা লোকেটর
+impostazioni	সেটিংস
+Stazione	স্টেশন
+Viste e moduli	দৃশ্য ও মডিউল
+Antenne	অ্যান্টেনা
+Zone	অঞ্চল
+Rotore	রোটেটর
+Mappe	মানচিত্র
+Limiti e orizzonte	সীমা ও দিগন্ত
+UDP e FT8	UDP ও FT8
+Dati	ডেটা
+Registro	লগ
+Annulla	বাতিল
+Collega il rotore all'avvio	শুরুতে রোটেটর সংযোগ
+Nominativo	কলসাইন
+Tema	থিম
+Lingua	ভাষা
+Vista	দৃশ্য
+Orizzonte dal terreno	ভূখণ্ড থেকে দিগন্ত
+Elenco	তালিকা
+Il mio continente	আমার মহাদেশ
+Porta seriale	সিরিয়াল পোর্ট
+Aggiorna	হালনাগাদ
+Protocollo	প্রোটোকল
+Prova la scheda	বোর্ড পরীক্ষা
+Prova in corso…	পরীক্ষা চলছে…
+Scheda raggiungibile	বোর্ড সাড়া দিচ্ছে
+Nessuna risposta	কোনো সাড়া নেই
+Scheda	বোর্ড
+Tipo	ধরন
+Spegni tutti i relè all'avvio	শুরুতে সব রিলে বন্ধ
+Relè e regole	রিলে ও নিয়ম
+Satelliti	উপগ্রহ
+Aiuto su questa pagina (F1)	এই পৃষ্ঠার সহায়তা (F1)
+Vale dal prossimo avvio del programma	পরের বার চালু হলে কার্যকর
+Locatore (fino a 10 caratteri)	লোকেটর (১০ অক্ষর পর্যন্ত)
+Rileggi	আবার পড়ুন
+Antenna sul suolo (m)	মাটি থেকে অ্যান্টেনা (m)
+primo avvio	প্রথম চালু
+Fatto	সম্পন্ন
+Più tardi	পরে
+Benvenuto in YA-ROT	YA-ROT-এ স্বাগতম
+insegui	অনুসরণ
+Mappa	মানচিত্র
+Apre la finestra con la mappa grande	বড় মানচিত্রের উইন্ডো খোলে
+Chiude YA-ROT	YA-ROT বন্ধ করে
+TX bloccata: il rotore gira	TX আটকানো: রোটেটর ঘুরছে

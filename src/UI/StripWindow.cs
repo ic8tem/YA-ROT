@@ -22,6 +22,8 @@ namespace YaRot
         TextBox txtAz;
         ComboBox cbAnt, cbMode, cbObj, cbOther;
         CheckBox chkTrack;
+        readonly List<Button> relayBtns = new List<Button>();
+        TextBlock lblRelay;
         bool _filling;
 
         const double StripH = 108, StripW = 200;
@@ -29,7 +31,7 @@ namespace YaRot
         public StripWindow(MainWindow m)
         {
             M = m;
-            Title = "YA-ROT";
+            Title = "YA-ROT" + Instance.Tag;
             Icon = m.Icon;
             Topmost = true;
             CanResize = false;
@@ -52,13 +54,15 @@ namespace YaRot
             if (Vertical)
             {
                 Width = StripW; Height = wa.Height / k;
-                int x = S.StripEdgeV == "sinistra" ? wa.X : wa.Right - (int)Math.Round(StripW * k);
+                int off = (Instance.N - 1) * (int)Math.Round(StripW * k);   // le altre istanze si affiancano
+                int x = S.StripEdgeV == "sinistra" ? wa.X + off : wa.Right - (int)Math.Round(StripW * k) - off;
                 Position = new PixelPoint(x, wa.Y);
             }
             else
             {
                 Width = wa.Width / k; Height = StripH;
-                int y = S.StripEdgeH == "alto" ? wa.Y : wa.Bottom - (int)Math.Round(StripH * k);
+                int off = (Instance.N - 1) * (int)Math.Round(StripH * k);   // le altre istanze si impilano
+                int y = S.StripEdgeH == "alto" ? wa.Y + off : wa.Bottom - (int)Math.Round(StripH * k) - off;
                 Position = new PixelPoint(wa.X, y);
             }
         }
@@ -122,6 +126,22 @@ namespace YaRot
             lblRemote = U.Lbl("", 11, false, Pal.Muted); lblRemote.TextWrapping = TextWrapping.NoWrap; lblRemote.TextTrimming = TextTrimming.CharacterEllipsis;
             FillObj();
 
+            // relè
+            relayBtns.Clear();
+            var relWrap = new WrapPanel();
+            if (S.ModRelays)
+                for (int i = 1; i <= M.RelayCount; i++)
+                {
+                    int ch = i;
+                    var b = new Button { Content = ch.ToString(), Width = 25, Height = 22, Padding = new Thickness(0), FontSize = 11, Margin = new Thickness(0, 0, 2, 3), CornerRadius = new CornerRadius(5), HorizontalContentAlignment = HorizontalAlignment.Center };
+                    b.Click += (_, _) => M.ToggleRelay(ch);
+                    ToolTip.SetTip(b, S.Relay.Relays[ch - 1].Name);
+                    relayBtns.Add(b); relWrap.Children.Add(b);
+                }
+            lblRelay = U.Lbl("", 10.5, true, Pal.Muted); lblRelay.TextWrapping = TextWrapping.NoWrap; lblRelay.TextTrimming = TextTrimming.CharacterEllipsis;
+            var bHelp = U.Pill("?", () => HelpWindow.Open(S, this), true, null, "Aiuto (F1)");
+            KeyDown += (_, e) => { if (e.Key == Key.F1) HelpWindow.Open(S, this); };
+
             var bMap = U.Pill("Mappa", () => M.ShowMapWindow(true), false, null, "Apre la finestra con la mappa grande");
             var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
             var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
@@ -140,7 +160,7 @@ namespace YaRot
                 var head = new Border
                 {
                     Background = Pal.B(Pal.Track), Padding = new Thickness(8, 4),
-                    Child = new DockPanel { Children = { DockRight(U.Row(bEdge, bClose)), new TextBlock { Text = "YA-ROT", FontWeight = FontWeight.Bold, FontSize = 13, Foreground = Pal.B(Pal.BarFore), VerticalAlignment = VerticalAlignment.Center } } }
+                    Child = new DockPanel { Children = { DockRight(U.Row(bHelp, bEdge, bClose)), new TextBlock { Text = "YA-ROT" + Instance.Tag, FontWeight = FontWeight.Bold, FontSize = 13, Foreground = Pal.B(Pal.BarFore), VerticalAlignment = VerticalAlignment.Center } } }
                 };
                 head.PointerPressed += (_, e) => { if (e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
                 var body = new StackPanel { Spacing = 5, Margin = new Thickness(8, 6) };
@@ -150,6 +170,7 @@ namespace YaRot
                 body.Children.Add(U.Row(stop, minus, plus));
                 body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
                 body.Children.Add(U.Lbl("Zone", 11, true, Pal.Muted)); body.Children.Add(wp); body.Children.Add(cbOther);
+                if (S.ModRelays) { body.Children.Add(U.Lbl("Relè", 11, true, Pal.Muted)); body.Children.Add(relWrap); body.Children.Add(lblRelay); }
                 body.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
                 body.Children.Add(U.Row(cbMode, chkTrack)); body.Children.Add(cbObj); body.Children.Add(lblTrack); body.Children.Add(lblRemote);
                 body.Children.Add(lblRotor);
@@ -164,7 +185,7 @@ namespace YaRot
             else
             {
                 dial.Width = 100; dial.Height = 100; dial.Margin = new Thickness(4);
-                var g = new Grid { ColumnDefinitions = new ColumnDefinitions("108,150,195,*,215,112"), Margin = new Thickness(0, 0, 4, 0) };
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? "108,150,195,*,232,215,112" : "108,150,195,*,0,215,112"), Margin = new Thickness(0, 0, 4, 0) };
                 void Col(Control c, int i, bool sep = false)
                 {
                     Grid.SetColumn(c, i);
@@ -188,12 +209,19 @@ namespace YaRot
                 c4.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
                 c4.Children.Add(U.Row(cbMode, chkTrack)); c4.Children.Add(cbObj); cbObj.Width = 200;
                 c4.Children.Add(lblTrack); c4.Children.Add(lblRemote);
-                Col(c4, 4);
+                if (S.ModRelays)
+                {
+                    var cr = new StackPanel { Spacing = 2, Margin = new Thickness(8, 6, 4, 0) };
+                    cr.Children.Add(U.Lbl("Relè", 11, true, Pal.Muted)); relWrap.MaxWidth = 222; cr.Children.Add(relWrap); cr.Children.Add(lblRelay);
+                    Col(cr, 4);
+                }
+                Col(c4, 5);
                 var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
                 bMap.Width = 72; bTurn.Width = 72; bSet.Width = 104; bEdge.Width = 28; bClose.Width = 28;
                 bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3);
-                c5.Children.Add(U.Row(bMap, bEdge)); c5.Children.Add(U.Row(bTurn, bClose)); c5.Children.Add(bSet);
-                Col(c5, 5);
+                c5.Children.Add(U.Row(bMap, bHelp)); c5.Children.Add(U.Row(bTurn, bEdge)); c5.Children.Add(U.Row(bSet, bClose));
+                bSet.Width = 72; bHelp.Width = 28; bHelp.Padding = new Thickness(0, 3);
+                Col(c5, 6);
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
                 content = new Border { BorderBrush = Pal.B(Pal.Track), BorderThickness = new Thickness(0, 3, 0, 0), Child = g, Background = Pal.B(Pal.Back) };
             }
@@ -223,6 +251,7 @@ namespace YaRot
 
         // ------------------------------------------------------------ aggiornamento
 
+        public void UpdateNow() => OnRefresh();
         void OnRefresh()
         {
             if (!Dispatcher.UIThread.CheckAccess()) { Dispatcher.UIThread.Post(OnRefresh); return; }
@@ -255,6 +284,12 @@ namespace YaRot
             lblTrack.Text = tt.Split('\n')[0];
             ToolTip.SetTip(lblTrack, tt);
             lblRemote.Text = M.RemoteText;
+            if (M.Relays != null)
+            {
+                for (int i = 0; i < relayBtns.Count; i++) MainWindow.PaintRelay(relayBtns[i], M.Relays.State[i]);
+                lblRelay.Text = M.TxBlocked ? L.T("TX bloccata: il rotore gira") : M.RelayStatus;
+                lblRelay.Foreground = Pal.B(M.TxBlocked ? Pal.Red : M.Relays.Online ? Pal.Green : Pal.Muted);
+            }
         }
     }
 }

@@ -1,0 +1,156 @@
+# YA-ROT — da — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Hjælp
+Cerca	Søg
+Esporta PDF	Eksportér PDF
+manuale	manual
+Manuale d'uso	Brugervejledning
+Indice	Indhold
+controllo rotore e mappa azimutale	rotorstyring og azimutalt kort
+Continentale	Kontinentalt
+Mondiale	Verden
+Collega	Forbind
+Striscia	Bjælke
+Impostazioni	Indstillinger
+Vai	Gå
+Park	Parkér
+Antenna	Antenne
+Antenne sul rotore	Antenner på rotoren
+Punta con	Ret med
+Lobo	Lap
+mostra	vis
+Cerca una stazione	Find en station
+Ruota	Drej
+Lungo	Lang
+Salva	Gem
+Insegui con il rotore	Følg med rotoren
+Inseguimento	Følgning
+Da altri programmi	Fra andre programmer
+Accetta i comandi (UDP, AirScout, FT8)	Modtag kommandoer (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Drej mod stationen valgt i FT8-programmer
+Relè	Relæer
+Propagazione	Udbredelse
+Ovale aurorale NOAA (OVATION)	NOAA nordlysoval (OVATION)
+Sole e Luna	Sol og måne
+linea grigia	grå linje
+Sole/Luna	Sol/måne
+Zone di puntamento	Retningszoner
+Passa alla striscia compatta	Skift til den kompakte bjælke
+Aiuto (F1)	Hjælp (F1)
+nominativo o locatore	kaldesignal eller lokator
+percorso lungo	lang vej
+Percorso lungo: azimut opposto	Lang vej: modsat azimut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Gem kaldesignal og lokator i CALL3.TXT (manuelle poster)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Hent Kepler-elementer (CelesTrak) og frekvenser (SatNOGS) igen
+impostazioni	indstillinger
+Stazione	Station
+Viste e moduli	Visninger og moduler
+Antenne	Antenner
+Zone	Zoner
+Rotore	Rotor
+Mappe	Kort
+Limiti e orizzonte	Grænser og horisont
+UDP e FT8	UDP og FT8
+Dati	Data
+Registro	Log
+Annulla	Annullér
+Collega il rotore all'avvio	Forbind rotoren ved start
+Nominativo	Kaldesignal
+Antenna s.l.m. a mano (m)	Antenne o.h. manuelt (m)
+Frequenza di lavoro (MHz)	Arbejdsfrekvens (MHz)
+Tema	Tema
+Lingua	Sprog
+Scrivi la distanza in km nell'orologio	Skriv afstanden i km i uret
+Vista all'avvio	Visning ved start
+Vista	Visning
+Striscia orizzontale sul bordo	Vandret bjælke ved kanten
+Striscia verticale sul bordo	Lodret bjælke ved kanten
+Orologio: raggio della mappa (km)	Ur: kortets radius (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satellitter (CelesTrak TLE, SatNOGS-frekvenser)
+Luna, Sole e radiosorgenti	Måne, sol og radiokilder
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Udbredelse: MUF/foF2 fra KC2G og NOAA nordlysoval
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP-kommandoer og FT8-programmer (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Horisont fra terrænet
+Scheda relè (KMTronic, Modbus)	Relækort (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moduler (det der er slået fra vises ikke og henter intet)
+Opacità della propagazione (%)	Udbredelsens opacitet (%)
+bidir.	bidir.
+lobo°	lap°
+Elenco	Liste
+Il mio continente	Mit kontinent
+Il rotore ha anche l'elevazione	Rotoren har også elevation
+Prosistel: ID azimut / elev.	Prosistel: ID azimut / elev.
+Prosistel: moltiplicatore	Prosistel: multiplikator
+Prosistel: valore di STOP	Prosistel: STOP-værdi
+rotctld: indirizzo e porta	rotctld: adresse og port
+Porta seriale	Seriel port
+Aggiorna	Opdatér
+Velocità	Hastighed
+Protocollo	Protokol
+Lettura posizione (ms)	Positionsaflæsning (ms)
+Correzione azimut (°)	Azimutkorrektion (°)
+Posizione di parcheggio (°)	Parkeringsposition (°)
+Scarto per inseguire az / el (°)	Følgetærskel az / el (°)
+Scritte dei locatori	Lokatoretiketter
+Confini di stato	Landegrænser
+Meridiani e paralleli ogni 10°	Meridianer og paralleller hver 10. grad
+Raggio (km)	Radius (km)
+Cerchi di distanza ogni (km)	Afstandscirkler hver (km)
+Griglia dei locatori	Lokatorgitter
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Brug overlap: over 360° vælges den korteste drejning
+Escursione del rotore	Rotorens drejeområde
+Azimut minimo / massimo (°)	Azimut minimum / maksimum (°)
+Elevazione min / max (°)	Elevation min / maks (°)
+Mostra i settori sulla mappa	Vis sektorerne på kortet
+Settori vietati (l'antenna non ci punta e non ci passa)	Forbudte sektorer (antennen rettes ikke dertil og passerer ikke)
+Mostra sulla mappa dove l'orizzonte è chiuso	Vis på kortet hvor horisonten er lukket
+Calcola dal terreno	Beregn fra terrænet
+Orizzonte dal terreno (facoltativo, solo informativo)	Horisont fra terrænet (valgfrit, kun til information)
+Chiuso oltre (° di elevazione)	Lukket over (° elevation)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotor)
+Comandi dai programmi (porte UDP)	Kommandoer fra programmer (UDP-porte)
+Ascolta WSJT-X / JTDX / MSHV in UDP	Lyt på WSJT-X / JTDX / MSHV via UDP
+Ripeti i pacchetti verso	Videresend pakker til
+Leggi i file di stato dei programmi FT8	Læs FT8-programmernes statusfiler
+Gira verso la stazione scelta (doppio clic su una decodifica)	Drej mod valgt station (dobbeltklik på en afkodning)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8-programmer (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: adresse og port
+Prova la scheda	Test kortet
+Prova in corso…	Tester…
+Scheda raggiungibile	Kortet svarer
+Nessuna risposta	Intet svar
+Scheda	Kort
+Tipo	Type
+canali	kanaler
+Indirizzo IP e porta	IP-adresse og port
+Utente e password	Bruger og adgangskode
+Porta seriale e baud	Seriel port og baud
+Indirizzo Modbus	Modbus-adresse
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX-spærre: tændt mens rotoren drejer (forbind til forstærkerens PTT-inhibit)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Forrigling: kun ét antenne- eller sektorrelæ tændt (først fra, så til)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Faste sektorantenner også uden rotor: retning vælger sektorens relæ
+Spegni tutti i relè all'avvio	Sluk alle relæer ved start
+Relè e regole	Relæer og regler
+Aggiorna CALL3.TXT	Opdatér CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (kaldesignal → lokator)
+Percorso (vuoto = Dati/CALL3.TXT)	Sti (tom = Dati/CALL3.TXT)
+Satelliti	Satellitter
+Elementi kepleriani (URL)	Kepler-elementer (URL)
+Riscarica dopo (ore)	Hent igen efter (timer)
+Inseguimento: ogni (s)	Følgning: hvert (s)
+Aiuto su questa pagina (F1)	Hjælp til denne side (F1)
+Vale dal prossimo avvio del programma	Gælder fra næste programstart
+Locatore (fino a 10 caratteri)	Lokator (op til 10 tegn)
+Suolo al QTH	Jord ved QTH
+Rileggi	Læs igen
+Antenna sul suolo (m)	Antenne over jorden (m)
+primo avvio	første start
+Fatto	Færdig
+Più tardi	Senere
+Benvenuto in YA-ROT	Velkommen til YA-ROT
+es. JN70CN83CL	f.eks. JN70CN83CL
+insegui	følg
+Mappa	Kort
+Apre la finestra con la mappa grande	Åbner vinduet med det store kort
+Striscia orizzontale o verticale	Vandret eller lodret bjælke
+Chiude YA-ROT	Lukker YA-ROT
+TX bloccata: il rotore gira	TX spærret: rotoren drejer

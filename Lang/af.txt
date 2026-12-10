@@ -1,0 +1,76 @@
+# YA-ROT — af — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Hulp
+Cerca	Soek
+Esporta PDF	Voer PDF uit
+Manuale d'uso	Gebruikershandleiding
+Indice	Inhoud
+controllo rotore e mappa azimutale	rotorbeheer en asimutale kaart
+Continentale	Kontinentaal
+Mondiale	Wêreld
+Collega	Koppel
+Striscia	Strook
+Impostazioni	Instellings
+Vai	Gaan
+Park	Parkeer
+Antenna	Antenna
+Punta con	Rig met
+Lobo	Bundel
+Cerca una stazione	Soek 'n stasie
+Ruota	Draai
+Salva	Stoor
+Insegui con il rotore	Volg met die rotor
+Inseguimento	Volging
+Da altri programmi	Van ander programme
+Relè	Relais
+Propagazione	Voortplanting
+Sole e Luna	Son en Maan
+Zone di puntamento	Rigsones
+Passa alla striscia compatta	Skakel na die kompakte strook
+Aiuto (F1)	Hulp (F1)
+nominativo o locatore	roepsein of lokaliseerder
+impostazioni	instellings
+Stazione	Stasie
+Viste e moduli	Aansigte en modules
+Antenne	Antennas
+Zone	Sones
+Rotore	Rotor
+Mappe	Kaarte
+Limiti e orizzonte	Grense en horison
+UDP e FT8	UDP en FT8
+Dati	Data
+Registro	Logboek
+Annulla	Kanselleer
+Collega il rotore all'avvio	Koppel die rotor by aanskakel
+Nominativo	Roepsein
+Tema	Tema
+Lingua	Taal
+Vista	Aansig
+Orizzonte dal terreno	Horison uit die terrein
+Elenco	Lys
+Il mio continente	My kontinent
+Porta seriale	Seriële poort
+Aggiorna	Werk by
+Protocollo	Protokol
+Prova la scheda	Toets die kaart
+Prova in corso…	Toets…
+Scheda raggiungibile	Kaart bereikbaar
+Nessuna risposta	Geen antwoord
+Scheda	Kaart
+Tipo	Tipe
+Spegni tutti i relè all'avvio	Skakel alle relais af by aanskakel
+Relè e regole	Relais en reëls
+Satelliti	Satelliete
+Aiuto su questa pagina (F1)	Hulp vir hierdie bladsy (F1)
+Vale dal prossimo avvio del programma	Geld vanaf die volgende aanskakel
+Locatore (fino a 10 caratteri)	Lokaliseerder (tot 10 karakters)
+Rileggi	Lees weer
+Antenna sul suolo (m)	Antenna bo die grond (m)
+primo avvio	eerste aanskakel
+Fatto	Klaar
+Più tardi	Later
+Benvenuto in YA-ROT	Welkom by YA-ROT
+insegui	volg
+Mappa	Kaart
+Apre la finestra con la mappa grande	Maak die venster met die groot kaart oop
+Chiude YA-ROT	Sluit YA-ROT
+TX bloccata: il rotore gira	TX geblokkeer: rotor draai

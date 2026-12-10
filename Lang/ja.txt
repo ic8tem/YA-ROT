@@ -1,0 +1,156 @@
+# YA-ROT — ja — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	ヘルプ
+Cerca	検索
+Esporta PDF	PDF に書き出し
+manuale	マニュアル
+Manuale d'uso	ユーザーマニュアル
+Indice	目次
+controllo rotore e mappa azimutale	ローテーター制御と方位図
+Continentale	大陸
+Mondiale	世界
+Collega	接続
+Striscia	ストリップ
+Impostazioni	設定
+Vai	移動
+Park	パーク
+Antenna	アンテナ
+Antenne sul rotore	ローテーター上のアンテナ
+Punta con	向けるアンテナ
+Lobo	ビーム
+mostra	表示
+Cerca una stazione	局を検索
+Ruota	回転
+Lungo	ロング
+Salva	保存
+Insegui con il rotore	ローテーターで追尾
+Inseguimento	追尾
+Da altri programmi	他のプログラムから
+Accetta i comandi (UDP, AirScout, FT8)	コマンドを受け付ける (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	FT8 プログラムで選んだ局へ回転
+Relè	リレー
+Propagazione	伝搬
+Ovale aurorale NOAA (OVATION)	NOAA オーロラオーバル (OVATION)
+Sole e Luna	太陽と月
+linea grigia	グレイライン
+Sole/Luna	太陽/月
+Zone di puntamento	方向ゾーン
+Passa alla striscia compatta	コンパクトストリップに切り替え
+Aiuto (F1)	ヘルプ (F1)
+nominativo o locatore	コールサインまたはロケーター
+percorso lungo	ロングパス
+Percorso lungo: azimut opposto	ロングパス: 反対方位
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	コールサインとロケーターを CALL3.TXT に保存 (手動エントリ)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	軌道要素 (CelesTrak) と周波数 (SatNOGS) を再ダウンロード
+impostazioni	設定
+Stazione	局
+Viste e moduli	表示とモジュール
+Antenne	アンテナ
+Zone	ゾーン
+Rotore	ローテーター
+Mappe	地図
+Limiti e orizzonte	制限と水平線
+UDP e FT8	UDP と FT8
+Dati	データ
+Registro	ログ
+Annulla	キャンセル
+Collega il rotore all'avvio	起動時にローテーターを接続
+Nominativo	コールサイン
+Antenna s.l.m. a mano (m)	アンテナ海抜 手入力 (m)
+Frequenza di lavoro (MHz)	運用周波数 (MHz)
+Tema	テーマ
+Lingua	言語
+Scrivi la distanza in km nell'orologio	時計に距離 (km) を表示
+Vista all'avvio	起動時の表示
+Vista	表示
+Striscia orizzontale sul bordo	横ストリップの位置
+Striscia verticale sul bordo	縦ストリップの位置
+Orologio: raggio della mappa (km)	時計: 地図の半径 (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	衛星 (CelesTrak TLE, SatNOGS 周波数)
+Luna, Sole e radiosorgenti	月、太陽、電波源
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	伝搬: KC2G の MUF/foF2 と NOAA オーロラオーバル
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP コマンドと FT8 プログラム (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	地形による水平線
+Scheda relè (KMTronic, Modbus)	リレーボード (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	モジュール (オフにしたものは表示されず、何もダウンロードしません)
+Opacità della propagazione (%)	伝搬の不透明度 (%)
+bidir.	双方向
+lobo°	ビーム°
+Elenco	リスト
+Il mio continente	自分の大陸
+Il rotore ha anche l'elevazione	ローテーターに仰角もある
+Prosistel: ID azimut / elev.	Prosistel: 方位 / 仰角 ID
+Prosistel: moltiplicatore	Prosistel: 倍率
+Prosistel: valore di STOP	Prosistel: STOP 値
+rotctld: indirizzo e porta	rotctld: アドレスとポート
+Porta seriale	シリアルポート
+Aggiorna	更新
+Velocità	速度
+Protocollo	プロトコル
+Lettura posizione (ms)	位置の読み取り (ms)
+Correzione azimut (°)	方位補正 (°)
+Posizione di parcheggio (°)	パーク位置 (°)
+Scarto per inseguire az / el (°)	追尾しきい値 方位 / 仰角 (°)
+Scritte dei locatori	ロケーターのラベル
+Confini di stato	国境
+Meridiani e paralleli ogni 10°	10° ごとの経線と緯線
+Raggio (km)	半径 (km)
+Cerchi di distanza ogni (km)	距離円の間隔 (km)
+Griglia dei locatori	ロケーターグリッド
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	オーバーラップを使う: 360° を超える場合は最短の回転を選択
+Escursione del rotore	ローテーターの回転範囲
+Azimut minimo / massimo (°)	方位 最小 / 最大 (°)
+Elevazione min / max (°)	仰角 最小 / 最大 (°)
+Mostra i settori sulla mappa	地図にセクターを表示
+Settori vietati (l'antenna non ci punta e non ci passa)	禁止セクター (アンテナはそこを向かず、通過もしません)
+Mostra sulla mappa dove l'orizzonte è chiuso	水平線が閉じている所を地図に表示
+Calcola dal terreno	地形から計算
+Orizzonte dal terreno (facoltativo, solo informativo)	地形による水平線 (任意、情報のみ)
+Chiuso oltre (° di elevazione)	閉じているとみなす仰角 (°)
+N1MM Logger+ (rotore)	N1MM Logger+ (ローテーター)
+Comandi dai programmi (porte UDP)	プログラムからのコマンド (UDP ポート)
+Ascolta WSJT-X / JTDX / MSHV in UDP	WSJT-X / JTDX / MSHV を UDP で受信
+Ripeti i pacchetti verso	パケットを転送する先
+Leggi i file di stato dei programmi FT8	FT8 プログラムのステータスファイルを読む
+Gira verso la stazione scelta (doppio clic su una decodifica)	選んだ局へ回転 (デコードをダブルクリック)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 プログラム (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: アドレスとポート
+Prova la scheda	ボードをテスト
+Prova in corso…	テスト中…
+Scheda raggiungibile	ボードに接続できます
+Nessuna risposta	応答なし
+Scheda	ボード
+Tipo	種類
+canali	チャンネル
+Indirizzo IP e porta	IP アドレスとポート
+Utente e password	ユーザーとパスワード
+Porta seriale e baud	シリアルポートとボーレート
+Indirizzo Modbus	Modbus アドレス
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX 禁止: ローテーター回転中はオン (アンプの PTT 禁止入力に接続)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	インターロック: アンテナ/セクターのリレーは 1 つだけオン (先にオフ、次にオン)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	ローテーターなしでも固定セクターアンテナ: 向けるとセクターのリレーを選択
+Spegni tutti i relè all'avvio	起動時にすべてのリレーをオフ
+Relè e regole	リレーとルール
+Aggiorna CALL3.TXT	CALL3.TXT を更新
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (コールサイン → ロケーター)
+Percorso (vuoto = Dati/CALL3.TXT)	パス (空 = Dati/CALL3.TXT)
+Satelliti	衛星
+Elementi kepleriani (URL)	軌道要素 (URL)
+Riscarica dopo (ore)	再ダウンロードまで (時間)
+Inseguimento: ogni (s)	追尾: 間隔 (秒)
+Aiuto su questa pagina (F1)	このページのヘルプ (F1)
+Vale dal prossimo avvio del programma	次回の起動時から有効
+Locatore (fino a 10 caratteri)	ロケーター (最大 10 文字)
+Suolo al QTH	QTH の地面
+Rileggi	再読み込み
+Antenna sul suolo (m)	地上からのアンテナ高 (m)
+primo avvio	初回起動
+Fatto	完了
+Più tardi	後で
+Benvenuto in YA-ROT	YA-ROT へようこそ
+es. JN70CN83CL	例: JN70CN83CL
+insegui	追尾
+Mappa	地図
+Apre la finestra con la mappa grande	大きな地図のウィンドウを開く
+Striscia orizzontale o verticale	横または縦のストリップ
+Chiude YA-ROT	YA-ROT を閉じる
+TX bloccata: il rotore gira	TX 禁止中: ローテーター回転中

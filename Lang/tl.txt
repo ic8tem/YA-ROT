@@ -1,0 +1,76 @@
+# YA-ROT — tl — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Tulong
+Cerca	Maghanap
+Esporta PDF	I-export ang PDF
+Manuale d'uso	Gabay sa paggamit
+Indice	Nilalaman
+controllo rotore e mappa azimutale	kontrol ng rotator at azimuthal na mapa
+Continentale	Kontinental
+Mondiale	Mundo
+Collega	Ikonekta
+Striscia	Strip
+Impostazioni	Mga setting
+Vai	Pumunta
+Park	I-park
+Antenna	Antena
+Punta con	Ituro gamit ang
+Lobo	Lobe
+Cerca una stazione	Maghanap ng istasyon
+Ruota	Iikot
+Salva	I-save
+Insegui con il rotore	Sundan gamit ang rotator
+Inseguimento	Pagsubaybay
+Da altri programmi	Mula sa ibang mga program
+Relè	Mga relay
+Propagazione	Propagasyon
+Sole e Luna	Araw at Buwan
+Zone di puntamento	Mga zone ng direksyon
+Passa alla striscia compatta	Lumipat sa compact na strip
+Aiuto (F1)	Tulong (F1)
+nominativo o locatore	callsign o locator
+impostazioni	mga setting
+Stazione	Istasyon
+Viste e moduli	Mga view at module
+Antenne	Mga antena
+Zone	Mga zone
+Rotore	Rotator
+Mappe	Mga mapa
+Limiti e orizzonte	Mga limitasyon at abot-tanaw
+UDP e FT8	UDP at FT8
+Dati	Data
+Registro	Log
+Annulla	Kanselahin
+Collega il rotore all'avvio	Ikonekta ang rotator sa pagsisimula
+Nominativo	Callsign
+Tema	Tema
+Lingua	Wika
+Vista	View
+Orizzonte dal terreno	Abot-tanaw mula sa lupain
+Elenco	Listahan
+Il mio continente	Aking kontinente
+Porta seriale	Serial port
+Aggiorna	I-update
+Protocollo	Protocol
+Prova la scheda	Subukan ang board
+Prova in corso…	Sinusubukan…
+Scheda raggiungibile	Naaabot ang board
+Nessuna risposta	Walang sagot
+Scheda	Board
+Tipo	Uri
+Spegni tutti i relè all'avvio	Patayin ang lahat ng relay sa pagsisimula
+Relè e regole	Mga relay at panuntunan
+Satelliti	Mga satellite
+Aiuto su questa pagina (F1)	Tulong para sa pahinang ito (F1)
+Vale dal prossimo avvio del programma	Magkakabisa sa susunod na pagsisimula
+Locatore (fino a 10 caratteri)	Locator (hanggang 10 character)
+Rileggi	Basahin muli
+Antenna sul suolo (m)	Antena sa itaas ng lupa (m)
+primo avvio	unang pagsisimula
+Fatto	Tapos na
+Più tardi	Mamaya
+Benvenuto in YA-ROT	Maligayang pagdating sa YA-ROT
+insegui	sundan
+Mappa	Mapa
+Apre la finestra con la mappa grande	Binubuksan ang window na may malaking mapa
+Chiude YA-ROT	Isinasara ang YA-ROT
+TX bloccata: il rotore gira	Naka-block ang TX: umiikot ang rotator

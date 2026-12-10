@@ -1,5 +1,11 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.3.0**:
+- **scheda relè** come in PstRotator: KMTronic W8CR/W16CR (rete HTTP o UDP), KMTronic USB, Modbus RTU/TCP; relè per antenna (si commuta con «Punta con»), per settore di azimut (antenne fisse, anche senza rotore), per banda (frequenza letta da WSJT-X, JTDX, MSHV, NBMODES) e **blocco TX mentre il rotore gira**; interblocco; pulsanti dei relè nelle strisce e nella mappa;
+- **aiuto dentro il programma** (F1 e pulsanti «?»), con indice e ricerca, **esportabile in PDF A4**;
+- **interfaccia in 37 lingue** (Impostazioni › Stazione › Lingua);
+- **più istanze sullo stesso PC**: ognuna con le sue impostazioni (`--istanza N`), porte UDP diverse, strisce affiancate.
+
 **Novità della 0.2.0**:
 - **strisce compatte**, sempre in primo piano: orizzontale (108 px, in basso o in alto) o verticale (200 px, a destra o a sinistra), meno del 15% di uno schermo 1366×768; la finestra con la mappa grande diventa facoltativa;
 - **orologio azimutale cliccabile** con mappa stilizzata: un clic punta l'antenna, la rotellina cambia il raggio in km;

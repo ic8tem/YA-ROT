@@ -1,0 +1,196 @@
+# YA-ROT — en — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Help
+Cerca	Search
+Esporta PDF	Export PDF
+manuale	manual
+Manuale d'uso	User manual
+Indice	Contents
+controllo rotore e mappa azimutale	rotator control and azimuthal map
+Continentale	Continental
+Mondiale	World
+Collega	Connect
+Striscia	Strip
+Impostazioni	Settings
+Vai	Go
+Park	Park
+Antenna	Antenna
+Antenne sul rotore	Antennas on the rotator
+Punta con	Point with
+Lobo	Lobe
+mostra	show
+Cerca una stazione	Find a station
+Ruota	Turn
+Lungo	Long
+Salva	Save
+Insegui con il rotore	Track with the rotator
+Inseguimento	Tracking
+Da altri programmi	From other programs
+Accetta i comandi (UDP, AirScout, FT8)	Accept commands (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Turn towards the station chosen in FT8 programs
+Relè	Relays
+Propagazione	Propagation
+Ovale aurorale NOAA (OVATION)	NOAA auroral oval (OVATION)
+Sole e Luna	Sun and Moon
+linea grigia	grey line
+Sole/Luna	Sun/Moon
+Zone di puntamento	Pointing zones
+Passa alla striscia compatta	Switch to the compact strip
+Aiuto (F1)	Help (F1)
+az°	az°
+el°	el°
+park	park
+nominativo o locatore	callsign or locator
+percorso lungo	long path
+Percorso lungo: azimut opposto	Long path: opposite azimuth
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Save callsign and locator in CALL3.TXT (manual entries)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Download Keplerian elements (CelesTrak) and frequencies (SatNOGS) again
+impostazioni	settings
+Stazione	Station
+Viste e moduli	Views and modules
+Antenne	Antennas
+Zone	Zones
+Rotore	Rotator
+Mappe	Maps
+Limiti e orizzonte	Limits and horizon
+UDP e FT8	UDP and FT8
+Dati	Data
+Registro	Log
+Annulla	Cancel
+Collega il rotore all'avvio	Connect the rotator at start
+Nominativo	Callsign
+Antenna s.l.m. a mano (m)	Antenna ASL by hand (m)
+Frequenza di lavoro (MHz)	Working frequency (MHz)
+Tema	Theme
+Lingua	Language
+Scrivi la distanza in km nell'orologio	Write the distance in km in the clock
+Vista all'avvio	View at start
+Vista	View
+Striscia orizzontale sul bordo	Horizontal strip on edge
+Striscia verticale sul bordo	Vertical strip on edge
+Orologio: raggio della mappa (km)	Clock: map radius (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Satellites (CelesTrak TLE, SatNOGS frequencies)
+Luna, Sole e radiosorgenti	Moon, Sun and radio sources
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Propagation: KC2G MUF/foF2 and NOAA auroral oval
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP commands and FT8 programs (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Terrain horizon
+Scheda relè (KMTronic, Modbus)	Relay board (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Modules (what you switch off is not shown and downloads nothing)
+Opacità della propagazione (%)	Propagation opacity (%)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Up to 4 antennas on the same rotator. The offset is the angle by which the antenna is turned relative to the rotator direction (0…359°): a dipole mounted at 120° from the yagi has offset 120. "Point with" chooses the antenna to aim.
+bidir.	bidir.
+offset°	offset°
+lobo°	lobe°
+Elenco	List
+Il mio continente	My continent
+Il rotore ha anche l'elevazione	The rotator also has elevation
+Prosistel: ID azimut / elev.	Prosistel: azimuth / elev. ID
+Prosistel: moltiplicatore	Prosistel: multiplier
+Prosistel: valore di STOP	Prosistel: STOP value
+rotctld: indirizzo e porta	rotctld: address and port
+Porta seriale	Serial port
+Aggiorna	Update
+Velocità	Speed
+Protocollo	Protocol
+Lettura posizione (ms)	Position polling (ms)
+Correzione azimut (°)	Azimuth correction (°)
+Posizione di parcheggio (°)	Park position (°)
+Scarto per inseguire az / el (°)	Tracking threshold az / el (°)
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Two general configurations of the azimuthal map, chosen with the buttons at the top. The mouse wheel changes the radius of the continental one.
+Scritte dei locatori	Locator labels
+Confini di stato	Country borders
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	High detail (Natural Earth 1:10M, about 25 MB downloaded once)
+Meridiani e paralleli ogni 10°	Meridians and parallels every 10°
+Raggio (km)	Radius (km)
+Cerchi di distanza ogni (km)	Distance circles every (km)
+Griglia dei locatori	Locator grid
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Range from the rotator driver (as Hamlib; with rotctld it comes from the configured rotator)
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Use overlap: with a range beyond 360° it chooses the shortest turn
+Escursione del rotore	Rotator range
+Azimut minimo / massimo (°)	Minimum / maximum azimuth (°)
+Elevazione min / max (°)	Elevation min / max (°)
+Mostra i settori sulla mappa	Show sectors on the map
+Settori vietati (l'antenna non ci punta e non ci passa)	Forbidden sectors (the antenna does not point to or pass through them)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geographic degrees from…to, clockwise. A command towards a forbidden sector, or one that would cross it, is refused with a warning.
+Mostra sulla mappa dove l'orizzonte è chiuso	Show on the map where the horizon is closed
+Calcola dal terreno	Compute from terrain
+Orizzonte dal terreno (facoltativo, solo informativo)	Terrain horizon (optional, information only)
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Copernicus DEM GLO-90 (ESA) elevations via Open-Meteo, within 50 km, standard refraction. The program warns you when you point where the horizon is closed, but does not stop you from turning.
+Chiuso oltre (° di elevazione)	Closed above (° of elevation)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotator)
+Comandi dai programmi (porte UDP)	Commands from programs (UDP ports)
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: in Options › Track choose the UDP output "AirScout" or "Win-Test" and enable tracking: YA-ROT turns in azimuth even without an elevation module.
+Ascolta WSJT-X / JTDX / MSHV in UDP	Listen to WSJT-X / JTDX / MSHV over UDP
+Ripeti i pacchetti verso	Forward packets to
+Leggi i file di stato dei programmi FT8	Read the status files of FT8 programs
+Gira verso la stazione scelta (doppio clic su una decodifica)	Turn towards the chosen station (double click on a decode)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 programs (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: address and port
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	The wsjtx_status.txt files (WSJT-X, JTDX, NBMODES-IC8TEM) are found automatically in the temporary folder; for MSHV add the path of its mshv_status.txt here.
+Prova la scheda	Test the board
+Prova in corso…	Testing…
+Scheda raggiungibile	Board reachable
+Nessuna risposta	No answer
+Scheda	Board
+Tipo	Type
+canali	channels
+Indirizzo IP e porta	IP address and port
+Utente e password	User and password
+Porta seriale e baud	Serial port and baud
+Indirizzo Modbus	Modbus address
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	TX inhibit: on while the rotator turns (connect it to the amplifier PTT-inhibit)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Interlock: only one antenna or sector relay on (switches off first, then on)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Fixed sector antennas also without a rotator: pointing selects the sector relay
+Spegni tutti i relè all'avvio	Switch all relays off at start
+Relè e regole	Relays and rules
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antenna: the relay switches on when you point with that antenna. Sector: it switches on when the azimuth falls in the sector. Bands: it switches on with the frequency read from FT8 programs. TX: transmit inhibit while the rotator turns.
+Aggiorna CALL3.TXT	Update CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (callsign → locator)
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Same sources as LIVETROPOVHF and MSHV-IC8TEM: WSJT-X Improved, W7GJ EME CALL3, JTDX grid_data.bin, plus the entries of the previous file. Manual entries and the LIVETROPOVHF/NBMODES blocks stay at the top. You can use the LIVETROPOVHF CALL3.TXT by typing its path here.
+Percorso (vuoto = Dati/CALL3.TXT)	Path (empty = Dati/CALL3.TXT)
+Satelliti	Satellites
+Elementi kepleriani (URL)	Keplerian elements (URL)
+Riscarica dopo (ore)	Download again after (hours)
+Inseguimento: ogni (s)	Tracking: every (s)
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Latest messages (most recent at the top); the full log is in Dati/registro.txt.
+Aiuto su questa pagina (F1)	Help on this page (F1)
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Needed only if the ground elevation cannot be read (offline): otherwise it is ground + antenna
+Per i flussi indicativi delle radiosorgenti	For the indicative flux of radio sources
+Vale dal prossimo avvio del programma	Takes effect the next time the program starts
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	The strips take less than 15% of a 1366×768 screen and stay on top
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = whole world; also changed with the mouse wheel on the clock
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	From cty.dat (AD1C) using the callsign; without a callsign from the locator position
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimuth; for elevation B (Combi-Track) or E (separate D unit)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 for D models, 10 for the Combi-Track (tenths of a degree)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib uses 997; the driver comments mention 977 (soft stop) and 999 (fast): check your controller manual
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protocols rewritten from the Hamlib drivers; with "rotctld" any rotator supported by Hamlib can be used
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	True azimuth = read + correction (antenna mounted crooked, rotator north offset)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	While tracking (Moon, satellites, AirScout…) the rotator moves only when the error exceeds these values
+Distanza dal centro al bordo della mappa	Distance from the centre to the map edge
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Fields (JN) or squares (JN70); squares are drawn up to about 7000 km radius
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	one line per sector, for example:\n120-150 neighbour's roof\n350-10 cable
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	<PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA> messages, AZ? and EL? requests (reply on port+1): used by many loggers, trackers and SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	In AirScout: Options › Track › UDP "AirScout" (port 9872) or "Win-Test" (9871). YA-ROT tracks aircraft even without an elevation rotator
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	extra paths, one per line (e.g. the MSHV folder with mshv_status.txt)
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	To share the port with other programs use a multicast address, for example 224.0.0.1
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (network, as in PstRotator), UDP port 12345, USB 9600 baud; Modbus for generic RTU/TCP boards
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, port 80 (WEB) or 12345 (UDP); Modbus TCP: port 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Those of the board web page (factory default admin / admin)
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Default: CelesTrak "amateur" group; frequencies come from SatNOGS DB
+Locatore (fino a 10 caratteri)	Locator (up to 10 characters)
+Suolo al QTH	Ground at QTH
+Rileggi	Read again
+Antenna sul suolo (m)	Antenna above ground (m)
+primo avvio	first start
+Fatto	Done
+Più tardi	Later
+Benvenuto in YA-ROT	Welcome to YA-ROT
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Type your locator: the program reads the ground elevation at your QTH from the Copernicus DEM. Then enter how high above ground the antenna is.
+es. JN70CN83CL	e.g. JN70CN83CL
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Terrain elevation from the Copernicus DEM GLO-90 (ESA, 90 m) via Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Height of the antenna (electrical centre) above the ground
+insegui	track
+Mappa	Map
+Apre la finestra con la mappa grande	Opens the window with the large map
+Striscia orizzontale o verticale	Horizontal or vertical strip
+Chiude YA-ROT	Closes YA-ROT
+TX bloccata: il rotore gira	TX blocked: rotator turning

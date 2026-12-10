@@ -1,0 +1,156 @@
+# YA-ROT — zh — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	帮助
+Cerca	搜索
+Esporta PDF	导出 PDF
+manuale	手册
+Manuale d'uso	用户手册
+Indice	目录
+controllo rotore e mappa azimutale	转台控制与方位地图
+Continentale	洲际
+Mondiale	世界
+Collega	连接
+Striscia	条形窗
+Impostazioni	设置
+Vai	转到
+Park	停靠
+Antenna	天线
+Antenne sul rotore	转台上的天线
+Punta con	指向天线
+Lobo	波瓣
+mostra	显示
+Cerca una stazione	查找电台
+Ruota	转动
+Lungo	长路径
+Salva	保存
+Insegui con il rotore	用转台跟踪
+Inseguimento	跟踪
+Da altri programmi	来自其他程序
+Accetta i comandi (UDP, AirScout, FT8)	接受命令 (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	转向 FT8 程序中选定的电台
+Relè	继电器
+Propagazione	传播
+Ovale aurorale NOAA (OVATION)	NOAA 极光椭圆 (OVATION)
+Sole e Luna	太阳和月亮
+linea grigia	晨昏线
+Sole/Luna	太阳/月亮
+Zone di puntamento	指向区域
+Passa alla striscia compatta	切换到紧凑条形窗
+Aiuto (F1)	帮助 (F1)
+nominativo o locatore	呼号或网格
+percorso lungo	长路径
+Percorso lungo: azimut opposto	长路径：相反方位
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	将呼号和网格保存到 CALL3.TXT (手动条目)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	重新下载轨道根数 (CelesTrak) 和频率 (SatNOGS)
+impostazioni	设置
+Stazione	电台
+Viste e moduli	视图和模块
+Antenne	天线
+Zone	区域
+Rotore	转台
+Mappe	地图
+Limiti e orizzonte	限制和地平线
+UDP e FT8	UDP 和 FT8
+Dati	数据
+Registro	日志
+Annulla	取消
+Collega il rotore all'avvio	启动时连接转台
+Nominativo	呼号
+Antenna s.l.m. a mano (m)	天线海拔 手动 (米)
+Frequenza di lavoro (MHz)	工作频率 (MHz)
+Tema	主题
+Lingua	语言
+Scrivi la distanza in km nell'orologio	在时钟中显示距离 (公里)
+Vista all'avvio	启动时的视图
+Vista	视图
+Striscia orizzontale sul bordo	水平条形窗所在边缘
+Striscia verticale sul bordo	垂直条形窗所在边缘
+Orologio: raggio della mappa (km)	时钟：地图半径 (公里)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	卫星 (CelesTrak TLE, SatNOGS 频率)
+Luna, Sole e radiosorgenti	月亮、太阳和射电源
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	传播：KC2G 的 MUF/foF2 和 NOAA 极光椭圆
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	UDP 命令和 FT8 程序 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	地形地平线
+Scheda relè (KMTronic, Modbus)	继电器板 (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	模块 (关闭的模块不显示，也不下载任何内容)
+Opacità della propagazione (%)	传播图层不透明度 (%)
+bidir.	双向
+lobo°	波瓣°
+Elenco	列表
+Il mio continente	我的大洲
+Il rotore ha anche l'elevazione	转台也有仰角
+Prosistel: ID azimut / elev.	Prosistel：方位 / 仰角 ID
+Prosistel: moltiplicatore	Prosistel：倍数
+Prosistel: valore di STOP	Prosistel：STOP 值
+rotctld: indirizzo e porta	rotctld：地址和端口
+Porta seriale	串口
+Aggiorna	更新
+Velocità	速率
+Protocollo	协议
+Lettura posizione (ms)	位置读取 (毫秒)
+Correzione azimut (°)	方位校正 (°)
+Posizione di parcheggio (°)	停靠位置 (°)
+Scarto per inseguire az / el (°)	跟踪阈值 方位 / 仰角 (°)
+Scritte dei locatori	网格标签
+Confini di stato	国界
+Meridiani e paralleli ogni 10°	每 10° 的经线和纬线
+Raggio (km)	半径 (公里)
+Cerchi di distanza ogni (km)	距离圈间隔 (公里)
+Griglia dei locatori	网格
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	使用 overlap：超过 360° 时选择最短的转动
+Escursione del rotore	转台转动范围
+Azimut minimo / massimo (°)	方位 最小 / 最大 (°)
+Elevazione min / max (°)	仰角 最小 / 最大 (°)
+Mostra i settori sulla mappa	在地图上显示扇区
+Settori vietati (l'antenna non ci punta e non ci passa)	禁止扇区 (天线不指向也不经过)
+Mostra sulla mappa dove l'orizzonte è chiuso	在地图上显示地平线被遮挡的位置
+Calcola dal terreno	根据地形计算
+Orizzonte dal terreno (facoltativo, solo informativo)	地形地平线 (可选，仅供参考)
+Chiuso oltre (° di elevazione)	遮挡阈值 (仰角 °)
+N1MM Logger+ (rotore)	N1MM Logger+ (转台)
+Comandi dai programmi (porte UDP)	来自程序的命令 (UDP 端口)
+Ascolta WSJT-X / JTDX / MSHV in UDP	通过 UDP 监听 WSJT-X / JTDX / MSHV
+Ripeti i pacchetti verso	转发数据包到
+Leggi i file di stato dei programmi FT8	读取 FT8 程序的状态文件
+Gira verso la stazione scelta (doppio clic su una decodifica)	转向选定的电台 (双击解码)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	FT8 程序 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP：地址和端口
+Prova la scheda	测试继电器板
+Prova in corso…	正在测试…
+Scheda raggiungibile	继电器板可访问
+Nessuna risposta	无响应
+Scheda	继电器板
+Tipo	类型
+canali	通道
+Indirizzo IP e porta	IP 地址和端口
+Utente e password	用户名和密码
+Porta seriale e baud	串口和波特率
+Indirizzo Modbus	Modbus 地址
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	发射禁止：转台转动时接通 (接到功放的 PTT 禁止输入)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	互锁：天线或扇区继电器只接通一个 (先断开，再接通)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	无转台时的固定扇区天线：指向即选择扇区继电器
+Spegni tutti i relè all'avvio	启动时断开所有继电器
+Relè e regole	继电器和规则
+Aggiorna CALL3.TXT	更新 CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (呼号 → 网格)
+Percorso (vuoto = Dati/CALL3.TXT)	路径 (空 = Dati/CALL3.TXT)
+Satelliti	卫星
+Elementi kepleriani (URL)	轨道根数 (URL)
+Riscarica dopo (ore)	重新下载间隔 (小时)
+Inseguimento: ogni (s)	跟踪：每 (秒)
+Aiuto su questa pagina (F1)	本页帮助 (F1)
+Vale dal prossimo avvio del programma	下次启动程序时生效
+Locatore (fino a 10 caratteri)	网格 (最多 10 个字符)
+Suolo al QTH	QTH 地面
+Rileggi	重新读取
+Antenna sul suolo (m)	天线离地高度 (米)
+primo avvio	首次启动
+Fatto	完成
+Più tardi	稍后
+Benvenuto in YA-ROT	欢迎使用 YA-ROT
+es. JN70CN83CL	例如 JN70CN83CL
+insegui	跟踪
+Mappa	地图
+Apre la finestra con la mappa grande	打开大地图窗口
+Striscia orizzontale o verticale	水平或垂直条形窗
+Chiude YA-ROT	关闭 YA-ROT
+TX bloccata: il rotore gira	发射已禁止：转台正在转动

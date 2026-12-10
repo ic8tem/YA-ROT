@@ -1,0 +1,76 @@
+# YA-ROT — is — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Hjálp
+Cerca	Leita
+Esporta PDF	Flytja út PDF
+Manuale d'uso	Notendahandbók
+Indice	Efnisyfirlit
+controllo rotore e mappa azimutale	stýring snúnings og áttahornskort
+Continentale	Álfa
+Mondiale	Heimur
+Collega	Tengja
+Striscia	Rönd
+Impostazioni	Stillingar
+Vai	Fara
+Park	Leggja
+Antenna	Loftnet
+Punta con	Beina með
+Lobo	Geisli
+Cerca una stazione	Finna stöð
+Ruota	Snúa
+Salva	Vista
+Insegui con il rotore	Fylgja með snúningi
+Inseguimento	Eltun
+Da altri programmi	Frá öðrum forritum
+Relè	Liðar
+Propagazione	Útbreiðsla
+Sole e Luna	Sól og tungl
+Zone di puntamento	Stefnusvæði
+Passa alla striscia compatta	Skipta í þétta rönd
+Aiuto (F1)	Hjálp (F1)
+nominativo o locatore	kallmerki eða staðsetning
+impostazioni	stillingar
+Stazione	Stöð
+Viste e moduli	Sýnir og einingar
+Antenne	Loftnet
+Zone	Svæði
+Rotore	Snúningur
+Mappe	Kort
+Limiti e orizzonte	Takmörk og sjóndeildarhringur
+UDP e FT8	UDP og FT8
+Dati	Gögn
+Registro	Skrá
+Annulla	Hætta við
+Collega il rotore all'avvio	Tengja snúning við ræsingu
+Nominativo	Kallmerki
+Tema	Þema
+Lingua	Tungumál
+Vista	Sýn
+Orizzonte dal terreno	Sjóndeildarhringur úr landslagi
+Elenco	Listi
+Il mio continente	Mín álfa
+Porta seriale	Raðtengi
+Aggiorna	Uppfæra
+Protocollo	Samskiptaregla
+Prova la scheda	Prófa spjaldið
+Prova in corso…	Prófa…
+Scheda raggiungibile	Spjaldið svarar
+Nessuna risposta	Ekkert svar
+Scheda	Spjald
+Tipo	Gerð
+Spegni tutti i relè all'avvio	Slökkva á öllum liðum við ræsingu
+Relè e regole	Liðar og reglur
+Satelliti	Gervitungl
+Aiuto su questa pagina (F1)	Hjálp fyrir þessa síðu (F1)
+Vale dal prossimo avvio del programma	Gildir frá næstu ræsingu
+Locatore (fino a 10 caratteri)	Staðsetning (allt að 10 stafir)
+Rileggi	Lesa aftur
+Antenna sul suolo (m)	Loftnet yfir jörðu (m)
+primo avvio	fyrsta ræsing
+Fatto	Lokið
+Più tardi	Seinna
+Benvenuto in YA-ROT	Velkomin í YA-ROT
+insegui	elta
+Mappa	Kort
+Apre la finestra con la mappa grande	Opnar gluggann með stóra kortinu
+Chiude YA-ROT	Lokar YA-ROT
+TX bloccata: il rotore gira	TX lokað: snúningur á hreyfingu

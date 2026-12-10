@@ -1,0 +1,76 @@
+# YA-ROT — et — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Abi
+Cerca	Otsi
+Esporta PDF	Ekspordi PDF
+Manuale d'uso	Kasutusjuhend
+Indice	Sisukord
+controllo rotore e mappa azimutale	rootori juhtimine ja asimuutkaart
+Continentale	Mandri
+Mondiale	Maailm
+Collega	Ühenda
+Striscia	Riba
+Impostazioni	Seaded
+Vai	Mine
+Park	Parkimine
+Antenna	Antenn
+Punta con	Suuna antenniga
+Lobo	Kiir
+Cerca una stazione	Leia jaam
+Ruota	Pööra
+Salva	Salvesta
+Insegui con il rotore	Jälgi rootoriga
+Inseguimento	Jälgimine
+Da altri programmi	Teistest programmidest
+Relè	Releed
+Propagazione	Levi
+Sole e Luna	Päike ja Kuu
+Zone di puntamento	Suunatsoonid
+Passa alla striscia compatta	Lülitu kompaktsele ribale
+Aiuto (F1)	Abi (F1)
+nominativo o locatore	kutsung või lokaator
+impostazioni	seaded
+Stazione	Jaam
+Viste e moduli	Vaated ja moodulid
+Antenne	Antennid
+Zone	Tsoonid
+Rotore	Rootor
+Mappe	Kaardid
+Limiti e orizzonte	Piirid ja horisont
+UDP e FT8	UDP ja FT8
+Dati	Andmed
+Registro	Logi
+Annulla	Loobu
+Collega il rotore all'avvio	Ühenda rootor käivitamisel
+Nominativo	Kutsung
+Tema	Teema
+Lingua	Keel
+Vista	Vaade
+Orizzonte dal terreno	Horisont maastikust
+Elenco	Loend
+Il mio continente	Minu manner
+Porta seriale	Jadaport
+Aggiorna	Uuenda
+Protocollo	Protokoll
+Prova la scheda	Testi plaati
+Prova in corso…	Testimine…
+Scheda raggiungibile	Plaat vastab
+Nessuna risposta	Vastust pole
+Scheda	Plaat
+Tipo	Tüüp
+Spegni tutti i relè all'avvio	Lülita käivitamisel kõik releed välja
+Relè e regole	Releed ja reeglid
+Satelliti	Satelliidid
+Aiuto su questa pagina (F1)	Selle lehe abi (F1)
+Vale dal prossimo avvio del programma	Kehtib järgmisest käivitusest
+Locatore (fino a 10 caratteri)	Lokaator (kuni 10 märki)
+Rileggi	Loe uuesti
+Antenna sul suolo (m)	Antenn maapinnast (m)
+primo avvio	esimene käivitus
+Fatto	Valmis
+Più tardi	Hiljem
+Benvenuto in YA-ROT	Tere tulemast YA-ROT-i
+insegui	jälgi
+Mappa	Kaart
+Apre la finestra con la mappa grande	Avab suure kaardiga akna
+Chiude YA-ROT	Sulgeb YA-ROT-i
+TX bloccata: il rotore gira	TX blokeeritud: rootor pöörleb

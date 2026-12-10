@@ -1,0 +1,76 @@
+# YA-ROT — th — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	ความช่วยเหลือ
+Cerca	ค้นหา
+Esporta PDF	ส่งออก PDF
+Manuale d'uso	คู่มือผู้ใช้
+Indice	สารบัญ
+controllo rotore e mappa azimutale	ควบคุมโรเตเตอร์และแผนที่มุมทิศ
+Continentale	ทวีป
+Mondiale	โลก
+Collega	เชื่อมต่อ
+Striscia	แถบ
+Impostazioni	การตั้งค่า
+Vai	ไป
+Park	จอด
+Antenna	สายอากาศ
+Punta con	ชี้ด้วย
+Lobo	โลบ
+Cerca una stazione	ค้นหาสถานี
+Ruota	หมุน
+Salva	บันทึก
+Insegui con il rotore	ติดตามด้วยโรเตเตอร์
+Inseguimento	การติดตาม
+Da altri programmi	จากโปรแกรมอื่น
+Relè	รีเลย์
+Propagazione	การแพร่กระจาย
+Sole e Luna	ดวงอาทิตย์และดวงจันทร์
+Zone di puntamento	โซนทิศทาง
+Passa alla striscia compatta	สลับเป็นแถบขนาดเล็ก
+Aiuto (F1)	ความช่วยเหลือ (F1)
+nominativo o locatore	สัญญาณเรียกขานหรือโลเคเตอร์
+impostazioni	การตั้งค่า
+Stazione	สถานี
+Viste e moduli	มุมมองและโมดูล
+Antenne	สายอากาศ
+Zone	โซน
+Rotore	โรเตเตอร์
+Mappe	แผนที่
+Limiti e orizzonte	ขีดจำกัดและขอบฟ้า
+UDP e FT8	UDP และ FT8
+Dati	ข้อมูล
+Registro	บันทึก
+Annulla	ยกเลิก
+Collega il rotore all'avvio	เชื่อมต่อโรเตเตอร์เมื่อเริ่ม
+Nominativo	สัญญาณเรียกขาน
+Tema	ธีม
+Lingua	ภาษา
+Vista	มุมมอง
+Orizzonte dal terreno	ขอบฟ้าจากภูมิประเทศ
+Elenco	รายการ
+Il mio continente	ทวีปของฉัน
+Porta seriale	พอร์ตอนุกรม
+Aggiorna	อัปเดต
+Protocollo	โปรโตคอล
+Prova la scheda	ทดสอบบอร์ด
+Prova in corso…	กำลังทดสอบ…
+Scheda raggiungibile	เชื่อมต่อบอร์ดได้
+Nessuna risposta	ไม่มีการตอบสนอง
+Scheda	บอร์ด
+Tipo	ชนิด
+Spegni tutti i relè all'avvio	ปิดรีเลย์ทั้งหมดเมื่อเริ่ม
+Relè e regole	รีเลย์และกฎ
+Satelliti	ดาวเทียม
+Aiuto su questa pagina (F1)	ความช่วยเหลือสำหรับหน้านี้ (F1)
+Vale dal prossimo avvio del programma	มีผลเมื่อเริ่มโปรแกรมครั้งถัดไป
+Locatore (fino a 10 caratteri)	โลเคเตอร์ (สูงสุด 10 ตัวอักษร)
+Rileggi	อ่านใหม่
+Antenna sul suolo (m)	สายอากาศสูงจากพื้น (m)
+primo avvio	เริ่มครั้งแรก
+Fatto	เสร็จ
+Più tardi	ภายหลัง
+Benvenuto in YA-ROT	ยินดีต้อนรับสู่ YA-ROT
+insegui	ติดตาม
+Mappa	แผนที่
+Apre la finestra con la mappa grande	เปิดหน้าต่างแผนที่ใหญ่
+Chiude YA-ROT	ปิด YA-ROT
+TX bloccata: il rotore gira	TX ถูกระงับ: โรเตเตอร์กำลังหมุน

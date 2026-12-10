@@ -1,0 +1,76 @@
+# YA-ROT — ar — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	مساعدة
+Cerca	بحث
+Esporta PDF	تصدير PDF
+Manuale d'uso	دليل المستخدم
+Indice	المحتويات
+controllo rotore e mappa azimutale	التحكم بالدوّار والخريطة السمتية
+Continentale	قارية
+Mondiale	العالم
+Collega	اتصال
+Striscia	شريط
+Impostazioni	الإعدادات
+Vai	انتقال
+Park	إيقاف
+Antenna	الهوائي
+Punta con	التوجيه بـ
+Lobo	الفص
+Cerca una stazione	البحث عن محطة
+Ruota	تدوير
+Salva	حفظ
+Insegui con il rotore	التتبع بالدوّار
+Inseguimento	التتبع
+Da altri programmi	من برامج أخرى
+Relè	المرحلات
+Propagazione	الانتشار
+Sole e Luna	الشمس والقمر
+Zone di puntamento	مناطق التوجيه
+Passa alla striscia compatta	الانتقال إلى الشريط المضغوط
+Aiuto (F1)	مساعدة (F1)
+nominativo o locatore	نداء أو محدد موقع
+impostazioni	الإعدادات
+Stazione	المحطة
+Viste e moduli	العروض والوحدات
+Antenne	الهوائيات
+Zone	المناطق
+Rotore	الدوّار
+Mappe	الخرائط
+Limiti e orizzonte	الحدود والأفق
+UDP e FT8	UDP و FT8
+Dati	البيانات
+Registro	السجل
+Annulla	إلغاء
+Collega il rotore all'avvio	توصيل الدوّار عند البدء
+Nominativo	النداء
+Tema	السمة
+Lingua	اللغة
+Vista	العرض
+Orizzonte dal terreno	الأفق من التضاريس
+Elenco	قائمة
+Il mio continente	قارتي
+Porta seriale	المنفذ التسلسلي
+Aggiorna	تحديث
+Protocollo	البروتوكول
+Prova la scheda	اختبار اللوحة
+Prova in corso…	جارٍ الاختبار…
+Scheda raggiungibile	اللوحة متاحة
+Nessuna risposta	لا يوجد رد
+Scheda	اللوحة
+Tipo	النوع
+Spegni tutti i relè all'avvio	إطفاء كل المرحلات عند البدء
+Relè e regole	المرحلات والقواعد
+Satelliti	الأقمار الصناعية
+Aiuto su questa pagina (F1)	مساعدة لهذه الصفحة (F1)
+Vale dal prossimo avvio del programma	يسري عند التشغيل التالي
+Locatore (fino a 10 caratteri)	محدد الموقع (حتى 10 أحرف)
+Rileggi	قراءة مجددًا
+Antenna sul suolo (m)	الهوائي فوق الأرض (م)
+primo avvio	التشغيل الأول
+Fatto	تم
+Più tardi	لاحقًا
+Benvenuto in YA-ROT	مرحبًا بك في YA-ROT
+insegui	تتبع
+Mappa	الخريطة
+Apre la finestra con la mappa grande	يفتح نافذة الخريطة الكبيرة
+Chiude YA-ROT	يغلق YA-ROT
+TX bloccata: il rotore gira	الإرسال محظور: الدوّار يدور

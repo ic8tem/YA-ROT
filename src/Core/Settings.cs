@@ -53,6 +53,33 @@ namespace YaRot
         public double ParkAz = 0;
     }
 
+    /// <summary>Un relè della scheda: nome, antenna collegata, settore per le antenne fisse, bande, blocco TX.</summary>
+    public sealed class RelayDef
+    {
+        public string Name = "";
+        public int Antenna = -1;               // indice dell'antenna sul rotore (-1 = nessuna)
+        public string Sector = "";             // "30-60": settore di azimut di un'antenna fissa
+        public string Bands = "";              // "14 144": bande in MHz (parte intera della frequenza)
+        public bool TxBlock;                   // acceso mentre il rotore gira
+    }
+
+    public sealed class RelaySettings
+    {
+        public string Type = "KMTronic WEB";   // KMTronic WEB | KMTronic UDP | KMTronic USB | Modbus RTU | Modbus TCP
+        public int Channels = 8;
+        public string Host = "192.168.1.199";
+        public int Port = 80;
+        public string User = "admin", Password = "admin";
+        public string SerialPort = "COM5";
+        public int Baud = 9600;
+        public int ModbusAddress = 1;
+        public bool Interlock = true;          // antenne e settori: uno solo acceso
+        public bool SectorsWithoutRotor = true;
+        public bool OffAtStart = false;
+        public int PollMs = 1000;
+        public List<RelayDef> Relays = new List<RelayDef>();
+    }
+
     public sealed class UdpSettings
     {
         public bool PstEnabled = true; public int PstPort = 12000;            // compatibile PstRotator (<PST>…</PST>), risposta su porta+1
@@ -111,7 +138,9 @@ namespace YaRot
         public int OverlayAlpha = 70;
         public string Continent = "";              // vuoto = dal cty.dat o dal locatore
         // moduli: quello che non serve si spegne e non scarica niente (programma snello)
-        public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true;
+        public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false;
+        public RelaySettings Relay = new RelaySettings();
+        public string Language = "";               // vuoto = quella del sistema
         public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio
         public List<string> ZonesShown = new List<string>();   // vuoto = zone di serie (le più popolose del proprio continente e le DX)
         public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
@@ -177,7 +206,7 @@ namespace YaRot
         public string Call3File => string.IsNullOrWhiteSpace(Call3Path) ? Path.Combine(DataDir, "CALL3.TXT") : Call3Path;
 
         static readonly JsonSerializerOptions Opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true };
-        static string FilePath => Path.Combine(DataDir, "YA-ROT.json");
+        static string FilePath => Path.Combine(DataDir, "YA-ROT" + Instance.Suffix + ".json");
 
         public static AppSettings Load()
         {
@@ -190,6 +219,19 @@ namespace YaRot
                 }
             }
             catch (Exception ex) { ErrorLog.Write("lettura impostazioni", ex); }
+            if (Instance.N > 1)
+            {
+                // nuova istanza: si parte dalla prima, con porte UDP diverse e senza rotore collegato in automatico
+                AppSettings f = null;
+                try { string p1 = Path.Combine(DataDir, "YA-ROT.json"); if (File.Exists(p1)) f = JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(p1), Opt); } catch { }
+                f ??= new AppSettings(); f.Fix();
+                int k = 10 * (Instance.N - 1);
+                f.Udp.PstPort += k; f.Udp.N1mmPort += k; f.Udp.WinTestPort += k; f.Udp.AirScoutPort += k;
+                f.Udp.WsjtEnabled = false; f.Udp.WsjtForward = false;
+                f.AutoConnect = false; f.FirstRunDone = true;
+                f.ModRelays = false;
+                return f;
+            }
             var n = new AppSettings(); n.Fix(); return n;
         }
 
@@ -201,6 +243,9 @@ namespace YaRot
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
             ZonesShown ??= new List<string>();
+            Relay ??= new RelaySettings(); Relay.Relays ??= new List<RelayDef>();
+            Relay.Channels = Relay.Channels > 8 ? 16 : 8;
+            while (Relay.Relays.Count < 16) Relay.Relays.Add(new RelayDef { Name = "Relè " + (Relay.Relays.Count + 1) });
             Antennas ??= new List<AntennaDef>();
             if (Antennas.Count == 0) Antennas.Add(new AntennaDef { Name = "Antenna principale", BeamWidth = BeamWidth });
             if (Antennas.Count > 4) Antennas = Antennas.Take(4).ToList();

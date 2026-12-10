@@ -13,6 +13,8 @@
 - [[Inseguimento]]
 - [[Propagazione]]
 - [[Altri programmi|Altri-programmi]]
+- [[Scheda relè|Rele]]
+- [[Aiuto e manuale PDF|Aiuto]]
 - [[CALL3.TXT]]
 - [[Dati e file|Dati-e-file]]
 

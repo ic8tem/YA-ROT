@@ -1,0 +1,76 @@
+# YA-ROT — lv — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Palīdzība
+Cerca	Meklēt
+Esporta PDF	Eksportēt PDF
+Manuale d'uso	Lietotāja rokasgrāmata
+Indice	Saturs
+controllo rotore e mappa azimutale	rotatora vadība un azimutālā karte
+Continentale	Kontinentālā
+Mondiale	Pasaule
+Collega	Savienot
+Striscia	Josla
+Impostazioni	Iestatījumi
+Vai	Iet
+Park	Novietot
+Antenna	Antena
+Punta con	Vērst ar
+Lobo	Kūlis
+Cerca una stazione	Atrast staciju
+Ruota	Pagriezt
+Salva	Saglabāt
+Insegui con il rotore	Sekot ar rotatoru
+Inseguimento	Sekošana
+Da altri programmi	No citām programmām
+Relè	Releji
+Propagazione	Izplatīšanās
+Sole e Luna	Saule un Mēness
+Zone di puntamento	Virziena zonas
+Passa alla striscia compatta	Pāriet uz kompakto joslu
+Aiuto (F1)	Palīdzība (F1)
+nominativo o locatore	izsaukuma signāls vai lokators
+impostazioni	iestatījumi
+Stazione	Stacija
+Viste e moduli	Skati un moduļi
+Antenne	Antenas
+Zone	Zonas
+Rotore	Rotators
+Mappe	Kartes
+Limiti e orizzonte	Robežas un horizonts
+UDP e FT8	UDP un FT8
+Dati	Dati
+Registro	Žurnāls
+Annulla	Atcelt
+Collega il rotore all'avvio	Savienot rotatoru startā
+Nominativo	Izsaukuma signāls
+Tema	Tēma
+Lingua	Valoda
+Vista	Skats
+Orizzonte dal terreno	Horizonts no reljefa
+Elenco	Saraksts
+Il mio continente	Mans kontinents
+Porta seriale	Seriālais ports
+Aggiorna	Atjaunināt
+Protocollo	Protokols
+Prova la scheda	Pārbaudīt plati
+Prova in corso…	Pārbauda…
+Scheda raggiungibile	Plate atbild
+Nessuna risposta	Nav atbildes
+Scheda	Plate
+Tipo	Tips
+Spegni tutti i relè all'avvio	Startā izslēgt visus relejus
+Relè e regole	Releji un noteikumi
+Satelliti	Satelīti
+Aiuto su questa pagina (F1)	Palīdzība šai lapai (F1)
+Vale dal prossimo avvio del programma	Stājas spēkā nākamajā startā
+Locatore (fino a 10 caratteri)	Lokators (līdz 10 rakstzīmēm)
+Rileggi	Nolasīt vēlreiz
+Antenna sul suolo (m)	Antena virs zemes (m)
+primo avvio	pirmais starts
+Fatto	Gatavs
+Più tardi	Vēlāk
+Benvenuto in YA-ROT	Laipni lūgti YA-ROT
+insegui	sekot
+Mappa	Karte
+Apre la finestra con la mappa grande	Atver logu ar lielo karti
+Chiude YA-ROT	Aizver YA-ROT
+TX bloccata: il rotore gira	TX bloķēts: rotators griežas
