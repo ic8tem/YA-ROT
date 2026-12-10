@@ -53,7 +53,7 @@ namespace YaRot
             while (!ct.IsCancellationRequested)
             {
                 TcpClient c;
-                try { c = await _l.AcceptTcpClientAsync(ct); }
+                try { c = await _l.AcceptTcpClientAsync().WaitAsync(ct); }
                 catch { return; }
                 _ = Serve(c, ct);
             }
@@ -73,7 +73,7 @@ namespace YaRot
                     c.NoDelay = true;
                     while (!ct.IsCancellationRequested)
                     {
-                        var line = await r.ReadLineAsync(ct);
+                        var line = await r.ReadLineAsync().WaitAsync(ct);
                         if (line == null) break;
                         line = line.Trim();
                         if (line.Length == 0) continue;
