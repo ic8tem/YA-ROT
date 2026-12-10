@@ -290,15 +290,17 @@ namespace YaRot
                 }
                 Col(c4, 5);
                 var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
-                bMap.Width = 72; bTurn.Width = 72; bSet.Width = 104; bEdge.Width = 28; bClose.Width = 28;
+                bMap.Width = 100; bTurn.Width = 100; bEdge.Width = 30; bClose.Width = 30;
                 bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3);
                 c5.Children.Add(U.Row(bMap, bHelp)); c5.Children.Add(U.Row(bTurn, bEdge)); c5.Children.Add(U.Row(bSet, bClose));
-                bSet.Width = 72; bHelp.Width = 28; bHelp.Padding = new Thickness(0, 3);
+                bSet.Width = 100; bHelp.Width = 30; bHelp.Padding = new Thickness(0, 3);
                 // i pulsanti Mappa, ?, Verticale, bordo, Impostazioni e × restano sempre visibili a destra, fuori dallo scorrimento
                 var right = new Border { Child = c5, Padding = new Thickness(0, 0, 8, 0), Background = Pal.B(Pal.Back) };
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
                 // se la striscia è più stretta del contenuto si scorre di lato; maniglie: bordo interno (altezza), destro e sinistro (larghezza)
                 var sv = new ScrollViewer { Content = g, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto, VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled };
+                // la colonna delle zone si allarga solo fino alla larghezza visibile: sotto il minimo il contenuto scorre di lato
+                sv.SizeChanged += (_, e) => g.Width = Math.Max(g.MinWidth, e.NewSize.Width);
                 bool top = S.StripEdgeH == "alto";
                 var layer = new Grid();
                 var main = new DockPanel();
