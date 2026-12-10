@@ -468,3 +468,4 @@ Svuota il pulsante	Vyprázdniť tlačidlo
 Prosistel: overlap del controllore (°)	Prosistel: presah ovládača (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Ten nastavený v ponuke ovládača (0 = žiadny). Ovládač číta 0…359 a sám volí otáčku; YA-ROT sleduje prechod nulou a zobrazuje OVERLAP
 overlap: impostalo in Rotore	presah: nastavte v Rotátor
+oltre 360 = escursione totale (500 → 140)	nad 360 = celkový rozsah (500 → 140)

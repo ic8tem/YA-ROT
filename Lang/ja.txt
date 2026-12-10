@@ -471,3 +471,4 @@ Svuota il pulsante	ボタンをクリア
 Prosistel: overlap del controllore (°)	Prosistel：コントローラーのオーバーラップ（°）
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	コントローラーのメニューで設定した値（0 = なし）。コントローラーは 0…359 を読み、周回を自分で選びます。YA-ROT は 0 の通過を追跡して OVERLAP を表示します
 overlap: impostalo in Rotore	オーバーラップ：「ローテーター」で設定してください
+oltre 360 = escursione totale (500 → 140)	360 超 = 全回転範囲（500 → 140）

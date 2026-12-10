@@ -468,3 +468,4 @@ Svuota il pulsante	Tøm knappen
 Prosistel: overlap del controllore (°)	Prosistel: styreenhetens overlap (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Den som er satt i styreenhetens meny (0 = ingen). Styreenheten leser 0…359 og velger selv omdreiningen; YA-ROT følger passeringen gjennom 0 og viser OVERLAP
 overlap: impostalo in Rotore	overlap: angi under Rotor
+oltre 360 = escursione totale (500 → 140)	over 360 = totalt dreieområde (500 → 140)

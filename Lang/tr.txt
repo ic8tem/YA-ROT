@@ -468,3 +468,4 @@ Svuota il pulsante	Düğmeyi boşalt
 Prosistel: overlap del controllore (°)	Prosistel: kontrol ünitesi örtüşmesi (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Kontrol ünitesinin menüsünde ayarlanan (0 = yok). Kontrol ünitesi 0…359 okur ve turu kendisi seçer; YA-ROT 0'dan geçişi izler ve OVERLAP gösterir
 overlap: impostalo in Rotore	örtüşme: Rotor bölümünde ayarlayın
+oltre 360 = escursione totale (500 → 140)	360 üzeri = toplam aralık (500 → 140)

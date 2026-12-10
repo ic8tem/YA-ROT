@@ -468,3 +468,4 @@ Svuota il pulsante	Tühjenda nupp
 Prosistel: overlap del controllore (°)	Prosistel: juhtseadme ülekate (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Juhtseadme menüüs määratud (0 = puudub). Juhtseade loeb 0…359 ja valib pöörde ise; YA-ROT jälgib 0 läbimist ja näitab OVERLAP
 overlap: impostalo in Rotore	ülekate: määra jaotises Rootor
+oltre 360 = escursione totale (500 → 140)	üle 360 = kogu pöördeulatus (500 → 140)

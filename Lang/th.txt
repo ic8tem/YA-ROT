@@ -468,3 +468,4 @@ Svuota il pulsante	ล้างปุ่ม
 Prosistel: overlap del controllore (°)	Prosistel: ส่วนซ้อนทับของตัวควบคุม (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	ค่าที่ตั้งในเมนูของตัวควบคุม (0 = ไม่มี) ตัวควบคุมอ่าน 0…359 และเลือกรอบเอง YA-ROT ติดตามการผ่าน 0 และแสดง OVERLAP
 overlap: impostalo in Rotore	ส่วนซ้อนทับ: ตั้งค่าในโรเตเตอร์
+oltre 360 = escursione totale (500 → 140)	มากกว่า 360 = ช่วงทั้งหมด (500 → 140)

@@ -471,3 +471,4 @@ Svuota il pulsante	Очистить кнопку
 Prosistel: overlap del controllore (°)	Prosistel: перекрытие контроллера (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Заданное в меню контроллера (0 = нет). Контроллер читает 0…359 и сам выбирает оборот; YA-ROT отслеживает переход через 0 и показывает OVERLAP
 overlap: impostalo in Rotore	перекрытие: задайте в разделе Поворотное устройство
+oltre 360 = escursione totale (500 → 140)	больше 360 = полный диапазон (500 → 140)

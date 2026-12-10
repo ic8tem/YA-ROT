@@ -468,3 +468,4 @@ Svuota il pulsante	Kosongkan tombol
 Prosistel: overlap del controllore (°)	Prosistel: overlap pengendali (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Yang diatur di menu pengendali (0 = tidak ada). Pengendali membaca 0…359 dan memilih putaran sendiri; YA-ROT mengikuti lintasan melewati 0 dan menampilkan OVERLAP
 overlap: impostalo in Rotore	overlap: atur di Rotator
+oltre 360 = escursione totale (500 → 140)	di atas 360 = rentang total (500 → 140)

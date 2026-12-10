@@ -474,3 +474,4 @@ Svuota il pulsante	Vider le bouton
 Prosistel: overlap del controllore (°)	Prosistel : overlap du contrôleur (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Celui réglé dans le menu du contrôleur (0 = aucun). Le contrôleur lit 0…359 et choisit lui-même le tour ; YA-ROT suit le passage par 0 et affiche OVERLAP
 overlap: impostalo in Rotore	overlap : à régler dans Rotor
+oltre 360 = escursione totale (500 → 140)	au-delà de 360 = débattement total (500 → 140)

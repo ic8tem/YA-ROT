@@ -468,3 +468,4 @@ Svuota il pulsante	清空按鈕
 Prosistel: overlap del controllore (°)	Prosistel：控制器重疊角（°）
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	控制器選單中設定的值（0 = 無）。控制器讀取 0…359 並自行選擇圈數；YA-ROT 追蹤經過 0 的情況並顯示 OVERLAP
 overlap: impostalo in Rotore	重疊角：請在「轉台」中設定
+oltre 360 = escursione totale (500 → 140)	大於 360 = 總範圍（500 → 140）

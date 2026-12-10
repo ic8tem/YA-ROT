@@ -468,3 +468,4 @@ Svuota il pulsante	Tæma hnappinn
 Prosistel: overlap del controllore (°)	Prosistel: skörun stýringarinnar (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Sú sem stillt er í valmynd stýringarinnar (0 = engin). Stýringin les 0…359 og velur sjálf hringinn; YA-ROT fylgir yfirferð um 0 og sýnir OVERLAP
 overlap: impostalo in Rotore	skörun: stilltu hana í Snúningur
+oltre 360 = escursione totale (500 → 140)	yfir 360 = heildarsvið (500 → 140)

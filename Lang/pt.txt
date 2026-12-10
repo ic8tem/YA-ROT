@@ -471,3 +471,4 @@ Svuota il pulsante	Esvaziar o botão
 Prosistel: overlap del controllore (°)	Prosistel: overlap do controlador (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	O definido no menu do controlador (0 = nenhum). O controlador lê 0…359 e escolhe sozinho a volta; o YA-ROT segue a passagem pelo 0 e mostra OVERLAP
 overlap: impostalo in Rotore	overlap: defina-o em Rotor
+oltre 360 = escursione totale (500 → 140)	acima de 360 = curso total (500 → 140)

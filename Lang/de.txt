@@ -474,3 +474,4 @@ Svuota il pulsante	Taste leeren
 Prosistel: overlap del controllore (°)	Prosistel: Overlap des Steuergeräts (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Der im Menü des Steuergeräts eingestellte (0 = keiner). Das Steuergerät liest 0…359 und wählt die Umdrehung selbst; YA-ROT verfolgt den Durchgang durch 0 und zeigt OVERLAP
 overlap: impostalo in Rotore	Overlap: unter Rotor einstellen
+oltre 360 = escursione totale (500 → 140)	über 360 = gesamter Drehbereich (500 → 140)

@@ -282,7 +282,7 @@ namespace YaRot
             var pros = new StackPanel { Spacing = 4 };
             pros.Children.Add(U.Field("Prosistel: ID azimut / elev.", U.Row(idAz, idEl), "A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)"));
             pros.Children.Add(U.Field("Prosistel: moltiplicatore", mult, "1 per i modelli D, 10 per il Combi-Track (decimi di grado)"));
-            pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", pOv, "Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP"));
+            pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", U.Row(pOv, U.Lbl("oltre 360 = escursione totale (500 → 140)", 11, false, Pal.Muted)), "Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP"));
             pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore"));
             var net = new StackPanel { Spacing = 4 };
             net.Children.Add(U.Field("rotctld: indirizzo e porta", U.Row(host, tcp)));
@@ -319,7 +319,7 @@ namespace YaRot
                 r.Dtr = dtr.IsChecked == true; r.Rts = rts.IsChecked == true; r.HasElevation = el.IsChecked == true;
                 r.ProsistelIdAz = (idAz.Text ?? "A").Trim().ToUpperInvariant(); r.ProsistelIdEl = (idEl.Text ?? "B").Trim().ToUpperInvariant();
                 r.ProsistelMult = U.Num(mult.SelectedItem as string) ?? 1; r.ProsistelStop = int.TryParse(stop.SelectedItem as string, out int st) ? st : 997;
-                r.ProsistelOverlap = int.TryParse(pOv.Text, out int pov) ? Math.Clamp(pov, 0, 360) : 0;
+                r.ProsistelOverlap = int.TryParse(pOv.Text, out int pov) ? (pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov)) : 0;   // oltre 360 = escursione totale (per es. 500 → overlap 140)
                 r.Host = (host.Text ?? "").Trim(); r.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
                 r.PollMs = int.TryParse(poll.Text, out int pm) ? Math.Max(200, pm) : 1000;
                 r.AzOffset = D(off, 0); r.ParkAz = Geo.Norm360(D(park, 0));

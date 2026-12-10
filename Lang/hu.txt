@@ -468,3 +468,4 @@ Svuota il pulsante	A gomb ürítése
 Prosistel: overlap del controllore (°)	Prosistel: a vezérlő átfedése (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	A vezérlő menüjében beállított érték (0 = nincs). A vezérlő 0…359-et olvas, és maga választja a fordulatot; a YA-ROT követi a 0-n való áthaladást, és OVERLAP-ot mutat
 overlap: impostalo in Rotore	átfedés: állítsd be a Rotor oldalon
+oltre 360 = escursione totale (500 → 140)	360 fölött = teljes tartomány (500 → 140)

@@ -468,3 +468,4 @@ Svuota il pulsante	רוקן את הכפתור
 Prosistel: overlap del controllore (°)	Prosistel: חפיפת הבקר (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	זו שהוגדרה בתפריט הבקר (0 = אין). הבקר קורא 0…359 ובוחר בעצמו את הסיבוב; YA-ROT עוקב אחר המעבר דרך 0 ומציג OVERLAP
 overlap: impostalo in Rotore	חפיפה: הגדר אותה ברוטור
+oltre 360 = escursione totale (500 → 140)	מעל 360 = הטווח הכולל (500 → 140)

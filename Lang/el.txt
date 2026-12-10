@@ -468,3 +468,4 @@ Svuota il pulsante	Άδειασμα του κουμπιού
 Prosistel: overlap del controllore (°)	Prosistel: επικάλυψη του ελεγκτή (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Αυτή που έχει οριστεί στο μενού του ελεγκτή (0 = καμία). Ο ελεγκτής διαβάζει 0…359 και επιλέγει μόνος τη στροφή· το YA-ROT παρακολουθεί το πέρασμα από το 0 και δείχνει OVERLAP
 overlap: impostalo in Rotore	επικάλυψη: ορίστε την στο Περιστροφέας
+oltre 360 = escursione totale (500 → 140)	πάνω από 360 = συνολικό εύρος (500 → 140)

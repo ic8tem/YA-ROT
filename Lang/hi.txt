@@ -468,3 +468,4 @@ Svuota il pulsante	बटन खाली करें
 Prosistel: overlap del controllore (°)	Prosistel: नियंत्रक का ओवरलैप (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	नियंत्रक के मेनू में सेट किया गया (0 = कोई नहीं)। नियंत्रक 0…359 पढ़ता है और चक्कर स्वयं चुनता है; YA-ROT 0 से गुज़रने पर नज़र रखता है और OVERLAP दिखाता है
 overlap: impostalo in Rotore	ओवरलैप: इसे रोटेटर में सेट करें
+oltre 360 = escursione totale (500 → 140)	360 से अधिक = कुल सीमा (500 → 140)

@@ -468,3 +468,4 @@ Svuota il pulsante	Išvalyti mygtuką
 Prosistel: overlap del controllore (°)	Prosistel: valdiklio persidengimas (°)
 Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Nustatytas valdiklio meniu (0 = nėra). Valdiklis skaito 0…359 ir pats pasirenka apsisukimą; YA-ROT seka perėjimą per 0 ir rodo OVERLAP
 overlap: impostalo in Rotore	persidengimas: nustatykite skiltyje Rotorius
+oltre 360 = escursione totale (500 → 140)	virš 360 = visas diapazonas (500 → 140)
