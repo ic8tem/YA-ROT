@@ -482,3 +482,5 @@ Rifai la prima configurazione…	初期設定をやり直す…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	ようこそウィンドウを再度開きます：局、ロケーター、ローテーター、表示、テーマ
 Impostazioni salvate in {0}	設定の保存先：{0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}：アクセスが拒否されました。Linux ではユーザーを dialout グループに追加し（sudo usermod -aG dialout $USER）、再ログインしてください。または他のプログラムがポートを使用中です
+Impostazioni non salvate in {0}: {1}	設定を保存できません（{0}）：{1}
+satelliti pronti: {0}	衛星の準備完了：{0}

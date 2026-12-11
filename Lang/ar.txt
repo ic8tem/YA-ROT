@@ -479,3 +479,5 @@ Rifai la prima configurazione…	أعد الإعداد الأولي…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	يعيد فتح نافذة الترحيب: المحطة، محدِّد الموقع، الدوّار، العرض والسمة
 Impostazioni salvate in {0}	الإعدادات محفوظة في {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: رُفض الإذن. على Linux أضف المستخدم إلى مجموعة dialout (sudo usermod -aG dialout $USER) ثم سجّل الدخول من جديد؛ أو أن برنامجًا آخر يستخدم المنفذ
+Impostazioni non salvate in {0}: {1}	لم تُحفظ الإعدادات في {0}: {1}
+satelliti pronti: {0}	الأقمار الصناعية جاهزة: {0}

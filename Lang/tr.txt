@@ -479,3 +479,5 @@ Rifai la prima configurazione…	İlk kurulumu yeniden yap…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Karşılama penceresini yeniden açar: istasyon, lokatör, rotor, görünüm ve tema
 Impostazioni salvate in {0}	Ayarlar şuraya kaydedildi: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: erişim reddedildi. Linux'ta kullanıcıyı dialout grubuna ekleyin (sudo usermod -aG dialout $USER) ve yeniden oturum açın; veya port başka bir program tarafından kullanılıyor
+Impostazioni non salvate in {0}: {1}	Ayarlar şuraya kaydedilemedi: {0}: {1}
+satelliti pronti: {0}	uydular hazır: {0}

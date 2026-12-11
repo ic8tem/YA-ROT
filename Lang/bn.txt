@@ -479,3 +479,5 @@ Rifai la prima configurazione…	প্রাথমিক সেটআপ আব
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	স্বাগত জানালা আবার খোলে: স্টেশন, লোকেটর, রোটেটর, দৃশ্য ও থিম
 Impostazioni salvate in {0}	সেটিংস সংরক্ষিত: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: অনুমতি নেই। Linux-এ ব্যবহারকারীকে dialout গোষ্ঠীতে যোগ করুন (sudo usermod -aG dialout $USER) এবং আবার লগ ইন করুন; অথবা পোর্টটি অন্য প্রোগ্রাম ব্যবহার করছে
+Impostazioni non salvate in {0}: {1}	সেটিংস {0}-এ সংরক্ষিত হয়নি: {1}
+satelliti pronti: {0}	উপগ্রহ প্রস্তুত: {0}

@@ -479,3 +479,5 @@ Rifai la prima configurazione…	重新進行首次設定…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	重新開啟歡迎視窗：電台、網格定位、轉台、檢視和主題
 Impostazioni salvate in {0}	設定儲存在 {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}：權限遭拒。在 Linux 上請將使用者加入 dialout 群組（sudo usermod -aG dialout $USER）後重新登入；或連接埠被其他程式使用
+Impostazioni non salvate in {0}: {1}	設定未能儲存到 {0}：{1}
+satelliti pronti: {0}	衛星就緒：{0}

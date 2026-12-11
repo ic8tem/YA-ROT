@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Endurtaka fyrstu uppsetningu…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Opnar móttökugluggann aftur: stöð, reitarnúmer, snúningur, sýn og þema
 Impostazioni salvate in {0}	Stillingar vistaðar í {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: aðgangi hafnað. Á Linux bættu notandanum í hópinn dialout (sudo usermod -aG dialout $USER) og skráðu þig inn aftur; eða annað forrit notar tengið
+Impostazioni non salvate in {0}: {1}	Stillingar ekki vistaðar í {0}: {1}
+satelliti pronti: {0}	gervihnettir tilbúnir: {0}

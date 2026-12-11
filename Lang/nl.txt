@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Eerste instelling opnieuw…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Opent het welkomstvenster opnieuw: station, locator, rotor, weergave en thema
 Impostazioni salvate in {0}	Instellingen opgeslagen in {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: toegang geweigerd. Voeg op Linux de gebruiker toe aan de groep dialout (sudo usermod -aG dialout $USER) en log opnieuw in; of de poort wordt door een ander programma gebruikt
+Impostazioni non salvate in {0}: {1}	Instellingen niet opgeslagen in {0}: {1}
+satelliti pronti: {0}	satellieten klaar: {0}

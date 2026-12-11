@@ -485,3 +485,5 @@ Rifai la prima configurazione…	Refaire la configuration initiale…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Rouvre la fenêtre de bienvenue : station, locator, rotor, vue et thème
 Impostazioni salvate in {0}	Réglages enregistrés dans {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0} : permission refusée. Sous Linux ajoutez l'utilisateur au groupe dialout (sudo usermod -aG dialout $USER) et reconnectez-vous ; ou le port est utilisé par un autre programme
+Impostazioni non salvate in {0}: {1}	Réglages non enregistrés dans {0} : {1}
+satelliti pronti: {0}	satellites prêts : {0}

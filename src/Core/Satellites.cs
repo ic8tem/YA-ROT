@@ -71,7 +71,9 @@ namespace YaRot
                     catch (Exception ex) { ErrorLog.Write("SatNOGS", ex); }
                 }
                 await Task.Run(Parse);
-                if (Status.StartsWith("Scarico")) Status = "";
+                // 0.7.4: a fine lavoro un messaggio che sostituisce «Scarico…» nella barra di stato
+                if (Status.StartsWith("Scarico") || Status == "") Status = L.F("satelliti pronti: {0}", All.Count);
+                DiagLog.Write("satelliti", Status);
             }
             catch (Exception ex) { Status = "Satelliti non disponibili: " + ex.Message; ErrorLog.Write("satelliti", ex); }
             Changed?.Invoke();

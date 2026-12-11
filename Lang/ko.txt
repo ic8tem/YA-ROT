@@ -479,3 +479,5 @@ Rifai la prima configurazione…	초기 설정 다시 하기…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	환영 창을 다시 엽니다: 국, 로케이터, 로테이터, 보기, 테마
 Impostazioni salvate in {0}	설정 저장 위치: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: 권한이 거부되었습니다. Linux에서는 사용자를 dialout 그룹에 추가하고 (sudo usermod -aG dialout $USER) 다시 로그인하세요. 또는 다른 프로그램이 포트를 사용 중입니다
+Impostazioni non salvate in {0}: {1}	설정을 저장하지 못함 ({0}): {1}
+satelliti pronti: {0}	위성 준비됨: {0}

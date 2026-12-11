@@ -32,6 +32,21 @@ jobs:
           cat pub/YA-ROT/Dati/schermate/beacon.txt 2>/dev/null || true
           head -c 3000 pub/YA-ROT/Dati/beacon.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
+          # clic veri del mouse sui pulsanti della finestra con la mappa (0.7.4, segnalazione da Linux KDE)
+          sudo apt-get install -y -qq xdotool > /dev/null || true
+          ( timeout 70 xvfb-run -a -n 77 -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-clic; echo "prova-clic uscita: $?" ) &
+          for i in $(seq 1 30); do [ -s pub/YA-ROT/Dati/pulsanti.txt ] && break; sleep 1; done
+          echo "--- pulsanti"; cat pub/YA-ROT/Dati/pulsanti.txt || true
+          export DISPLAY=:77
+          for b in Mondiale Continentale Collega STOP +10 Park Cerca Impostazioni; do
+            xy=$(grep -m1 "^$b " pub/YA-ROT/Dati/pulsanti.txt | cut -d' ' -f2,3)
+            [ -z "$xy" ] && { echo "$b: non trovato"; continue; }
+            xdotool mousemove $xy click 1; sleep 1.5; echo "clic vero su $b ($xy)"
+          done
+          sleep 3; xdotool search --name "Impostazioni" 2>/dev/null | head -3 | sed 's/^/finestra impostazioni aperta: /' || true
+          wait
+          echo "--- registro della prova-clic"; grep -h "\[clic\]\|\[prova-clic\]\|\[impostazioni\]\|\[vista\]" pub/YA-ROT/Dati/log/*.log | tail -30 || true
+          rm -f pub/YA-ROT/Dati/pulsanti.txt
           # parametri da riga di comando (0.7.3)
           ./pub/YA-ROT/YA-ROT --version; ./pub/YA-ROT/YA-ROT --help; ./pub/YA-ROT/YA-ROT --view-cfg
           # prova: avvio normale con la striscia e clic su Mappa (segnalazione di un utente)

@@ -300,7 +300,10 @@ namespace YaRot
                 File.WriteAllText(tmp, JsonSerializer.Serialize(this, Opt));
                 File.Copy(tmp, FilePath, true); File.Delete(tmp);
             }
-            catch (Exception ex) { ErrorLog.Write("salvataggio impostazioni", ex); }
+            catch (Exception ex) { ErrorLog.Write("salvataggio impostazioni", ex); SaveError?.Invoke(L.F("Impostazioni non salvate in {0}: {1}", FilePath, ex.Message)); }
         }
+
+        /// <summary>0.7.4: se le impostazioni non si possono scrivere (cartella senza permessi) lo si dice nella finestra.</summary>
+        public static event Action<string> SaveError;
     }
 }

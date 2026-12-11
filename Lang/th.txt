@@ -479,3 +479,5 @@ Rifai la prima configurazione…	ตั้งค่าเริ่มต้น�
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	เปิดหน้าต่างต้อนรับอีกครั้ง: สถานี โลเคเตอร์ โรเตเตอร์ มุมมอง และธีม
 Impostazioni salvate in {0}	บันทึกการตั้งค่าไว้ที่ {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: ไม่ได้รับอนุญาต บน Linux ให้เพิ่มผู้ใช้ในกลุ่ม dialout (sudo usermod -aG dialout $USER) แล้วเข้าสู่ระบบใหม่ หรือพอร์ตถูกโปรแกรมอื่นใช้อยู่
+Impostazioni non salvate in {0}: {1}	บันทึกการตั้งค่าไม่ได้ที่ {0}: {1}
+satelliti pronti: {0}	ดาวเทียมพร้อม: {0}

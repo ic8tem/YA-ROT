@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Επανάληψη της αρχικής ρύθ
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Ανοίγει ξανά το παράθυρο υποδοχής: σταθμός, locator, περιστροφέας, προβολή και θέμα
 Impostazioni salvate in {0}	Οι ρυθμίσεις αποθηκεύτηκαν στο {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: άρνηση πρόσβασης. Στο Linux προσθέστε τον χρήστη στην ομάδα dialout (sudo usermod -aG dialout $USER) και συνδεθείτε ξανά· ή τη θύρα τη χρησιμοποιεί άλλο πρόγραμμα
+Impostazioni non salvate in {0}: {1}	Οι ρυθμίσεις δεν αποθηκεύτηκαν στο {0}: {1}
+satelliti pronti: {0}	δορυφόροι έτοιμοι: {0}

@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Első beállítás újra…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Újra megnyitja az üdvözlőablakot: állomás, lokátor, rotor, nézet és téma
 Impostazioni salvate in {0}	Beállítások mentve ide: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: hozzáférés megtagadva. Linuxon add a felhasználót a dialout csoporthoz (sudo usermod -aG dialout $USER), és jelentkezz be újra; vagy a portot egy másik program használja
+Impostazioni non salvate in {0}: {1}	A beállítások nincsenek mentve ide: {0}: {1}
+satelliti pronti: {0}	műholdak készen: {0}

@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Gjør første oppsett på nytt…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Åpner velkomstvinduet igjen: stasjon, lokator, rotor, visning og tema
 Impostazioni salvate in {0}	Innstillinger lagret i {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: tilgang nektet. På Linux legg brukeren til i gruppen dialout (sudo usermod -aG dialout $USER) og logg inn på nytt; eller porten brukes av et annet program
+Impostazioni non salvate in {0}: {1}	Innstillinger ikke lagret i {0}: {1}
+satelliti pronti: {0}	satellitter klare: {0}

@@ -97,6 +97,7 @@ namespace YaRot
             StatusFiles.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
             Data.Changed += () => Dispatcher.UIThread.Post(() => Map?.Rebuild());
             Sats.Changed += () => Dispatcher.UIThread.Post(FillObjects);
+            AppSettings.SaveError += m => Dispatcher.UIThread.Post(() => Alert(m));
             Refreshed += UpdateRelayButtons;
 
             Opened += async (_, _) =>
@@ -106,6 +107,7 @@ namespace YaRot
                 if (_started) return;
                 _started = true;
                 if (TestMapSwitch) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; }
+                if (TestRealClicks) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; }
                 if (!S.FirstRunDone && !Screenshots)
                 {
                     var fr = new FirstRunWindow(S, Http);
@@ -122,6 +124,23 @@ namespace YaRot
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
                 if (!Screenshots && S.View != "mappa") ShowStrip();
                 else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
+                if (TestRealClicks)
+                {
+                    // --prova-clic: le coordinate sullo schermo dei pulsanti vanno in Dati/pulsanti.txt; xdotool (CI) ci clicca
+                    // davvero con il mouse e il registro dice quali clic arrivano (segnalazione da Linux KDE)
+                    await Task.Delay(3000);
+                    var lines = new List<string>();
+                    foreach (var b in this.GetVisualDescendants().OfType<Button>())
+                    {
+                        if (b.Content is not string t || !b.IsEffectivelyVisible || b.Bounds.Width < 2) continue;
+                        var p = b.PointToScreen(new Point(b.Bounds.Width / 2, b.Bounds.Height / 2));
+                        lines.Add($"{t.Replace(' ', '_')} {p.X} {p.Y}");
+                    }
+                    File.WriteAllLines(Path.Combine(AppSettings.DataDir, "pulsanti.txt"), lines);
+                    DiagLog.Write("prova-clic", $"{lines.Count} pulsanti, finestra {Position} scala {RenderScaling}");
+                    await Task.Delay(45000);
+                    (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
+                }
                 if (TestMapSwitch)
                 {
                     await Task.Delay(4000);
@@ -1288,6 +1307,7 @@ namespace YaRot
         // ============================================================ immagini per README e wiki (--schermate)
 
         public static bool Screenshots;
+        public static bool TestRealClicks;  // --prova-clic: clic veri del mouse dalla CI (xdotool)
         public static bool TestMapSwitch;   // --prova-mappa: avvio normale con la striscia, poi clic su Mappa (prova automatica)
 
         static async Task Shot(Visual v, string dir, string name)
@@ -1389,6 +1409,7 @@ namespace YaRot
 
         public async void OpenSettings()
         {
+            DiagLog.Write("impostazioni", "finestra aperta");
             var w = new SettingsWindow(S, Http, Rot, Hz, _log);
             var owner = IsVisible ? this : (Window)_strip ?? this;
             await w.ShowDialog(owner);

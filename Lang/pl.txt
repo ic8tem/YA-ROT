@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Powtórz pierwszą konfigurację…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Ponownie otwiera okno powitalne: stacja, lokator, rotor, widok i motyw
 Impostazioni salvate in {0}	Ustawienia zapisane w {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: odmowa dostępu. W Linuksie dodaj użytkownika do grupy dialout (sudo usermod -aG dialout $USER) i zaloguj się ponownie; albo port jest używany przez inny program
+Impostazioni non salvate in {0}: {1}	Ustawienia nie zapisane w {0}: {1}
+satelliti pronti: {0}	satelity gotowe: {0}

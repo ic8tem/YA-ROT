@@ -479,3 +479,5 @@ Rifai la prima configurazione…	प्रारंभिक सेटअप फ
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	स्वागत विंडो फिर खोलता है: स्टेशन, लोकेटर, रोटेटर, दृश्य और थीम
 Impostazioni salvate in {0}	सेटिंग्स यहाँ सहेजी गईं: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: अनुमति अस्वीकृत। Linux पर उपयोगकर्ता को dialout समूह में जोड़ें (sudo usermod -aG dialout $USER) और फिर लॉग इन करें; या पोर्ट किसी अन्य प्रोग्राम द्वारा उपयोग में है
+Impostazioni non salvate in {0}: {1}	सेटिंग्स {0} में सहेजी नहीं गईं: {1}
+satelliti pronti: {0}	उपग्रह तैयार: {0}

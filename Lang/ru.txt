@@ -482,3 +482,5 @@ Rifai la prima configurazione…	Повторить первую настрой�
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Снова открывает окно приветствия: станция, локатор, поворотное устройство, вид и тема
 Impostazioni salvate in {0}	Настройки сохранены в {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: доступ запрещён. В Linux добавьте пользователя в группу dialout (sudo usermod -aG dialout $USER) и войдите снова; либо порт занят другой программой
+Impostazioni non salvate in {0}: {1}	Настройки не сохранены в {0}: {1}
+satelliti pronti: {0}	спутники готовы: {0}

@@ -482,3 +482,5 @@ Rifai la prima configurazione…	Refazer a configuração inicial…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Volta a abrir a janela de boas-vindas: estação, locator, rotor, vista e tema
 Impostazioni salvate in {0}	Definições guardadas em {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: permissão negada. No Linux adicione o utilizador ao grupo dialout (sudo usermod -aG dialout $USER) e volte a entrar na sessão; ou a porta é usada por outro programa
+Impostazioni non salvate in {0}: {1}	Definições não guardadas em {0}: {1}
+satelliti pronti: {0}	satélites prontos: {0}

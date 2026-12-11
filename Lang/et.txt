@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Tee esmane seadistus uuesti…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Avab uuesti tervitusakna: jaam, lokaator, rootor, vaade ja teema
 Impostazioni salvate in {0}	Seaded salvestatud: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: juurdepääs keelatud. Linuxis lisa kasutaja gruppi dialout (sudo usermod -aG dialout $USER) ja logi uuesti sisse; või porti kasutab teine programm
+Impostazioni non salvate in {0}: {1}	Seadeid ei salvestatud: {0}: {1}
+satelliti pronti: {0}	satelliidid valmis: {0}

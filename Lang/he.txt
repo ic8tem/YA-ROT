@@ -479,3 +479,5 @@ Rifai la prima configurazione…	בצע שוב את ההגדרה הראשוני�
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	פותח שוב את חלון הפתיחה: תחנה, לוקטור, רוטור, תצוגה וערכת נושא
 Impostazioni salvate in {0}	ההגדרות נשמרו ב-{0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: ההרשאה נדחתה. בלינוקס הוסף את המשתמש לקבוצה dialout ‏(sudo usermod -aG dialout $USER) והתחבר מחדש; או שהפורט בשימוש תוכנה אחרת
+Impostazioni non salvate in {0}: {1}	ההגדרות לא נשמרו ב-{0}: {1}
+satelliti pronti: {0}	לוויינים מוכנים: {0}

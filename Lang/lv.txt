@@ -479,3 +479,5 @@ Rifai la prima configurazione…	Atkārtot sākotnējo iestatīšanu…
 Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Atkal atver sveiciena logu: stacija, lokators, rotators, skats un tēma
 Impostazioni salvate in {0}	Iestatījumi saglabāti: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: piekļuve liegta. Linux vidē pievieno lietotāju grupai dialout (sudo usermod -aG dialout $USER) un piesakies vēlreiz; vai portu izmanto cita programma
+Impostazioni non salvate in {0}: {1}	Iestatījumi nav saglabāti: {0}: {1}
+satelliti pronti: {0}	satelīti gatavi: {0}
