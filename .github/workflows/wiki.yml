@@ -34,7 +34,8 @@ jobs:
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
           # clic veri del mouse sui pulsanti della finestra con la mappa (0.7.4, segnalazione da Linux KDE)
           sudo apt-get install -y -qq xdotool > /dev/null || true
-          ( timeout 70 xvfb-run -a -n 77 -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-clic; echo "prova-clic uscita: $?" ) &
+          Xvfb :77 -screen 0 1600x1000x24 -nolisten tcp & XVFB=$!; sleep 2
+          ( DISPLAY=:77 timeout 70 ./pub/YA-ROT/YA-ROT --prova-clic; echo "prova-clic uscita: $?" ) &
           for i in $(seq 1 30); do [ -s pub/YA-ROT/Dati/pulsanti.txt ] && break; sleep 1; done
           echo "--- pulsanti"; cat pub/YA-ROT/Dati/pulsanti.txt || true
           export DISPLAY=:77
@@ -44,7 +45,7 @@ jobs:
             xdotool mousemove $xy click 1; sleep 1.5; echo "clic vero su $b ($xy)"
           done
           sleep 3; xdotool search --name "Settings" 2>/dev/null | head -3 | sed 's/^/finestra impostazioni aperta: /' || true
-          wait
+          wait $(jobs -p | grep -v "^$XVFB$") 2>/dev/null || true; kill $XVFB || true
           echo "--- registro della prova-clic"; grep -h "\[clic\]\|\[prova-clic\]\|\[impostazioni\]\|\[vista\]" pub/YA-ROT/Dati/log/*.log | tail -30 || true
           rm -f pub/YA-ROT/Dati/pulsanti.txt
           # parametri da riga di comando (0.7.3)
