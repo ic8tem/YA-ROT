@@ -44,7 +44,9 @@ namespace YaRot
         double _cx, _cy, _R;
         string _hover = "";
 
-        public bool HitTest(Point point) => true;
+        // 0.7.4: solo dentro i propri confini. Con «true» per ogni punto, su Linux/X11 il controllo rubava i clic
+        // ai pulsanti dell'intestazione (segnalazione di IU5HIU Simona, riprodotta in CI con clic veri via xdotool)
+        public bool HitTest(Point p) => p.X >= 0 && p.Y >= 0 && p.X <= Bounds.Width && p.Y <= Bounds.Height;
 
         public void Refresh() => InvalidateVisual();
         public void Rebuild() { _key = ""; _nightKey = ""; InvalidateVisual(); }

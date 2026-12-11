@@ -23,7 +23,9 @@ namespace YaRot
         double _cx, _cy, _R;
         double? _hoverAz; double _hoverKm;
 
-        public bool HitTest(Point p) => true;
+        // 0.7.4: solo dentro i propri confini. Con «true» per ogni punto, su Linux/X11 il controllo rubava i clic
+        // ai pulsanti dell'intestazione (segnalazione di IU5HIU Simona, riprodotta in CI con clic veri via xdotool)
+        public bool HitTest(Point p) => p.X >= 0 && p.Y >= 0 && p.X <= Bounds.Width && p.Y <= Bounds.Height;
 
         double RadiusKm => S.DialRadiusKm <= 0 ? 20015 : S.DialRadiusKm;
 
