@@ -38,12 +38,12 @@ jobs:
           for i in $(seq 1 30); do [ -s pub/YA-ROT/Dati/pulsanti.txt ] && break; sleep 1; done
           echo "--- pulsanti"; cat pub/YA-ROT/Dati/pulsanti.txt || true
           export DISPLAY=:77
-          for b in Mondiale Continentale Collega STOP +10 Park Cerca Impostazioni; do
-            xy=$(grep -m1 "^$b " pub/YA-ROT/Dati/pulsanti.txt | cut -d' ' -f2,3)
+          for b in World Continental Connect STOP +10 Park Search Settings; do
+            xy=$(grep -m1 "^$b " pub/YA-ROT/Dati/pulsanti.txt | cut -d' ' -f2,3 || true)
             [ -z "$xy" ] && { echo "$b: non trovato"; continue; }
             xdotool mousemove $xy click 1; sleep 1.5; echo "clic vero su $b ($xy)"
           done
-          sleep 3; xdotool search --name "Impostazioni" 2>/dev/null | head -3 | sed 's/^/finestra impostazioni aperta: /' || true
+          sleep 3; xdotool search --name "Settings" 2>/dev/null | head -3 | sed 's/^/finestra impostazioni aperta: /' || true
           wait
           echo "--- registro della prova-clic"; grep -h "\[clic\]\|\[prova-clic\]\|\[impostazioni\]\|\[vista\]" pub/YA-ROT/Dati/log/*.log | tail -30 || true
           rm -f pub/YA-ROT/Dati/pulsanti.txt
