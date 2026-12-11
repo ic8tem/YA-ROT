@@ -37,7 +37,19 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 ## Ringraziamenti
 
 - IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
-- IK7FPV Pino e IK7IMK Nicola per i primi test.
-- IU5HIU Simona per le prove su Linux.
+- IK7FPV Giuseppe (Pino) e IK7IMK Nicola per i primi test e per l'aiuto.
+- IU5HIU Simona per le prove su Linux e per l'aiuto: grazie a lei YA-ROT ha l'elenco delle porte seriali che si aggiorna da solo, host e porta di rotctld nella prima configurazione, i parametri da riga di comando (--help, --version, --view-cfg, --force-setup), l'avviso quando le impostazioni non si possono salvare e la prova automatica con clic veri del mouse.
+
+## Le prove su Linux di IU5HIU Simona
+
+Le prove di Simona su Arch Linux con KDE hanno portato queste modifiche:
+
+- **0.7.1** · l'elenco delle porte seriali si aggiorna da solo e trova anche /dev/ttyUSB e /dev/ttyACM; se manca il permesso compare il suggerimento di aggiungere l'utente al gruppo `dialout`.
+- **0.7.1** · nella prima configurazione, con il protocollo rotctld, si scelgono host e porta TCP.
+- **0.7.2** · nella prima configurazione è tornata la scelta della vista; le finestre di dialogo vengono portate in primo piano; nelle impostazioni c'è «Rifai la prima configurazione…» e il percorso del file delle impostazioni.
+- **0.7.3** · parametri da riga di comando: `--help`, `--version`, `--view-cfg` (dove sono impostazioni, registri e dati, con le porte seriali trovate) e `--force-setup` (riapre la prima configurazione).
+- **0.7.4** (in preparazione) · la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.
+
+Grazie Simona per l'aiuto.
 
 <sub>Le immagini sono schermate vere di YA-ROT, compilato e avviato su Linux da GitHub a ogni modifica.</sub>
