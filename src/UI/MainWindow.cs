@@ -137,6 +137,9 @@ namespace YaRot
                         lines.Add($"{t.Replace(' ', '_')} {p.X} {p.Y}");
                     }
                     File.WriteAllLines(Path.Combine(AppSettings.DataDir, "pulsanti.txt"), lines);
+                    if (Avalonia.Application.Current?.ApplicationLifetime is Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime lt)
+                        foreach (var w in lt.Windows)
+                            DiagLog.Write("prova-clic", $"finestra {w.GetType().Name} «{w.Title}» visibile {w.IsVisible} pos {w.Position} dim {w.Bounds.Width:0}x{w.Bounds.Height:0} topmost {w.Topmost} abilitata {w.IsEnabled} attiva {w.IsActive}");
                     DiagLog.Write("prova-clic", $"{lines.Count} pulsanti, finestra {Position} scala {RenderScaling}");
                     await Task.Delay(45000);
                     (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();

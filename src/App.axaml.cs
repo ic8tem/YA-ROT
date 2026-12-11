@@ -16,6 +16,12 @@ namespace YaRot
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime d)
             {
                 var s = AppSettings.Load();
+                // 0.7.4: ogni pressione del mouse arrivata a una finestra va nel registro (pulsanti che non rispondono su Linux KDE)
+                Avalonia.Input.InputElement.PointerPressedEvent.AddClassHandler<Avalonia.Controls.Window>((w, e) =>
+                {
+                    var p = e.GetPosition(w);
+                    DiagLog.Write("premuto", $"{w.GetType().Name} «{w.Title}» {p.X:0},{p.Y:0} su {(e.Source as Avalonia.Visual)?.GetType().Name}");
+                }, Avalonia.Interactivity.RoutingStrategies.Tunnel, true);
                 if (CommandLine.ForceSetup) { s.FirstRunDone = false; DiagLog.Write("avvio", "--force-setup: prima configurazione di nuovo"); }
                 Pal.Load(s.Schema);
                 // il programma si chiude solo con «Chiudi YA-ROT» / × / chiusura della finestra principale: nascondere la mappa e

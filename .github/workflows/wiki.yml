@@ -37,16 +37,19 @@ jobs:
           Xvfb :77 -screen 0 1600x1000x24 -nolisten tcp & XVFB=$!; sleep 2
           ( DISPLAY=:77 timeout 70 ./pub/YA-ROT/YA-ROT --prova-clic; echo "prova-clic uscita: $?" ) &
           for i in $(seq 1 30); do [ -s pub/YA-ROT/Dati/pulsanti.txt ] && break; sleep 1; done
-          echo "--- pulsanti"; cat pub/YA-ROT/Dati/pulsanti.txt || true
+          echo "--- pulsanti"; head -12 pub/YA-ROT/Dati/pulsanti.txt || true
+          echo "--- finestre X"; for w in $(DISPLAY=:77 xdotool search --onlyvisible --name "." 2>/dev/null); do echo "$w «$(DISPLAY=:77 xdotool getwindowname $w)» $(DISPLAY=:77 xdotool getwindowgeometry $w | tr '\n' ' ')"; done
           export DISPLAY=:77
           for b in World Continental Connect STOP +10 Park Search Settings; do
             xy=$(grep -m1 "^$b " pub/YA-ROT/Dati/pulsanti.txt | cut -d' ' -f2,3 || true)
             [ -z "$xy" ] && { echo "$b: non trovato"; continue; }
-            xdotool mousemove $xy click 1; sleep 1.5; echo "clic vero su $b ($xy)"
+            xdotool mousemove $xy; sleep 0.3; eval $(xdotool getmouselocation --shell)
+            echo "sotto il puntatore: finestra $WINDOW «$(xdotool getwindowname $WINDOW 2>/dev/null)»"
+            xdotool click 1; sleep 1.5; echo "clic vero su $b ($xy)"
           done
           sleep 3; xdotool search --name "Settings" 2>/dev/null | head -3 | sed 's/^/finestra impostazioni aperta: /' || true
           wait $(jobs -p | grep -v "^$XVFB$") 2>/dev/null || true; kill $XVFB || true
-          echo "--- registro della prova-clic"; grep -h "\[clic\]\|\[prova-clic\]\|\[impostazioni\]\|\[vista\]" pub/YA-ROT/Dati/log/*.log | tail -30 || true
+          echo "--- registro della prova-clic"; grep -h "\[premuto\]\|\[clic\]\|\[prova-clic\]\|\[impostazioni\]\|\[vista\]" pub/YA-ROT/Dati/log/*.log | tail -30 || true
           rm -f pub/YA-ROT/Dati/pulsanti.txt
           # parametri da riga di comando (0.7.3)
           ./pub/YA-ROT/YA-ROT --version; ./pub/YA-ROT/YA-ROT --help; ./pub/YA-ROT/YA-ROT --view-cfg
