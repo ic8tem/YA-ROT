@@ -1,5 +1,11 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.4**:
+- **corretto su Linux: i pulsanti in alto della finestra con la mappa non rispondevano** (Continentale, Mondiale, Collega, Striscia, Impostazioni, ?). La mappa e l'orologio azimutale accettavano il clic in qualsiasi punto della finestra e lo rubavano ai pulsanti; ora solo dentro i loro confini. Trovato con IU5HIU Simona e verificato con clic veri del mouse su Linux a ogni modifica;
+- la barra di stato non resta ferma su «Scarico le frequenze da SatNOGS…»: a fine lavoro dice quanti satelliti ha caricato;
+- se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi) compare un avviso con il percorso e il motivo;
+- nel registro giornaliero ogni pressione del mouse con la finestra e il controllo che la riceve, per le diagnosi.
+
 **Novità della 0.7.3**:
 - **parametri da riga di comando** (proposta di IU5HIU Simona): `--help` (elenco dei parametri), `--version`, `--view-cfg` (dove stanno impostazioni, log, file di dati e porte seriali trovate) e `--force-setup` (riapre la prima configurazione all'avvio, con le impostazioni già compilate); restano `--istanza N` / `-i N`. Su Windows l'uscita compare nella finestra del prompt da cui si lancia.
 

@@ -51,7 +51,7 @@ jobs:
           sleep 1
           wait $(jobs -p | grep -v "^$XVFB$") 2>/dev/null || true; kill $XVFB || true
           echo "--- registro della prova-clic"; grep -h "\[premuto\]\|\[clic\]\|\[prova-clic\]\|\[impostazioni\]\|\[vista\]" pub/YA-ROT/Dati/log/*.log | tail -30 || true
-          n=$(grep -h "\[clic\]\|\[impostazioni\] finestra aperta" pub/YA-ROT/Dati/log/*.log | grep -c "Settings\|World\|Continental\|Connect\|STOP\|Park\|+10\|Search\|finestra aperta" || true)
+          n=$(grep -h "\[clic\]" pub/YA-ROT/Dati/log/*.log | grep -c "Mondiale\|Continentale\|Collega\|STOP\|+10\|Impostazioni" || true)
           echo "clic veri arrivati ai pulsanti: $n"
           rm -f pub/YA-ROT/Dati/pulsanti.txt
           # parametri da riga di comando (0.7.3)
