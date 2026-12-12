@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.5**:
+- **riduzione a icona**: la striscia (che non ha la cornice di sistema) ha il pulsante «–» che riduce a icona YA-ROT; con la mappa e la striscia a lato le due finestre si riducono e tornano insieme dalla barra delle applicazioni.
+
 **Novità della 0.7.4**:
 - **corretto su Linux: i pulsanti in alto della finestra con la mappa non rispondevano** (Continentale, Mondiale, Collega, Striscia, Impostazioni, ?). La mappa e l'orologio azimutale accettavano il clic in qualsiasi punto della finestra e lo rubavano ai pulsanti; ora solo dentro i loro confini. Trovato con IU5HIU Simona e verificato con clic veri del mouse su Linux a ogni modifica;
 - la barra di stato non resta ferma su «Scarico le frequenze da SatNOGS…»: a fine lavoro dice quanti satelliti ha caricato;

@@ -481,3 +481,4 @@ Impostazioni salvate in {0}	Setări salvate în {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: acces refuzat. Pe Linux adăugați utilizatorul în grupul dialout (sudo usermod -aG dialout $USER) și reconectați-vă; sau portul e folosit de alt program
 Impostazioni non salvate in {0}: {1}	Setări nesalvate în {0}: {1}
 satelliti pronti: {0}	sateliți pregătiți: {0}
+Riduci a icona	Minimizează

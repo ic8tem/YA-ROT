@@ -24,6 +24,30 @@ namespace YaRot
         readonly AuroraData Aurora = new AuroraData();
         DateTime _lastOverlay = DateTime.MinValue;
         StripWindow _strip;
+
+        /// <summary>0.7.5: riduce a icona la mappa e la striscia insieme (pulsante «–» della striscia, che non ha cornice).</summary>
+        public void MinimizeAll()
+        {
+            DiagLog.Write("vista", "ridotto a icona");
+            if (IsVisible) WindowState = WindowState.Minimized;
+            if (_strip?.IsVisible == true) _strip.WindowState = WindowState.Minimized;
+        }
+
+        /// <summary>Quando una delle due finestre torna dalla barra delle applicazioni, torna anche l'altra.</summary>
+        public void RestoreAll(Window from)
+        {
+            if (IsVisible && from != this && WindowState == WindowState.Minimized) WindowState = WindowState.Normal;
+            if (_strip?.IsVisible == true && from != _strip && _strip.WindowState == WindowState.Minimized) _strip.WindowState = WindowState.Normal;
+        }
+
+        protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs e)
+        {
+            base.OnPropertyChanged(e);
+            if (e.Property != WindowStateProperty) return;
+            // la striscia (sempre in primo piano) segue la mappa quando questa si riduce a icona o torna
+            if (WindowState == WindowState.Minimized) { if (_strip?.IsVisible == true && _strip.Side) _strip.WindowState = WindowState.Minimized; }
+            else if (e.OldValue is WindowState.Minimized) RestoreAll(this);
+        }
         public RelayBoard Relays;
         DateTime _lastRelayPoll = DateTime.MinValue, _rotMoved = DateTime.MinValue;
         double? _lastRotAz;

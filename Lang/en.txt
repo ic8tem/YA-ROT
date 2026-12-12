@@ -488,3 +488,4 @@ Impostazioni salvate in {0}	Settings saved in {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: permission denied. On Linux add the user to the dialout group (sudo usermod -aG dialout $USER) and log in again; or the port is used by another program
 Impostazioni non salvate in {0}: {1}	Settings not saved in {0}: {1}
 satelliti pronti: {0}	satellites ready: {0}
+Riduci a icona	Minimize

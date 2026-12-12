@@ -45,6 +45,7 @@ namespace YaRot
             ShowInTaskbar = true;
             Background = Pal.B(Pal.Back);
             Rebuild();
+            PropertyChanged += (_, e) => { if (e.Property == WindowStateProperty && e.OldValue is WindowState.Minimized && WindowState != WindowState.Minimized) M.RestoreAll(this); };
             // tasto destro sulla striscia: le stesse azioni dei pulsanti, compresa l'uscita
             MenuItem Mi(string t, Action a) { var mi = new MenuItem { Header = L.T(t) }; mi.Click += (_, _) => a(); return mi; }
             ContextMenu = new ContextMenu { ItemsSource = new object[] {
@@ -64,7 +65,7 @@ namespace YaRot
 
         bool Vertical => S.View == "verticale" || (S.View == "mappa" && S.SideStrip == "verticale");
         /// <summary>Finestra a lato aperta insieme alla mappa (0.7.0).</summary>
-        bool Side => S.View == "mappa" && S.SideStrip != "";
+        public bool Side => S.View == "mappa" && S.SideStrip != "";
 
         /// <summary>
         /// Pixel fisici per unità di Avalonia DI QUESTA finestra. Su Windows con monitor 4K e ridimensionamento al 150-200% la scala
@@ -395,6 +396,8 @@ namespace YaRot
             var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
             var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
             var bClose = U.Pill("×", () => M.Quit(), false, null, "Chiude YA-ROT");
+            // 0.7.5: la striscia non ha la cornice di sistema, quindi ha un suo pulsante per ridurre a icona (anche la mappa, se aperta)
+            var bMin = U.Pill("–", M.MinimizeAll, false, null, "Riduci a icona");
             var bEdge = U.Pill("⇅", () =>
             {
                 if (Vertical) { S.StripEdgeV = S.StripEdgeV == "sinistra" ? "destra" : "sinistra"; S.StripVXPx = -1; }
@@ -410,7 +413,7 @@ namespace YaRot
                 var head = new Border
                 {
                     Background = Pal.B(Pal.Track), Padding = new Thickness(8, 4),
-                    Child = new DockPanel { Children = { DockRight(U.Row(bHelp, bEdge, bClose)), new TextBlock { Text = "YA-ROT" + Instance.Tag, FontWeight = FontWeight.Bold, FontSize = 13, Foreground = Pal.B(Pal.BarFore), VerticalAlignment = VerticalAlignment.Center } } }
+                    Child = new DockPanel { Children = { DockRight(U.Row(bHelp, bEdge, bMin, bClose)), new TextBlock { Text = "YA-ROT" + Instance.Tag, FontWeight = FontWeight.Bold, FontSize = 13, Foreground = Pal.B(Pal.BarFore), VerticalAlignment = VerticalAlignment.Center } } }
                 };
                 head.PointerPressed += (_, e) => { if (e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
                 var body = new StackPanel { Spacing = 5, Margin = new Thickness(8, 6) };
@@ -474,9 +477,9 @@ namespace YaRot
                 }
                 Col(c4, 5);
                 var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
-                bMap.Width = 100; bTurn.Width = 100; bEdge.Width = 30; bClose.Width = 30;
-                bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3);
-                c5.Children.Add(U.Row(bMap, bHelp)); c5.Children.Add(U.Row(bTurn, bEdge)); c5.Children.Add(U.Row(bSet, bClose));
+                bMap.Width = 64; bTurn.Width = 100; bEdge.Width = 30; bClose.Width = 30; bMin.Width = 30;
+                bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3); bMin.Padding = new Thickness(0, 3);
+                c5.Children.Add(U.Row(bMap, bMin, bHelp)); c5.Children.Add(U.Row(bTurn, bEdge)); c5.Children.Add(U.Row(bSet, bClose));
                 bSet.Width = 100; bHelp.Width = 30; bHelp.Padding = new Thickness(0, 3);
                 // i pulsanti Mappa, ?, Verticale, bordo, Impostazioni e × restano sempre visibili a destra, fuori dallo scorrimento
                 var right = new Border { Child = c5, Padding = new Thickness(0, 0, 8, 0), Background = Pal.B(Pal.Back) };

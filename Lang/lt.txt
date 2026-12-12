@@ -481,3 +481,4 @@ Impostazioni salvate in {0}	Nustatymai išsaugoti: {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: prieiga uždrausta. Linux sistemoje įtraukite naudotoją į grupę dialout (sudo usermod -aG dialout $USER) ir prisijunkite iš naujo; arba prievadą naudoja kita programa
 Impostazioni non salvate in {0}: {1}	Nustatymai neišsaugoti: {0}: {1}
 satelliti pronti: {0}	palydovai paruošti: {0}
+Riduci a icona	Sumažinti
