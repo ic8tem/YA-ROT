@@ -7,7 +7,7 @@ Alta 108 pixel, in basso (o in alto) sullo schermo: su un 1366×768 occupa il 14
 
 - **Misure**: trascina il bordo interno (altezza, da 80 a 260 px) o i bordi destro e sinistro (larghezza). Doppio clic su un bordo = misure di serie. Le misure si scrivono anche in Impostazioni › Viste e moduli.
 - **Posizione**: trascina la striscia da un punto libero dove vuoi. Vicino al bordo alto o basso si aggancia, altrimenti resta dove la lasci.
-- Se la striscia è più stretta del contenuto, il contenuto scorre di lato; i pulsanti Mappa, ?, Verticale, ⇅, Impostazioni e × restano sempre visibili a destra.
+- Se la striscia è più stretta del contenuto, il contenuto scorre di lato; i pulsanti Mappa, –, ?, Verticale, ⇅, Impostazioni e × restano sempre visibili a destra.
 - **Tasto destro** sulla striscia: Mappa, Impostazioni, Aiuto, Misure di serie e **Chiudi YA-ROT**.
 
 ![Striscia orizzontale](immagini/06-striscia-orizzontale.png)
@@ -18,7 +18,7 @@ Da sinistra a destra:
 - azimut a mano con **Vai**, **STOP**, **−10** e **+10**, e «Punta con»;
 - **zone** di puntamento con il loro azimut, più «Altre zone…»;
 - **inseguimento** e l'ultimo comando arrivato da AirScout o dai programmi FT8;
-- **Mappa**, **Verticale**, **Impostazioni**, **⇅** (cambia bordo) e **×** (chiude).
+- **Mappa**, **Verticale**, **Impostazioni**, **⇅** (cambia bordo), **–** (riduce a icona; con la mappa a lato si riducono e tornano insieme) e **×** (chiude).
 
 ## Striscia verticale
 Larga 200 pixel, a destra (o a sinistra): il 14,6% di un 1366×768. Le stesse cose una sotto l'altra, con un orologio più grande.
