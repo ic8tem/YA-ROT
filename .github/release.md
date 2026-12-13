@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 0.7.6**:
+- all'avvio si apre anche la finestra «Mappa»: con la vista a striscia (orizzontale o verticale) compaiono insieme la striscia e la mappa, come premendo il pulsante Mappa.
+
 **Novità della 0.7.5**:
 - **riduzione a icona**: la striscia (che non ha la cornice di sistema) ha il pulsante «–» che riduce a icona YA-ROT; con la mappa e la striscia a lato le due finestre si riducono e tornano insieme dalla barra delle applicazioni.
 

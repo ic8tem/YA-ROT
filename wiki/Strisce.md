@@ -1,6 +1,6 @@
 # Strisce e moduli
 
-YA-ROT nasce per gli schermi piccoli. Di serie si apre come **striscia**: la finestra con la mappa grande è facoltativa e si apre con il pulsante **Mappa**.
+YA-ROT nasce per gli schermi piccoli. Con la vista a **striscia**, all'avvio (dalla 0.7.6) si aprono insieme la striscia e la finestra con la mappa grande; la mappa si può chiudere o ridurre a icona e si riapre con il pulsante **Mappa**.
 
 ## Striscia orizzontale
 Alta 108 pixel, in basso (o in alto) sullo schermo: su un 1366×768 occupa il 14% dello schermo.

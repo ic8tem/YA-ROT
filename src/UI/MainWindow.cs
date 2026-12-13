@@ -146,7 +146,12 @@ namespace YaRot
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
-                if (!Screenshots && S.View != "mappa") ShowStrip();
+                if (!Screenshots && S.View != "mappa")
+                {
+                    ShowStrip();
+                    // 0.7.6: all'avvio si apre anche la finestra «Mappa», come con il pulsante Mappa della striscia (restano aperte tutte e due)
+                    if (!TestMapSwitch && !TestRealClicks) ShowMapWindow(true);
+                }
                 else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
                 if (TestRealClicks)
                 {
