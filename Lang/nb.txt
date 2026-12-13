@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	Innstillinger lagret i {0}
 Impostazioni non salvate in {0}: {1}	Innstillinger ikke lagret i {0}: {1}
 satelliti pronti: {0}	satellitter klare: {0}
 Riduci a icona	Minimer
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Start YA-ROT med operativsystemet (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Autostart ikke satt opp: {0}
+Riduci a icona la striscia (la mappa resta aperta)	Minimer stripen (kartet forblir åpent)

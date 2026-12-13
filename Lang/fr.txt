@@ -488,3 +488,6 @@ Impostazioni salvate in {0}	Réglages enregistrés dans {0}
 Impostazioni non salvate in {0}: {1}	Réglages non enregistrés dans {0} : {1}
 satelliti pronti: {0}	satellites prêts : {0}
 Riduci a icona	Réduire
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Lancer YA-ROT avec le système (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Démarrage automatique non configuré : {0}
+Riduci a icona la striscia (la mappa resta aperta)	Réduire le bandeau (la carte reste ouverte)

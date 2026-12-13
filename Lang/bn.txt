@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	সেটিংস সংরক্ষিত: {0}
 Impostazioni non salvate in {0}: {1}	সেটিংস {0}-এ সংরক্ষিত হয়নি: {1}
 satelliti pronti: {0}	উপগ্রহ প্রস্তুত: {0}
 Riduci a icona	ছোট করুন
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	অপারেটিং সিস্টেমের সাথে YA-ROT চালু করুন (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	স্বয়ংক্রিয় চালু সেট হয়নি: {0}
+Riduci a icona la striscia (la mappa resta aperta)	স্ট্রিপ ছোট করুন (মানচিত্র খোলা থাকে)

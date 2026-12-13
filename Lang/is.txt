@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	Stillingar vistaðar í {0}
 Impostazioni non salvate in {0}: {1}	Stillingar ekki vistaðar í {0}: {1}
 satelliti pronti: {0}	gervihnettir tilbúnir: {0}
 Riduci a icona	Lágmarka
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Ræsa YA-ROT með stýrikerfinu (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Sjálfvirk ræsing ekki stillt: {0}
+Riduci a icona la striscia (la mappa resta aperta)	Lágmarka stikuna (kortið helst opið)

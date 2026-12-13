@@ -20,6 +20,15 @@ namespace YaRot
             bool help = Has(args, "--help", "-h", "-?", "/?", "--aiuto");
             bool ver = Has(args, "--version", "-v", "--versione");
             bool cfg = Has(args, "--view-cfg", "--mostra-cfg");
+            if (Has(args, "--prova-avvio-auto"))
+            {
+                // prova della CI: scrive la voce di avvio automatico, la mostra e la toglie
+                Console.WriteLine("avvio automatico: prima " + Autostart.IsEnabled() + ", scrivo: '" + Autostart.Set(true) + "', ora " + Autostart.IsEnabled());
+                var f = Path.Combine(Environment.GetEnvironmentVariable("XDG_CONFIG_HOME") is { Length: > 0 } x ? x : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".config"), "autostart", "ya-rot.desktop");
+                if (File.Exists(f)) Console.WriteLine(File.ReadAllText(f));
+                Console.WriteLine("tolgo: '" + Autostart.Set(false) + "', ora " + Autostart.IsEnabled());
+                return true;
+            }
             if (!help && !ver && !cfg) return false;
             if (OperatingSystem.IsWindows()) { try { AttachConsole(-1); } catch { } }
             var o = Console.Out;

@@ -144,8 +144,9 @@ namespace YaRot
             var mHz = U.Check("Orizzonte dal terreno", S.ModHorizon);
             var mTray = U.Check("Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)", S.ModTray);
             var mRel = U.Check("Scheda relè (KMTronic, Modbus)", S.ModRelays);
+            var mAuto = U.Check("Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)", S.AutoStartOs || Autostart.IsEnabled());
             var alpha = Text(S.OverlayAlpha.ToString(), 60);
-            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel, mTray));
+            sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel, mTray, mAuto));
             _save.Add(() =>
             {
                 S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
@@ -156,6 +157,13 @@ namespace YaRot
                 double k = D(dialKm, 0); S.DialRadiusKm = k < 100 ? 0 : k; S.DialShowKm = showKm.IsChecked == true;
                 S.ModSatellites = mSat.IsChecked == true; S.ModSky = mSky.IsChecked == true; S.ModProp = mProp.IsChecked == true;
                 S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true; S.ModRelays = mRel.IsChecked == true; S.ModTray = mTray.IsChecked == true;
+                bool auto = mAuto.IsChecked == true;
+                if (auto != Autostart.IsEnabled() || auto != S.AutoStartOs)
+                {
+                    var err = Autostart.Set(auto);
+                    if (err == "") S.AutoStartOs = auto;
+                    else ((Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.MainWindow as MainWindow)?.Alert(L.F("Avvio automatico non impostato: {0}", err));
+                }
                 S.OverlayAlpha = (int)Math.Max(10, Math.Min(100, D(alpha, 70)));
             });
             return sp;

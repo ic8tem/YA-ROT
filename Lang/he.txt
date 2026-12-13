@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	ההגדרות נשמרו ב-{0}
 Impostazioni non salvate in {0}: {1}	ההגדרות לא נשמרו ב-{0}: {1}
 satelliti pronti: {0}	לוויינים מוכנים: {0}
 Riduci a icona	מזער
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	הפעל את YA-ROT עם מערכת ההפעלה (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	הפעלה אוטומטית לא הוגדרה: {0}
+Riduci a icona la striscia (la mappa resta aperta)	מזער את הפס (המפה נשארת פתוחה)

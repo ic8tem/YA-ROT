@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	บันทึกการตั้งค่าไ�
 Impostazioni non salvate in {0}: {1}	บันทึกการตั้งค่าไม่ได้ที่ {0}: {1}
 satelliti pronti: {0}	ดาวเทียมพร้อม: {0}
 Riduci a icona	ย่อหน้าต่าง
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	เริ่ม YA-ROT พร้อมระบบปฏิบัติการ (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	ตั้งค่าเริ่มอัตโนมัติไม่ได้: {0}
+Riduci a icona la striscia (la mappa resta aperta)	ย่อแถบ (แผนที่ยังเปิดอยู่)

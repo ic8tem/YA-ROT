@@ -485,3 +485,6 @@ Impostazioni salvate in {0}	Definições guardadas em {0}
 Impostazioni non salvate in {0}: {1}	Definições não guardadas em {0}: {1}
 satelliti pronti: {0}	satélites prontos: {0}
 Riduci a icona	Minimizar
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Iniciar o YA-ROT com o sistema operativo (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Arranque automático não definido: {0}
+Riduci a icona la striscia (la mappa resta aperta)	Minimizar a barra (o mapa fica aberto)

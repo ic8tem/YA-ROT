@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	設定儲存在 {0}
 Impostazioni non salvate in {0}: {1}	設定未能儲存到 {0}：{1}
 satelliti pronti: {0}	衛星就緒：{0}
 Riduci a icona	最小化
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	隨作業系統啟動 YA-ROT（Windows、Linux、Mac）
+Avvio automatico non impostato: {0}	未能設定開機啟動：{0}
+Riduci a icona la striscia (la mappa resta aperta)	最小化條狀視窗（地圖保持開啟）

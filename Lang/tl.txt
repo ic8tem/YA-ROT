@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	Naka-save ang mga setting sa {0}
 Impostazioni non salvate in {0}: {1}	Hindi na-save ang mga setting sa {0}: {1}
 satelliti pronti: {0}	handa na ang mga satellite: {0}
 Riduci a icona	I-minimize
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Simulan ang YA-ROT kasabay ng operating system (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Hindi naitakda ang awtomatikong pagsisimula: {0}
+Riduci a icona la striscia (la mappa resta aperta)	I-minimize ang strip (nananatiling bukas ang mapa)

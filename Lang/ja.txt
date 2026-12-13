@@ -485,3 +485,6 @@ Impostazioni salvate in {0}	設定の保存先：{0}
 Impostazioni non salvate in {0}: {1}	設定を保存できません（{0}）：{1}
 satelliti pronti: {0}	衛星の準備完了：{0}
 Riduci a icona	最小化
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	OS と同時に YA-ROT を起動（Windows・Linux・Mac）
+Avvio automatico non impostato: {0}	自動起動を設定できません：{0}
+Riduci a icona la striscia (la mappa resta aperta)	ストリップを最小化（地図は開いたまま）

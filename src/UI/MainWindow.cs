@@ -26,6 +26,14 @@ namespace YaRot
         StripWindow _strip;
 
         /// <summary>0.7.5: riduce a icona la mappa e la striscia insieme (pulsante «–» della striscia, che non ha cornice).</summary>
+        /// <summary>0.7.6: pulsante «–» della striscia: si riduce a icona solo la striscia, la mappa resta aperta.</summary>
+        public void MinimizeStrip()
+        {
+            if (_strip?.IsVisible != true) return;
+            DiagLog.Write("vista", "striscia ridotta a icona" + (IsVisible ? ", la mappa resta aperta" : ""));
+            _strip.WindowState = WindowState.Minimized;
+        }
+
         public void MinimizeAll()
         {
             DiagLog.Write("vista", "ridotto a icona");
@@ -143,6 +151,8 @@ namespace YaRot
                 if (S.ModUdp) Udp.Start(S.Udp);
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
                 StartRotctld();
+                // 0.7.6: il percorso del programma può cambiare (aggiornamento, AppImage spostato): si riscrive la voce di avvio automatico
+                if (S.AutoStartOs && !Screenshots && !TestMapSwitch && !TestRealClicks) Autostart.Set(true);
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
@@ -994,7 +1004,7 @@ namespace YaRot
             alertBox.Background = Pal.B(Rot.InOverlap && _alert == "" ? Pal.Orange : Pal.Red);
         }
 
-        void Alert(string s) { _alert = s; _alertTime = DateTime.UtcNow; Log("⚠ " + s, true); UpdateAlert(); }
+        public void Alert(string s) { _alert = s; _alertTime = DateTime.UtcNow; Log("⚠ " + s, true); UpdateAlert(); }
 
         /// <summary>
         /// Punta l'antenna scelta («Punta con») verso un azimut geografico: il rotore va a (azimut − offset dell'antenna); per

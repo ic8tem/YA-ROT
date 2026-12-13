@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	설정 저장 위치: {0}
 Impostazioni non salvate in {0}: {1}	설정을 저장하지 못함 ({0}): {1}
 satelliti pronti: {0}	위성 준비됨: {0}
 Riduci a icona	최소화
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	운영 체제와 함께 YA-ROT 시작 (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	자동 시작을 설정하지 못함: {0}
+Riduci a icona la striscia (la mappa resta aperta)	스트립 최소화 (지도는 열린 상태 유지)

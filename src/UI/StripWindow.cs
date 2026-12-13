@@ -397,7 +397,7 @@ namespace YaRot
             var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
             var bClose = U.Pill("×", () => M.Quit(), false, null, "Chiude YA-ROT");
             // 0.7.5: la striscia non ha la cornice di sistema, quindi ha un suo pulsante per ridurre a icona (anche la mappa, se aperta)
-            var bMin = U.Pill("–", M.MinimizeAll, false, null, "Riduci a icona");
+            var bMin = U.Pill("–", M.MinimizeStrip, false, null, "Riduci a icona la striscia (la mappa resta aperta)");
             var bEdge = U.Pill("⇅", () =>
             {
                 if (Vertical) { S.StripEdgeV = S.StripEdgeV == "sinistra" ? "destra" : "sinistra"; S.StripVXPx = -1; }

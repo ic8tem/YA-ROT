@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	Instellings gestoor in {0}
 Impostazioni non salvate in {0}: {1}	Instellings nie gestoor in {0} nie: {1}
 satelliti pronti: {0}	satelliete gereed: {0}
 Riduci a icona	Minimeer
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Begin YA-ROT saam met die bedryfstelsel (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Outomatiese begin nie gestel nie: {0}
+Riduci a icona la striscia (la mappa resta aperta)	Minimeer die strook (die kaart bly oop)

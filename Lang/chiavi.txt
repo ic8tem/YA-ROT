@@ -474,3 +474,6 @@ Nascondi la striscia
 Mostra la striscia
 Impostazioni…
 Riduci a icona
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}
+Riduci a icona la striscia (la mappa resta aperta)

@@ -482,3 +482,6 @@ Impostazioni salvate in {0}	Nastavenia uložené v {0}
 Impostazioni non salvate in {0}: {1}	Nastavenia neuložené v {0}: {1}
 satelliti pronti: {0}	satelity pripravené: {0}
 Riduci a icona	Minimalizovať
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Spúšťať YA-ROT so systémom (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Automatické spustenie nenastavené: {0}
+Riduci a icona la striscia (la mappa resta aperta)	Minimalizovať lištu (mapa zostane otvorená)
