@@ -18,7 +18,7 @@ Da sinistra a destra:
 - azimut a mano con **Vai**, **STOP**, **−10** e **+10**, e «Punta con»;
 - **zone** di puntamento con il loro azimut, più «Altre zone…»;
 - **inseguimento** e l'ultimo comando arrivato da AirScout o dai programmi FT8;
-- **Mappa**, **Verticale**, **Impostazioni**, **⇅** (cambia bordo), **–** (riduce a icona; con la mappa a lato si riducono e tornano insieme) e **×** (chiude).
+- **Mappa**, **Verticale**, **Impostazioni**, **⇅** (cambia bordo), **–** (riduce a icona solo la striscia, la mappa resta aperta) e **×** (chiude).
 
 ## Striscia verticale
 Larga 200 pixel, a destra (o a sinistra): il 14,6% di un 1366×768. Le stesse cose una sotto l'altra, con un orologio più grande.

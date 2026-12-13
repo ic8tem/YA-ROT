@@ -41,3 +41,11 @@ Si avvia per esempio da terminale con `YA-ROT --help`.
 - `--istanza N`, `-i N`: istanza numero N, con impostazioni e porte UDP sue
 
 Su Windows il testo compare nella finestra del prompt dei comandi da cui si lancia il programma. La prima configurazione si rifà anche da Impostazioni › Stazione › «Rifai la prima configurazione…».
+
+## Avvio automatico con il sistema operativo
+Dalla 0.7.6, in **Impostazioni › Viste e moduli** c'è «Avvia YA-ROT con il sistema operativo». Non servono permessi di amministratore:
+- **Windows**: voce dell'utente in Esecuzione automatica (si vede anche in Gestione attività › App di avvio);
+- **Linux**: file `~/.config/autostart/ya-rot.desktop` (KDE, GNOME, XFCE, LXQt, Cinnamon, MATE), anche con l'AppImage;
+- **Mac**: `~/Library/LaunchAgents/com.ic8tem.ya-rot.plist`.
+
+Ogni istanza ha la sua voce (`ya-rot-2`, `ya-rot-3`…). Togliendo la spunta la voce si cancella.
