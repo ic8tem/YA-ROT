@@ -352,7 +352,7 @@ namespace YaRot
             elRow = U.Row(U.Lbl("El", 12.5), txtEl);
             var goRow = U.Row(U.Lbl("Az", 12.5), txtAz, elRow, U.Pill("Vai", GoTyped, true));
             var stopRow = U.Row(
-                U.Pill("STOP", () => { Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
+                U.Pill("STOP", () => { StopRoute(); Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
                 U.Pill("−10", () => Nudge(-10)), U.Pill("+10", () => Nudge(10)),
                 U.Pill("Park", () => GoHeading(S.Rotor.ParkAz, null, "park")));
             side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, goRow, stopRow));
@@ -391,6 +391,17 @@ namespace YaRot
                 AskNext = true; GoTarget(h.Az, null, "cronologia · " + h.Label);
             };
             side.Children.Add(U.Card("Cronologia", hist));
+
+            // 0.7.6: percorsi a tappe (direzioni con attesa), per esempio un giro d'ascolto
+            var routes = (S.Routes ?? new List<string>()).Select(RouteDef.Parse).Where(r => r != null).ToList();
+            if (routes.Count > 0)
+            {
+                var rp = new WrapPanel();
+                foreach (var r in routes) { var rr = r; rp.Children.Add(U.Pill("▶ " + r.Name, () => StartRoute(rr), false, null, r.Describe())); }
+                rp.Children.Add(U.Pill("■", StopRoute, false, null, "Ferma il percorso"));
+                lblRoute = U.Lbl(_route != null ? _routeState : "", 11.5, false, Pal.Muted);
+                side.Children.Add(U.Card("Percorsi a tappe", rp, lblRoute));
+            }
 
             // inseguimento
             cbMode = U.Combo(TrackModes, TrackMode, 130); cbMode.ItemTemplate = U.TrTemplate;
@@ -928,12 +939,12 @@ namespace YaRot
             var k = e.Key; var mod = e.KeyModifiers;
             bool typing = w.FocusManager?.GetFocusedElement() is TextBox;
             if (k == Avalonia.Input.Key.F1) { HelpWindow.Open(S, w); e.Handled = true; return; }
-            if (k == Avalonia.Input.Key.Escape) { Rot.Stop(); Log("STOP", true); e.Handled = true; return; }
+            if (k == Avalonia.Input.Key.Escape) { StopRoute(); Rot.Stop(); Log("STOP", true); e.Handled = true; return; }
             if (typing) return;
             bool shift = mod.HasFlag(Avalonia.Input.KeyModifiers.Shift), ctrl = mod.HasFlag(Avalonia.Input.KeyModifiers.Control);
             switch (k)
             {
-                case Avalonia.Input.Key.Space: Rot.Stop(); Log("STOP", true); break;
+                case Avalonia.Input.Key.Space: StopRoute(); Rot.Stop(); Log("STOP", true); break;
                 case Avalonia.Input.Key.Left: Nudge(shift ? -1 : -10); break;
                 case Avalonia.Input.Key.Right: Nudge(shift ? 1 : 10); break;
                 case Avalonia.Input.Key.P: GoHeading(S.Rotor.ParkAz, null, "park"); break;
@@ -1180,6 +1191,50 @@ namespace YaRot
 
         public void Note(string s) => Log(s, true);
 
+        // ------------------------------------------------------------ 0.7.6: percorsi a tappe
+
+        CancellationTokenSource _route; string _routeState = ""; TextBlock lblRoute;
+
+        void RouteStatus(string t) { _routeState = t; if (lblRoute != null) lblRoute.Text = t; }
+
+        public void StopRoute()
+        {
+            if (_route == null) return;
+            _route.Cancel(); _route = null; RouteStatus(L.T("percorso fermato")); Log(L.T("percorso fermato"), true);
+        }
+
+        async void StartRoute(RouteDef r)
+        {
+            StopRoute();
+            var cts = _route = new CancellationTokenSource();
+            Log(L.F("percorso «{0}»: {1}", r.Name, r.Describe()), true);
+            try
+            {
+                do
+                {
+                    for (int i = 0; i < r.Steps.Count; i++)
+                    {
+                        var (az, sec) = r.Steps[i];
+                        RouteStatus(L.F("{0}: tappa {1}/{2} → {3}°", r.Name, i + 1, r.Steps.Count, U.F(az, "0")));
+                        if (!GoTarget(az, null, L.F("percorso {0} {1}/{2}", r.Name, i + 1, r.Steps.Count))) { StopRoute(); return; }
+                        // si aspetta l'arrivo (al massimo il tempo di sicurezza), poi la sosta
+                        var t0 = DateTime.UtcNow;
+                        while (!cts.IsCancellationRequested && Rot.GeoAz.HasValue && Math.Abs(((Rot.GeoAz.Value - az + 540) % 360) - 180) > 3
+                               && (DateTime.UtcNow - t0).TotalSeconds < Math.Max(30, S.SafetyMaxSec))
+                            await Task.Delay(500, cts.Token);
+                        for (int k = sec; k > 0 && !cts.IsCancellationRequested; k--)
+                        {
+                            RouteStatus(L.F("{0}: tappa {1}/{2} a {3}° · ancora {4} s", r.Name, i + 1, r.Steps.Count, U.F(az, "0"), k));
+                            await Task.Delay(1000, cts.Token);
+                        }
+                    }
+                } while (r.Repeat && !cts.IsCancellationRequested);
+                RouteStatus(L.F("percorso «{0}» finito", r.Name)); Log(L.F("percorso «{0}» finito", r.Name), true);
+            }
+            catch (OperationCanceledException) { }
+            finally { if (_route == cts) _route = null; }
+        }
+
         bool _noSave;
         /// <summary>0.7.6: dopo l'importazione delle impostazioni: si riparte senza salvare quelle in memoria.</summary>
         public void RestartWithoutSaving(string why)
@@ -1275,7 +1330,7 @@ namespace YaRot
             UpdateRotor();
         }
 
-        public void StopRotor() { Rot.Stop(); Log("STOP", true); }
+        public void StopRotor() { StopRoute(); Rot.Stop(); Log("STOP", true); }
 
         /// <summary>Gira il rotore (direzione di riferimento, offset 0). Settori vietati ed escursione bloccano; l'orizzonte chiuso avvisa e basta.</summary>
         /// <summary>0.7.6: i comandi dati a mano (mappa, Ruota, memorie, zone, orologio, azimut scritto) passano di qui:

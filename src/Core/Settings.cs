@@ -62,6 +62,31 @@ namespace YaRot
     }
 
     /// <summary>0.7.6: un rotore in più su un'altra porta, mosso insieme al principale.</summary>
+    /// <summary>0.7.6: percorso a tappe: «nome ; az/sec, az/sec, … [; ripeti]».</summary>
+    public sealed class RouteDef
+    {
+        public string Name = ""; public bool Repeat;
+        public List<(double Az, int Sec)> Steps = new();
+
+        public static RouteDef Parse(string line)
+        {
+            if (string.IsNullOrWhiteSpace(line)) return null;
+            var p = line.Split(';');
+            if (p.Length < 2) return null;
+            var r = new RouteDef { Name = p[0].Trim(), Repeat = p.Skip(2).Any(x => x.Trim().StartsWith("ripet", StringComparison.OrdinalIgnoreCase) || x.Trim().StartsWith("repeat", StringComparison.OrdinalIgnoreCase)) };
+            foreach (var st in p[1].Split(','))
+            {
+                var ab = st.Trim().Split('/');
+                if (ab.Length == 0 || !double.TryParse(ab[0].Trim().TrimEnd('°'), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var az)) continue;
+                int sec = ab.Length > 1 && int.TryParse(ab[1].Trim().TrimEnd('s'), out var s) ? Math.Clamp(s, 0, 86400) : 30;
+                r.Steps.Add((Geo.Norm360(az), sec));
+            }
+            return r.Name != "" && r.Steps.Count > 0 ? r : null;
+        }
+
+        public string Describe() => string.Join(" → ", Steps.Select(s => $"{s.Az:0}° {s.Sec}s")) + (Repeat ? " ↻" : "");
+    }
+
     /// <summary>0.7.6: una direzione puntata (cronologia, ultime 20).</summary>
     public sealed class HistoryItem
     {
@@ -220,6 +245,8 @@ namespace YaRot
         public List<HistoryItem> History = new List<HistoryItem>();
         public bool ParkOnExit = false;            // parcheggio alla chiusura
         public List<Memory> Memories = new List<Memory>();   // memorie di puntamento personali
+        // 0.7.6: percorsi a tappe, una riga per percorso: «nome ; azimut/secondi, azimut/secondi, … [; ripeti]»
+        public List<string> Routes = new List<string> { "Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60" };
         public List<Memory> QuickSlots = new List<Memory>();    // 0.7.0: 6 pulsanti di puntamento a scelta (vuoti = da riempire con un clic)
         public bool N1mmSend = false; public string N1mmSendAddress = "127.0.0.1"; public int N1mmSendPort = 13010; public string N1mmRotorName = "YA-ROT";
         public int StripVWPx = 200, StripVHPx = 0, StripVXPx = -1, StripVYPx = -1;   // striscia verticale regolabile (0/-1 = di serie)
@@ -317,6 +344,7 @@ namespace YaRot
             ExtraRotors ??= new List<ExtraRotor>();
             Ms ??= new MsSettings();
             History ??= new List<HistoryItem>(); History.RemoveAll(h => h == null);
+            Routes ??= new List<string>();
             // 0.7.6: 997 (Hamlib) non è un comando del controllore Prosistel: si passa allo STOP dolce 977
             foreach (var r in new[] { Rotor }.Concat(ExtraRotors.Select(x => x.R))) if (r.ProsistelStop == 997 || r.ProsistelStop == 9777 || r.ProsistelStop == 9999) r.ProsistelStop = 977;
             ExtraRotors.RemoveAll(x => x == null);

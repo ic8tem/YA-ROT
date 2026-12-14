@@ -815,6 +815,10 @@ namespace YaRot
                 Text = string.Join("\n", S.Memories.Select(m => m.Name + " ; " + m.Target)) };
             sp.Children.Add(U.Card("Memorie di puntamento",
                 U.Lbl("Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).", 11.5, false, Pal.Muted), mem));
+            var routes = new TextBox { AcceptsReturn = true, Height = 90, FontSize = 12.5, Text = string.Join("\n", S.Routes), Watermark = L.T("nome ; azimut/secondi, azimut/secondi, … ; ripeti") };
+            sp.Children.Add(U.Card("Percorsi a tappe",
+                U.Lbl("Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.", 11.5, false, Pal.Muted), routes));
+            _save.Add(() => S.Routes = (routes.Text ?? "").Split('\n').Select(l => l.Trim()).Where(l => RouteDef.Parse(l) != null).ToList());
             var parkMin = Text(S.AutoParkMin.ToString(), 60);
             var parkExit = U.Check("Parcheggia alla chiusura di YA-ROT", S.ParkOnExit);
             sp.Children.Add(U.Card("Parcheggio automatico",
