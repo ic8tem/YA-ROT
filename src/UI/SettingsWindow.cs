@@ -5,6 +5,7 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Layout;
 using Avalonia.Media;
+using Avalonia.Platform.Storage;
 using Avalonia.Threading;
 
 namespace YaRot
@@ -79,7 +80,7 @@ namespace YaRot
                 var p = f.Count > 0 ? f[0].TryGetLocalPath() : null;
                 if (p == null) return;
                 found = PstImport.Read(p); txt.Text = found.Summary();
-                cLoc.IsEnabled = cLoc.IsChecked = found.Locator != ""; cPre.IsEnabled = cPre.IsChecked = found.Presets.Count > 0; cRel.IsEnabled = cRel.IsChecked = found.RelayHost != "";
+                cLoc.IsChecked = cLoc.IsEnabled = found.Locator != ""; cPre.IsChecked = cPre.IsEnabled = found.Presets.Count > 0; cRel.IsChecked = cRel.IsEnabled = found.RelayHost != "";
             });
             var row = U.Row(other, U.Pill("Copia", () =>
             {
@@ -382,10 +383,12 @@ namespace YaRot
             var hModel = Text(r.HamlibModel.ToString(), 70);
             var hList = new ComboBox { Width = 330, PlaceholderText = L.T("scegli dall'elenco della libreria") };
             var hFolder = Text(r.HamlibFolder, 260); var hConf = Text(r.HamlibConf, 260);
+            var h5 = U.Check("Usa Hamlib 5 (in sviluppo) invece di Hamlib 4", r.Hamlib5);
             var hInfo = U.Lbl("", 11, false, Pal.Muted); hInfo.TextWrapping = TextWrapping.Wrap;
             List<(int Model, string Name)> models = null;
             void FillModels()
             {
+                HamlibNative.Use5 = h5.IsChecked == true;
                 models = HamlibNative.Models((hFolder.Text ?? "").Trim());
                 hList.ItemsSource = models.Select(m => $"{m.Model} · {m.Name}").ToList();
                 var cur = models.FindIndex(m => m.Model.ToString() == (hModel.Text ?? "").Trim());
@@ -394,7 +397,9 @@ namespace YaRot
             }
             hList.SelectionChanged += (_, _) => { if (models != null && hList.SelectedIndex >= 0) hModel.Text = models[hList.SelectedIndex].Model.ToString(); };
             hList.DropDownOpened += (_, _) => { if (models == null || models.Count == 0) FillModels(); };
+            h5.IsCheckedChanged += (_, _) => { HamlibNative.Use5 = h5.IsChecked == true; models = null; hList.ItemsSource = null; hInfo.Text = ""; };
             ham.Children.Add(U.Field("Hamlib: modello", U.Row(hModel, hList), "Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria"));
+            ham.Children.Add(U.Field("Hamlib: versione", h5, "Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui"));
             ham.Children.Add(U.Field("Hamlib: cartella della libreria", hFolder, "Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)"));
             ham.Children.Add(U.Field("Hamlib: parametri in più", hConf, "Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)"));
             ham.Children.Add(hInfo);
@@ -447,7 +452,7 @@ namespace YaRot
                 r.Network = link.SelectedIndex == 1 && !r.Type.StartsWith("rotctld");
                 r.AutoSpeed = autoSp.IsChecked == true;
                 r.HamlibModel = int.TryParse(hModel.Text, out int hm) ? hm : r.HamlibModel;
-                r.HamlibFolder = (hFolder.Text ?? "").Trim(); r.HamlibConf = (hConf.Text ?? "").Trim();
+                r.HamlibFolder = (hFolder.Text ?? "").Trim(); r.HamlibConf = (hConf.Text ?? "").Trim(); r.Hamlib5 = h5.IsChecked == true;
                 string after = $"{r.Network}|{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
                 RotorChanged = before != after;
             });

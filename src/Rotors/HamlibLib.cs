@@ -28,11 +28,14 @@ namespace YaRot
         static RotInit _init; static TokenLookup _tok; static SetConf _conf; static RotH _open, _stop, _close, _cleanup;
         static GetPos _get; static SetPos _set; static LoadAll _loadAll; static ListForeach _list; static ErrStr _err;
 
+        /// <summary>Hamlib 5 (in sviluppo) si usa solo se scelta nelle impostazioni; di serie Hamlib 4.</summary>
+        public static bool Use5;
+
         static IEnumerable<string> Candidates(string folder)
         {
-            string[] names = OperatingSystem.IsWindows() ? new[] { "libhamlib-5.dll", "libhamlib-4.dll" }
-                : OperatingSystem.IsMacOS() ? new[] { "libhamlib.5.dylib", "libhamlib.4.dylib", "libhamlib.dylib" }
-                : new[] { "libhamlib.so.5", "libhamlib.so.4", "libhamlib.so" };
+            string[] names = OperatingSystem.IsWindows() ? (Use5 ? new[] { "libhamlib-5.dll" } : new[] { "libhamlib-4.dll" })
+                : OperatingSystem.IsMacOS() ? (Use5 ? new[] { "libhamlib.5.dylib" } : new[] { "libhamlib.4.dylib", "libhamlib.dylib" })
+                : (Use5 ? new[] { "libhamlib.so.5" } : new[] { "libhamlib.so.4", "libhamlib.so" });
             var dirs = new List<string>();
             if (!string.IsNullOrWhiteSpace(folder)) dirs.Add(folder.Trim());
             dirs.Add(AppContext.BaseDirectory);
@@ -44,9 +47,12 @@ namespace YaRot
             foreach (var n in names) yield return n;   // percorsi di sistema (ld.so, PATH)
         }
 
+        static bool _loaded5;
         public static bool Load(string folder)
         {
+            if (_lib != IntPtr.Zero && _loaded5 != Use5) { try { NativeLibrary.Free(_lib); } catch { } _lib = IntPtr.Zero; }   // cambiata la versione scelta
             if (_lib != IntPtr.Zero) return true;
+            _loaded5 = Use5;
             var tried = new List<string>();
             foreach (var c in Candidates(folder))
             {
@@ -56,8 +62,8 @@ namespace YaRot
             }
             if (_lib == IntPtr.Zero)
             {
-                Error = L.T("libreria Hamlib non trovata") + (Environment.Is64BitProcess ? " (64 bit)" : " (32 bit)")
-                      + ": " + (OperatingSystem.IsWindows() ? L.T("metti libhamlib-4.dll o libhamlib-5.dll, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella")
+                Error = L.T("libreria Hamlib non trovata") + (Use5 ? " (Hamlib 5" : " (Hamlib 4") + (Environment.Is64BitProcess ? ", 64 bit)" : ", 32 bit)")
+                      + ": " + (OperatingSystem.IsWindows() ? L.F("metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella", Use5 ? "libhamlib-5.dll" : "libhamlib-4.dll")
                          : L.T("installa il pacchetto libhamlib4 (o libhamlib-utils)"));
                 return false;
             }
@@ -134,6 +140,7 @@ namespace YaRot
 
         public override void Open()
         {
+            HamlibNative.Use5 = S.Hamlib5;
             if (!HamlibNative.Load(S.HamlibFolder)) throw new IOException(HamlibNative.Error);
             Trace?.Invoke("libreria " + HamlibNative.LoadedFrom);
             var conf = new Dictionary<string, string>
