@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Kiti rotoriai, judantys kartu su pagri
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Iki 3 rotorių kituose prievaduose: kiekviena komanda siunčiama visiems ta pačia kryptimi, kiekvienas su savo eiga ir savo spalvota rodykle žemėlapyje.
 corr.	patais.
 scollegato	atjungtas
+Fascia orizzontale e finestra con la mappa	Horizontali juosta ir žemėlapio langas
+Fascia verticale e finestra con la mappa	Vertikali juosta ir žemėlapio langas
+Solo la finestra con la mappa	Tik žemėlapio langas
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Juosta užima mažiau nei 15 % 1366×768 ekrano ir lieka viršuje; žemėlapis ir juosta sumažinami atskirai
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Rodyti arba slėpti šoninę juostą (žemėlapis lieka atidarytas)
+Chiude la fascia (la mappa resta aperta)	Uždaryti juostą (žemėlapis lieka atidarytas)

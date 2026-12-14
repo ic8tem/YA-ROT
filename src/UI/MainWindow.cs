@@ -163,12 +163,8 @@ namespace YaRot
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
-                if (!Screenshots && S.View != "mappa")
-                {
-                    ShowStrip();
-                    // 0.7.6: all'avvio si apre anche la finestra «Mappa», come con il pulsante Mappa della striscia (restano aperte tutte e due)
-                    if (!TestMapSwitch && !TestRealClicks) ShowMapWindow(true);
-                }
+                // 0.7.6: tre viste: fascia orizzontale + mappa, fascia verticale + mappa, solo mappa (la mappa è sempre aperta)
+                if (!Screenshots && TestMapSwitch) ShowStrip();
                 else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
                 if (TestRealClicks)
                 {
@@ -293,7 +289,7 @@ namespace YaRot
                 btnCont = U.Pill("Continentale", () => SetMode("continentale")),
                 btnWorld = U.Pill("Mondiale", () => SetMode("mondiale")),
                 btnConnect = U.Pill("Collega", ToggleConnect, true),
-                U.Pill("Striscia", () => { S.View = S.View == "verticale" ? "verticale" : "orizzontale"; ShowStrip(); }, false, null, "Passa alla striscia compatta"),
+                U.Pill("Striscia", ToggleSideStrip, false, null, "Mostra o nasconde la fascia a lato (la mappa resta aperta)"),
                 U.Pill("Impostazioni", OpenSettings), U.Pill("?", () => HelpWindow.Open(S, this), false, null, "Aiuto (F1)"));
             DockPanel.SetDock(right, Dock.Right); tl.Children.Add(right);
             lblRotor = new TextBlock { FontSize = 12.5, Foreground = Pal.B(Pal.BarMuted), VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis };
@@ -583,10 +579,29 @@ namespace YaRot
         }
 
         /// <summary>0.7.0: finestra a lato (verticale o orizzontale) aperta insieme alla mappa, che resta la finestra principale.</summary>
-        public void ShowSideStrip()
+        /// <summary>0.7.6: pulsante «Striscia» e tasto M: apre o chiude la fascia a lato; la mappa resta sempre aperta.</summary>
+        public void ToggleSideStrip()
         {
-            if (S.SideStrip == "" || S.View != "mappa") return;
-            DiagLog.Write("vista", "mappa con la finestra a lato " + S.SideStrip + (S.StripFloat ? " (mobile)" : ""));
+            if (_strip != null && _strip.IsVisible && _strip.WindowState != WindowState.Minimized)
+            {
+                DiagLog.Write("vista", "fascia a lato chiusa, resta la mappa");
+                var st = _strip; _strip = null; try { st.CloseForSwitch(); } catch { }
+                return;
+            }
+            if (_strip != null) { _strip.WindowState = WindowState.Normal; _strip.Activate(); return; }
+            ShowSideStrip(S.SideStrip != "" ? S.SideStrip : "orizzontale");
+        }
+
+        public void ShowSideStrip() => ShowSideStrip(S.SideStrip);
+        string _tempSide = "";
+        public string SideKind => _tempSide != "" ? _tempSide : S.SideStrip;
+        /// <summary>Cambio orizzontale/verticale dalla fascia: si salva solo se la fascia fa parte della vista scelta.</summary>
+        public void SetSideKind(string kind) { if (_tempSide != "") _tempSide = kind; else S.SideStrip = kind; }
+        public void ShowSideStrip(string kind)
+        {
+            if (kind == "") return;
+            S.View = "mappa"; _tempSide = kind == S.SideStrip ? "" : kind;
+            DiagLog.Write("vista", "mappa con la fascia a lato " + kind + (S.StripFloat ? " (mobile)" : ""));
             try { _strip?.CloseForSwitch(); } catch { }
             _strip = new StripWindow(this);
             var mine = _strip;
@@ -624,6 +639,7 @@ namespace YaRot
             // prima si mostra la finestra con la mappa, poi si chiude la striscia: il programma non resta mai senza finestre
             try { Show(); Activate(); Map?.Rebuild(); }
             catch (Exception ex) { ErrorLog.Write("apertura della mappa", ex); }
+            if (WindowState == WindowState.Minimized) WindowState = WindowState.Normal;
             if (!keepStrip) { S.View = "mappa"; var st = _strip; _strip = null; try { st?.CloseForSwitch(); } catch (Exception ex) { ErrorLog.Write("chiusura striscia", ex); } }
         }
 
@@ -795,7 +811,7 @@ namespace YaRot
                 case Avalonia.Input.Key.A: if (S.Antennas.Count > 1) SetActiveAntenna((S.ActiveAntenna + 1) % S.Antennas.Count); break;
                 case Avalonia.Input.Key.B: BeaconWindow.Open(this); break;
                 case Avalonia.Input.Key.T: CalibrationWindow.Open(this); break;
-                case Avalonia.Input.Key.M: if (S.View == "mappa") ShowStrip(); else ShowMapWindow(false); break;
+                case Avalonia.Input.Key.M: ToggleSideStrip(); break;
                 case Avalonia.Input.Key.OemComma when ctrl: OpenSettings(); break;
                 default:
                     if (k >= Avalonia.Input.Key.D1 && k <= Avalonia.Input.Key.D9 || k >= Avalonia.Input.Key.NumPad1 && k <= Avalonia.Input.Key.NumPad9)
@@ -1505,13 +1521,10 @@ namespace YaRot
             StartRelays();
             BuildUi();
             StartTray();
-            if (S.View == "mappa")
-            {
-                if (S.SideStrip != "") { ShowMapWindow(true); ShowSideStrip(); }
-                else if (_strip != null) ShowMapWindow(false);
-            }
-            else if (_strip == null) ShowStrip();
-            else _strip.Redock();
+            // 0.7.6: la mappa c'è sempre; la fascia a lato secondo la vista scelta
+            ShowMapWindow(true);
+            if (S.SideStrip != "") ShowSideStrip();
+            else if (_strip != null) { var st = _strip; _strip = null; try { st.CloseForSwitch(); } catch { } }
             Map.Hz = Hz;
             Map.Rebuild();
             if (S.Map.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http);

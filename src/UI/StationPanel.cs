@@ -113,8 +113,9 @@ namespace YaRot
             string[] stops = { "Sud passante (fine corsa a Nord, di serie)", "Nord passante (fine corsa a Sud)" };
             var stopSide = U.Combo(stops, s.Rotor.NorthPassing ? stops[1] : stops[0], 300); stopSide.ItemTemplate = U.TrTemplate;
             // 0.7.2: la vista si sceglie di nuovo qui (la domanda in una seconda finestra, su KDE, poteva finire dietro e bloccare la mappa)
-            string[] views = { "Finestra con la mappa", "Mappa e striscia verticale a lato", "Mappa e striscia orizzontale a lato", "Solo striscia orizzontale", "Solo striscia verticale" };
-            int vi = s.View == "orizzontale" ? 3 : s.View == "verticale" ? 4 : s.SideStrip == "verticale" ? 1 : s.SideStrip == "orizzontale" ? 2 : 0;
+            // 0.7.6: tre viste soltanto; la mappa c'è sempre, la fascia a lato è facoltativa
+            string[] views = { "Fascia orizzontale e finestra con la mappa", "Fascia verticale e finestra con la mappa", "Solo la finestra con la mappa" };
+            int vi = s.SideStrip == "orizzontale" ? 0 : s.SideStrip == "verticale" ? 1 : 2;
             var view = U.Combo(views, views[vi], 300); view.ItemTemplate = U.TrTemplate;
             var floatS = U.Check("La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)", s.StripFloat);
             var theme = U.Combo(Pal.SchemaNames, Pal.SchemaNames[Math.Max(0, Math.Min(Pal.SchemaNames.Length - 1, s.Schema))], 220); theme.ItemTemplate = U.TrTemplate;
@@ -136,8 +137,8 @@ namespace YaRot
                 s.AutoConnect = auto.IsChecked == true;
                 s.Rotor.NorthPassing = stopSide.SelectedIndex == 1;
                 int v = Math.Max(0, view.SelectedIndex);
-                s.View = v == 3 ? "orizzontale" : v == 4 ? "verticale" : "mappa";
-                s.SideStrip = v == 1 ? "verticale" : v == 2 ? "orizzontale" : "";
+                s.View = "mappa";
+                s.SideStrip = v == 0 ? "orizzontale" : v == 1 ? "verticale" : "";
                 s.StripFloat = floatS.IsChecked == true;
                 s.Schema = Math.Max(0, theme.SelectedIndex); Pal.Load(s.Schema);
                 s.FirstRunDone = true; s.Save();

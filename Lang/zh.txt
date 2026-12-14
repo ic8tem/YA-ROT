@@ -492,3 +492,9 @@ Altri rotori, mossi insieme al principale	其他旋转器，与主旋转器一�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	其他端口上最多 3 个旋转器：每个命令都发给全部旋转器，指向同一方向；每个都有自己的转动范围和地图上自己的彩色指针。
 corr.	校正
 scollegato	未连接
+Fascia orizzontale e finestra con la mappa	水平条形窗口和地图窗口
+Fascia verticale e finestra con la mappa	垂直条形窗口和地图窗口
+Solo la finestra con la mappa	仅地图窗口
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	条形窗口占 1366×768 屏幕不到 15%，并保持在最前；地图和条形窗口各自最小化
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	显示或隐藏侧边条形窗口（地图保持打开）
+Chiude la fascia (la mappa resta aperta)	关闭条形窗口（地图保持打开）

@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Citi rotori, kustas kopā ar galveno
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Līdz 3 rotoriem citos portos: katra komanda iet visiem, tajā pašā virzienā, katram savs diapazons un sava krāsaina rādītājs kartē.
 corr.	korekc.
 scollegato	atvienots
+Fascia orizzontale e finestra con la mappa	Horizontāla josla un kartes logs
+Fascia verticale e finestra con la mappa	Vertikāla josla un kartes logs
+Solo la finestra con la mappa	Tikai kartes logs
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Josla aizņem mazāk par 15% no 1366×768 ekrāna un paliek virspusē; karte un josla minimizējas atsevišķi
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Rādīt vai slēpt sānu joslu (karte paliek atvērta)
+Chiude la fascia (la mappa resta aperta)	Aizvērt joslu (karte paliek atvērta)

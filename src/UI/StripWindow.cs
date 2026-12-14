@@ -63,9 +63,9 @@ namespace YaRot
             Closed += (_, _) => m.Refreshed -= OnRefresh;
         }
 
-        bool Vertical => S.View == "verticale" || (S.View == "mappa" && S.SideStrip == "verticale");
+        bool Vertical => S.View == "verticale" || (S.View == "mappa" && M.SideKind == "verticale");
         /// <summary>Finestra a lato aperta insieme alla mappa (0.7.0).</summary>
-        public bool Side => S.View == "mappa" && S.SideStrip != "";
+        public bool Side => S.View == "mappa" && M.SideKind != "";
 
         /// <summary>
         /// Pixel fisici per unità di Avalonia DI QUESTA finestra. Su Windows con monitor 4K e ridimensionamento al 150-200% la scala
@@ -265,7 +265,7 @@ namespace YaRot
 
         void Switch(string view)
         {
-            if (Side) S.SideStrip = view; else S.View = view;
+            if (Side) M.SetSideKind(view); else S.View = view;
             S.Save();
             Rebuild();
             Dock();
@@ -395,7 +395,8 @@ namespace YaRot
             var bMap = U.Pill("Mappa", () => M.ShowMapWindow(true), false, null, "Apre la finestra con la mappa grande");
             var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
             var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
-            var bClose = U.Pill("×", () => M.Quit(), false, null, "Chiude YA-ROT");
+            // 0.7.6: con la mappa aperta la × della fascia chiude solo la fascia; YA-ROT si chiude dalla finestra con la mappa
+            var bClose = Side ? U.Pill("×", M.ToggleSideStrip, false, null, "Chiude la fascia (la mappa resta aperta)") : U.Pill("×", () => M.Quit(), false, null, "Chiude YA-ROT");
             // 0.7.5: la striscia non ha la cornice di sistema, quindi ha un suo pulsante per ridurre a icona (anche la mappa, se aperta)
             var bMin = U.Pill("–", M.MinimizeStrip, false, null, "Riduci a icona la striscia (la mappa resta aperta)");
             var bEdge = U.Pill("⇅", () =>

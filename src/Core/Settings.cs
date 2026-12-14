@@ -287,6 +287,9 @@ namespace YaRot
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
             ZonesShown ??= new List<string>();
+            // 0.7.6: le viste «solo striscia» diventano «fascia + finestra con la mappa»
+            if (View == "orizzontale" || View == "verticale") { SideStrip = View; View = "mappa"; }
+            View = "mappa"; SideStrip ??= "";
             ExtraRotors ??= new List<ExtraRotor>();
             ExtraRotors.RemoveAll(x => x == null);
             foreach (var x in ExtraRotors) { x.R ??= new RotorSettings(); x.Name ??= ""; x.Color ??= "#E8A33D"; }

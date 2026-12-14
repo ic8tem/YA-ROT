@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Ander rotators, saam met die hoof een 
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Tot 3 rotators op ander poorte: elke opdrag gaan na almal, in dieselfde rigting, elkeen met sy eie bestek en sy eie gekleurde naald op die kaart.
 corr.	korr.
 scollegato	ontkoppel
+Fascia orizzontale e finestra con la mappa	Horisontale strook en kaartvenster
+Fascia verticale e finestra con la mappa	Vertikale strook en kaartvenster
+Solo la finestra con la mappa	Net die kaartvenster
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Die strook neem minder as 15% van 'n 1366×768-skerm en bly bo; kaart en strook minimeer apart
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Wys of versteek die systrook (die kaart bly oop)
+Chiude la fascia (la mappa resta aperta)	Sluit die strook (die kaart bly oop)

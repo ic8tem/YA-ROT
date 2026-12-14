@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Andere rotors, samen met de hoofdrotor
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Tot 3 rotors op andere poorten: elk commando gaat naar allemaal, in dezelfde richting, elk met zijn eigen bereik en eigen gekleurde wijzer op de kaart.
 corr.	corr.
 scollegato	niet verbonden
+Fascia orizzontale e finestra con la mappa	Horizontale balk en kaartvenster
+Fascia verticale e finestra con la mappa	Verticale balk en kaartvenster
+Solo la finestra con la mappa	Alleen het kaartvenster
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	De balk neemt minder dan 15% van een 1366×768-scherm in en blijft bovenop; kaart en balk minimaliseren los van elkaar
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Zijbalk tonen of verbergen (de kaart blijft open)
+Chiude la fascia (la mappa resta aperta)	Balk sluiten (de kaart blijft open)

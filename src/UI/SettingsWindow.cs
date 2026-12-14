@@ -118,19 +118,16 @@ namespace YaRot
         Control ViewsTab()
         {
             var sp = new StackPanel { Spacing = 6 };
-            string[] views = { "Striscia orizzontale", "Striscia verticale", "Finestra con la mappa" };
-            var view = U.Combo(views, S.View == "verticale" ? views[1] : S.View == "mappa" ? views[2] : views[0], 220);
+            string[] views = { "Fascia orizzontale e finestra con la mappa", "Fascia verticale e finestra con la mappa", "Solo la finestra con la mappa" };
+            var view = U.Combo(views, S.SideStrip == "orizzontale" ? views[0] : S.SideStrip == "verticale" ? views[1] : views[2], 330); view.ItemTemplate = U.TrTemplate;
             var edgeH = U.Combo(new[] { "basso", "alto" }, S.StripEdgeH, 100);
             var edgeV = U.Combo(new[] { "destra", "sinistra" }, S.StripEdgeV, 100);
             var dialKm = Text(S.DialRadiusKm <= 0 ? "0" : N(S.DialRadiusKm), 90);
             var showKm = U.Check("Scrivi la distanza in km nell'orologio", S.DialShowKm);
-            string[] sides = { "Nessuna", "Verticale", "Orizzontale" };
-            var side = U.Combo(sides, S.SideStrip == "verticale" ? sides[1] : S.SideStrip == "orizzontale" ? sides[2] : sides[0], 160); side.ItemTemplate = U.TrTemplate;
             var floatS = U.Check("La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)", S.StripFloat);
             var stripH = Text(S.StripHPx.ToString(), 70); var stripW = Text(S.StripWPx.ToString(), 70);
             sp.Children.Add(U.Card("Vista all'avvio",
-                U.Field("Vista", view, "Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano"),
-                U.Field("Con la mappa, anche la finestra a lato", side, "Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa"),
+                U.Field("Vista", view, "La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo"),
                 floatS,
                 U.Field("Striscia orizzontale sul bordo", edgeH),
                 U.Field("Striscia verticale sul bordo", edgeV),
@@ -149,8 +146,8 @@ namespace YaRot
             sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel, mTray, mAuto));
             _save.Add(() =>
             {
-                S.View = view.SelectedIndex == 1 ? "verticale" : view.SelectedIndex == 2 ? "mappa" : "orizzontale";
-                S.SideStrip = side.SelectedIndex == 1 ? "verticale" : side.SelectedIndex == 2 ? "orizzontale" : ""; S.StripFloat = floatS.IsChecked == true;
+                S.View = "mappa";
+                S.SideStrip = view.SelectedIndex == 0 ? "orizzontale" : view.SelectedIndex == 1 ? "verticale" : ""; S.StripFloat = floatS.IsChecked == true;
                 S.StripEdgeH = edgeH.SelectedItem as string ?? "basso"; S.StripEdgeV = edgeV.SelectedItem as string ?? "destra";
                 int sh = (int)D(stripH, 108), sw = (int)D(stripW, 0);
                 if (sh != S.StripHPx || sw != S.StripWPx) { S.StripHPx = Math.Max(80, Math.Min(260, sh)); S.StripWPx = sw < 300 ? 0 : sw; if (S.StripWPx == 0) S.StripXPx = -1; }

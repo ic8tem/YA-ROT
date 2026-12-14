@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Andra rotorer, flyttas med huvudrotorn
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Upp till 3 rotorer på andra portar: varje kommando går till alla, mot samma riktning, var och en med sitt eget vridområde och sin egen färgade visare på kartan.
 corr.	korr.
 scollegato	frånkopplad
+Fascia orizzontale e finestra con la mappa	Vågrät list och kartfönster
+Fascia verticale e finestra con la mappa	Lodrät list och kartfönster
+Solo la finestra con la mappa	Endast kartfönstret
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Listen tar mindre än 15 % av en 1366×768-skärm och ligger överst; karta och list minimeras var för sig
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Visa eller dölj sidolisten (kartan förblir öppen)
+Chiude la fascia (la mappa resta aperta)	Stäng listen (kartan förblir öppen)

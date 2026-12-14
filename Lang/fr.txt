@@ -495,3 +495,9 @@ Altri rotori, mossi insieme al principale	Autres rotors, déplacés avec le prin
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Jusqu'à 3 rotors sur d'autres ports : chaque commande va à tous, vers la même direction, chacun avec sa course et son aiguille colorée sur la carte.
 corr.	corr.
 scollegato	déconnecté
+Fascia orizzontale e finestra con la mappa	Bandeau horizontal et fenêtre carte
+Fascia verticale e finestra con la mappa	Bandeau vertical et fenêtre carte
+Solo la finestra con la mappa	Fenêtre carte seule
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Le bandeau occupe moins de 15 % d'un écran 1366×768 et reste au premier plan ; carte et bandeau se réduisent indépendamment
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Afficher ou masquer le bandeau latéral (la carte reste ouverte)
+Chiude la fascia (la mappa resta aperta)	Fermer le bandeau (la carte reste ouverte)

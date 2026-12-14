@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	अन्य रोटेटर, म�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	दूसरे पोर्ट पर 3 तक रोटेटर: हर आदेश सभी को एक ही दिशा में जाता है, हर एक की अपनी सीमा और मानचित्र पर अपनी रंगीन सुई।
 corr.	सुधार
 scollegato	डिस्कनेक्ट
+Fascia orizzontale e finestra con la mappa	क्षैतिज पट्टी और मानचित्र विंडो
+Fascia verticale e finestra con la mappa	ऊर्ध्वाधर पट्टी और मानचित्र विंडो
+Solo la finestra con la mappa	केवल मानचित्र विंडो
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	पट्टी 1366×768 स्क्रीन का 15% से कम लेती है और ऊपर रहती है; मानचित्र और पट्टी अलग-अलग छोटे होते हैं
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	साइड पट्टी दिखाएँ या छिपाएँ (मानचित्र खुला रहता है)
+Chiude la fascia (la mappa resta aperta)	पट्टी बंद करें (मानचित्र खुला रहता है)

@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	دوّارات أخرى تتحرك م�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	حتى 3 دوّارات على منافذ أخرى: كل أمر يُرسل إليها جميعًا في الاتجاه نفسه، ولكل منها مداه ومؤشره الملوّن على الخريطة.
 corr.	تصحيح
 scollegato	غير متصل
+Fascia orizzontale e finestra con la mappa	شريط أفقي ونافذة الخريطة
+Fascia verticale e finestra con la mappa	شريط عمودي ونافذة الخريطة
+Solo la finestra con la mappa	نافذة الخريطة فقط
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	يشغل الشريط أقل من 15% من شاشة 1366×768 ويبقى في المقدمة؛ تُصغَّر الخريطة والشريط كلٌّ على حدة
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	إظهار الشريط الجانبي أو إخفاؤه (تبقى الخريطة مفتوحة)
+Chiude la fascia (la mappa resta aperta)	إغلاق الشريط (تبقى الخريطة مفتوحة)

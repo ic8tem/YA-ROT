@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	অন্যান্য রোটে�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	অন্য পোর্টে ৩টি পর্যন্ত রোটেটর: প্রতিটি নির্দেশ সবার কাছে একই দিকে যায়, প্রত্যেকের নিজস্ব পরিসর ও মানচিত্রে নিজস্ব রঙিন কাঁটা।
 corr.	সংশোধন
 scollegato	সংযোগ বিচ্ছিন্ন
+Fascia orizzontale e finestra con la mappa	অনুভূমিক স্ট্রিপ ও মানচিত্র উইন্ডো
+Fascia verticale e finestra con la mappa	উল্লম্ব স্ট্রিপ ও মানচিত্র উইন্ডো
+Solo la finestra con la mappa	শুধু মানচিত্র উইন্ডো
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	স্ট্রিপটি 1366×768 পর্দার ১৫%-এর কম নেয় ও উপরে থাকে; মানচিত্র ও স্ট্রিপ আলাদাভাবে ছোট হয়
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	পাশের স্ট্রিপ দেখান বা লুকান (মানচিত্র খোলা থাকে)
+Chiude la fascia (la mappa resta aperta)	স্ট্রিপ বন্ধ করুন (মানচিত্র খোলা থাকে)

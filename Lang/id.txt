@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Rotator lain, digerakkan bersama yang 
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Hingga 3 rotator di port lain: setiap perintah dikirim ke semuanya, ke arah yang sama, masing-masing dengan jangkauan dan jarum berwarnanya sendiri di peta.
 corr.	kor.
 scollegato	terputus
+Fascia orizzontale e finestra con la mappa	Bilah horizontal dan jendela peta
+Fascia verticale e finestra con la mappa	Bilah vertikal dan jendela peta
+Solo la finestra con la mappa	Hanya jendela peta
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Bilah memakai kurang dari 15% layar 1366×768 dan tetap di atas; peta dan bilah diperkecil sendiri-sendiri
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Tampilkan atau sembunyikan bilah samping (peta tetap terbuka)
+Chiude la fascia (la mappa resta aperta)	Tutup bilah (peta tetap terbuka)

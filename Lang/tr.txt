@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Diğer rotorlar, ana rotorla birlikte 
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Diğer portlarda 3 rotora kadar: her komut hepsine aynı yönde gider; her birinin kendi dönüş aralığı ve haritada kendi renkli ibresi vardır.
 corr.	düz.
 scollegato	bağlı değil
+Fascia orizzontale e finestra con la mappa	Yatay şerit ve harita penceresi
+Fascia verticale e finestra con la mappa	Dikey şerit ve harita penceresi
+Solo la finestra con la mappa	Yalnızca harita penceresi
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Şerit 1366×768 ekranın %15'inden azını kaplar ve üstte kalır; harita ve şerit ayrı ayrı küçültülür
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Yan şeridi göster veya gizle (harita açık kalır)
+Chiude la fascia (la mappa resta aperta)	Şeridi kapat (harita açık kalır)

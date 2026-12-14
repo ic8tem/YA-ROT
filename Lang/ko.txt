@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	다른 로테이터, 주 로테이터�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	다른 포트에 최대 3대의 로테이터: 모든 명령이 같은 방향으로 전부에게 가며, 각각 자기 회전 범위와 지도 위 자기 색 바늘을 가집니다.
 corr.	보정
 scollegato	연결 끊김
+Fascia orizzontale e finestra con la mappa	가로 스트립과 지도 창
+Fascia verticale e finestra con la mappa	세로 스트립과 지도 창
+Solo la finestra con la mappa	지도 창만
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	스트립은 1366×768 화면의 15% 미만을 차지하며 맨 위에 있습니다. 지도와 스트립은 따로 최소화됩니다
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	측면 스트립 표시/숨기기 (지도는 열린 상태 유지)
+Chiude la fascia (la mappa resta aperta)	스트립 닫기 (지도는 열린 상태 유지)

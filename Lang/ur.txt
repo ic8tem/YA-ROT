@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	دیگر روٹیٹر، مرکزی ک�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	دوسری پورٹس پر 3 تک روٹیٹر: ہر کمانڈ سب کو ایک ہی سمت میں جاتی ہے، ہر ایک کی اپنی حد اور نقشے پر اپنی رنگین سوئی۔
 corr.	درستگی
 scollegato	منقطع
+Fascia orizzontale e finestra con la mappa	افقی پٹی اور نقشے کی ونڈو
+Fascia verticale e finestra con la mappa	عمودی پٹی اور نقشے کی ونڈو
+Solo la finestra con la mappa	صرف نقشے کی ونڈو
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	پٹی 1366×768 اسکرین کا 15% سے کم لیتی ہے اور اوپر رہتی ہے؛ نقشہ اور پٹی الگ الگ چھوٹے ہوتے ہیں
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	سائیڈ پٹی دکھائیں یا چھپائیں (نقشہ کھلا رہتا ہے)
+Chiude la fascia (la mappa resta aperta)	پٹی بند کریں (نقشہ کھلا رہتا ہے)

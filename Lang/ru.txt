@@ -492,3 +492,9 @@ Altri rotori, mossi insieme al principale	Другие поворотные ус
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	До 3 поворотных устройств на других портах: каждая команда идёт всем, в одном направлении, у каждого свой диапазон и своя цветная стрелка на карте.
 corr.	корр.
 scollegato	отключён
+Fascia orizzontale e finestra con la mappa	Горизонтальная полоса и окно карты
+Fascia verticale e finestra con la mappa	Вертикальная полоса и окно карты
+Solo la finestra con la mappa	Только окно карты
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Полоса занимает менее 15% экрана 1366×768 и остаётся поверх; карта и полоса сворачиваются отдельно
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Показать или скрыть боковую полосу (карта остаётся открытой)
+Chiude la fascia (la mappa resta aperta)	Закрыть полосу (карта остаётся открытой)

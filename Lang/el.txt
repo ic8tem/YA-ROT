@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Άλλοι περιστροφείς, �
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Έως 3 περιστροφείς σε άλλες θύρες: κάθε εντολή πηγαίνει σε όλους, προς την ίδια κατεύθυνση, ο καθένας με το δικό του εύρος και τη δική του χρωματιστή βελόνα στον χάρτη.
 corr.	διόρθ.
 scollegato	αποσυνδεδεμένος
+Fascia orizzontale e finestra con la mappa	Οριζόντια λωρίδα και παράθυρο χάρτη
+Fascia verticale e finestra con la mappa	Κάθετη λωρίδα και παράθυρο χάρτη
+Solo la finestra con la mappa	Μόνο το παράθυρο χάρτη
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Η λωρίδα πιάνει λιγότερο από 15% μιας οθόνης 1366×768 και μένει μπροστά· χάρτης και λωρίδα ελαχιστοποιούνται χωριστά
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Εμφάνιση ή απόκρυψη πλευρικής λωρίδας (ο χάρτης μένει ανοιχτός)
+Chiude la fascia (la mappa resta aperta)	Κλείσιμο λωρίδας (ο χάρτης μένει ανοιχτός)

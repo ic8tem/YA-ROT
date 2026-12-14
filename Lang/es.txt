@@ -495,3 +495,9 @@ Altri rotori, mossi insieme al principale	Otros rotores, movidos junto con el pr
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Hasta 3 rotores en otros puertos: cada orden va a todos, hacia la misma dirección, cada uno con su recorrido y su aguja de color en el mapa.
 corr.	corr.
 scollegato	desconectado
+Fascia orizzontale e finestra con la mappa	Barra horizontal y ventana del mapa
+Fascia verticale e finestra con la mappa	Barra vertical y ventana del mapa
+Solo la finestra con la mappa	Solo la ventana del mapa
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	La barra ocupa menos del 15 % de una pantalla de 1366×768 y queda en primer plano; mapa y barra se minimizan por separado
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Mostrar u ocultar la barra lateral (el mapa sigue abierto)
+Chiude la fascia (la mappa resta aperta)	Cerrar la barra (el mapa sigue abierto)

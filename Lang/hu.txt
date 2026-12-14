@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	További rotorok, a főrotorral együt
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Legfeljebb 3 rotor más portokon: minden parancs mindegyikhez megy, ugyanabba az irányba, mindegyik a saját tartományával és saját színes mutatójával a térképen.
 corr.	korr.
 scollegato	leválasztva
+Fascia orizzontale e finestra con la mappa	Vízszintes sáv és térképablak
+Fascia verticale e finestra con la mappa	Függőleges sáv és térképablak
+Solo la finestra con la mappa	Csak a térképablak
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	A sáv egy 1366×768-as képernyő kevesebb mint 15%-át foglalja és felül marad; a térkép és a sáv külön kicsinyíthető
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Oldalsáv megjelenítése vagy elrejtése (a térkép nyitva marad)
+Chiude la fascia (la mappa resta aperta)	Sáv bezárása (a térkép nyitva marad)

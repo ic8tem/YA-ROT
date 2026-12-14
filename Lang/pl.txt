@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Inne rotory, poruszane razem z główn
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Do 3 rotorów na innych portach: każde polecenie trafia do wszystkich, w tym samym kierunku, każdy z własnym zakresem i własną kolorową wskazówką na mapie.
 corr.	kor.
 scollegato	rozłączony
+Fascia orizzontale e finestra con la mappa	Pasek poziomy i okno mapy
+Fascia verticale e finestra con la mappa	Pasek pionowy i okno mapy
+Solo la finestra con la mappa	Tylko okno mapy
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Pasek zajmuje mniej niż 15% ekranu 1366×768 i pozostaje na wierzchu; mapa i pasek minimalizują się osobno
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Pokaż lub ukryj pasek boczny (mapa pozostaje otwarta)
+Chiude la fascia (la mappa resta aperta)	Zamknij pasek (mapa pozostaje otwarta)

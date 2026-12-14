@@ -495,3 +495,9 @@ Altri rotori, mossi insieme al principale	Weitere Rotoren, zusammen mit dem Haup
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Bis zu 3 Rotoren an anderen Anschlüssen: jeder Befehl geht an alle, in dieselbe Richtung, jeder mit eigenem Drehbereich und eigenem farbigen Zeiger auf der Karte.
 corr.	Korr.
 scollegato	getrennt
+Fascia orizzontale e finestra con la mappa	Waagrechte Leiste und Kartenfenster
+Fascia verticale e finestra con la mappa	Senkrechte Leiste und Kartenfenster
+Solo la finestra con la mappa	Nur das Kartenfenster
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Die Leiste belegt weniger als 15 % eines 1366×768-Bildschirms und bleibt im Vordergrund; Karte und Leiste werden unabhängig minimiert
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Seitliche Leiste ein- oder ausblenden (die Karte bleibt offen)
+Chiude la fascia (la mappa resta aperta)	Leiste schließen (die Karte bleibt offen)

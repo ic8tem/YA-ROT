@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Andre rotorer, flyttes sammen med hove
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Op til 3 rotorer på andre porte: hver kommando går til alle, mod samme retning, hver med sit eget drejeområde og sin egen farvede viser på kortet.
 corr.	korr.
 scollegato	afbrudt
+Fascia orizzontale e finestra con la mappa	Vandret bjælke og kortvindue
+Fascia verticale e finestra con la mappa	Lodret bjælke og kortvindue
+Solo la finestra con la mappa	Kun kortvinduet
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Bjælken fylder under 15 % af en 1366×768-skærm og ligger øverst; kort og bjælke minimeres hver for sig
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Vis eller skjul sidebjælken (kortet forbliver åbent)
+Chiude la fascia (la mappa resta aperta)	Luk bjælken (kortet forbliver åbent)

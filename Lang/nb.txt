@@ -489,3 +489,9 @@ Altri rotori, mossi insieme al principale	Andre rotorer, flyttes sammen med hove
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Opptil 3 rotorer på andre porter: hver kommando går til alle, mot samme retning, hver med sitt eget dreieområde og sin egen fargede viser på kartet.
 corr.	korr.
 scollegato	frakoblet
+Fascia orizzontale e finestra con la mappa	Vannrett stripe og kartvindu
+Fascia verticale e finestra con la mappa	Loddrett stripe og kartvindu
+Solo la finestra con la mappa	Bare kartvinduet
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Stripen tar under 15 % av en 1366×768-skjerm og ligger øverst; kart og stripe minimeres hver for seg
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Vis eller skjul sidestripen (kartet forblir åpent)
+Chiude la fascia (la mappa resta aperta)	Lukk stripen (kartet forblir åpent)

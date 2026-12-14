@@ -492,3 +492,9 @@ Altri rotori, mossi insieme al principale	ほかのローテーター（メイ�
 Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	別のポートに最大 3 台のローテーター：各コマンドは全台に同じ方向で送られ、それぞれ独自の回転範囲と地図上の色付き針を持ちます。
 corr.	補正
 scollegato	未接続
+Fascia orizzontale e finestra con la mappa	横ストリップと地図ウィンドウ
+Fascia verticale e finestra con la mappa	縦ストリップと地図ウィンドウ
+Solo la finestra con la mappa	地図ウィンドウのみ
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	ストリップは 1366×768 画面の 15% 未満で常に手前に表示。地図とストリップは別々に最小化できます
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	サイドストリップの表示／非表示（地図は開いたまま）
+Chiude la fascia (la mappa resta aperta)	ストリップを閉じる（地図は開いたまま）
