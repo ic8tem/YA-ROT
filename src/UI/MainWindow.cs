@@ -145,7 +145,8 @@ namespace YaRot
                     S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; S.AutoConnect = true; S.ModUdp = false;
                     S.Rotor.Type = "rotctld (Hamlib in rete)"; S.Rotor.Host = "127.0.0.1"; S.Rotor.TcpPort = 4540; S.Rotor.RangeAuto = false; S.Rotor.MinAz = 0; S.Rotor.MaxAz = 360;
                     S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
-                        new ExtraRotor { Name = "TCP", R = new RotorSettings { Type = "GS-232B", Network = true, Host = "127.0.0.1", TcpPort = 4542, RangeAuto = false, MinAz = 0, MaxAz = 360 } } };
+                        new ExtraRotor { Name = "TCP", R = new RotorSettings { Type = "GS-232B", Network = true, Host = "127.0.0.1", TcpPort = 4542, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
+                        new ExtraRotor { Name = "PST", R = new RotorSettings { Type = "Prosistel", Network = true, Host = "127.0.0.1", TcpPort = 20108 } } };
                 }
                 if (TestRealClicks) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; }
                 if (!S.FirstRunDone && !Screenshots)
@@ -211,6 +212,8 @@ namespace YaRot
                                 File.AppendAllText(f, $"MS {mode} {hh:00} UTC {dk} km verso 0°: {(r.HasValue ? $"{r.Value.Az:0.0}° el {r.Value.El:0.0}° ({r.Value.Note})" : "-")}\n");
                             }
                     Rot.Stop();
+                    await Task.Delay(2500);
+                    File.AppendAllText(f, $"dopo STOP: {Rot.FollowersText}\n");
                     (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
                 }
                 if (TestMapSwitch)

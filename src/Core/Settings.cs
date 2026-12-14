@@ -40,7 +40,7 @@ namespace YaRot
         // Prosistel
         public string ProsistelIdAz = "A", ProsistelIdEl = "B";
         public double ProsistelMult = 1;    // 1 modelli D, 10 Combi-Track
-        public int ProsistelStop = 997;
+        public int ProsistelStop = 977;    // 0.7.6: G977 arresto dolce, G999 immediato (documento ufficiale CBOX); 997 non è previsto
         public int ProsistelOverlap = 0;     // 0.7.0: overlap impostato nel controllore Prosistel (°); il controllore legge e accetta 0…359 e sceglie lui il giro
         // rotctld (Hamlib in rete)
         public string Host = "127.0.0.1";
@@ -295,6 +295,8 @@ namespace YaRot
             View = "mappa"; SideStrip ??= "";
             ExtraRotors ??= new List<ExtraRotor>();
             Ms ??= new MsSettings();
+            // 0.7.6: 997 (Hamlib) non è un comando del controllore Prosistel: si passa allo STOP dolce 977
+            foreach (var r in new[] { Rotor }.Concat(ExtraRotors.Select(x => x.R))) if (r.ProsistelStop == 997 || r.ProsistelStop == 9777 || r.ProsistelStop == 9999) r.ProsistelStop = 977;
             ExtraRotors.RemoveAll(x => x == null);
             foreach (var x in ExtraRotors) { x.R ??= new RotorSettings(); x.Name ??= ""; x.Color ??= "#E8A33D"; }
             if (ExtraRotors.Count > 3) ExtraRotors.RemoveRange(3, ExtraRotors.Count - 3);

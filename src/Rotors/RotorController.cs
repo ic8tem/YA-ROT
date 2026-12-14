@@ -192,6 +192,18 @@ namespace YaRot
                 _r.Open();
                 Connected = true; Error = "";
                 Trace?.Invoke("collegato: " + _r.Name);
+                // 0.7.6: Prosistel: overlap e lato del fine corsa letti dal controllore (comando L)
+                if (_r is ProsistelRotor pr)
+                {
+                    if (pr.DetectedOverlap is int ov && RS.ProsistelOverlap != ov)
+                    {
+                        Trace?.Invoke(RS.ProsistelOverlap == 0 ? $"overlap letto dal controllore: {ov}° (escursione {360 + ov}°)" : $"attenzione: il controllore dice overlap {ov}°, nelle impostazioni c'è {RS.ProsistelOverlap}°");
+                        if (RS.ProsistelOverlap == 0) RS.ProsistelOverlap = ov;
+                    }
+                    // sud-stop Prosistel = fine corsa a Sud = «nord passante» in YA-ROT (conta solo con escursione di un giro)
+                    if (pr.DetectedNorthStop is bool ns && ns == RS.NorthPassing && RS.ProsistelOverlap <= 0)
+                        Trace?.Invoke(ns ? "attenzione: il controllore è in nord-stop (fine corsa a Nord), nelle impostazioni c'è «nord passante»" : "attenzione: il controllore è in sud-stop (fine corsa a Sud): nelle impostazioni scegli «Nord passante»");
+                }
                 Changed?.Invoke();
             }
             catch (Exception ex)

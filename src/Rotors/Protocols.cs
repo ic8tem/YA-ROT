@@ -60,7 +60,11 @@ namespace YaRot
     }
 
     // ------------------------------------------------------------------ Prosistel (Hamlib: prosistel.c, IZ7CRX)
-    // STX <id> <cmd> [valore] CR · posizione: STX <id> , ? , <valore> , R CR · 9600 8N1 · stop = angolo speciale (997)
+    // STX <id> <cmd> [valore] CR · posizione: STX <id> , ? , <valore> , R|B CR · 9600 8N1
+    // Dal documento ufficiale «USB-RS232 philosophy» (CBOX firmware 3.22): G977 arresto dolce (con PWM), G999 arresto
+    // immediato; «S» spegne solo l'invio continuo della posizione (CPM), non ferma il motore; «L» elenca 19 parametri
+    // (modo nord/sud-stop, limiti assoluti 0…500, ritardo d'inversione, PWM, offset…); «V» la versione del firmware.
+    // Durante il ritardo d'inversione (REV_DELAY, di serie 3 s) il controllore non risponde: i tempi d'attesa lo considerano.
     public sealed class ProsistelRotor : Rotor
     {
         const byte STX = 0x02, CR = 0x0D;
@@ -72,18 +76,54 @@ namespace YaRot
         char IdEl => string.IsNullOrEmpty(S.ProsistelIdEl) ? 'B' : char.ToUpperInvariant(S.ProsistelIdEl[0]);
         double Mult => S.ProsistelMult <= 0 ? 1 : S.ProsistelMult;
 
-        byte[] Tx(char id, string body)
+        int _waitMs = 1500;
+        /// <summary>Ultimo stato letto: true = rotazione in corso (B, Busy), false = fermo (R, Ready).</summary>
+        public bool? Busy { get; private set; }
+        public string Info { get; private set; } = "";
+
+        byte[] Tx(char id, string body, int? waitMs = null)
         {
             var b = new List<byte> { STX, (byte)id }; b.AddRange(Encoding.ASCII.GetBytes(body)); b.Add(CR);
             L.Discard(); L.Write(b.ToArray());
-            return L.ReadUntil(CR, 1500);
+            return L.ReadUntil(CR, waitMs ?? _waitMs);
         }
+
+        static string[] Fields(byte[] r) => r == null ? Array.Empty<string>() : Encoding.ASCII.GetString(r).Trim('\x02', '\r', '\n', ' ').Split(',');
+
+        /// <summary>
+        /// Al collegamento: versione del firmware e parametri (comandi V e L). Ricava overlap (limiti assoluti), modo
+        /// nord/sud-stop e ritardo d'inversione, così i tempi d'attesa non scadono mentre il controllore aspetta.
+        /// </summary>
+        void ReadParameters()
+        {
+            try
+            {
+                var v = Fields(Tx(IdAz, "V"));
+                string fw = v.Length >= 3 && int.TryParse(v[2].Trim(), out int vv) ? (vv / 100.0).ToString("0.00", CultureInfo.InvariantCulture) : "?";
+                var p = Fields(Tx(IdAz, "L", 2500));
+                if (p.Length < 2 + 17 || p[1].Trim() != "L") { Info = "Prosistel firmware " + fw; return; }
+                int I(int k) => int.TryParse(p[k + 1].Trim(), out int x) ? x : -1;   // <data k> (1 = posizione)
+                int mode = I(3), lo = I(4), hi = I(5), rev = I(6), pwm = I(7), off = I(14);
+                if (rev > 0) _waitMs = Math.Max(1500, (int)(rev * 1.64) + 800);
+                int range = hi - lo;
+                if (range > 360 && range <= 500) DetectedOverlap = range - 360;
+                DetectedNorthStop = mode == 0 ? true : mode == 1 ? false : null;
+                Info = $"Prosistel firmware {fw} · {(mode == 0 ? "nord-stop" : mode == 1 ? "sud-stop" : "assoluto")} · limiti {lo}…{hi} ({range}°)"
+                     + $" · inversione {rev * 1.64 / 1000:0.0} s · PWM {(pwm == 1 ? "sì" : "no")} · offset {(short)off}°";
+                Trace?.Invoke(Info);
+            }
+            catch (Exception ex) { Trace?.Invoke("parametri Prosistel non letti: " + ex.Message); }
+        }
+
+        public int? DetectedOverlap { get; private set; }
+        public bool? DetectedNorthStop { get; private set; }
 
         public override void Open()
         {
             base.Open();
             Tx(IdAz, "S");                       // disabilita il CPM (trasmissione continua della posizione), come Hamlib
             if (HasElevation) Tx(IdEl, "S");
+            ReadParameters();
         }
 
         double? Pos(char id)
@@ -96,6 +136,7 @@ namespace YaRot
                 throw new IOException("risposta Prosistel non valida: " + SerialLink.Show(r));
             if (p[2].Trim().Equals("E", StringComparison.OrdinalIgnoreCase))
                 throw new IOException("il controllore Prosistel segnala un errore" + (p.Length > 3 ? " (codice " + p[3].Trim() + ")" : ""));
+            if (id == IdAz && p.Length > 3) Busy = p[3].Trim() == "B" ? true : p[3].Trim() == "R" ? false : null;
             return double.Parse(p[2].Trim(), CultureInfo.InvariantCulture) / Mult;
         }
 
@@ -112,12 +153,22 @@ namespace YaRot
             if (HasElevation && el.HasValue) Tx(IdEl, "G" + F0(el.Value * Mult));
         }
 
-        // 0.7.6: STOP doppio: «S» (fermo, come nel ponte prosistel-bridge di SpMakris) e poi l'angolo speciale di Hamlib (997)
+        // 0.7.6: STOP secondo il documento ufficiale: G977 (arresto dolce) e subito dopo G999 (immediato) se il controllore
+        // risponde «E» o resta in rotazione; il valore scelto nelle impostazioni va per primo
         public override void Stop()
         {
-            Tx(IdAz, "S");
-            Tx(IdAz, "G" + S.ProsistelStop.ToString(CultureInfo.InvariantCulture));
-            if (HasElevation) { Tx(IdEl, "S"); Tx(IdEl, "G" + S.ProsistelStop.ToString(CultureInfo.InvariantCulture)); }
+            void One(char id)
+            {
+                var r = Fields(Tx(id, "G" + S.ProsistelStop.ToString(CultureInfo.InvariantCulture)));
+                bool refused = r.Length >= 3 && r[2].Trim() == "E";
+                if (refused || S.ProsistelStop != 999)
+                {
+                    if (!refused) { Thread.Sleep(400); try { Pos(id); } catch { } }
+                    if (refused || Busy == true) { Trace?.Invoke("STOP dolce non eseguito: arresto immediato G999"); Tx(id, "G999"); }
+                }
+            }
+            One(IdAz);
+            if (HasElevation) One(IdEl);
         }
     }
 

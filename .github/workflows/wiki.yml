@@ -59,9 +59,12 @@ jobs:
           rotctld -m 1 -t 4540 > /dev/null 2>&1 & R1=$!
           rotctld -m 1 -t 4541 > /dev/null 2>&1 & R2=$!
           python3 tools/prove/gs232_tcp.py 4542 & R3=$!
+          python3 tools/prove/prosistel_tcp.py 20108 & R4=$!
           sleep 1
           timeout 90 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-rotori || true
           echo "--- comandi ricevuti dall'emulatore GS-232B via TCP"; sort /tmp/gs232_tcp.log | uniq -c | head -20; kill $R3 || true
+          echo "--- comandi ricevuti dall'emulatore Prosistel (kit Ethernet, porta 20108)"; sort /tmp/prosistel_tcp.log | uniq -c | head -20; kill $R4 || true
+          grep -h "Prosistel\|overlap\|STOP" pub/YA-ROT/Dati/log/*.log | tail -8 || true
           echo "--- prova-rotori"; cat pub/YA-ROT/Dati/prova-rotori.txt || echo "manca prova-rotori.txt"
           echo "rotctld 4540: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4540 p | tr '\n' ' ')  rotctld 4541: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4541 p | tr '\n' ' ')"
           kill $R1 $R2 || true

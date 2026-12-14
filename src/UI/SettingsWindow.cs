@@ -282,7 +282,7 @@ namespace YaRot
             var stopSide = U.Combo(stops, r.NorthPassing ? stops[1] : stops[0], 300); stopSide.ItemTemplate = U.TrTemplate;
             var idAz = Text(r.ProsistelIdAz, 40); var idEl = Text(r.ProsistelIdEl, 40);
             var mult = U.Combo(new[] { "1", "10" }, N(r.ProsistelMult), 70);
-            var stop = U.Combo(new[] { "997", "977", "999", "9777", "9999" }, r.ProsistelStop.ToString(), 90);
+            var stop = U.Combo(new[] { "977", "999" }, r.ProsistelStop == 999 ? "999" : "977", 90);
             var pOv = Text(r.ProsistelOverlap.ToString(), 60);
             var host = Text(r.Host, 160); var tcp = Text(r.TcpPort.ToString(), 70);
             var poll = Text(r.PollMs.ToString(), 70);
@@ -290,10 +290,10 @@ namespace YaRot
             var park = Text(N(r.ParkAz), 70);
             var stAz = Text(N(r.TrackStepAz), 60); var stEl = Text(N(r.TrackStepEl), 60);
             var pros = new StackPanel { Spacing = 4 };
-            pros.Children.Add(U.Field("Prosistel: ID azimut / elev.", U.Row(idAz, idEl), "A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)"));
+            pros.Children.Add(U.Field("Prosistel: ID azimut / elev.", U.Row(idAz, idEl), "A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)"));
             pros.Children.Add(U.Field("Prosistel: moltiplicatore", mult, "1 per i modelli D, 10 per il Combi-Track (decimi di grado)"));
             pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", U.Row(pOv, U.Lbl("oltre 360 = escursione totale (500 → 140)", 11, false, Pal.Muted)), "Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP"));
-            pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore"));
+            pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999"));
             var net = new StackPanel { Spacing = 4 };
             string[] links = { "Porta seriale (USB, RS-232)", "Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)" };
             var link = U.Combo(links, r.Network ? links[1] : links[0], 420); link.ItemTemplate = U.TrTemplate;
@@ -333,7 +333,7 @@ namespace YaRot
                 r.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : r.Baud;
                 r.Dtr = dtr.IsChecked == true; r.Rts = rts.IsChecked == true; r.HasElevation = el.IsChecked == true;
                 r.ProsistelIdAz = (idAz.Text ?? "A").Trim().ToUpperInvariant(); r.ProsistelIdEl = (idEl.Text ?? "B").Trim().ToUpperInvariant();
-                r.ProsistelMult = U.Num(mult.SelectedItem as string) ?? 1; r.ProsistelStop = int.TryParse(stop.SelectedItem as string, out int st) ? st : 997;
+                r.ProsistelMult = U.Num(mult.SelectedItem as string) ?? 1; r.ProsistelStop = int.TryParse(stop.SelectedItem as string, out int st) ? st : 977;
                 r.ProsistelOverlap = int.TryParse(pOv.Text, out int pov) ? (pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov)) : 0;   // oltre 360 = escursione totale (per es. 500 → overlap 140)
                 r.Host = (host.Text ?? "").Trim(); r.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
                 r.PollMs = int.TryParse(poll.Text, out int pm) ? Math.Max(200, pm) : 1000;
