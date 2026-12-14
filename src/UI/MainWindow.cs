@@ -147,6 +147,8 @@ namespace YaRot
                     S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
                         new ExtraRotor { Name = "TCP", R = new RotorSettings { Type = "GS-232B", Network = true, Host = "127.0.0.1", TcpPort = 4542, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
                         new ExtraRotor { Name = "PST", R = new RotorSettings { Type = "Prosistel", Network = true, Host = "127.0.0.1", TcpPort = 20108 } } };
+                    // il quarto posto è per la prova della libreria Hamlib (modello 1, finto) al posto del rotore principale rotctld
+                    if (Environment.GetEnvironmentVariable("YAROT_PROVA_HAMLIB") == "1") { S.Rotor.Type = "Hamlib (libreria, tutti i modelli)"; S.Rotor.HamlibModel = 1; }
                 }
                 if (TestRealClicks) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; }
                 if (!S.FirstRunDone && !Screenshots)
@@ -192,6 +194,7 @@ namespace YaRot
                 {
                     var f = Path.Combine(AppSettings.DataDir, "prova-rotori.txt");
                     await Task.Delay(4000);
+                    File.AppendAllText(f, $"principale: {S.Rotor.Type} {Rot.RotorName} {Rot.Error}\n");
                     File.AppendAllText(f, $"collegati: principale {Rot.Connected}, in più {Rot.Followers.Count} {string.Join(",", Rot.Followers.Select(x => x.Connected))}\n");
                     GoTarget(123, null, "prova");
                     await Task.Delay(9000);

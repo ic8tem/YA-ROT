@@ -45,6 +45,8 @@ namespace YaRot
         // rotctld (Hamlib in rete)
         public string Host = "127.0.0.1";
         public int TcpPort = 4533;
+        // 0.7.6: libreria Hamlib: numero del modello (come rotctl -m), cartella della DLL, parametri in più (nome=valore, …)
+        public int HamlibModel = 1; public string HamlibFolder = ""; public string HamlibConf = "";
         public bool AutoSpeed = true;   // 0.7.6: GS-232B, X1 sotto 20° e X4 oltre
         public bool Network;   // 0.7.6: protocollo del controllore via rete TCP (Host:TcpPort) invece della porta seriale
         public int PollMs = 1000;

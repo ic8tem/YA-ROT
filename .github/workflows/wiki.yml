@@ -66,6 +66,10 @@ jobs:
           echo "--- comandi ricevuti dall'emulatore Prosistel (kit Ethernet, porta 20108)"; sort /tmp/prosistel_tcp.log | uniq -c | head -20; kill $R4 || true
           grep -h "Prosistel\|overlap\|STOP" pub/YA-ROT/Dati/log/*.log | tail -8 || true
           echo "--- prova-rotori"; cat pub/YA-ROT/Dati/prova-rotori.txt || echo "manca prova-rotori.txt"
+          # stessa prova con la libreria Hamlib (libhamlib4 di Ubuntu, modello 1 finto) come rotore principale
+          rm -f pub/YA-ROT/Dati/prova-rotori.txt pub/YA-ROT/Dati/YA-ROT.json
+          YAROT_PROVA_HAMLIB=1 timeout 90 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-rotori || true
+          echo "--- prova-rotori con la libreria Hamlib"; head -4 pub/YA-ROT/Dati/prova-rotori.txt || echo "manca"
           echo "rotctld 4540: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4540 p | tr '\n' ' ')  rotctld 4541: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4541 p | tr '\n' ' ')"
           kill $R1 $R2 || true
           rm -f pub/YA-ROT/Dati/prova-rotori.txt pub/YA-ROT/Dati/YA-ROT.json

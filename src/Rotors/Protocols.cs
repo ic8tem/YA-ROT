@@ -37,7 +37,7 @@ namespace YaRot
         protected static string F1(double v) => v.ToString("0.0", CultureInfo.InvariantCulture);
 
         public static readonly string[] Types =
-            { "Prosistel", "GS-232A", "GS-232B", "SPID Rot2Prog", "SPID Rot1Prog", "EasyComm I", "EasyComm II", "DCU-1 / Rotor-EZ", "rotctld (Hamlib in rete)" };
+            { "Prosistel", "GS-232A", "GS-232B", "SPID Rot2Prog", "SPID Rot1Prog", "EasyComm I", "EasyComm II", "DCU-1 / Rotor-EZ", "rotctld (Hamlib in rete)", "Hamlib (libreria, tutti i modelli)" };
 
         public static int DefaultBaud(string type) => type switch
         {
@@ -55,6 +55,7 @@ namespace YaRot
             "EasyComm II" => new EasyCommRotor(s, true),
             "DCU-1 / Rotor-EZ" => new Dcu1Rotor(s),
             _ when s.Type.StartsWith("rotctld") => new RotctldRotor(s),
+            _ when s.Type.StartsWith("Hamlib") => new HamlibRotor(s),
             _ => new ProsistelRotor(s)
         };
     }

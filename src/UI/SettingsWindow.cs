@@ -294,6 +294,27 @@ namespace YaRot
             pros.Children.Add(U.Field("Prosistel: moltiplicatore", mult, "1 per i modelli D, 10 per il Combi-Track (decimi di grado)"));
             pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", U.Row(pOv, U.Lbl("oltre 360 = escursione totale (500 → 140)", 11, false, Pal.Muted)), "Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP"));
             pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999"));
+            // 0.7.6: libreria Hamlib, tutti i modelli
+            var ham = new StackPanel { Spacing = 4 };
+            var hModel = Text(r.HamlibModel.ToString(), 70);
+            var hList = new ComboBox { Width = 330, PlaceholderText = L.T("scegli dall'elenco della libreria") };
+            var hFolder = Text(r.HamlibFolder, 260); var hConf = Text(r.HamlibConf, 260);
+            var hInfo = U.Lbl("", 11, false, Pal.Muted); hInfo.TextWrapping = TextWrapping.Wrap;
+            List<(int Model, string Name)> models = null;
+            void FillModels()
+            {
+                models = HamlibNative.Models((hFolder.Text ?? "").Trim());
+                hList.ItemsSource = models.Select(m => $"{m.Model} · {m.Name}").ToList();
+                var cur = models.FindIndex(m => m.Model.ToString() == (hModel.Text ?? "").Trim());
+                if (cur >= 0) hList.SelectedIndex = cur;
+                hInfo.Text = models.Count > 0 ? L.F("{0} modelli da {1}", models.Count, HamlibNative.LoadedFrom) : HamlibNative.Error;
+            }
+            hList.SelectionChanged += (_, _) => { if (models != null && hList.SelectedIndex >= 0) hModel.Text = models[hList.SelectedIndex].Model.ToString(); };
+            hList.DropDownOpened += (_, _) => { if (models == null || models.Count == 0) FillModels(); };
+            ham.Children.Add(U.Field("Hamlib: modello", U.Row(hModel, hList), "Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria"));
+            ham.Children.Add(U.Field("Hamlib: cartella della libreria", hFolder, "Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)"));
+            ham.Children.Add(U.Field("Hamlib: parametri in più", hConf, "Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)"));
+            ham.Children.Add(hInfo);
             var net = new StackPanel { Spacing = 4 };
             string[] links = { "Porta seriale (USB, RS-232)", "Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)" };
             var link = U.Combo(links, r.Network ? links[1] : links[0], 420); link.ItemTemplate = U.TrTemplate;
@@ -307,6 +328,7 @@ namespace YaRot
                 string t = type.SelectedItem as string ?? "";
                 bool rc = t.StartsWith("rotctld"), tcpM = !rc && link.SelectedIndex == 1;
                 pros.IsVisible = t == "Prosistel"; net.IsVisible = rc || tcpM; ser.IsVisible = !rc && !tcpM; linkRow.IsVisible = !rc;
+                ham.IsVisible = t.StartsWith("Hamlib");
             }
             type.SelectionChanged += (_, _) =>
             {
@@ -318,7 +340,7 @@ namespace YaRot
             Vis();
             sp.Children.Add(U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"));
             sp.Children.Add(U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta"));
-            sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros);
+            sp.Children.Add(ham); sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros);
             sp.Children.Add(el); sp.Children.Add(autoSp);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
             sp.Children.Add(U.Field("Correzione azimut (°)", off, "Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)"));
@@ -341,6 +363,8 @@ namespace YaRot
                 r.TrackStepAz = Math.Max(0.1, D(stAz, 3)); r.TrackStepEl = Math.Max(0.1, D(stEl, 3));
                 r.Network = link.SelectedIndex == 1 && !r.Type.StartsWith("rotctld");
                 r.AutoSpeed = autoSp.IsChecked == true;
+                r.HamlibModel = int.TryParse(hModel.Text, out int hm) ? hm : r.HamlibModel;
+                r.HamlibFolder = (hFolder.Text ?? "").Trim(); r.HamlibConf = (hConf.Text ?? "").Trim();
                 string after = $"{r.Network}|{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
                 RotorChanged = before != after;
             });
