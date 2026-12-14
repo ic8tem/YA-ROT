@@ -43,12 +43,13 @@ L'overlap è la parte di giro oltre i 360°: il rotore può arrivare a una stess
 
 | Rotore | Escursione | Overlap | Fonte |
 |---|---|---|---|
-| Yaesu G-800DXA, G-1000DXC, G-2800DXC | 450° | 90°, dalla parte del fine corsa (Nord o Sud, si sceglie in installazione) | manuale Yaesu G-1000DXC/G-2800DXC |
-| Yaesu G-450C | 360° | nessuno | |
-| Hy-Gain HAM-IV, T2X | 360° | nessuno (di serie fine corsa a Sud, scala centrata a Nord) | manuale HAM-IV |
-| Prosistel | fino a 500° | quello impostato nel controllore (LOWLIM…HILIM), dalla parte del fine corsa: nord-stop → a Nord, sud-stop → a Sud | documento CBOX, manuale ARCO |
+| Yaesu G-450A/C, G-650, G-800, G-1000DXC, G-2800DXC, azimut del G-5500 | 450° | 90°, dalla parte del fine corsa (Nord o Sud, si sceglie in installazione), con LED OVERLAP | manuali Yaesu G-450ADC/CDC e G-1000DXC/G-2800DXC; manuale ARCO |
+| Hy-Gain CD-44, HAM-IV, T2X, AR-40 | 360° (alcuni controllori fino a 400°) | nessuno o pochi gradi; di serie fine corsa a Sud, scala centrata a Nord | manuale HAM-IV; manuale ARCO |
+| Create RC5, M2 OR2800 | 370…400° | 10…40° | manuale ARCO |
+| SPID RAK/RAU/BIG-RAS | 360° (BIG con sensore reed 720°) | nessuno, salvo i limiti software del controllore | manuale ARCO |
+| Prosistel | fino a 500° (potenziometro multigiro), 360° con sensore Hall | quello impostato nel controllore (LOWLIM…HILIM), dalla parte del fine corsa: nord-stop → a Nord, sud-stop → a Sud | documento CBOX, manuale ARCO |
 
-**Yaesu (GS-232A/B).** In Impostazioni › Rotore scegli «Yaesu: overlap»: 90° (450° in tutto) per G-800DXA, G-1000DXC, G-2800DXC; nessuno (360°) per il G-450C.
+**Yaesu (GS-232A/B).** In Impostazioni › Rotore scegli «Yaesu: overlap»: 90° (450° in tutto) per i modelli dei manuali; «Nessuno · 360°» se il tuo rotore o il controllore è limitato a un giro.
 
 **Prosistel.** I controllori leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. Al collegamento YA-ROT legge dal controllore l'escursione (LOWLIM…HILIM) e il modo nord-stop/sud-stop e si regola da solo: con il **sud-stop** il giro va da Sud a Sud passando per il Nord (180…540°) e l'overlap continua oltre il Sud (540…540 + overlap); con il **nord-stop** il giro va da 0 a 360° e l'overlap è oltre il Nord. Se nelle impostazioni c'è il lato sbagliato, YA-ROT lo corregge e lo scrive nel registro.
 

@@ -670,10 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	üks r
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	lisateed, üks rea kohta (nt MSHV kaust failiga mshv_status.txt)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Uus versioon hakkab kehtima YA-ROT-i järgmisel käivitamisel.
 non ancora controllato	veel kontrollimata
-90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · kokku 450° (G-800DXA, G-1000DXC, G-2800DXC…)
-Nessuno · 360° (G-450C)	Puudub · 360° (G-450C)
+90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)	90° · kokku 450° (G-450, G-650, G-800, G-1000, G-2800, G-5500)
+Nessuno · 360°	Puudub · 360°
 Yaesu: overlap	Yaesu: ülekate
-Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Yaesu juhendite järgi pöörlevad G-800DXA, G-1000DXC ja G-2800DXC 450°, st 90° ülekatet üle piiriku; G-450C pöörleb 360° ilma ülekatteta
+Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°	Yaesu juhendite järgi pöörlevad G-450, G-650, G-800, G-1000, G-2800 ja G-5500 asimuut 450°, st 90° ülekatet üle piiriku (põhjas või lõunas). «Puudub», kui rootor või kontroller on piiratud 360°-ga
 Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	Kontrolleri menüüs seatud väärtus (0 = puudub); tavaliselt loeb YA-ROT selle ise. Põhjas piirikuga on ülekate põhjas, lõunas piirikuga («läbi põhja») lõunas. Kontroller loeb 0…359 ja valib ringi ise; YA-ROT jälgib ringi ja näitab OVERLAP
 Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Põhjas piirikuga pööratakse 283°-lt 87°-le läbi lõuna ja ülekate on põhjas; lõunas piirikuga («läbi põhja») läbi põhja ja ülekate on lõunas. Oluline keelatud sektoritele, valitud teele ja OVERLAP-näidule. Prosisteli puhul loeb YA-ROT selle kontrollerist
-Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Ülekate (°): Prosistel nagu kontrolleris; Yaesu 90 või 0 (G-450C)
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	Ülekate (°): Prosistel nagu kontrolleris; Yaesu 90 või 0

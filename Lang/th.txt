@@ -670,10 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	หน
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	เส้นทางเพิ่มเติม บรรทัดละหนึ่ง (เช่น โฟลเดอร์ MSHV ที่มี mshv_status.txt)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	เวอร์ชันใหม่จะมีผลเมื่อเริ่ม YA-ROT ครั้งถัดไป
 non ancora controllato	ยังไม่ได้ตรวจสอบ
-90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · รวม 450° (G-800DXA, G-1000DXC, G-2800DXC…)
-Nessuno · 360° (G-450C)	ไม่มี · 360° (G-450C)
+90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)	90° · รวม 450° (G-450, G-650, G-800, G-1000, G-2800, G-5500)
+Nessuno · 360°	ไม่มี · 360°
 Yaesu: overlap	Yaesu: โอเวอร์แลป
-Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	ตามคู่มือ Yaesu รุ่น G-800DXA, G-1000DXC และ G-2800DXC หมุนได้ 450° คือโอเวอร์แลป 90° เลยจุดหยุด; G-450C หมุน 360° ไม่มีโอเวอร์แลป
+Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°	ตามคู่มือ Yaesu รุ่น G-450, G-650, G-800, G-1000, G-2800 และแอซิมัทของ G-5500 หมุนได้ 450° คือโอเวอร์แลป 90° เลยจุดหยุด (เหนือหรือใต้) เลือก «ไม่มี» ถ้าโรเตเตอร์หรือตัวควบคุมจำกัดที่ 360°
 Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	ค่าที่ตั้งในเมนูตัวควบคุม (0 = ไม่มี) ปกติ YA-ROT อ่านเองได้ ถ้าจุดหยุดอยู่ทิศเหนือ โอเวอร์แลปอยู่ทิศเหนือ ถ้าอยู่ทิศใต้ («ผ่านทิศเหนือ») อยู่ทิศใต้ ตัวควบคุมอ่าน 0…359 และเลือกรอบเอง YA-ROT ติดตามและแสดง OVERLAP
 Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	ถ้าจุดหยุดอยู่ทิศเหนือ จาก 283° ไป 87° จะหมุนผ่านทิศใต้และโอเวอร์แลปอยู่ทิศเหนือ ถ้าอยู่ทิศใต้ («ผ่านทิศเหนือ») จะหมุนผ่านทิศเหนือและโอเวอร์แลปอยู่ทิศใต้ มีผลกับเซกเตอร์ต้องห้าม เส้นทางที่เลือก และการแสดง OVERLAP สำหรับ Prosistel YA-ROT อ่านจากตัวควบคุม
-Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	โอเวอร์แลป (°): Prosistel ตามตัวควบคุม; Yaesu 90 หรือ 0 (G-450C)
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	โอเวอร์แลป (°): Prosistel ตามตัวควบคุม; Yaesu 90 หรือ 0

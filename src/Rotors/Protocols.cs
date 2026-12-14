@@ -216,7 +216,7 @@ namespace YaRot
         static readonly Regex Num = new Regex(@"(?:AZ\s*=|EL\s*=|\+)\s*(-?\d+(?:\.\d+)?)", RegexOptions.Compiled | RegexOptions.IgnoreCase);
         public Gs232Rotor(RotorSettings s, bool b) : base(s) { _b = b; }
         public override string Name => _b ? "Yaesu GS-232B" : "Yaesu GS-232A";
-        // 1.0.1: overlap dopo il Nord dalle impostazioni (di solito 90°, al massimo 90°); 0 = rotore da 360° come il G-450C
+        // 1.0.1: overlap dopo il Nord dalle impostazioni (di solito 90°, al massimo 90°); 0 = rotore limitato a 360°
         public override (double, double, double, double) Range => (0, 360 + Math.Clamp(S.YaesuOverlap, 0, 90), 0, 180);
 
         public override RotorPos? Read()

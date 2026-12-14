@@ -1,6 +1,6 @@
 **Novità della 1.0.1** (overlap, dai manuali dei rotori):
 - **Prosistel in sud-stop («nord passante»)**: l'overlap sta a Sud. Il giro va da Sud a Sud passando per il Nord (180…540°) e l'overlap continua oltre il Sud; YA-ROT legge dal controllore il modo nord-stop/sud-stop e corregge da solo l'impostazione;
-- **Yaesu GS-232**: overlap 90° (450° in tutto: G-800DXA, G-1000DXC, G-2800DXC) oppure nessuno (360°: G-450C), da scegliere in Impostazioni › Rotore. Prima era sempre 450°;
+- **Yaesu GS-232**: overlap 90° (450° in tutto, come da manuali: G-450, G-650, G-800, G-1000, G-2800, G-5500) oppure nessuno (360°) per i rotori limitati a un giro, da scegliere in Impostazioni › Rotore. Prima era sempre 450°;
 - l'indicazione OVERLAP compare solo sui rotori che hanno davvero più di un giro.
 
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.

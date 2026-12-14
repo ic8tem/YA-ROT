@@ -670,10 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	섹터
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	추가 경로, 한 줄에 하나(예: mshv_status.txt가 있는 MSHV 폴더)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	새 버전은 다음 YA-ROT 시작 시 적용됩니다.
 non ancora controllato	아직 확인 안 됨
-90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 합계 450°(G-800DXA, G-1000DXC, G-2800DXC…)
-Nessuno · 360° (G-450C)	없음 · 360°(G-450C)
+90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)	90° · 합계 450°(G-450, G-650, G-800, G-1000, G-2800, G-5500)
+Nessuno · 360°	없음 · 360°
 Yaesu: overlap	Yaesu: 오버랩
-Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Yaesu 매뉴얼에 따르면 G-800DXA, G-1000DXC, G-2800DXC는 450° 회전, 즉 스토퍼를 넘어 90° 오버랩; G-450C는 오버랩 없이 360° 회전
+Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°	Yaesu 매뉴얼에 따르면 G-450, G-650, G-800, G-1000, G-2800과 G-5500의 방위는 450° 회전, 즉 스토퍼(북쪽 또는 남쪽)를 넘어 90° 오버랩. 로테이터나 컨트롤러가 360°로 제한되면 «없음»
 Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	컨트롤러 메뉴에 설정한 값(0 = 없음). 보통 YA-ROT가 직접 읽습니다. 스토퍼가 북쪽이면 오버랩은 북쪽, 남쪽(«북쪽 통과»)이면 남쪽. 컨트롤러는 0…359를 읽고 회전을 스스로 고르며, YA-ROT는 이를 따라가며 OVERLAP을 표시
 Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	스토퍼가 북쪽이면 283°에서 87°로 남쪽을 지나 돌고 오버랩은 북쪽; 남쪽(«북쪽 통과»)이면 북쪽을 지나고 오버랩은 남쪽. 금지 구역, 선택한 경로, OVERLAP 표시에 영향. Prosistel은 YA-ROT가 컨트롤러에서 읽습니다
-Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	오버랩(°): Prosistel은 컨트롤러대로, Yaesu는 90 또는 0(G-450C)
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	오버랩(°): Prosistel은 컨트롤러대로, Yaesu는 90 또는 0

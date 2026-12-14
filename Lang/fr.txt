@@ -671,10 +671,10 @@ Parametri Prosistel	Paramètres Prosistel
 Rosa grande	Grande rose
 Tema notte	Thème nuit
 park	parking
-90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 450° au total (G-800DXA, G-1000DXC, G-2800DXC…)
-Nessuno · 360° (G-450C)	Aucun · 360° (G-450C)
+90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)	90° · 450° au total (G-450, G-650, G-800, G-1000, G-2800, G-5500)
+Nessuno · 360°	Aucun · 360°
 Yaesu: overlap	Yaesu : recouvrement
-Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	D'après les manuels Yaesu : G-800DXA, G-1000DXC et G-2800DXC tournent de 450°, soit 90° de recouvrement au-delà de la butée ; le G-450C tourne de 360° sans recouvrement
+Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°	D'après les manuels Yaesu : G-450, G-650, G-800, G-1000, G-2800 et l'azimut du G-5500 tournent de 450°, soit 90° de recouvrement au-delà de la butée (Nord ou Sud). «Aucun» si ton rotor ou contrôleur est limité à 360°
 Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	La valeur réglée dans le menu du contrôleur (0 = aucun) ; YA-ROT la lit en général lui-même. Avec la butée au Nord le recouvrement est au Nord, avec la butée au Sud («passage par le Nord») il est au Sud. Le contrôleur lit 0…359 et choisit le tour lui-même ; YA-ROT suit le tour et affiche OVERLAP
 Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Avec la butée au Nord, de 283° à 87° on passe par le Sud et le recouvrement est au Nord ; avec la butée au Sud («passage par le Nord») on passe par le Nord et le recouvrement est au Sud. Compte pour les secteurs interdits, le chemin choisi et l'indication OVERLAP. Pour les Prosistel, YA-ROT le lit dans le contrôleur
-Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Recouvrement (°) : Prosistel comme dans le contrôleur ; Yaesu 90 ou 0 (G-450C)
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	Recouvrement (°) : Prosistel comme dans le contrôleur ; Yaesu 90 ou 0

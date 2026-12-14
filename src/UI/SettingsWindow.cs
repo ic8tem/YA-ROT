@@ -371,10 +371,10 @@ namespace YaRot
             var mult = U.Combo(new[] { "1", "10" }, N(r.ProsistelMult), 70);
             var stop = U.Combo(new[] { "977", "999" }, r.ProsistelStop == 999 ? "999" : "977", 90);
             var pOv = Text(r.ProsistelOverlap.ToString(), 60);
-            // 1.0.1: Yaesu GS-232: overlap dopo il Nord dai manuali (G-800/G-1000/G-2800 DXA/DXC: 90°, 450° in tutto; G-450C: nessuno)
-            string[] yOv = { "90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)", "Nessuno · 360° (G-450C)" };
+            // 1.0.1: Yaesu GS-232: overlap dai manuali (G-450, G-650, G-800, G-1000, G-2800, G-5500: 90°, 450° in tutto); «nessuno» per i rotori limitati a 360°
+            string[] yOv = { "90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)", "Nessuno · 360°" };
             var yOvC = U.Combo(yOv, r.YaesuOverlap > 0 ? yOv[0] : yOv[1], 360); yOvC.ItemTemplate = U.TrTemplate;
-            var yae = U.Field("Yaesu: overlap", yOvC, "Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap");
+            var yae = U.Field("Yaesu: overlap", yOvC, "Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°");
             var host = Text(r.Host, 160); var tcp = Text(r.TcpPort.ToString(), 70);
             var poll = Text(r.PollMs.ToString(), 70);
             var off = Text(N(r.AzOffset), 70);
@@ -520,7 +520,7 @@ namespace YaRot
                 var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, r.Baud.ToString(), 86);
                 var host = Text(r.Host, 110); var tcp = Text(r.TcpPort.ToString(), 60);
                 var netC = U.Check("rete", r.Network); ToolTip.SetTip(netC, L.T("Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)"));
-                var ov = Text((r.Type.StartsWith("GS-232") ? r.YaesuOverlap : r.ProsistelOverlap).ToString(), 46); ToolTip.SetTip(ov, L.T("Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)"));
+                var ov = Text((r.Type.StartsWith("GS-232") ? r.YaesuOverlap : r.ProsistelOverlap).ToString(), 46); ToolTip.SetTip(ov, L.T("Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0"));
                 var off = Text(N(r.AzOffset), 46); ToolTip.SetTip(off, L.T("Correzione azimut (°)"));
                 var dirOff = Text(N(x?.Offset ?? 0), 46); ToolTip.SetTip(dirOff, L.T("Scostamento rispetto alla direzione comune (180 = direzione opposta)"));
                 var sw = new Border { Width = 12, Height = 12, CornerRadius = new CornerRadius(6), Background = new SolidColorBrush(Color.Parse(ExtraColors[i])), VerticalAlignment = VerticalAlignment.Center };
@@ -547,7 +547,7 @@ namespace YaRot
                     e.R.Network = netC.IsChecked == true && !e.R.Type.StartsWith("rotctld");
                     e.R.Host = (host.Text ?? "").Trim(); e.R.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
                     int.TryParse(ov.Text, out int pov);
-                    if (e.R.Type.StartsWith("GS-232")) e.R.YaesuOverlap = pov > 0 ? 90 : 0;   // Yaesu: 90° o nessuno (G-450C)
+                    if (e.R.Type.StartsWith("GS-232")) e.R.YaesuOverlap = pov > 0 ? 90 : 0;   // Yaesu: 90° o nessuno (rotore limitato a 360°)
                     else e.R.ProsistelOverlap = pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov);
                     e.R.AzOffset = D(off, 0); e.Offset = Math.Clamp(D(dirOff, 0), -359, 359);
                 });

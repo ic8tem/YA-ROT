@@ -670,10 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	één 
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	extra paden, één per regel (bv. de map van MSHV met mshv_status.txt)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	De nieuwe versie werkt bij de volgende start van YA-ROT.
 non ancora controllato	nog niet gecontroleerd
-90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 450° totaal (G-800DXA, G-1000DXC, G-2800DXC…)
-Nessuno · 360° (G-450C)	Geen · 360° (G-450C)
+90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)	90° · 450° totaal (G-450, G-650, G-800, G-1000, G-2800, G-5500)
+Nessuno · 360°	Geen · 360°
 Yaesu: overlap	Yaesu: overlap
-Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Volgens de Yaesu-handleidingen draaien G-800DXA, G-1000DXC en G-2800DXC 450°, dus 90° overlap voorbij de aanslag; de G-450C draait 360° zonder overlap
+Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°	Volgens de Yaesu-handleidingen draaien G-450, G-650, G-800, G-1000, G-2800 en het azimut van de G-5500 450°, dus 90° overlap voorbij de aanslag (Noord of Zuid). «Geen» als rotor of controller beperkt is tot 360°
 Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	De waarde in het menu van de controller (0 = geen); meestal leest YA-ROT die zelf uit. Met de aanslag op Noord ligt de overlap op Noord, met de aanslag op Zuid («via Noord») op Zuid. De controller leest 0…359 en kiest zelf de ronde; YA-ROT volgt de ronde en toont OVERLAP
 Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Met de aanslag op Noord draait men van 283° naar 87° via Zuid en ligt de overlap op Noord; met de aanslag op Zuid («via Noord») via Noord en ligt de overlap op Zuid. Telt voor verboden sectoren, de gekozen weg en de OVERLAP-aanduiding. Bij Prosistel leest YA-ROT het uit de controller
-Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Overlap (°): Prosistel zoals in de controller; Yaesu 90 of 0 (G-450C)
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	Overlap (°): Prosistel zoals in de controller; Yaesu 90 of 0
