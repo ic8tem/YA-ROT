@@ -681,7 +681,7 @@ namespace YaRot
         {
             var extra = S.ExtraRotors.Where(x => x.Enabled).Take(RotorController.MaxFollowers).ToList();
             if (extra.Count == 0) return null;
-            var items = new List<string> { L.T("Tutti insieme") + (extra.Any(x => x.Offset != 0) ? " (" + L.T("con gli scostamenti") + ")" : ""), string.IsNullOrWhiteSpace(S.MainRotorName) ? "R1" : S.MainRotorName };
+            var items = new List<string> { L.T("Tutti insieme"), string.IsNullOrWhiteSpace(S.MainRotorName) ? "R1" : S.MainRotorName };
             items.AddRange(extra.Select((x, i) => (x.Name is { Length: > 0 } n ? n : "R" + (i + 2)) + (x.Offset != 0 ? $" ({x.Offset:+0;-0}°)" : "")));
             var cb = new ComboBox { ItemsSource = items, SelectedIndex = Math.Clamp(S.RotorTarget + 1, 0, items.Count - 1), Width = width };
             ToolTip.SetTip(cb, L.T("Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti"));
@@ -1819,6 +1819,7 @@ namespace YaRot
                 };
                 S.MainRotorName = "144"; S.RotorTarget = -1;
                 BuildUi(); Map.Rebuild();
+                Rot.FakeAz = 40; UpdateRotor();
                 Map.AntennaAz = 40; Map.TargetAz = 40;
                 Map.Extra = new List<(string, double?, string)> { ("432", 40, "#E8A33D"), ("HF", 220, "#D46BD9") };
                 Map.Refresh();
@@ -1855,6 +1856,7 @@ namespace YaRot
                 File.WriteAllText(Path.Combine(dir, "web-pronta.txt"), "8075");
                 for (int i = 0; i < 60 && !File.Exists(Path.Combine(dir, "web-fatta.txt")); i++) await Task.Delay(500);
                 Web.StopServer();
+                Rot.FakeAz = null;
                 S.ExtraRotors = new List<ExtraRotor>(); S.Ms.Mode = ""; BuildUi();
                 // prova del passaggio striscia → mappa (segnalato da un utente: il programma si chiudeva)
                 S.View = "orizzontale"; ShowStrip(); await Task.Delay(1500);

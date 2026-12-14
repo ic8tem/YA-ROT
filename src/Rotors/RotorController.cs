@@ -110,10 +110,14 @@ namespace YaRot
         }
 
         /// <summary>Azimut geografico (0-360) attuale: letto, o l'ultimo comandato se il rotore non legge.</summary>
+        /// <summary>Solo per le schermate del wiki: azimut d'esempio quando non c'è un rotore collegato.</summary>
+        public double? FakeAz;
+
         public double? GeoAz
         {
             get
             {
+                if (FakeAz.HasValue && !Connected) return FakeAz;
                 double? r = RotorAz ?? (CanRead ? null : CommandedRotorAz);
                 return r.HasValue ? Geo.Norm360(r.Value + RS.AzOffset) : null;
             }
