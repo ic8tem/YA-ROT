@@ -25,8 +25,9 @@ namespace YaRot
             var s = AppSettings.Load();
             L.Init(s.Language);
             var stopAll = new ManualResetEventSlim();
-            Console.CancelKeyPress += (_, e) => { e.Cancel = true; stopAll.Set(); };
-            AppDomain.CurrentDomain.ProcessExit += (_, _) => stopAll.Set();
+            // Ctrl+C (SIGINT) e «systemctl stop» (SIGTERM): si chiude in ordine (rotore fermo, porte liberate) e si esce
+            using var sigInt = System.Runtime.InteropServices.PosixSignalRegistration.Create(System.Runtime.InteropServices.PosixSignal.SIGINT, c => { c.Cancel = true; stopAll.Set(); });
+            using var sigTerm = System.Runtime.InteropServices.PosixSignalRegistration.Create(System.Runtime.InteropServices.PosixSignal.SIGTERM, c => { c.Cancel = true; stopAll.Set(); });
             Out($"YA-ROT {typeof(Headless).Assembly.GetName().Version?.ToString(3)} server · {s.Rotor.Type} · {s.ExtraRotors.Count(x => x.Enabled)} rotori in più · impostazioni {AppSettings.FilePath}");
 
             var rot = new RotorController(s);
@@ -99,6 +100,7 @@ namespace YaRot
             web.StopServer(); foreach (var x in servers) x.Stop(); udp.Stop();
             rot.Dispose();
             s.Save();
+            Environment.Exit(0);   // nessun thread rimasto deve tenere vivo il processo
             return 0;
         }
     }

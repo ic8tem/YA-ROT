@@ -95,7 +95,7 @@ jobs:
                "Udp": {"RotctldEnabled": True, "RotctldPort": 4533, "WebEnabled": True, "WebPort": 8073, "WebPassword": "prova"}}
           json.dump(s, open(p, "w"))
           PY
-          ( timeout 40 ./pub/YA-ROT/YA-ROT --server > /tmp/server.txt 2>&1 ) & SV=$!
+          timeout -k 5 40 ./pub/YA-ROT/YA-ROT --server > /tmp/server.txt 2>&1 & SV=$!
           sleep 6
           echo "--- server: rotctl verso 4533 (principale) e 4534 (432)"
           timeout 5 rotctl -m 2 -r 127.0.0.1:4533 P 90 0 || true; timeout 5 rotctl -m 2 -r 127.0.0.1:4534 P 150 0 || true; timeout 5 rotctl -m 2 -r 127.0.0.1:4534 _ || true
@@ -105,7 +105,7 @@ jobs:
           sleep 8
           echo "--- dopo 8 s: $(curl -s -m 10 -u x:prova http://127.0.0.1:8073/api/stato)"
           curl -s -m 10 -u x:prova http://127.0.0.1:8073/ | head -c 200; echo
-          kill -INT $SV 2>/dev/null; sleep 2; kill $R1 $R2 || true
+          kill -TERM $SV 2>/dev/null; sleep 4; echo "server ancora vivo dopo SIGTERM: $(kill -0 $SV 2>/dev/null && echo sì || echo no)"; kill $R1 $R2 || true
           echo "--- registro del server"; cat /tmp/server.txt | tail -25
           rm -f pub/YA-ROT/Dati/YA-ROT.json
           echo "=== $(date +%T) prova PstRotator"
