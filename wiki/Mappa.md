@@ -24,3 +24,4 @@ Le due configurazioni si regolano in **Impostazioni › Mappe**: raggio, cerchi 
 - Muovendo il mouse leggi, in basso, locatore, distanza, azimut e orizzonte del punto.
 - **Un clic** su un punto lo sceglie: nel riquadro *Cerca* compaiono km e azimut, anche quello del percorso lungo.
 - **Doppio clic**: l'antenna gira verso quel punto.
+- **Percorso lungo (LP)**: scelto un punto, sulla mappa compare la linea tratteggiata verso l'azimut opposto con il riquadro rosso **«LP 345°»**: un clic sul riquadro gira l'antenna sul percorso lungo. **Maiusc + doppio clic** su un punto fa lo stesso in un colpo solo. Resta anche il pulsante **Lungo** nella colonna a destra.

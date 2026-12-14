@@ -1,6 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
 **Novità della 0.7.6**:
+- **più rotori insieme**: in Impostazioni › Rotore fino a 3 rotori in più su altre porte (seriale o rotctld), mossi tutti insieme verso la stessa direzione, ognuno con la sua escursione, il suo overlap e la sua lancetta colorata sulla mappa;
+- **percorso lungo dalla mappa**: scelto un punto compare il riquadro «LP» sull'azimut opposto; un clic lo punta. Maiusc + doppio clic su un punto = percorso lungo diretto;
 - **avvio automatico con il sistema operativo**: in Impostazioni › Viste e moduli, «Avvia YA-ROT con il sistema operativo». Windows: voce dell'utente in Esecuzione automatica (senza permessi di amministratore); Linux: ~/.config/autostart (KDE, GNOME, XFCE…), anche da AppImage; Mac: LaunchAgent dell'utente. Ogni istanza ha la sua voce;
 - il pulsante «–» della striscia riduce a icona solo la striscia: la mappa resta aperta;
 - all'avvio si apre anche la finestra «Mappa»: con la vista a striscia (orizzontale o verticale) compaiono insieme la striscia e la mappa, come premendo il pulsante Mappa.

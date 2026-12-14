@@ -40,3 +40,10 @@ Il programma ti dice il motivo:
 ## Prosistel con overlap
 
 I controllori Prosistel leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. In Impostazioni › Rotore scrivi l'overlap impostato nel menu del controllore: YA-ROT segue il passaggio per lo 0, mostra l'escursione vera (per esempio 0…450°) e il riquadro OVERLAP. Con 0 la striscia ricorda di impostarlo.
+
+## Più rotori insieme
+Dalla 0.7.6, in **Impostazioni › Rotore › Altri rotori, mossi insieme al principale**, si aggiungono fino a **3 rotori in più**, ognuno sulla sua porta (seriale o rotctld) con protocollo, velocità, overlap Prosistel e correzione d'azimut propri.
+
+- Ogni comando (clic sulla mappa, percorso lungo, zone, memorie, pulsanti rapidi, inseguimento, comandi UDP e rotctld, STOP, Collega/Scollega) va **a tutti insieme**, verso la stessa direzione; ognuno rispetta la sua escursione e i settori vietati.
+- Sulla mappa ogni rotore in più ha la sua **lancetta colorata** con il nome (arancio, viola, azzurro); nella riga del rotore e nella striscia c'è l'azimut di ognuno («432 123°»).
+- Se un rotore in più non può arrivare alla direzione voluta, il motivo va nel registro con il suo nome tra parentesi quadre.
