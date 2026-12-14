@@ -31,4 +31,13 @@ while True:
                 elif 0 <= v <= 359: target = float(v); c.sendall(rep(idc, "G", "R"))
                 else: c.sendall(rep(idc, "G", "E"))
             elif cmd in ("S", "M"): c.sendall(rep(idc, cmd, "R"))
+            elif cmd == "W":
+                c.sendall(rep(idc, "W", "R"))
+                vals = []
+                for k in range(15):
+                    c.sendall(b"N")
+                    v = b""
+                    while not v.endswith(b"\r"): v += c.recv(1)
+                    vals.append(v.strip().decode())
+                c.sendall(b"\r"); log.write("W " + ",".join(vals) + "\n"); log.flush()
             else: c.sendall(rep(idc, cmd[:1], "E,00010"))

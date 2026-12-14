@@ -377,6 +377,7 @@ namespace YaRot
             pros.Children.Add(U.Field("Prosistel: ID azimut / elev.", U.Row(idAz, idEl), "A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)"));
             pros.Children.Add(U.Field("Prosistel: moltiplicatore", mult, "1 per i modelli D, 10 per il Combi-Track (decimi di grado)"));
             pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", U.Row(pOv, U.Lbl("oltre 360 = escursione totale (500 → 140)", 11, false, Pal.Muted)), "Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP"));
+            pros.Children.Add(U.Row(U.Pill("Parametri del controllore…", () => { var m = MainWindow.Current; if (m != null) ProsistelWindow.Open(m); }, false, null, "Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)")));
             pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999"));
             // 0.7.6: libreria Hamlib, tutti i modelli
             var ham = new StackPanel { Spacing = 4 };

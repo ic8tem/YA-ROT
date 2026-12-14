@@ -116,6 +116,39 @@ namespace YaRot
             catch (Exception ex) { Trace?.Invoke("parametri Prosistel non letti: " + ex.Message); }
         }
 
+        /// <summary>0.7.6: comando L: i 19 valori del controllore (posizione, stato, MODE … CAL_FACT).</summary>
+        public string[] ListParams()
+        {
+            var p = Fields(Tx(IdAz, "L", 3000));
+            if (p.Length < 2 + 19 || p[1].Trim() != "L") throw new IOException("risposta L non valida");
+            return p.Skip(2).Take(19).Select(x => x.Trim()).ToArray();
+        }
+
+        /// <summary>
+        /// 0.7.6: comando W (documento ufficiale CBOX): il controllore risponde R (pronto) o B (in rotazione), poi chiede
+        /// ogni parametro con «N»; si risponde con il valore e CR, nell'ordine MODE, LOWLIM, HILIM, REV_DELAY, ENA_PWM,
+        /// PWM_ON_VALUE, PWM_OFF_VALUE, RAMP, MIN_ON_VALUE, OPTIMIZE, PRESET_DELAY, POS_OFFSET, ROTATION_CHECK,
+        /// CHECK_ANGLE, ROTATION_TIMEOUT. Se un valore non arriva entro 1,64 s il controllore annulla (T) e non scrive niente.
+        /// </summary>
+        public void WriteParams(int[] v)
+        {
+            if (v.Length != 15) throw new ArgumentException("servono 15 valori");
+            var r = Fields(Tx(IdAz, "W", 2000));
+            if (r.Length < 3 || r[1].Trim() != "W") throw new IOException("risposta W non valida");
+            if (r[2].Trim() == "B") throw new IOException(L.T("il controllore sta girando: parametri non scritti"));
+            if (r[2].Trim() != "R") throw new IOException("W: " + string.Join(",", r));
+            for (int i = 0; i < 15; i++)
+            {
+                var n = L.ReadUntil((byte)'N', 1500);
+                if (n == null || !n.Contains((byte)'N')) throw new IOException(L.F("il controllore non ha chiesto il parametro {0}", i + 1));
+                L.Write(v[i].ToString(CultureInfo.InvariantCulture) + "\r");
+            }
+            var end = L.ReadUntil(CR, 2000);
+            if (end != null && end.Contains((byte)'T')) throw new IOException(L.T("il controllore ha annullato la scrittura (tempo scaduto)"));
+            Trace?.Invoke("parametri scritti nella EEPROM del controllore");
+            ReadParameters();
+        }
+
         public int? DetectedOverlap { get; private set; }
         public bool? DetectedNorthStop { get; private set; }
 

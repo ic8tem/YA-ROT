@@ -227,6 +227,18 @@ namespace YaRot
                     Rot.Stop();
                     await Task.Delay(2500);
                     File.AppendAllText(f, $"dopo STOP: {Rot.FollowersText}\n");
+                    // parametri Prosistel (L e W) sul rotore in più «PST»: si leggono e si riscrivono uguali
+                    var pst = Rot.Followers.FirstOrDefault(x => x.Label == "PST");
+                    if (pst != null)
+                        try
+                        {
+                            var d = await pst.OnProsistel(p => p.ListParams());
+                            File.AppendAllText(f, $"Prosistel L: {string.Join(",", d)}\n");
+                            var v = d.Skip(2).Take(15).Select(x => (int)(short)int.Parse(x)).ToArray();
+                            await pst.OnProsistel(p => { p.WriteParams(v); return 0; });
+                            File.AppendAllText(f, "Prosistel W: scritti\n");
+                        }
+                        catch (Exception ex) { File.AppendAllText(f, "Prosistel L/W: " + ex.Message + "\n"); }
                     (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
                 }
                 if (TestMapSwitch)

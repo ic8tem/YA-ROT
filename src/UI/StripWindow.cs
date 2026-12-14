@@ -50,7 +50,7 @@ namespace YaRot
             MenuItem Mi(string t, Action a) { var mi = new MenuItem { Header = L.T(t) }; mi.Click += (_, _) => a(); return mi; }
             ContextMenu = new ContextMenu { ItemsSource = new object[] {
                 Mi("Mappa", () => M.ShowMapWindow(Side)), Mi("Impostazioni", M.OpenSettings), Mi("Aiuto", () => HelpWindow.Open(S, this)),
-                Mi("Misure di serie della striscia", ResetSize), Mi("Beacon", () => BeaconWindow.Open(M)), Mi("Taratura del rotore", () => CalibrationWindow.Open(M)),
+                Mi("Misure di serie della striscia", ResetSize), Mi("Beacon", () => BeaconWindow.Open(M)), Mi("Taratura del rotore", () => CalibrationWindow.Open(M)), Mi("Parametri Prosistel", () => ProsistelWindow.Open(M)),
                 Mi("Apri il file di log", DiagLog.Open), new Separator(), Mi("Chiudi YA-ROT", M.Quit) } };
             // posizionamento all'apertura e di nuovo dopo un attimo: Windows aggiorna la scala quando la finestra arriva sul monitor
             Opened += async (_, _) => { Dock(); await Task.Delay(700); Dock(); };

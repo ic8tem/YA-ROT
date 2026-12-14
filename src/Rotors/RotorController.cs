@@ -277,6 +277,16 @@ namespace YaRot
 
         void Enqueue(Action a) { if (Connected) _q.Add(a); }
 
+        /// <summary>0.7.6: esegue un'operazione sul protocollo Prosistel nel thread del rotore (niente letture in mezzo).</summary>
+        public Task<T> OnProsistel<T>(Func<ProsistelRotor, T> f)
+        {
+            var tcs = new TaskCompletionSource<T>();
+            if (!Connected || _r is not ProsistelRotor) { tcs.SetException(new IOException(L.T("serve un rotore Prosistel collegato"))); return tcs.Task; }
+            _q.Add(() => { try { tcs.SetResult(f((ProsistelRotor)_r)); } catch (Exception ex) { tcs.SetException(ex); } });
+            return tcs.Task;
+        }
+        public bool IsProsistel => _r is ProsistelRotor;
+
         /// <summary>
         /// Sorveglianza dopo ogni lettura: contatori (secondi e gradi di rotazione) e sicurezza: se la posizione non cambia
         /// per SafetyStallSec secondi o la rotazione dura più di SafetyMaxSec senza arrivare, STOP e allarme.
