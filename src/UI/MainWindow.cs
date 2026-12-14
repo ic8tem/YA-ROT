@@ -144,7 +144,8 @@ namespace YaRot
                     // --prova-rotori: due rotctld simulati (Hamlib, porte 4540 e 4541): il principale e uno in più
                     S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; S.AutoConnect = true; S.ModUdp = false;
                     S.Rotor.Type = "rotctld (Hamlib in rete)"; S.Rotor.Host = "127.0.0.1"; S.Rotor.TcpPort = 4540; S.Rotor.RangeAuto = false; S.Rotor.MinAz = 0; S.Rotor.MaxAz = 360;
-                    S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } } };
+                    S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
+                        new ExtraRotor { Name = "TCP", R = new RotorSettings { Type = "GS-232B", Network = true, Host = "127.0.0.1", TcpPort = 4542, RangeAuto = false, MinAz = 0, MaxAz = 360 } } };
                 }
                 if (TestRealClicks) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; }
                 if (!S.FirstRunDone && !Screenshots)
@@ -454,7 +455,7 @@ namespace YaRot
             string raw = Rot.RotorAz.HasValue && Math.Abs(Geo.Norm360(Rot.RotorAz.Value + S.Rotor.AzOffset) - Rot.RotorAz.Value) > 0.5 ? $" · rotore {Rot.RotorAz.Value:0}°" : "";
             lblTarget.Text = (S.Antenna.Offset != 0 && az.HasValue ? $"{L.T("rotore")} {az.Value:0.0}° · " : "") + (Rot.CommandedRotorAz.HasValue ? $"{L.T("comandato")} {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · {L.T("escursione")} {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · " + L.T("senza lettura"));
             btnConnect.Content = L.T(Rot.Connected ? "Scollega" : "Collega");
-            lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
+            lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") || S.Rotor.Network ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
                                           : L.T("rotore scollegato") + (Rot.Error != "" ? " · " + Rot.Error : "");
             if (Rot.Followers.Count > 0) lblRotor.Text += " · " + Rot.FollowersText;
             lblRotor.Foreground = Pal.B(Rot.Error != "" ? Pal.Rgb(255, 150, 120) : Rot.Connected ? Pal.Rgb(140, 230, 160) : Pal.BarMuted);

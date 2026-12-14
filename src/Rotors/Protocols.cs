@@ -25,7 +25,8 @@ namespace YaRot
         public virtual void Open()
         {
             L = new SerialLink { Trace = t => Trace?.Invoke(t) };
-            L.Open(S.Port, S.Baud, S.Dtr, S.Rts);
+            if (S.Network) L.OpenTcp(S.Host, S.TcpPort);
+            else L.Open(S.Port, S.Baud, S.Dtr, S.Rts);
         }
         public abstract RotorPos? Read();
         public abstract void Set(double az, double? el);
@@ -111,10 +112,12 @@ namespace YaRot
             if (HasElevation && el.HasValue) Tx(IdEl, "G" + F0(el.Value * Mult));
         }
 
+        // 0.7.6: STOP doppio: «S» (fermo, come nel ponte prosistel-bridge di SpMakris) e poi l'angolo speciale di Hamlib (997)
         public override void Stop()
         {
+            Tx(IdAz, "S");
             Tx(IdAz, "G" + S.ProsistelStop.ToString(CultureInfo.InvariantCulture));
-            if (HasElevation) Tx(IdEl, "G" + S.ProsistelStop.ToString(CultureInfo.InvariantCulture));
+            if (HasElevation) { Tx(IdEl, "S"); Tx(IdEl, "G" + S.ProsistelStop.ToString(CultureInfo.InvariantCulture)); }
         }
     }
 
@@ -136,14 +139,24 @@ namespace YaRot
             var m = Num.Matches(Encoding.ASCII.GetString(r));
             if (m.Count == 0) throw new IOException("risposta GS-232 non valida: " + SerialLink.Show(r));
             double az = double.Parse(m[0].Groups[1].Value, CultureInfo.InvariantCulture);
+            _lastAz = az;
             double? el = HasElevation && m.Count > 1 ? double.Parse(m[1].Groups[1].Value, CultureInfo.InvariantCulture) : null;
             return new RotorPos { Az = az, El = el };
         }
+
+        double? _lastAz;
+        int _speed;
 
         public override void Set(double az, double? el)
         {
             int a = (int)Math.Round(Math.Max(0, Math.Min(450, az)));
             L.Discard();
+            // 0.7.6: velocità automatica (solo GS-232B, comandi X1…X4): lenta per i piccoli spostamenti, veloce per i grandi giri
+            if (_b && S.AutoSpeed && _lastAz.HasValue)
+            {
+                int sp = Math.Abs(a - _lastAz.Value) < 20 ? 1 : 4;
+                if (sp != _speed) { L.Write($"X{sp}\r"); L.ReadUntil(0x0D, 300); _speed = sp; L.Discard(); }
+            }
             if (HasElevation && el.HasValue)
                 L.Write($"W{a:000} {(int)Math.Round(Math.Max(0, Math.Min(180, el.Value))):000}\r");
             else

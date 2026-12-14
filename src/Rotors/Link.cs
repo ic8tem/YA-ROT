@@ -8,7 +8,29 @@ namespace YaRot
     public sealed class SerialLink : IDisposable
     {
         SerialPort _p;
+        // 0.7.6: stesso protocollo anche via rete TCP (ARCO in LAN, ESP32/NodeMCU, ser2net, convertitori seriale-Ethernet)
+        System.Net.Sockets.TcpClient _tcp;
+        System.Net.Sockets.NetworkStream _ns;
         public Action<string> Trace;
+
+        public void OpenTcp(string host, int port)
+        {
+            _tcp = new System.Net.Sockets.TcpClient { NoDelay = true, ReceiveTimeout = 200, SendTimeout = 1000 };
+            try
+            {
+                if (!_tcp.ConnectAsync(host, port).Wait(4000)) throw new TimeoutException();
+            }
+            catch (Exception ex) when (ex is TimeoutException || ex is AggregateException || ex is System.Net.Sockets.SocketException)
+            {
+                _tcp.Dispose(); _tcp = null;
+                throw new IOException(L.F("{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)", host, port));
+            }
+            _ns = _tcp.GetStream();
+            Trace?.Invoke($"rete TCP {host}:{port}");
+        }
+
+        int Available => _ns != null ? _tcp.Available : _p.BytesToRead;
+        int ReadSome(byte[] b, int n) => _ns != null ? _ns.Read(b, 0, n) : _p.Read(b, 0, n);
 
         public void Open(string port, int baud, bool dtr, bool rts)
         {
@@ -27,12 +49,20 @@ namespace YaRot
             catch (FileNotFoundException) { throw new IOException(port + " non esiste: numero di porta sbagliato o cavo scollegato"); }
         }
 
-        public void Discard() { try { _p.DiscardInBuffer(); } catch { } }
+        public void Discard()
+        {
+            try
+            {
+                if (_ns != null) { var b = new byte[256]; while (_tcp.Available > 0) _ns.Read(b, 0, Math.Min(b.Length, _tcp.Available)); }
+                else _p.DiscardInBuffer();
+            }
+            catch { }
+        }
 
         public void Write(byte[] b)
         {
             Trace?.Invoke("TX " + Show(b));
-            _p.Write(b, 0, b.Length);
+            if (_ns != null) _ns.Write(b, 0, b.Length); else _p.Write(b, 0, b.Length);
         }
 
         public void Write(string s) => Write(Encoding.ASCII.GetBytes(s));
@@ -44,10 +74,10 @@ namespace YaRot
             var sw = Stopwatch.StartNew();
             while (sw.ElapsedMilliseconds < timeoutMs)
             {
-                int n = _p.BytesToRead;
+                int n = Available;
                 if (n > 0)
                 {
-                    var b = new byte[n]; _p.Read(b, 0, n);
+                    var b = new byte[n]; n = ReadSome(b, n); Array.Resize(ref b, n);
                     foreach (var x in b) { rx.Add(x); if (x == term) { Trace?.Invoke("RX " + Show(rx.ToArray())); return rx.ToArray(); } }
                 }
                 else Thread.Sleep(5);
@@ -64,8 +94,8 @@ namespace YaRot
             var sw = Stopwatch.StartNew();
             while (sw.ElapsedMilliseconds < timeoutMs && rx.Count < count)
             {
-                int n = Math.Min(_p.BytesToRead, count - rx.Count);
-                if (n > 0) { var b = new byte[n]; _p.Read(b, 0, n); rx.AddRange(b); }
+                int n = Math.Min(Available, count - rx.Count);
+                if (n > 0) { var b = new byte[n]; n = ReadSome(b, n); rx.AddRange(b.Take(n)); }
                 else Thread.Sleep(5);
             }
             Trace?.Invoke(rx.Count == count ? "RX " + Show(rx.ToArray()) : $"RX incompleta ({rx.Count}/{count} byte)");
@@ -79,6 +109,6 @@ namespace YaRot
             _ => $"<{b:X2}>"
         }));
 
-        public void Dispose() { try { _p?.Close(); } catch { } try { _p?.Dispose(); } catch { } _p = null; }
+        public void Dispose() { try { _ns?.Dispose(); } catch { } try { _tcp?.Dispose(); } catch { } _ns = null; _tcp = null; try { _p?.Close(); } catch { } try { _p?.Dispose(); } catch { } _p = null; }
     }
 }
