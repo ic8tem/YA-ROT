@@ -8,6 +8,7 @@
     <CheckEolTargetFramework>false</CheckEolTargetFramework>
     <Nullable>disable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
     <RootNamespace>YaRot</RootNamespace>
     <AssemblyName>YA-ROT</AssemblyName>

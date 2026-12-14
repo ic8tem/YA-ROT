@@ -22,7 +22,7 @@ namespace YaRot
         public readonly Satellites Sats = new Satellites();
         readonly Kc2gData Kc2g = new Kc2gData();
         readonly AuroraData Aurora = new AuroraData();
-        DateTime _lastOverlay = DateTime.MinValue;
+        DateTime _lastOverlay = DateTime.MinValue, _lastCollm = DateTime.MinValue;
         StripWindow _strip;
 
         /// <summary>0.7.5: riduce a icona la mappa e la striscia insieme (pulsante «–» della striscia, che non ha cornice).</summary>
@@ -199,6 +199,17 @@ namespace YaRot
                     Map.ClickLongPath();
                     await Task.Delay(9000);
                     File.AppendAllText(f, $"dopo LP di 165° (345°): principale {Rot.GeoAz:0} · {Rot.FollowersText}\n");
+                    // meteor scatter: punto caldo per un percorso verso Nord (0°) a 500, 1000, 2000 km, alle 03 e alle 10 UTC
+                    await CollmHeight.LoadAsync(Http, CancellationToken.None);
+                    File.AppendAllText(f, CollmHeight.Status + "\n");
+                    foreach (var mode in new[] { "geometrico", "AMS" })
+                        foreach (var hh in new[] { 3, 10 })
+                            foreach (var dk in new[] { 500.0, 1000, 2000 })
+                            {
+                                var ms = new MsSettings { Mode = mode };
+                                var r = MsHot.Adjust(ms, 0, dk, 41, 15, new DateTime(2026, 12, 14, hh, 0, 0, DateTimeKind.Utc));
+                                File.AppendAllText(f, $"MS {mode} {hh:00} UTC {dk} km verso 0°: {(r.HasValue ? $"{r.Value.Az:0.0}° el {r.Value.El:0.0}° ({r.Value.Note})" : "-")}\n");
+                            }
                     Rot.Stop();
                     (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
                 }
@@ -1389,6 +1400,12 @@ namespace YaRot
                     if (S.ShowAurora) await Aurora.LoadAsync(Http, CancellationToken.None);
                     Dispatcher.UIThread.Post(() => { Map.Rebuild(); if (Kc2g.Status != "") Log(Kc2g.Status, false); if (Aurora.Status != "") Log(Aurora.Status, false); });
                 });
+            }
+            // 0.7.6: quota delle scie dal radar di Collm, ogni ora (il grafico si aggiorna al minuto 10)
+            if (S.Ms.Mode == "geometrico" && S.Ms.HeightFromCollm && (now - _lastCollm).TotalMinutes >= 60)
+            {
+                _lastCollm = now;
+                _ = Task.Run(async () => { await CollmHeight.LoadAsync(Http, CancellationToken.None); Dispatcher.UIThread.Post(() => Log(CollmHeight.Status, false)); });
             }
             RelayTick(now);
             SafetyTick(now);

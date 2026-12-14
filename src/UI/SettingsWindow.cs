@@ -358,21 +358,26 @@ namespace YaRot
             string[] sides = { "Automatico (ora e direzione del percorso)", "Sempre a destra", "Sempre a sinistra" };
             var side = U.Combo(sides, m.Side == "destra" ? sides[1] : m.Side == "sinistra" ? sides[2] : sides[0], 320); side.ItemTemplate = U.TrTemplate;
             var km = Text(N(m.SideKm), 60);
+            var hKm = Text(N(m.HeightKm), 60);
+            var collm = U.Check("Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS", m.HeightFromCollm);
+            var hLbl = U.Lbl(CollmHeight.ModeKm.HasValue ? CollmHeight.Status : "", 11, false, Pal.Muted);
             var min = Text(N(m.MinKm), 60); var max = Text(N(m.MaxKm), 60);
-            var kmRow = U.Field("HOT geometrico: punto caldo a lato del percorso (km)", km, "Le scie delle meteore sporadiche riflettono soprattutto da due zone 50-150 km a lato del punto di mezzo");
-            void Vis() { kmRow.IsVisible = mode.SelectedIndex == 1; side.IsEnabled = min.IsEnabled = max.IsEnabled = mode.SelectedIndex > 0; }
+            var kmRow = U.Field("HOT geometrico: punto caldo a lato della congiungente (km)", km, "W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni");
+            var hRow = U.Field("Quota delle scie, punto di riflessione (km)", U.Row(hKm, collm), "Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora");
+            void Vis() { kmRow.IsVisible = hRow.IsVisible = hLbl.IsVisible = mode.SelectedIndex == 1; side.IsEnabled = min.IsEnabled = max.IsEnabled = mode.SelectedIndex > 0; }
             mode.SelectionChanged += (_, _) => Vis(); Vis();
             _save.Add(() =>
             {
                 m.Mode = mode.SelectedIndex == 1 ? "geometrico" : mode.SelectedIndex == 2 ? "AMS" : "";
                 m.Side = side.SelectedIndex == 1 ? "destra" : side.SelectedIndex == 2 ? "sinistra" : "auto";
-                m.SideKm = Math.Clamp(D(km, 100), 10, 300);
+                m.SideKm = Math.Clamp(D(km, 150), 10, 300);
+                m.HeightKm = Math.Clamp(D(hKm, 90), 70, 120); m.HeightFromCollm = collm.IsChecked == true;
                 m.MinKm = Math.Clamp(D(min, 300), 0, 3000); m.MaxKm = Math.Clamp(D(max, 2400), m.MinKm + 100, 4000);
             });
             return U.Card("Meteor scatter",
-                U.Field("Il rotore lavora in meteor scatter?", mode, "Con un corrispondente a distanza nota (clic sulla mappa, locatore, memoria, stazione dal programma FT8/MSK144) l'antenna va sul punto caldo e non sulla direzione diretta. Le due stazioni devono usare lo stesso lato"),
+                U.Field("Il rotore lavora in meteor scatter?", mode, "Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato"),
                 U.Field("Lato del punto caldo", side, "Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24"),
-                kmRow,
+                kmRow, hRow, hLbl,
                 U.Field("Solo tra (km)", U.Row(min, U.Lbl("e", 12), max)));
         }
 

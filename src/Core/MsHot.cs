@@ -16,7 +16,9 @@ namespace YaRot
     {
         public string Mode = "";        // "" spento · "geometrico" · "AMS"
         public string Side = "auto";    // "auto" · "destra" · "sinistra"
-        public double SideKm = 100;     // HOT geometrico: distanza del punto caldo dal percorso
+        public double SideKm = 150;     // HOT geometrico: distanza del punto caldo dalla congiungente (W8WN: 150 km)
+        public double HeightKm = 90;    // quota delle scie (SCP): 90 km tipici (moda SKiYMET 89,5 km)
+        public bool HeightFromCollm = true;   // quota letta ogni ora dal radar di Collm (come in YA-MS)
         public double MinKm = 300, MaxKm = 2400;
     }
 
@@ -41,9 +43,13 @@ namespace YaRot
             return (Ams[^1].El, Ams[^1].Off);
         }
 
-        static (double El, double Off) Geometric(double km, double sideKm)
+        /// <summary>Quota del punto di riflessione: dal radar di Collm se scelto e aggiornato da meno di 3 ore, altrimenti quella scritta.</summary>
+        public static double Height(MsSettings s) =>
+            s.HeightFromCollm && CollmHeight.ModeKm.HasValue && (DateTime.UtcNow - CollmHeight.Updated).TotalHours < 3 ? CollmHeight.ModeKm.Value : Math.Clamp(s.HeightKm, 70, 120);
+
+        static (double El, double Off) Geometric(double km, double sideKm, double H)
         {
-            const double R = 6371, H = 100;   // raggio terrestre, quota media delle scie meteoriche (km)
+            const double R = 6371;   // raggio terrestre (km)
             double half = km / 2;
             double off = Math.Atan(sideKm / half) * 180 / Math.PI;
             // elevazione verso il punto di riflessione (a metà percorso, spostato di lato) a 100 km di quota
@@ -59,12 +65,12 @@ namespace YaRot
         public static (double Az, double El, string Note)? Adjust(MsSettings s, double az, double km, double myLat, double myLon, DateTime utc)
         {
             if (s == null || string.IsNullOrEmpty(s.Mode) || km < s.MinKm || km > s.MaxKm) return null;
-            var (el, off) = s.Mode == "AMS" ? AmsAt(km) : Geometric(km, Math.Max(10, s.SideKm));
+            var (el, off) = s.Mode == "AMS" ? AmsAt(km) : Geometric(km, Math.Max(10, s.SideKm), Height(s));
             double right = Geo.Norm360(az + off), left = Geo.Norm360(az - off);
             string side = s.Side;
             if (side != "destra" && side != "sinistra") side = AutoSide(az, myLat, myLon, utc, right, left);
             double h = side == "destra" ? right : left;
-            return (h, el, $"MS {(s.Mode == "AMS" ? "AMS" : "geometrico")} {L.T(side)} {off:0}°");
+            return (h, el, $"MS {(s.Mode == "AMS" ? "AMS" : "geometrico " + Height(s).ToString("0") + " km")} {L.T(side)} {off:0}° el {el:0}°");
         }
 
         /// <summary>Lato più attivo per le sporadiche secondo l'ora solare locale e la direzione del percorso.</summary>
