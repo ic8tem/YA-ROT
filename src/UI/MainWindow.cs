@@ -134,6 +134,7 @@ namespace YaRot
             Web.Park = () => Dispatcher.UIThread.Post(() => GoHeading(S.Rotor.ParkAz, null, "park " + L.T("dalla pagina web")));
             Web.Select = n => Dispatcher.UIThread.Post(() => { Rot.Target = n; S.Save(); BuildUi(); });
             Web.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
+            Web.MapPng = () => { byte[] b = null; try { Dispatcher.UIThread.Invoke(() => b = MapSnapshot()); } catch { } return b; };
             Udp.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
             Udp.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
             StatusFiles.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
@@ -153,6 +154,7 @@ namespace YaRot
                 {
                     // --prova-rotori: due rotctld simulati (Hamlib, porte 4540 e 4541): il principale e uno in più
                     S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; S.AutoConnect = true; S.ModUdp = false; S.ConfirmBigTurn = false;
+                    S.Udp.WebEnabled = true; S.Udp.WebPort = 8074; S.Udp.WebPassword = "";
                     S.Rotor.Type = "rotctld (Hamlib in rete)"; S.Rotor.Host = "127.0.0.1"; S.Rotor.TcpPort = 4540; S.Rotor.RangeAuto = false; S.Rotor.MinAz = 0; S.Rotor.MaxAz = 360;
                     S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
                         new ExtraRotor { Name = "TCP", R = new RotorSettings { Type = "GS-232B", Network = true, Host = "127.0.0.1", TcpPort = 4542, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
@@ -1680,6 +1682,27 @@ namespace YaRot
         public static bool TestRealClicks;
         public static bool TestRotors;      // --prova-rotori: principale + rotore in più su due rotctld simulati  // --prova-clic: clic veri del mouse dalla CI (xdotool)
         public static bool TestMapSwitch;   // --prova-mappa: avvio normale con la striscia, poi clic su Mappa (prova automatica)
+
+        DateTime _snapAt; byte[] _snap;
+        /// <summary>0.7.6: la mappa azimutale come immagine per la pagina web (quadrata, centrata sulla stazione), al massimo ogni 2 s.</summary>
+        byte[] MapSnapshot()
+        {
+            if (_snap != null && (DateTime.UtcNow - _snapAt).TotalSeconds < 2) return _snap;
+            if (Map == null || Map.Bounds.Width < 50 || Map.Bounds.Height < 50) return null;
+            var full = new PixelSize((int)Map.Bounds.Width, (int)Map.Bounds.Height);
+            using var bmp = new Avalonia.Media.Imaging.RenderTargetBitmap(full, new Vector(96, 96));
+            bmp.Render(Map);
+            using var ms = new MemoryStream();
+            bmp.Save(ms);
+            // ritaglio quadrato al centro: il centro dell'immagine è la stazione, l'angolo dal centro è l'azimut
+            using var src = new Avalonia.Media.Imaging.Bitmap(new MemoryStream(ms.ToArray()));
+            int side = Math.Min(full.Width, full.Height);
+            var crop = new Avalonia.Media.Imaging.CroppedBitmap(src, new PixelRect((full.Width - side) / 2, (full.Height - side) / 2, side, side));
+            using var sq = new Avalonia.Media.Imaging.RenderTargetBitmap(new PixelSize(side, side), new Vector(96, 96));
+            using (var ctx = sq.CreateDrawingContext()) ctx.DrawImage(crop, new Rect(0, 0, side, side));
+            using var o = new MemoryStream(); sq.Save(o);
+            _snapAt = DateTime.UtcNow; return _snap = o.ToArray();
+        }
 
         static async Task Shot(Visual v, string dir, string name)
         {

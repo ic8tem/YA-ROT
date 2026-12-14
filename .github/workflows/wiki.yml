@@ -61,7 +61,11 @@ jobs:
           python3 tools/prove/gs232_tcp.py 4542 & R3=$!
           python3 tools/prove/prosistel_tcp.py 20108 & R4=$!
           sleep 1
-          timeout 90 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-rotori || true
+          ( timeout 90 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-rotori || true ) & PR=$!
+          sleep 12
+          echo "--- pagina web con la mappa: stato $(curl -s http://127.0.0.1:8074/api/stato | head -c 300)"
+          curl -s -o /tmp/mappa.png http://127.0.0.1:8074/api/mappa.png; echo "mappa.png: $(stat -c %s /tmp/mappa.png 2>/dev/null) byte, $(file -b /tmp/mappa.png 2>/dev/null)"
+          wait $PR || true
           echo "--- comandi ricevuti dall'emulatore GS-232B via TCP"; sort /tmp/gs232_tcp.log | uniq -c | head -20; kill $R3 || true
           echo "--- comandi ricevuti dall'emulatore Prosistel (kit Ethernet, porta 20108)"; sort /tmp/prosistel_tcp.log | uniq -c | head -20; kill $R4 || true
           grep -h "Prosistel\|overlap\|STOP" pub/YA-ROT/Dati/log/*.log | tail -8 || true
