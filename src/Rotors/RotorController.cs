@@ -291,9 +291,21 @@ namespace YaRot
         /// Sorveglianza dopo ogni lettura: contatori (secondi e gradi di rotazione) e sicurezza: se la posizione non cambia
         /// per SafetyStallSec secondi o la rotazione dura più di SafetyMaxSec senza arrivare, STOP e allarme.
         /// </summary>
+        double? _spAz; DateTime _spT;
+        /// <summary>0.7.6: velocità misurata (°/s, media mobile) e secondi stimati all'arrivo; null da fermo.</summary>
+        public double? Speed { get; private set; }
+        public double? Eta => Speed is > 0.2 && RotorAz.HasValue && CommandedRotorAz.HasValue && Math.Abs(CommandedRotorAz.Value - RotorAz.Value) > 2.5
+            ? Math.Abs(CommandedRotorAz.Value - RotorAz.Value) / Speed.Value : null;
+
         void Watch()
         {
             var now = DateTime.UtcNow;
+            if (RotorAz.HasValue && _spAz.HasValue && (now - _spT).TotalSeconds > 0.2)
+            {
+                double v = Math.Abs(RotorAz.Value - _spAz.Value) / (now - _spT).TotalSeconds;
+                Speed = v < 0.15 ? null : Speed.HasValue ? Speed.Value * 0.6 + v * 0.4 : v;
+            }
+            _spAz = RotorAz; _spT = now;
             if (_own == null && RotorAz.HasValue && _lastCountAz.HasValue)
             {
                 double d = Math.Abs(RotorAz.Value - _lastCountAz.Value);

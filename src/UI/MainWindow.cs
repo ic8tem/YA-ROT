@@ -335,7 +335,10 @@ namespace YaRot
                 btnWorld = U.Pill("Mondiale", () => SetMode("mondiale")),
                 btnConnect = U.Pill("Collega", ToggleConnect, true),
                 U.Pill("Striscia", ToggleSideStrip, false, null, "Mostra o nasconde la fascia a lato (la mappa resta aperta)"),
-                U.Pill("Impostazioni", OpenSettings), U.Pill("?", () => HelpWindow.Open(S, this), false, null, "Aiuto (F1)"));
+                U.Pill("Impostazioni", OpenSettings),
+                U.Pill("◎", () => BigRoseWindow.Open(this), false, null, "Rosa grande a schermo intero (Esc per uscire)"),
+                U.Pill("🌙", ToggleNight, false, null, "Tema notte rosso su nero e ritorno al tema di prima"),
+                U.Pill("?", () => HelpWindow.Open(S, this), false, null, "Aiuto (F1)"));
             DockPanel.SetDock(right, Dock.Right); tl.Children.Add(right);
             lblRotor = new TextBlock { FontSize = 12.5, Foreground = Pal.B(Pal.BarMuted), VerticalAlignment = VerticalAlignment.Center, TextTrimming = TextTrimming.CharacterEllipsis };
             tl.Children.Add(lblRotor);
@@ -523,7 +526,8 @@ namespace YaRot
             elRow.IsVisible = hasEl;
             var (min, max, _, _) = Rot.Range;
             string raw = Rot.RotorAz.HasValue && Math.Abs(Geo.Norm360(Rot.RotorAz.Value + S.Rotor.AzOffset) - Rot.RotorAz.Value) > 0.5 ? $" · rotore {Rot.RotorAz.Value:0}°" : "";
-            lblTarget.Text = (S.Antenna.Offset != 0 && az.HasValue ? $"{L.T("rotore")} {az.Value:0.0}° · " : "") + (Rot.CommandedRotorAz.HasValue ? $"{L.T("comandato")} {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · {L.T("escursione")} {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · " + L.T("senza lettura"));
+            string motion = Rot.Speed.HasValue ? $" · {Rot.Speed.Value:0.0}°/s" + (Rot.Eta.HasValue ? " · " + L.F("arrivo tra {0} s", Rot.Eta.Value.ToString("0")) : "") : "";
+            lblTarget.Text = motion.TrimStart(' ', '·') + (motion != "" ? " · " : "") + (S.Antenna.Offset != 0 && az.HasValue ? $"{L.T("rotore")} {az.Value:0.0}° · " : "") + (Rot.CommandedRotorAz.HasValue ? $"{L.T("comandato")} {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · {L.T("escursione")} {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · " + L.T("senza lettura"));
             btnConnect.Content = L.T(Rot.Connected ? "Scollega" : "Collega");
             lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") || S.Rotor.Network ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
                                           : L.T("rotore scollegato") + (Rot.Error != "" ? " · " + Rot.Error : "");
@@ -1204,6 +1208,20 @@ namespace YaRot
         }
 
         public void Note(string s) => Log(s, true);
+
+        /// <summary>0.7.6: tema notte (rosso su nero) al volo, per il contest notturno; di nuovo per tornare al tema di prima.</summary>
+        public void ToggleNight()
+        {
+            if (S.Schema == Pal.SchemaNotteRossa) S.Schema = S.DaySchema == Pal.SchemaNotteRossa ? 0 : S.DaySchema;
+            else { S.DaySchema = S.Schema; S.Schema = Pal.SchemaNotteRossa; }
+            Pal.Load(S.Schema);
+            Background = Pal.B(Pal.Back);
+            BuildUi();
+            if (_strip != null) _strip.Redock();
+            Map?.Rebuild();
+            S.Save();
+            Log(S.Schema == Pal.SchemaNotteRossa ? L.T("tema notte") : L.F("tema {0}", L.T(Pal.SchemaNames[S.Schema])), false);
+        }
 
         // ------------------------------------------------------------ 0.7.6: percorsi a tappe
 

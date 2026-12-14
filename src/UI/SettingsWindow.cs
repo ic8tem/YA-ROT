@@ -209,10 +209,13 @@ namespace YaRot
             var dialKm = Text(S.DialRadiusKm <= 0 ? "0" : N(S.DialRadiusKm), 90);
             var showKm = U.Check("Scrivi la distanza in km nell'orologio", S.DialShowKm);
             var floatS = U.Check("La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)", S.StripFloat);
+            var stripOp = Text(S.StripOpacity.ToString(), 60);
+            _save.Add(() => S.StripOpacity = int.TryParse(stripOp.Text, out int so) ? Math.Clamp(so, 40, 100) : 100);
             var stripH = Text(S.StripHPx.ToString(), 70); var stripW = Text(S.StripWPx.ToString(), 70);
             sp.Children.Add(U.Card("Vista all'avvio",
                 U.Field("Vista", view, "La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo"),
                 floatS,
+                U.Field("Opacità della fascia (%)", stripOp, "100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)"),
                 U.Field("Striscia orizzontale sul bordo", edgeH),
                 U.Field("Striscia verticale sul bordo", edgeV),
                 U.Field("Striscia orizzontale: altezza e larghezza (px)", U.Row(stripH, U.Lbl("×", 12), stripW), "Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola"),

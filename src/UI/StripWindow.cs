@@ -38,6 +38,7 @@ namespace YaRot
             Title = "YA-ROT" + Instance.Tag;
             Icon = m.Icon;
             Topmost = true;
+            Opacity = Math.Clamp(S.StripOpacity, 40, 100) / 100.0;   // 0.7.6: fascia semitrasparente
             // niente cornice e niente bordo di ridimensionamento di Windows (che sporgeva oltre l'area utile e finiva sotto la
             // barra delle applicazioni): le maniglie sui bordi ridimensionano a mano
             CanResize = false;
@@ -50,7 +51,7 @@ namespace YaRot
             MenuItem Mi(string t, Action a) { var mi = new MenuItem { Header = L.T(t) }; mi.Click += (_, _) => a(); return mi; }
             ContextMenu = new ContextMenu { ItemsSource = new object[] {
                 Mi("Mappa", () => M.ShowMapWindow(Side)), Mi("Impostazioni", M.OpenSettings), Mi("Aiuto", () => HelpWindow.Open(S, this)),
-                Mi("Misure di serie della striscia", ResetSize), Mi("Beacon", () => BeaconWindow.Open(M)), Mi("Taratura del rotore", () => CalibrationWindow.Open(M)), Mi("Parametri Prosistel", () => ProsistelWindow.Open(M)),
+                Mi("Misure di serie della striscia", ResetSize), Mi("Beacon", () => BeaconWindow.Open(M)), Mi("Taratura del rotore", () => CalibrationWindow.Open(M)), Mi("Parametri Prosistel", () => ProsistelWindow.Open(M)), Mi("Rosa grande", () => BigRoseWindow.Open(M)), Mi("Tema notte", M.ToggleNight),
                 Mi("Apri il file di log", DiagLog.Open), new Separator(), Mi("Chiudi YA-ROT", M.Quit) } };
             // posizionamento all'apertura e di nuovo dopo un attimo: Windows aggiorna la scala quando la finestra arriva sul monitor
             Opened += async (_, _) => { Dock(); await Task.Delay(700); Dock(); };
@@ -545,7 +546,7 @@ namespace YaRot
             var tgt = M.CommandedAntennaAz;
             lblTarget.Text = tgt.HasValue ? $"→ {tgt.Value:0.0}°" + (S.Antenna.Offset != 0 && rot.GeoAz.HasValue ? $" · rotore {rot.GeoAz.Value:0}°" : "") : "";
             var (min, max, _, _) = rot.Range;
-            lblRotor.Text = (rot.Followers.Count > 0 ? rot.FollowersText + " · " : "") + (rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (S.Rotor.Type.StartsWith("Prosistel") && S.Rotor.ProsistelOverlap <= 0 ? " · " + L.T("overlap: impostalo in Rotore") : "") + (rot.Error != "" ? " · " + rot.Error : "") : L.T("rotore scollegato") + (rot.Error != "" ? " · " + rot.Error : ""));
+            lblRotor.Text = (rot.Speed.HasValue ? $"{rot.Speed.Value:0.0}°/s" + (rot.Eta.HasValue ? $" · {rot.Eta.Value:0} s" : "") + " · " : "") + (rot.Followers.Count > 0 ? rot.FollowersText + " · " : "") + (rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (S.Rotor.Type.StartsWith("Prosistel") && S.Rotor.ProsistelOverlap <= 0 ? " · " + L.T("overlap: impostalo in Rotore") : "") + (rot.Error != "" ? " · " + rot.Error : "") : L.T("rotore scollegato") + (rot.Error != "" ? " · " + rot.Error : ""));
             lblRotor.Foreground = Pal.B(rot.Error != "" ? Pal.Red : rot.Connected ? Pal.Green : Pal.Muted);
             string alert = M.AlertText;
             overlap.IsVisible = alert != "";
