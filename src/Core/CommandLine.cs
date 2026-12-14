@@ -20,6 +20,14 @@ namespace YaRot
             bool help = Has(args, "--help", "-h", "-?", "/?", "--aiuto");
             bool ver = Has(args, "--version", "-v", "--versione");
             bool cfg = Has(args, "--view-cfg", "--mostra-cfg");
+            int pi = Array.IndexOf(args, "--prova-pst");
+            if (pi >= 0 && pi + 1 < args.Length)
+            {
+                // prova della CI: cosa si ricava da un PstRotatorAz.ini
+                var f = PstImport.Read(args[pi + 1]);
+                Console.WriteLine(f.Summary());
+                return true;
+            }
             if (Has(args, "--prova-avvio-auto"))
             {
                 // prova della CI: scrive la voce di avvio automatico, la mostra e la toglie

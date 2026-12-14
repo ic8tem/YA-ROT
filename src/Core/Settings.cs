@@ -61,6 +61,12 @@ namespace YaRot
     }
 
     /// <summary>0.7.6: un rotore in più su un'altra porta, mosso insieme al principale.</summary>
+    /// <summary>0.7.6: una direzione puntata (cronologia, ultime 20).</summary>
+    public sealed class HistoryItem
+    {
+        public double Az; public string Label = ""; public DateTime Utc;
+    }
+
     public sealed class ExtraRotor
     {
         public bool Enabled = true;
@@ -204,6 +210,13 @@ namespace YaRot
         public bool AutoUpdate = true;
         // 0.6.0 (IC8TEM 10/12/2026)
         public int AutoParkMin = 0;                // parcheggio dopo N minuti di fermo (0 = spento)
+        // 0.7.6: sicurezza della rotazione
+        public int SafetyMaxSec = 120;             // STOP se il rotore gira più di N secondi senza arrivare (0 = spento)
+        public int SafetyStallSec = 10;            // STOP se la posizione non cambia per N secondi dopo un comando (0 = spento)
+        public bool ConfirmBigTurn = true;         // chiede conferma per rotazioni oltre 180° comandate a mano
+        // 0.7.6: contatori per la manutenzione e cronologia delle direzioni
+        public double StatSeconds, StatDegrees;    // tempo di rotazione e gradi percorsi in totale (rotore principale)
+        public List<HistoryItem> History = new List<HistoryItem>();
         public bool ParkOnExit = false;            // parcheggio alla chiusura
         public List<Memory> Memories = new List<Memory>();   // memorie di puntamento personali
         public List<Memory> QuickSlots = new List<Memory>();    // 0.7.0: 6 pulsanti di puntamento a scelta (vuoti = da riempire con un clic)
@@ -302,6 +315,7 @@ namespace YaRot
             View = "mappa"; SideStrip ??= "";
             ExtraRotors ??= new List<ExtraRotor>();
             Ms ??= new MsSettings();
+            History ??= new List<HistoryItem>(); History.RemoveAll(h => h == null);
             // 0.7.6: 997 (Hamlib) non è un comando del controllore Prosistel: si passa allo STOP dolce 977
             foreach (var r in new[] { Rotor }.Concat(ExtraRotors.Select(x => x.R))) if (r.ProsistelStop == 997 || r.ProsistelStop == 9777 || r.ProsistelStop == 9999) r.ProsistelStop = 977;
             ExtraRotors.RemoveAll(x => x == null);

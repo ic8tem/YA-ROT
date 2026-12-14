@@ -21,6 +21,83 @@ namespace YaRot
         CancellationTokenSource _hzCts;
         public TabControl Tabs;
 
+        // ------------------------------------------------------------ 0.7.6: esporta, importa, copia da PstRotator
+
+        async void ExportSettings()
+        {
+            try
+            {
+                S.Save();
+                var f = await StorageProvider.SaveFilePickerAsync(new Avalonia.Platform.Storage.FilePickerSaveOptions
+                { Title = L.T("Esporta impostazioni"), SuggestedFileName = $"YA-ROT-impostazioni-{DateTime.Now:yyyyMMdd}.json", DefaultExtension = "json" });
+                var p = f?.TryGetLocalPath();
+                if (p == null) return;
+                File.Copy(AppSettings.FilePath, p, true);
+                Info(L.F("Impostazioni esportate in {0}", p));
+            }
+            catch (Exception ex) { Info(ex.Message); }
+        }
+
+        async void ImportSettings()
+        {
+            try
+            {
+                var f = await StorageProvider.OpenFilePickerAsync(new Avalonia.Platform.Storage.FilePickerOpenOptions { Title = L.T("Importa impostazioni"), AllowMultiple = false });
+                var p = f.Count > 0 ? f[0].TryGetLocalPath() : null;
+                if (p == null) return;
+                var test = System.Text.Json.JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(p), new System.Text.Json.JsonSerializerOptions { IncludeFields = true, NumberHandling = System.Text.Json.Serialization.JsonNumberHandling.AllowNamedFloatingPointLiterals });
+                if (test == null) throw new InvalidDataException(L.T("file di impostazioni non valido"));
+                File.Copy(AppSettings.FilePath, AppSettings.FilePath + ".prima-di-importare", true);
+                File.Copy(p, AppSettings.FilePath, true);
+                // si riparte con le impostazioni nuove, senza riscriverle con quelle in memoria
+                MainWindow.Current?.RestartWithoutSaving(L.T("Impostazioni importate: YA-ROT si riavvia"));
+                Close();
+            }
+            catch (Exception ex) { Info(L.F("Importazione non riuscita: {0}", ex.Message)); }
+        }
+
+        async void ImportPst()
+        {
+            string file = PstImport.Candidates().FirstOrDefault();
+            if (file == null)
+            {
+                var f = await StorageProvider.OpenFilePickerAsync(new Avalonia.Platform.Storage.FilePickerOpenOptions { Title = "PstRotatorAz.ini", AllowMultiple = false });
+                file = f.Count > 0 ? f[0].TryGetLocalPath() : null;
+                if (file == null) return;
+            }
+            var found = PstImport.Read(file);
+            var w = new Window { Title = L.T("Copia da PstRotator"), Width = 560, SizeToContent = SizeToContent.Height, CanResize = false, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = Pal.B(Pal.Back) };
+            var cLoc = U.Check("Locatore", found.Locator != ""); cLoc.IsEnabled = found.Locator != "";
+            var cPre = U.Check("Preset come memorie ★", found.Presets.Count > 0); cPre.IsEnabled = found.Presets.Count > 0;
+            var cRel = U.Check("Scheda relè KMTronic e nomi", found.RelayHost != ""); cRel.IsEnabled = found.RelayHost != "";
+            var txt = U.Lbl(found.Summary(), 12, false, Pal.Fore); txt.TextWrapping = TextWrapping.Wrap;
+            var sp = new StackPanel { Spacing = 8, Margin = new Thickness(16, 12) };
+            sp.Children.Add(txt); sp.Children.Add(cLoc); sp.Children.Add(cPre); sp.Children.Add(cRel);
+            var other = U.Pill("Altro file…", async () =>
+            {
+                var f = await w.StorageProvider.OpenFilePickerAsync(new Avalonia.Platform.Storage.FilePickerOpenOptions { Title = "PstRotatorAz.ini", AllowMultiple = false });
+                var p = f.Count > 0 ? f[0].TryGetLocalPath() : null;
+                if (p == null) return;
+                found = PstImport.Read(p); txt.Text = found.Summary();
+                cLoc.IsEnabled = cLoc.IsChecked = found.Locator != ""; cPre.IsEnabled = cPre.IsChecked = found.Presets.Count > 0; cRel.IsEnabled = cRel.IsChecked = found.RelayHost != "";
+            });
+            var row = U.Row(other, U.Pill("Copia", () =>
+            {
+                var done = PstImport.Apply(found, S, cLoc.IsChecked == true, cPre.IsChecked == true, cRel.IsChecked == true);
+                S.Save();
+                Info(done == "" ? L.T("niente da copiare") : L.F("Copiato da PstRotator: {0}", done));
+                w.Close();
+                // le impostazioni copiate valgono subito: si chiude senza riscriverle con i campi di questa finestra
+                if (done != "") { Saved = true; RotorChanged = true; Close(); }
+            }, true), U.Pill("Annulla", () => w.Close()));
+            row.HorizontalAlignment = HorizontalAlignment.Right; sp.Children.Add(row);
+            w.Content = sp;
+            await w.ShowDialog(this);
+        }
+
+        void Info(string t) { if (InfoLabel != null) InfoLabel.Text = t; MainWindow.Current?.Note(t); }
+        TextBlock InfoLabel;
+
         public SettingsWindow(AppSettings s, HttpClient http, RotorController rot, Horizon hz, List<string> log)
         {
             // 0.7.2: su alcuni desktop Linux (KDE) il dialogo si apriva dietro la mappa e la bloccava: lo si porta davanti
@@ -56,7 +133,8 @@ namespace YaRot
             KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.F1) openHelp(); };
             var ok = U.Pill("Salva", () => { foreach (var a in _save) a(); Saved = true; Close(); }, true);
             var cancel = U.Pill("Annulla", () => Close());
-            var bottom = U.Row(help, ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
+            InfoLabel = U.Lbl("", 11.5, false, Pal.Muted); InfoLabel.TextWrapping = TextWrapping.Wrap; InfoLabel.MaxWidth = 520; InfoLabel.VerticalAlignment = VerticalAlignment.Center;
+            var bottom = U.Row(InfoLabel, help, ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
             var dp = new DockPanel();
             DockPanel.SetDock(bottom, Dock.Bottom); dp.Children.Add(bottom);
             dp.Children.Add(tabs);
@@ -98,6 +176,11 @@ namespace YaRot
             // 0.7.2: la prima configurazione si può rifare; e si vede dove sta il file delle impostazioni
             sp.Children.Add(U.Row(U.Pill("Rifai la prima configurazione…", () => { RedoFirstRun = true; Close(); }, false, null, "Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema")));
             sp.Children.Add(U.Lbl(L.F("Impostazioni salvate in {0}", AppSettings.FilePath), 11, false, Pal.Muted));
+            // 0.7.6: esporta e importa tutte le impostazioni (per passarle a un altro PC o al Raspberry); PstRotatorAz.ini
+            sp.Children.Add(U.Row(
+                U.Pill("Esporta impostazioni…", ExportSettings, false, null, "Salva tutte le impostazioni in un file .json"),
+                U.Pill("Importa impostazioni…", ImportSettings, false, null, "Carica le impostazioni da un file .json esportato da YA-ROT"),
+                U.Pill("Copia da PstRotator…", ImportPst, false, null, "Legge PstRotatorAz.ini e copia locatore, preset, relè e porte")));
             _save.Add(() =>
             {
                 S.Call = (call.Text ?? "").Trim().ToUpperInvariant();
@@ -732,6 +815,22 @@ namespace YaRot
             sp.Children.Add(U.Card("Parcheggio automatico",
                 U.Field("Dopo minuti di fermo (0 = mai)", parkMin, "Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata"),
                 parkExit, U.Pill("Taratura guidata…", () => { var m = MainWindow.Current; if (m != null) CalibrationWindow.Open(m); })));
+            // 0.7.6: sicurezza della rotazione e contatori per la manutenzione
+            var sMax = Text(S.SafetyMaxSec.ToString(), 60); var sStall = Text(S.SafetyStallSec.ToString(), 60);
+            var sBig = U.Check("Chiedi conferma per le rotazioni oltre 180° comandate a mano", S.ConfirmBigTurn);
+            var stat = U.Lbl(L.F("Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)", (S.StatSeconds / 3600).ToString("0.0"), (S.StatDegrees / 360).ToString("0"), S.StatDegrees.ToString("0")), 12, false, Pal.Fore);
+            sp.Children.Add(U.Card("Sicurezza della rotazione",
+                U.Field("STOP se la posizione non cambia per (s)", sStall, "Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento"),
+                U.Field("STOP se la rotazione dura più di (s)", sMax, "Il rotore gira ma non arriva mai. 0 = spento"),
+                sBig,
+                stat,
+                U.Pill("Azzera i contatori", () => { S.StatSeconds = 0; S.StatDegrees = 0; stat.Text = L.T("contatori azzerati"); })));
+            _save.Add(() =>
+            {
+                S.SafetyStallSec = int.TryParse(sStall.Text, out int st) ? Math.Clamp(st, 0, 600) : 10;
+                S.SafetyMaxSec = int.TryParse(sMax.Text, out int mx) ? Math.Clamp(mx, 0, 3600) : 120;
+                S.ConfirmBigTurn = sBig.IsChecked == true;
+            });
             var n1 = U.Check("Invia la posizione dell'antenna a N1MM Logger+", S.N1mmSend);
             var n1a = Text(S.N1mmSendAddress, 120); var n1p = Text(S.N1mmSendPort.ToString(), 70); var n1n = Text(S.N1mmRotorName, 110);
             sp.Children.Add(U.Card("N1MM Logger+ in tutte e due le direzioni",

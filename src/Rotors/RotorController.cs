@@ -26,6 +26,14 @@ namespace YaRot
         public DateTime LastRead { get; private set; }
 
         public event Action Changed;
+        /// <summary>0.7.6: allarme di sicurezza (rotore fermo, rotazione troppo lunga): il rotore è già stato fermato.</summary>
+        public event Action<string> Alarm;
+
+        // 0.7.6: sorveglianza della rotazione e contatori
+        DateTime _moveStart, _lastProgress;
+        double? _progressAz, _lastCountAz;
+        DateTime _lastCount;
+        bool _watch;
         public event Action<string> Trace;
 
         public RotorController(AppSettings s) { _s = s; }
@@ -81,6 +89,7 @@ namespace YaRot
                 var f = new RotorController(_s, x, i++);
                 if (f.Label == "") f.Label = "R" + (f.Index + 1);
                 f.Changed += () => Changed?.Invoke();
+                f.Alarm += a => Alarm?.Invoke(a);
                 var lbl = f.Label;
                 f.Trace += t => Trace?.Invoke("[" + lbl + "] " + t);
                 Followers.Add(f);
@@ -252,6 +261,7 @@ namespace YaRot
                     {
                         RotorAz = Unwrap(p.Value.Az); El = p.Value.El; LastRead = DateTime.UtcNow; fails = 0;
                         if (Error != "") Error = "";
+                        Watch();
                         Changed?.Invoke();
                     }
                     else if (++fails >= 3) { Error = L.T("il controllore non risponde"); Changed?.Invoke(); }
@@ -266,6 +276,36 @@ namespace YaRot
         }
 
         void Enqueue(Action a) { if (Connected) _q.Add(a); }
+
+        /// <summary>
+        /// Sorveglianza dopo ogni lettura: contatori (secondi e gradi di rotazione) e sicurezza: se la posizione non cambia
+        /// per SafetyStallSec secondi o la rotazione dura più di SafetyMaxSec senza arrivare, STOP e allarme.
+        /// </summary>
+        void Watch()
+        {
+            var now = DateTime.UtcNow;
+            if (_own == null && RotorAz.HasValue && _lastCountAz.HasValue)
+            {
+                double d = Math.Abs(RotorAz.Value - _lastCountAz.Value);
+                if (d > 0.4 && d < 90) { _s.StatDegrees += d; _s.StatSeconds += Math.Min(5, (now - _lastCount).TotalSeconds); }
+            }
+            _lastCountAz = RotorAz; _lastCount = now;
+            if (!_watch || !RotorAz.HasValue || !CommandedRotorAz.HasValue) return;
+            if (Math.Abs(RotorAz.Value - CommandedRotorAz.Value) <= 2.5) { _watch = false; return; }   // arrivato
+            if (!_progressAz.HasValue || Math.Abs(RotorAz.Value - _progressAz.Value) >= 1) { _progressAz = RotorAz; _lastProgress = now; }
+            string why = "";
+            if (_s.SafetyStallSec > 0 && (now - _lastProgress).TotalSeconds >= _s.SafetyStallSec)
+                why = L.F("{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)", Label == "" ? MainName : Label, _s.SafetyStallSec);
+            else if (_s.SafetyMaxSec > 0 && (now - _moveStart).TotalSeconds >= _s.SafetyMaxSec)
+                why = L.F("{0}: la rotazione dura da più di {1} s senza arrivare", Label == "" ? MainName : Label, _s.SafetyMaxSec);
+            if (why == "") return;
+            _watch = false;
+            try { _r.Stop(); } catch { }
+            CommandedRotorAz = RotorAz;
+            Error = L.T("fermato per sicurezza");
+            Trace?.Invoke("STOP di sicurezza: " + why);
+            Alarm?.Invoke(why);
+        }
 
         /// <summary>Gira verso un azimut geografico (ed elevazione, se il rotore ce l'ha). Restituisce il motivo se non si può.</summary>
         public string GoTo(double geoAz, double? el = null) => GoTo(geoAz, el, _own == null ? Target : 0);
@@ -292,6 +332,7 @@ namespace YaRot
             var (_, _, minEl, maxEl) = Range;
             double? e = HasElevation && el.HasValue ? Math.Max(minEl, Math.Min(maxEl, el.Value)) : null;
             CommandedRotorAz = rot; CommandedEl = e;
+            _watch = CanRead; _moveStart = _lastProgress = DateTime.UtcNow; _progressAz = RotorAz;
             Enqueue(() => { _r.Set(rot.Value, e); Trace?.Invoke($"comando: az {rot.Value:0.0}° (rotore){(e.HasValue ? $", el {e.Value:0.0}°" : "")}"); });
             Changed?.Invoke();
             return "";

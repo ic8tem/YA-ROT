@@ -99,6 +99,8 @@ jobs:
           kill -INT $SV 2>/dev/null; sleep 2; kill $R1 $R2 || true
           echo "--- registro del server"; cat /tmp/server.txt | tail -25
           rm -f pub/YA-ROT/Dati/YA-ROT.json
+          # copia da PstRotator (0.7.6): cosa si ricava da un PstRotatorAz.ini (file di prova anonimo)
+          echo "--- PstRotatorAz.ini"; ./pub/YA-ROT/YA-ROT --prova-pst tools/prove/PstRotatorAz-prova.ini || true
           # avvio automatico (0.7.6): voce .desktop scritta e tolta
           ./pub/YA-ROT/YA-ROT --prova-avvio-auto || true
           # parametri da riga di comando (0.7.3)

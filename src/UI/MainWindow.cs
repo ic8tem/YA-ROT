@@ -122,6 +122,7 @@ namespace YaRot
 
             Rot.Changed += () => Dispatcher.UIThread.Post(UpdateRotor);
             Rot.Trace += t => Dispatcher.UIThread.Post(() => Log("rotore: " + t, false));
+            Rot.Alarm += a => Dispatcher.UIThread.Post(() => { Alert("STOP " + L.T("di sicurezza") + ": " + a); try { Console.Beep(); } catch { } });
             Udp.Position = () => (Rot.GeoAz, Rot.El);
             Rctl.Position = () => (Rot.GeoAz, Rot.El);
             Rctl.Range = () => Rot.Range;
@@ -284,12 +285,13 @@ namespace YaRot
             };
             Closing += (_, e) =>
             {
-                if (!_quit && _strip != null && _strip.IsVisible) { e.Cancel = true; Hide(); return; }   // con la striscia aperta la mappa si nasconde
+                // solo con la vecchia vista «solo striscia» la mappa si nasconde; con la fascia a lato chiudere la mappa chiude YA-ROT
+                if (!_quit && _strip != null && _strip.IsVisible && !_strip.Side) { e.Cancel = true; Hide(); return; }
                 _quit = true;
                 var st = _strip; _strip = null;
                 try { st?.Close(); } catch { }
                 if (double.IsFinite(Width) && Width > 0) S.WinW = Width; if (double.IsFinite(Height) && Height > 0) S.WinH = Height;
-                S.Save();
+                if (!_noSave) S.Save();
                 Udp.Stop();
                 Rctl.Stop(); foreach (var x in RctlExtra) x.Stop(); Web.StopServer();
                 ParkBeforeExit();
@@ -370,9 +372,23 @@ namespace YaRot
             lblSearch = U.Lbl("", 12, false, Pal.Fore);
             side.Children.Add(U.Card("Cerca una stazione",
                 U.Row(txtSearch, U.Pill("Cerca", Search)), lblSearch,
-                U.Row(U.Pill("Ruota", () => { if (_pt.HasValue) GoStation(_ptAz, _ptKm, _ptCall != "" ? _ptCall : _ptGrid); }, true),
-                      U.Pill("Lungo", () => { if (_pt.HasValue) GoTarget(Geo.Norm360(_ptAz + 180), null, "percorso lungo"); }, false, null, "Percorso lungo: azimut opposto"),
+                U.Row(U.Pill("Ruota", () => { if (_pt.HasValue) { AskNext = true; GoStation(_ptAz, _ptKm, _ptCall != "" ? _ptCall : _ptGrid); } }, true),
+                      U.Pill("Lungo", () => { AskNext = _pt.HasValue; if (_pt.HasValue) GoTarget(Geo.Norm360(_ptAz + 180), null, "percorso lungo"); }, false, null, "Percorso lungo: azimut opposto"),
                       U.Pill("Salva", SaveManual, false, null, "Salva nominativo e locatore nel CALL3.TXT (voci a mano)"))));
+
+            // 0.7.6: cronologia delle ultime 20 direzioni puntate, richiamabili con un clic
+            var hist = new ComboBox { Width = 300, FontSize = 12.5, PlaceholderText = L.T("ultime direzioni puntate"), MaxDropDownHeight = 420 };
+            void FillHist() => hist.ItemsSource = S.History.Select(h => $"{h.Az:0}°  {h.Label}  ·  {h.Utc.ToLocalTime():dd/MM HH:mm}").ToList();
+            FillHist();
+            HistoryChanged += () => Dispatcher.UIThread.Post(FillHist);
+            hist.SelectionChanged += (_, _) =>
+            {
+                int i = hist.SelectedIndex; if (i < 0 || i >= S.History.Count) return;
+                var h = S.History[i];
+                hist.SelectedIndex = -1;
+                AskNext = true; GoTarget(h.Az, null, "cronologia · " + h.Label);
+            };
+            side.Children.Add(U.Card("Cronologia", hist));
 
             // inseguimento
             cbMode = U.Combo(TrackModes, TrackMode, 130); cbMode.ItemTemplate = U.TrTemplate;
@@ -432,8 +448,8 @@ namespace YaRot
             // mappa
             Map = new AzMap { S = S, Data = Data, Hz = Hz, Kc2g = Kc2g, Aurora = Aurora, Margin = new Thickness(6) };
             Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8));
-            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); GoStation(az, km, "mappa"); };
-            Map.LongPathClicked += lp => GoTarget(lp, null, "percorso lungo" + (_ptCall != "" ? " " + _ptCall : _ptGrid != "" ? " " + _ptGrid : ""));
+            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); AskNext = true; GoStation(az, km, "mappa"); };
+            Map.LongPathClicked += lp => { AskNext = true; GoTarget(lp, null, "percorso lungo" + (_ptCall != "" ? " " + _ptCall : _ptGrid != "" ? " " + _ptGrid : "")); };
             Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
             root.Children.Add(Map);
 
@@ -647,7 +663,7 @@ namespace YaRot
             if (!Locator.TryParse(S.Locator, out var me)) return;
             double az = Geo.Azimuth(me, c.Pos), km = Geo.DistKm(me, c.Pos);
             if (lblSearch != null) SetPoint(c.Pos, az, km, "", c.Name);
-            GoStation(az, km, c.Name);
+            AskNext = true; GoStation(az, km, c.Name);
         }
 
         public void GoZone(Zone z)
@@ -655,7 +671,7 @@ namespace YaRot
             if (!Locator.TryParse(S.Locator, out var me)) return;
             double az = Geo.Azimuth(me, z.Pos), km = Geo.DistKm(me, z.Pos);
             if (lblSearch != null) SetPoint(z.Pos, az, km, z.Prefix, z.City);
-            GoStation(az, km, z.Prefix + " " + z.City);
+            AskNext = true; GoStation(az, km, z.Prefix + " " + z.City);
         }
 
         // ============================================================ viste
@@ -941,6 +957,7 @@ namespace YaRot
         {
             var az = MemoryAz(m);
             var t = (m.Target ?? "").Trim();
+            AskNext = true;
             if (az.HasValue && Locator.TryParse(S.Locator, out var me) && Locator.TryParse(t, out var p) && !U.Num(t.TrimEnd('°')).HasValue)
                 GoStation(az.Value, Geo.DistKm(me, p), "★ " + m.Name);
             else if (az.HasValue) GoTarget(az.Value, null, "★ " + m.Name);
@@ -1142,6 +1159,17 @@ namespace YaRot
             alertBox.Background = Pal.B(Rot.InOverlap && _alert == "" ? Pal.Orange : Pal.Red);
         }
 
+        public void Note(string s) => Log(s, true);
+
+        bool _noSave;
+        /// <summary>0.7.6: dopo l'importazione delle impostazioni: si riparte senza salvare quelle in memoria.</summary>
+        public void RestartWithoutSaving(string why)
+        {
+            Log(why, true);
+            _noSave = true;
+            if (Updater.Relaunch()) Quit();
+        }
+
         public void Alert(string s) { _alert = s; _alertTime = DateTime.UtcNow; Log("⚠ " + s, true); UpdateAlert(); }
 
         /// <summary>
@@ -1167,6 +1195,30 @@ namespace YaRot
             return GoTarget(az, null, why);
         }
 
+        async Task ConfirmTurn(double az, double? el, string why, double turn)
+        {
+            var w = new Window { Title = "YA-ROT", Width = 420, SizeToContent = SizeToContent.Height, CanResize = false, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = Pal.B(Pal.Back) };
+            bool ok = false;
+            var sp = new StackPanel { Spacing = 10, Margin = new Thickness(16, 12) };
+            sp.Children.Add(U.Lbl(L.F("Per arrivare a {0}° il rotore gira di {1}°. Procedo?", U.F(az, "0"), U.F(turn, "0")), 14, true, Pal.Fore));
+            var row = U.Row(U.Pill("Sì, gira", () => { ok = true; w.Close(); }, true), U.Pill("No", () => w.Close()));
+            row.HorizontalAlignment = HorizontalAlignment.Right; sp.Children.Add(row);
+            w.Content = sp;
+            await w.ShowDialog(IsVisible ? this : (Window)_strip ?? this);
+            if (ok) { S.ConfirmBigTurn = true; GoHeading(az, el, why); }
+            else Log(L.F("rotazione di {0}° annullata", U.F(turn, "0")), true);
+        }
+
+        void AddHistory(double az, string why)
+        {
+            var h = S.History;
+            if (h.Count > 0 && Math.Abs(h[0].Az - az) < 0.5) return;
+            h.Insert(0, new HistoryItem { Az = Math.Round(az, 1), Label = why, Utc = DateTime.UtcNow });
+            if (h.Count > 20) h.RemoveRange(20, h.Count - 20);
+            HistoryChanged?.Invoke();
+        }
+        public event Action HistoryChanged;
+
         public bool GoTarget(double target, double? el, string why)
         {
             DiagLog.Write("punta", $"{Geo.Norm360(target):0.0}° ({why}) · rotore {(Rot.Connected ? "collegato" : "scollegato")} · finestra mappa {(IsVisible ? "visibile" : "nascosta")} · striscia {(_strip != null ? "aperta" : "chiusa")}");
@@ -1184,6 +1236,7 @@ namespace YaRot
                 if (Rot.Plan(h, out last) != null)
                     return GoHeading(h, el, why + (a.Offset != 0 || a.Bidirectional ? $" · {a.Name} verso {Geo.Norm360(target):0.0}°" : ""));
             }
+            AskNext = false;
             Alert(L.F("Non giro verso {0}° con {1}", U.F(Geo.Norm360(target), "0"), a.Name) + ": " + last);
             return false;
         }
@@ -1206,10 +1259,23 @@ namespace YaRot
         public void StopRotor() { Rot.Stop(); Log("STOP", true); }
 
         /// <summary>Gira il rotore (direzione di riferimento, offset 0). Settori vietati ed escursione bloccano; l'orizzonte chiuso avvisa e basta.</summary>
+        /// <summary>0.7.6: i comandi dati a mano (mappa, Ruota, memorie, zone, orologio, azimut scritto) passano di qui:
+        /// cronologia e, per rotazioni oltre 180°, conferma.</summary>
+        public bool AskNext;
+
         public bool GoHeading(double az, double? el, string why)
         {
             az = Geo.Norm360(az);
-            if (!Rot.Connected) { Alert(L.T("Rotore non collegato: premi Collega")); return false; }
+            bool ask = AskNext; AskNext = false;
+            bool connected = Rot.Target > 0 && Rot.Target <= Rot.Followers.Count ? Rot.Followers[Rot.Target - 1].Connected : Rot.Connected;
+            if (!connected) { Alert(L.T("Rotore non collegato: premi Collega")); return false; }
+            if (ask && S.ConfirmBigTurn && Rot.Target <= 0 && Rot.RotorAz.HasValue && Rot.Plan(az, out _) is double plan && Math.Abs(plan - Rot.RotorAz.Value) > 180)
+            {
+                double turn = Math.Abs(plan - Rot.RotorAz.Value);
+                _ = ConfirmTurn(az, el, why, turn);
+                return true;
+            }
+            AddHistory(az, why);
             string r = Rot.GoTo(az, el);
             if (r != "") { Alert(L.F("Non giro verso {0}°", U.F(az, "0")) + ": " + r); return false; }
             _alert = "";
@@ -1225,7 +1291,7 @@ namespace YaRot
         {
             var a = U.Num(txtAz.Text);
             if (!a.HasValue) { Alert(L.T("Scrivi un azimut da 0 a 360")); return; }
-            GoTarget(a.Value, Rot.HasElevation ? U.Num(txtEl.Text) : null, "a mano");
+            AskNext = true; GoTarget(a.Value, Rot.HasElevation ? U.Num(txtEl.Text) : null, "a mano");
         }
 
         public void Nudge(double d)

@@ -277,7 +277,7 @@ namespace YaRot
         {
             Background = Pal.B(Pal.Back);
             dial = new AzDial { S = S, Data = M.Data };
-            dial.Clicked += az => M.GoTarget(az, null, "orologio");
+            dial.Clicked += az => { M.AskNext = true; M.GoTarget(az, null, "orologio"); };
             lblAz = new TextBlock { Text = "---°", FontSize = Vertical ? 28 : 30, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Accent) };
             lblTarget = U.Lbl("", 11.5, false, Pal.Muted); lblTarget.TextWrapping = TextWrapping.NoWrap; lblTarget.TextTrimming = TextTrimming.CharacterEllipsis;
             lblRotor = U.Lbl("", 11, false, Pal.Muted); lblRotor.TextWrapping = TextWrapping.NoWrap; lblRotor.TextTrimming = TextTrimming.CharacterEllipsis;
@@ -529,7 +529,7 @@ namespace YaRot
         void GoTyped()
         {
             var a = U.Num(txtAz.Text);
-            if (a.HasValue) M.GoTarget(a.Value, null, "a mano");
+            if (a.HasValue) { M.AskNext = true; M.GoTarget(a.Value, null, "a mano"); }
         }
 
         // ------------------------------------------------------------ aggiornamento
