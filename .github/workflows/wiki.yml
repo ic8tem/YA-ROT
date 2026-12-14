@@ -23,15 +23,18 @@ jobs:
       - name: Compila linux-x64
         run: dotnet publish YA-ROT.csproj -c Release -r linux-x64 --self-contained true -p:Version=$(tr -d ' \r\n' < VERSION) -o pub/YA-ROT
       - name: Immagini della finestra (Xvfb)
+        timeout-minutes: 25
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb fonts-dejavu-core fonts-noto-core > /dev/null
           chmod +x pub/YA-ROT/YA-ROT
+          echo "=== $(date +%T) schermate"
           timeout 600 xvfb-run -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --schermate || true
           ls -la pub/YA-ROT/Dati/schermate || true
           cat pub/YA-ROT/Dati/schermate/errore.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/schermate/beacon.txt 2>/dev/null || true
           head -c 3000 pub/YA-ROT/Dati/beacon.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/errori.txt 2>/dev/null || true
+          echo "=== $(date +%T) prova clic"
           # clic veri del mouse sui pulsanti della finestra con la mappa (0.7.4, segnalazione da Linux KDE)
           sudo apt-get install -y -qq xdotool > /dev/null || true
           Xvfb :77 -screen 0 1600x1000x24 -nolisten tcp & XVFB=$!; sleep 2
@@ -54,6 +57,7 @@ jobs:
           n=$(grep -h "\[clic\]" pub/YA-ROT/Dati/log/*.log | grep -c "Mondiale\|Continentale\|Collega\|STOP\|+10\|Impostazioni" || true)
           echo "clic veri arrivati ai pulsanti: $n"
           rm -f pub/YA-ROT/Dati/pulsanti.txt
+          echo "=== $(date +%T) prova rotori"
           # più rotori insieme (0.7.6): due rotctld simulati di Hamlib, il principale sulla 4540 e uno in più sulla 4541
           sudo apt-get install -y -qq libhamlib-utils > /dev/null || true
           rotctld -m 1 -t 4540 > /dev/null 2>&1 & R1=$!
@@ -63,8 +67,8 @@ jobs:
           sleep 1
           ( timeout 90 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-rotori || true ) & PR=$!
           sleep 12
-          echo "--- pagina web con la mappa: stato $(curl -s http://127.0.0.1:8074/api/stato | head -c 300)"
-          curl -s -o /tmp/mappa.png http://127.0.0.1:8074/api/mappa.png; echo "mappa.png: $(stat -c %s /tmp/mappa.png 2>/dev/null) byte, $(file -b /tmp/mappa.png 2>/dev/null)"
+          echo "--- pagina web con la mappa: stato $(curl -s -m 10 http://127.0.0.1:8074/api/stato | head -c 300)"
+          curl -s -m 10 -o /tmp/mappa.png http://127.0.0.1:8074/api/mappa.png; echo "mappa.png: $(stat -c %s /tmp/mappa.png 2>/dev/null) byte, $(file -b /tmp/mappa.png 2>/dev/null)"
           wait $PR || true
           echo "--- comandi ricevuti dall'emulatore GS-232B via TCP"; sort /tmp/gs232_tcp.log | uniq -c | head -20; kill $R3 || true
           echo "--- comandi ricevuti dall'emulatore Prosistel (kit Ethernet, porta 20108)"; sort /tmp/prosistel_tcp.log | uniq -c | head -20; kill $R4 || true
@@ -77,6 +81,7 @@ jobs:
           echo "rotctld 4540: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4540 p | tr '\n' ' ')  rotctld 4541: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4541 p | tr '\n' ' ')"
           kill $R1 $R2 || true
           rm -f pub/YA-ROT/Dati/prova-rotori.txt pub/YA-ROT/Dati/YA-ROT.json
+          echo "=== $(date +%T) prova server"
           # modalità server senza finestre (0.7.6, Raspberry): rotore = rotctld finto 4540, un rotore in più = rotctld 4541;
           # YA-ROT --server li offre su 4533/4534 e con la pagina web (8073, password «prova»)
           rotctld -m 1 -t 4540 > /dev/null 2>&1 & R1=$!
@@ -94,19 +99,21 @@ jobs:
           sleep 6
           echo "--- server: rotctl verso 4533 (principale) e 4534 (432)"
           timeout 5 rotctl -m 2 -r 127.0.0.1:4533 P 90 0 || true; timeout 5 rotctl -m 2 -r 127.0.0.1:4534 P 150 0 || true; timeout 5 rotctl -m 2 -r 127.0.0.1:4534 _ || true
-          echo "--- pagina web senza password: $(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8073/api/stato)"
-          echo "--- pagina web con password: $(curl -s -u x:prova http://127.0.0.1:8073/api/stato)"
-          curl -s -u x:prova -X POST "http://127.0.0.1:8073/api/punta?az=45&rotore=1"; echo
+          echo "--- pagina web senza password: $(curl -s -m 10 -o /dev/null -w '%{http_code}' http://127.0.0.1:8073/api/stato)"
+          echo "--- pagina web con password: $(curl -s -m 10 -u x:prova http://127.0.0.1:8073/api/stato)"
+          curl -s -m 10 -u x:prova -X POST "http://127.0.0.1:8073/api/punta?az=45&rotore=1"; echo
           sleep 8
-          echo "--- dopo 8 s: $(curl -s -u x:prova http://127.0.0.1:8073/api/stato)"
-          curl -s -u x:prova http://127.0.0.1:8073/ | head -c 200; echo
+          echo "--- dopo 8 s: $(curl -s -m 10 -u x:prova http://127.0.0.1:8073/api/stato)"
+          curl -s -m 10 -u x:prova http://127.0.0.1:8073/ | head -c 200; echo
           kill -INT $SV 2>/dev/null; sleep 2; kill $R1 $R2 || true
           echo "--- registro del server"; cat /tmp/server.txt | tail -25
           rm -f pub/YA-ROT/Dati/YA-ROT.json
+          echo "=== $(date +%T) prova PstRotator"
           # copia da PstRotator (0.7.6): cosa si ricava da un PstRotatorAz.ini (file di prova anonimo)
           echo "--- PstRotatorAz.ini"; ./pub/YA-ROT/YA-ROT --prova-pst tools/prove/PstRotatorAz-prova.ini || true
           # avvio automatico (0.7.6): voce .desktop scritta e tolta
           ./pub/YA-ROT/YA-ROT --prova-avvio-auto || true
+          echo "=== $(date +%T) prova riga di comando"
           # parametri da riga di comando (0.7.3)
           ./pub/YA-ROT/YA-ROT --version; ./pub/YA-ROT/YA-ROT --help; ./pub/YA-ROT/YA-ROT --view-cfg
           # prova: avvio normale con la striscia e clic su Mappa (segnalazione di un utente)
