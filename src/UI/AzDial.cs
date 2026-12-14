@@ -15,6 +15,8 @@ namespace YaRot
         public MapData Data;
         public double? Heading, TargetAz;   // direzione del rotore (riferimento, offset 0) e direzione comandata dell'antenna scelta
         public bool Overlap;
+        public Horizon Hz;                         // 1.0.1: orizzonte dal terreno (fascia colorata sul bordo)
+        public double? StopAz; public double OverlapSpan;   // 1.0.1: fine corsa e zona di overlap (gradi geografici)
         public event Action<double> Clicked;
         public event Action Zoomed;
 
@@ -112,6 +114,21 @@ namespace YaRot
                 if (_hoverAz.HasValue) ctx.DrawLine(Pal.P(Pal.A(140, Pal.Fore), 1, Pal.Dot), new Point(_cx, _cy), Polar(_hoverAz.Value, _R));
             }
             ctx.DrawEllipse(Pal.B(Overlap ? Pal.Orange : Pal.Accent), null, new Point(_cx, _cy), 3.5, 3.5);
+            // 1.0.1: orizzonte dal terreno, overlap e fine corsa sul bordo della rosa
+            double band = Math.Max(3, _R * 0.05);
+            if (S.ShowHorizon && Hz != null && Hz.Valid)
+                for (int i = 0; i < Hz.El.Length; i++)
+                {
+                    var (r, g, b) = Horizon.Shade(Hz.El[i], S.HorizonClosedDeg);
+                    double a0 = i * Horizon.Step - Horizon.Step / 2, a1 = a0 + Horizon.Step;
+                    ctx.DrawLine(Pal.P(Pal.A(Hz.El[i] < S.HorizonClosedDeg - 0.5 ? 110 : 220, Pal.Rgb(r, g, b)), band), Polar(a0, _R - band / 2), Polar(a1, _R - band / 2));
+                }
+            if (StopAz.HasValue)
+            {
+                for (double a = 0; a < OverlapSpan; a += 2)
+                    ctx.DrawLine(Pal.P(Pal.A(200, Pal.Orange), band * 0.8), Polar(StopAz.Value + a, _R - band * 1.6), Polar(StopAz.Value + Math.Min(OverlapSpan, a + 2), _R - band * 1.6));
+                ctx.DrawLine(Pal.P(Pal.Red, 2.5), Polar(StopAz.Value, _R - band * 3), Polar(StopAz.Value, _R));
+            }
             var pen = Pal.P(Pal.Muted, 1);
             for (int a = 0; a < 360; a += 30) ctx.DrawLine(pen, Polar(a, _R), Polar(a, _R - (a % 90 == 0 ? 7 : 4)));
             if (_R > 40)

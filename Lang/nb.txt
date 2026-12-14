@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROTs beregning (innstillingene ove
 Con MSHV e NBMODES	Med MSHV og NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	I meteor scatter-modusene (MSK144, FSK441, JTMS, JT6M, ISCAT) rettes antennen mot valgt HOT, beregnet som i MSHV og NBMODES: AMS-tabell, 13° opp til 1000 km, 11° ved 1250 km, 10° fra 1500 km; A = til venstre for den direkte veien, B = til høyre. Gjelder også med meteor scatter slått av over
 diretto	direkte
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horisont {0}° ved {1}° (hinder på {2} km)
+attenzione	obs
+il punto caldo scelto	valgt varmt punkt
+quello dall'altro lato	det på andre siden
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} skjult av terrenget (horisont {1}°, varmt punkt på {2}°); {3} fritt (horisont {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} og {1} skjult av terrenget (horisont {2}° og {3}°, varmt punkt på {4}°)
+Calcola prima l'orizzonte dal terreno	Beregn terrenghorisonten først
+terreno, orizzonte fino a {0}°	terreng, horisont opptil {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Ingen strekning med horisonten over {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sektorer foreslått i feltet for forbudte sektorer: sjekk dem, fjern dem du ikke vil ha og lagre. De blir bindende først når du lagrer.
+Proponi settori dal terreno	Foreslå sektorer fra terrenget
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Legger strekningene der terrenget overstiger terskelen i feltet for forbudte sektorer; du bestemmer hvilke som blir
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	På kartet og rosene: grønt bånd der horisonten er åpen, oransje nær terskelen, rødt der den er lukket; rød strek ved stoppet og oransje bue på overlappen. Modellen ser terrenget, ikke bygninger og trær i nærheten.

@@ -210,7 +210,10 @@ namespace YaRot
                     File.AppendAllText(f, $"collegati: principale {Rot.Connected}, in più {Rot.Followers.Count} {string.Join(",", Rot.Followers.Select(x => x.Connected))}\n");
                     // 1.0.1: il Prosistel dell'emulatore è in sud-stop con limiti 0…500: nord passante, overlap 140° a Sud (180…680)
                     foreach (var x in Rot.Followers.Where(x => x.RS.Type == "Prosistel"))
-                    { var (mi, ma, _, _) = x.Range; File.AppendAllText(f, $"Prosistel: nord passante {x.RS.NorthPassing}, overlap {x.RS.ProsistelOverlap}, escursione {mi:0}…{ma:0}, posizione {x.RotorAz:0}, in overlap {x.InOverlap}\n"); }
+                    { var (mi, ma, _, _) = x.Range; File.AppendAllText(f, $"Prosistel: nord passante {x.RS.NorthPassing}, overlap {x.RS.ProsistelOverlap}, escursione {mi:0}…{ma:0}, posizione {x.RotorAz:0}, in overlap {x.InOverlap}, fine corsa {x.StopAndOverlap.Stop:0}° overlap {x.StopAndOverlap.OverlapSpan:0}°\n"); }
+                    // 1.0.1: settori proposti dal terreno su un orizzonte finto (chiuso 100…130° e 350…10°)
+                    { var hz = new Horizon { El = Enumerable.Range(0, 180).Select(i => { double az = i * Horizon.Step; return az >= 100 && az <= 130 || az >= 350 || az <= 10 ? 3.5 : 0.4; }).ToArray(), Dist = new double[180] };
+                      File.AppendAllText(f, "settori dal terreno: " + string.Join(", ", hz.ClosedRuns(1).Select(r => $"{r.From:0}-{r.To:0} ({r.MaxEl:0.0}°)")) + "\n"); }
                     GoTarget(123, null, "prova");
                     await Task.Delay(9000);
                     File.AppendAllText(f, $"dopo 123°: principale {Rot.GeoAz:0} · {Rot.FollowersText}\n");
@@ -543,6 +546,7 @@ namespace YaRot
             Map.TargetAz = CommandedAntennaAz;
             Map.Extra = Rot.Followers.Select(f => (f.Label, f.GeoAz, f.Color)).ToList();
             Map.Overlap = Rot.InOverlap;
+            { var (stopAz, ovSpan) = Rot.StopAndOverlap; Map.StopAz = Rot.Connected || Screenshots ? stopAz : null; Map.OverlapSpan = ovSpan; }
             UpdateAlert();
             Map.Refresh();
             Refreshed?.Invoke();
@@ -1294,6 +1298,21 @@ namespace YaRot
         /// Punta verso un corrispondente: se è acceso il meteor scatter e la distanza è tra 300 e 2400 km,
         /// si gira sul punto caldo (HOT geometrico o tabella AMS) invece che sul percorso diretto.
         /// </summary>
+        /// <summary>
+        /// 1.0.1: confronta l'elevazione del punto caldo scelto con l'orizzonte del terreno in quella direzione e, se l'HOT
+        /// scelto è coperto e l'altro no, lo dice. Solo un'indicazione: la scelta dell'utente resta quella che comanda.
+        /// </summary>
+        string MsHorizonNote(double direct, double hotAz, double hotEl, string chosen, string other)
+        {
+            if (!S.ModHorizon || !Hz.Valid) return "";
+            double d = ((hotAz - direct) % 360 + 540) % 360 - 180, otherAz = Geo.Norm360(direct - d);
+            double hc = Hz.At(hotAz), ho = Hz.At(otherAz);
+            bool coveredC = hc >= hotEl, coveredO = ho >= hotEl;
+            if (coveredC && !coveredO) return " · " + L.F("{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)", chosen, U.F(hc, "0.0"), U.F(hotEl, "0.0"), other, U.F(ho, "0.0"));
+            if (coveredC) return " · " + L.F("{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)", chosen, other, U.F(hc, "0.0"), U.F(ho, "0.0"), U.F(hotEl, "0.0"));
+            return "";
+        }
+
         public bool GoStation(double az, double km, string why)
         {
             if (Locator.TryParse(S.Locator, out var me))
@@ -1302,6 +1321,8 @@ namespace YaRot
                 if (h.HasValue)
                 {
                     Map.MsAz = h.Value.Az;
+                    string note = MsHorizonNote(az, h.Value.Az, h.Value.El, L.T("il punto caldo scelto"), L.T("quello dall'altro lato"));
+                    if (note != "") Log(note.TrimStart(' ', '·'), true);
                     return GoTarget(h.Value.Az, Rot.HasElevation ? h.Value.El : null, why + $" · {h.Value.Note} (diretto {az:0}°)");
                 }
             }
@@ -1394,8 +1415,13 @@ namespace YaRot
             if (r != "") { Alert(L.F("Non giro verso {0}°", U.F(az, "0")) + ": " + r); return false; }
             _alert = "";
             string info = $"→ {az:0.0}°" + (el.HasValue && Rot.HasElevation ? $" el {el.Value:0.0}°" : "") + $" ({why})";
-            if (S.ShowHorizon && Hz.Valid && Hz.At(az) >= S.HorizonClosedDeg)
-                info += $" · attenzione: orizzonte chiuso a {Hz.At(az):0.0}° in quella direzione";
+            // 1.0.1: avviso con l'altezza dell'orizzonte e la distanza dell'ostacolo (solo un avviso: decide l'utente)
+            if (S.ModHorizon && Hz.Valid && Hz.At(az) >= S.HorizonClosedDeg)
+            {
+                string hzTxt = L.F("orizzonte {0}° a {1}° (ostacolo a {2} km)", U.F(Hz.At(az), "0.0"), U.F(az, "0"), U.F(Hz.DistAt(az), "0"));
+                info += " · " + L.T("attenzione") + ": " + hzTxt;
+                lblRemote.Text = "⚠ " + hzTxt;
+            }
             Log(info, true);
             UpdateRotor();
             return true;
@@ -1631,6 +1657,9 @@ namespace YaRot
                     var h = MsHot.ProgramHot(az, km, S.Ms.ProgramHot);
                     Map.MsAz = h.Az;
                     lblRemote.Text += $" · HOT {S.Ms.ProgramHot} {h.Az:0}°";
+                    string other = S.Ms.ProgramHot == "A" ? "HOT B" : "HOT A";
+                    string note = MsHorizonNote(az, h.Az, MsHot.ProgramHotElevation(km, h.Delta, S.Ms), "HOT " + S.Ms.ProgramHot, other);
+                    if (note != "") { lblRemote.Text += note; Log(note.TrimStart(' ', '·'), true); }
                     if (S.Udp.AcceptRemote && follow && Rot.Connected)
                         GoTarget(h.Az, null, $"{c.Source} {Map.DxLabel} · HOT {S.Ms.ProgramHot} {h.Az:0}° (δ {h.Delta:0.#}°, {L.T("diretto")} {az:0}°)");
                     return;

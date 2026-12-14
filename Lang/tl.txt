@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Kalkulasyon ng YA-ROT (mga setting sa
 Con MSHV e NBMODES	Kasama ang MSHV at NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Sa mga mode ng meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) itinututok ang antena sa napiling HOT, kinukuwenta gaya sa MSHV at NBMODES: talahanayang AMS, 13° hanggang 1000 km, 11° sa 1250 km, 10° mula 1500 km; A = kaliwa ng tuwirang landas, B = kanan. Gumagana rin kahit naka-off ang meteor scatter sa itaas
 diretto	tuwiran
+orizzonte {0}° a {1}° (ostacolo a {2} km)	abot-tanaw {0}° sa {1}° (hadlang sa {2} km)
+attenzione	paalala
+il punto caldo scelto	ang napiling hot spot
+quello dall'altro lato	ang nasa kabilang panig
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} natatakpan ng lupain (abot-tanaw {1}°, hot spot sa {2}°); {3} bukas (abot-tanaw {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} at {1} natatakpan ng lupain (abot-tanaw {2}° at {3}°, hot spot sa {4}°)
+Calcola prima l'orizzonte dal terreno	Kuwentahin muna ang abot-tanaw ng lupain
+terreno, orizzonte fino a {0}°	lupain, abot-tanaw hanggang {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Walang bahaging lampas sa {0}° ang abot-tanaw
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sektor ang iminungkahi sa kahon ng mga bawal na sektor: suriin, alisin ang ayaw mo at i-save. Magiging may-bisa lamang kapag na-save mo.
+Proponi settori dal terreno	Magmungkahi ng sektor mula sa lupain
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Inilalagay sa kahon ng mga bawal na sektor ang mga bahaging lampas sa hangganan ang lupain; ikaw ang magpapasya kung alin ang matitira
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Sa mapa at mga rosa: berdeng guhit kung bukas ang abot-tanaw, kahel malapit sa hangganan, pula kung sarado; pulang marka sa stop at kahel na arko sa overlap. Lupain ang nakikita ng modelo, hindi ang malalapit na gusali at puno.

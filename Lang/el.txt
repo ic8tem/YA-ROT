@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Υπολογισμός του YA-ROT 
 Con MSHV e NBMODES	Με MSHV και NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Στους τρόπους meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) η κεραία πάει στο επιλεγμένο HOT, όπως στα MSHV και NBMODES: πίνακας AMS, 13° έως 1000 km, 11° στα 1250 km, 10° από 1500 km· A = αριστερά της άμεσης διαδρομής, B = δεξιά. Ισχύει και με το meteor scatter κλειστό παραπάνω
 diretto	άμεσο
+orizzonte {0}° a {1}° (ostacolo a {2} km)	ορίζοντας {0}° στις {1}° (εμπόδιο στα {2} km)
+attenzione	προσοχή
+il punto caldo scelto	το επιλεγμένο θερμό σημείο
+quello dall'altro lato	αυτό της άλλης πλευράς
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} καλύπτεται από το έδαφος (ορίζοντας {1}°, θερμό σημείο στις {2}°)· {3} ελεύθερο (ορίζοντας {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} και {1} καλύπτονται από το έδαφος (ορίζοντας {2}° και {3}°, θερμό σημείο στις {4}°)
+Calcola prima l'orizzonte dal terreno	Υπολόγισε πρώτα τον ορίζοντα του εδάφους
+terreno, orizzonte fino a {0}°	έδαφος, ορίζοντας έως {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Κανένα τμήμα με ορίζοντα πάνω από {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Προτάθηκαν {0} τομείς στο πεδίο των απαγορευμένων τομέων: έλεγξέ τους, αφαίρεσε όσους δεν θέλεις και αποθήκευσε. Γίνονται δεσμευτικοί μόνο αν τους αποθηκεύσεις.
+Proponi settori dal terreno	Πρόταση τομέων από το έδαφος
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Βάζει στο πεδίο των απαγορευμένων τομέων τα τμήματα όπου το έδαφος ξεπερνά το όριο· εσύ αποφασίζεις ποια μένουν
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Στον χάρτη και στα ρόδα: πράσινη ζώνη όπου ο ορίζοντας είναι ανοιχτός, πορτοκαλί κοντά στο όριο, κόκκινη όπου είναι κλειστός· κόκκινη γραμμή στο τέρμα και πορτοκαλί τόξο στην υπερκάλυψη. Το μοντέλο βλέπει το έδαφος, όχι κοντινά κτίρια και δέντρα.

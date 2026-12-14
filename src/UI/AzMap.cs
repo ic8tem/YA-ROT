@@ -408,16 +408,28 @@ namespace YaRot
             }
         }
 
+        /// <summary>1.0.1: fine corsa del rotore (gradi geografici) e ampiezza della zona di overlap, da disegnare sul bordo.</summary>
+        public double? StopAz; public double OverlapSpan;
+
+        // 1.0.1: fascia d'orizzonte su tutto il giro (verde aperto, arancio vicino alla soglia, rosso chiuso), e dentro
+        // il fine corsa (trattino rosso) e la zona di overlap (arco arancio): si vede tutto insieme a settori e lobi
         void DrawHorizon(DrawingContext ctx)
         {
-            if (!S.ShowHorizon || Hz == null || !Hz.Valid) return;
-            int n = Hz.El.Length;
-            for (int i = 0; i < n; i++)
+            if (S.ShowHorizon && Hz != null && Hz.Valid)
             {
-                double el = Hz.El[i];
-                if (el < S.HorizonClosedDeg) continue;
-                double a = Math.Min(1, (el - S.HorizonClosedDeg) / 6 + 0.35);
-                ctx.DrawGeometry(Pal.B(Pal.A((int)(a * 170), Pal.Orange)), null, Wedge(i * Horizon.Step - Horizon.Step / 2, i * Horizon.Step + Horizon.Step / 2, _R * 0.93, _R));
+                int n = Hz.El.Length;
+                for (int i = 0; i < n; i++)
+                {
+                    var (r, g, b) = Horizon.Shade(Hz.El[i], S.HorizonClosedDeg);
+                    int alpha = Hz.El[i] < S.HorizonClosedDeg - 0.5 ? 70 : (int)Math.Min(200, 120 + (Hz.El[i] - S.HorizonClosedDeg) * 15);
+                    ctx.DrawGeometry(Pal.B(Pal.A(alpha, Pal.Rgb(r, g, b))), null, Wedge(i * Horizon.Step - Horizon.Step / 2, i * Horizon.Step + Horizon.Step / 2, _R * 0.95, _R));
+                }
+            }
+            if (StopAz.HasValue)
+            {
+                if (OverlapSpan > 0.5)
+                    ctx.DrawGeometry(Pal.B(Pal.A(150, Pal.Orange)), null, Wedge(StopAz.Value, StopAz.Value + OverlapSpan, _R * 0.915, _R * 0.945));
+                ctx.DrawLine(Pal.P(Pal.Red, 3), PolarPx(StopAz.Value, _R * 0.88), PolarPx(StopAz.Value, _R));
             }
         }
 

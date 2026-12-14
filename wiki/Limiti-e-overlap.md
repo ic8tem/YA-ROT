@@ -18,4 +18,11 @@ Si scrivono uno per riga, come `120-150 tetto del vicino`, in gradi geografici e
 ## Orizzonte dal terreno (facoltativo, solo informativo)
 Il pulsante **Calcola dal terreno** scarica le quote del **Copernicus DEM GLO-90** (ESA) tramite Open-Meteo, entro 50 km dal tuo QTH, e calcola l'elevazione dell'orizzonte ogni 2° di azimut. Tiene conto dell'altezza dell'antenna sul suolo e della rifrazione standard.
 
-Dove l'orizzonte supera la soglia scelta, la mappa lo segna in **arancione** sul bordo. Il programma ti avvisa quando punti lì, ma **non ti impedisce di girare**: decidi tu.
+Dalla 1.0.1 il terreno aiuta a capire le chiusure del rotore, ma **la scelta resta sempre tua**: nessuna di queste funzioni blocca l'antenna.
+
+- **Fascia d'orizzonte** sul bordo della mappa, delle strisce e della rosa grande: **verde** dove l'orizzonte è aperto, **arancio** vicino alla soglia, **rosso** dove è chiuso. Dentro la fascia c'è il **fine corsa** (trattino rosso) e la **zona di overlap** (arco arancio), così vedi insieme fine corsa, overlap, settori vietati e chiusure del terreno.
+- **Avviso al puntamento**: quando l'antenna va dove l'orizzonte supera la soglia, il registro e la riga dei comandi dicono per esempio «orizzonte 4,5° a 120° (ostacolo a 12 km)».
+- **Meteor scatter**: l'elevazione del punto caldo si confronta con l'orizzonte in quella direzione. Se l'HOT scelto è coperto dal terreno e quello dall'altro lato no, YA-ROT lo scrive («HOT A coperto dal terreno…; HOT B libero…»), ma gira comunque sull'HOT che hai scelto tu.
+- **Proponi settori dal terreno**: mette nella casella dei settori vietati i tratti dove il terreno supera la soglia, con la nota «terreno, orizzonte fino a …°». Controlli, togli quelli che non vuoi e salvi: **diventano vincolanti solo se li salvi**.
+
+Il modello vede il terreno, non i palazzi e gli alberi vicini: per quelli scrivi i settori a mano.

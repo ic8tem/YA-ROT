@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT 计算（上方设置）
 Con MSHV e NBMODES	配合 MSHV 和 NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	在流星散射模式 (MSK144, FSK441, JTMS, JT6M, ISCAT) 下，天线指向所选 HOT，计算方式与 MSHV 和 NBMODES 相同：AMS 表，1000 km 以内 13°，1250 km 为 11°，1500 km 起 10°；A = 直接路径左侧，B = 右侧。上方流星散射关闭时也有效
 diretto	直接
+orizzonte {0}° a {1}° (ostacolo a {2} km)	地平线 {0}°，方向 {1}°（障碍物在 {2} km）
+attenzione	注意
+il punto caldo scelto	所选热点
+quello dall'altro lato	另一侧的热点
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} 被地形遮挡（地平线 {1}°，热点在 {2}°）；{3} 畅通（地平线 {4}°）
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} 和 {1} 均被地形遮挡（地平线 {2}° 和 {3}°，热点在 {4}°）
+Calcola prima l'orizzonte dal terreno	请先计算地形地平线
+terreno, orizzonte fino a {0}°	地形，地平线最高 {0}°
+Nessun tratto con l'orizzonte oltre {0}°	没有地平线高于 {0}° 的区段
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	已在禁区框中建议 {0} 个扇区：请检查，删除不需要的再保存。只有保存后才生效。
+Proponi settori dal terreno	根据地形建议扇区
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	把地形高于阈值的区段放入禁区框；保留哪些由你决定
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	地图和罗盘上：地平线开阔处为绿色带，接近阈值为橙色，遮挡处为红色；止点处红色短线，重叠区橙色弧线。模型只看地形，看不到附近的建筑和树木。

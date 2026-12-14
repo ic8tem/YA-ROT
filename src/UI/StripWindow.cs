@@ -554,6 +554,7 @@ namespace YaRot
             overlap.Background = Pal.B(rot.InOverlap ? Pal.Orange : Pal.Red);
             ToolTip.SetTip(overlap, alert);
             dial.Heading = rot.GeoAz ?? (MainWindow.Screenshots ? 40 : null); dial.TargetAz = tgt ?? (MainWindow.Screenshots ? 302 : null); dial.Overlap = rot.InOverlap;
+            dial.Hz = M.Hz; (var stopAz, dial.OverlapSpan) = rot.StopAndOverlap; dial.StopAz = rot.Connected || MainWindow.Screenshots ? stopAz : null;
             dial.InvalidateVisual();
             _filling = true;
             try

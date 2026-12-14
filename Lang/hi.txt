@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT की गणना (ऊपर
 Con MSHV e NBMODES	MSHV और NBMODES के साथ
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	meteor scatter मोड (MSK144, FSK441, JTMS, JT6M, ISCAT) में एंटीना चुने गए HOT पर जाता है, जैसे MSHV और NBMODES में: AMS तालिका, 1000 किमी तक 13°, 1250 किमी पर 11°, 1500 किमी से 10°; A = सीधे पथ के बाएँ, B = दाएँ। ऊपर meteor scatter बंद होने पर भी लागू
 diretto	सीधा
+orizzonte {0}° a {1}° (ostacolo a {2} km)	क्षितिज {0}° पर {1}° (बाधा {2} किमी पर)
+attenzione	ध्यान दें
+il punto caldo scelto	चुना गया गर्म बिंदु
+quello dall'altro lato	दूसरी ओर वाला
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} भू-भाग से ढका (क्षितिज {1}°, गर्म बिंदु {2}° पर); {3} खुला (क्षितिज {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} और {1} भू-भाग से ढके (क्षितिज {2}° और {3}°, गर्म बिंदु {4}° पर)
+Calcola prima l'orizzonte dal terreno	पहले भू-भाग का क्षितिज निकालें
+terreno, orizzonte fino a {0}°	भू-भाग, क्षितिज {0}° तक
+Nessun tratto con l'orizzonte oltre {0}°	कोई हिस्सा नहीं जहाँ क्षितिज {0}° से ऊपर हो
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	वर्जित सेक्टर के खाने में {0} सेक्टर सुझाए गए: उन्हें जाँचें, अनचाहे हटाएँ और सहेजें। सहेजने पर ही बाध्यकारी होंगे।
+Proponi settori dal terreno	भू-भाग से सेक्टर सुझाएँ
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	जहाँ भू-भाग सीमा से ऊपर हो वे हिस्से वर्जित सेक्टर के खाने में डालता है; कौन से रहें यह आप तय करते हैं
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	मानचित्र और गुलाबों पर: क्षितिज खुला हो तो हरी पट्टी, सीमा के पास नारंगी, बंद हो तो लाल; स्टॉप पर लाल रेखा और ओवरलैप पर नारंगी चाप। मॉडल भू-भाग देखता है, पास की इमारतें और पेड़ नहीं।

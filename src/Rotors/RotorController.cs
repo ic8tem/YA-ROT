@@ -123,6 +123,21 @@ namespace YaRot
             }
         }
 
+        /// <summary>
+        /// 1.0.1: fine corsa e zona di overlap in gradi geografici, per disegnarli sulla mappa e sulle rose: l'overlap parte
+        /// dal fine corsa in senso orario e dura (escursione − 360°).
+        /// </summary>
+        public (double Stop, double OverlapSpan) StopAndOverlap
+        {
+            get
+            {
+                var (min, max, _, _) = Range;
+                double span = max - min;
+                double stop = RS.NorthPassing && span <= 360.5 ? 180 : min;
+                return (Geo.Norm360(stop + RS.AzOffset), Math.Max(0, span - 360));
+            }
+        }
+
         /// <summary>Il rotore è nella zona di sovrapposizione (oltre 360° o sotto 0°).</summary>
         public bool InOverlap
         {

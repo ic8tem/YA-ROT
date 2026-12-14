@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT-i arvutus (ülal seaded)
 Con MSHV e NBMODES	MSHV ja NBMODES-iga
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Meteor scatter-režiimides (MSK144, FSK441, JTMS, JT6M, ISCAT) pöörab antenn valitud HOT-ile, arvutatuna nagu MSHV-s ja NBMODES-is: AMS-i tabel, 13° kuni 1000 km, 11° 1250 km juures, 10° alates 1500 km; A = otseteest vasakul, B = paremal. Kehtib ka siis, kui meteor scatter on ülal välja lülitatud
 diretto	otse
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horisont {0}° suunas {1}° (takistus {2} km kaugusel)
+attenzione	tähelepanu
+il punto caldo scelto	valitud kuum punkt
+quello dall'altro lato	teisel pool olev
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} maastiku poolt varjatud (horisont {1}°, kuum punkt {2}°); {3} vaba (horisont {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} ja {1} maastiku poolt varjatud (horisont {2}° ja {3}°, kuum punkt {4}°)
+Calcola prima l'orizzonte dal terreno	Arvuta esmalt maastiku horisont
+terreno, orizzonte fino a {0}°	maastik, horisont kuni {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Pole ühtegi lõiku, kus horisont oleks üle {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Keelatud sektorite lahtrisse pakuti {0} sektorit: kontrolli neid, eemalda mittevajalikud ja salvesta. Siduvaks muutuvad need alles salvestamisel.
+Proponi settori dal terreno	Paku sektoreid maastikust
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Lisab keelatud sektorite lahtrisse lõigud, kus maastik ületab läve; sina otsustad, mis jääb
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Kaardil ja roosidel: roheline riba, kus horisont on avatud, oranž läve lähedal, punane, kus suletud; punane kriips piiriku juures ja oranž kaar ülekattel. Mudel näeb maastikku, mitte lähedasi hooneid ja puid.

@@ -28,6 +28,35 @@ namespace YaRot
             return El[i] * (1 - f) + El[(i + 1) % n] * f;
         }
 
+        /// <summary>1.0.1: distanza (km) dell'ostacolo più alto nella direzione più vicina.</summary>
+        /// <summary>1.0.1: colore della fascia d'orizzonte: verde aperto, arancio vicino alla soglia, rosso chiuso.</summary>
+        public static (byte R, byte G, byte B) Shade(double el, double thr) =>
+            el < thr - 0.5 ? ((byte)46, (byte)160, (byte)67) : el < thr + 2 ? ((byte)230, (byte)140, (byte)20) : ((byte)205, (byte)40, (byte)40);
+
+        public double DistAt(double az) => Dist.Length == 0 ? double.NaN : Dist[(int)Math.Round(Geo.Norm360(az) / Step) % Dist.Length];
+
+        /// <summary>
+        /// 1.0.1: tratti di azimut dove l'orizzonte del terreno supera la soglia, da proporre come settori vietati (li sceglie
+        /// l'utente: la proposta non diventa mai un vincolo da sola). Ogni tratto: da, a (gradi, in senso orario), elevazione massima.
+        /// </summary>
+        public List<(double From, double To, double MaxEl)> ClosedRuns(double thr)
+        {
+            var res = new List<(double, double, double)>();
+            int n = El.Length;
+            if (n == 0) return res;
+            if (El.All(e => e >= thr)) { res.Add((0, 360 - Step, El.Max())); return res; }
+            int start = Array.FindIndex(El, e => e < thr);      // si parte da una direzione aperta, così i tratti non si spezzano sullo 0
+            for (int k = 1; k <= n; k++)
+            {
+                int i = (start + k) % n;
+                if (El[i] < thr) continue;
+                int j = i; double mx = El[i];
+                while (El[(j + 1) % n] >= thr) { j = (j + 1) % n; mx = Math.Max(mx, El[j]); k++; }
+                res.Add((i * Step, j * Step, mx));
+            }
+            return res;
+        }
+
         public static Horizon Load()
         {
             var h = new Horizon();

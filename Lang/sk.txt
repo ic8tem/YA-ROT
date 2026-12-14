@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Výpočet YA-ROT (nastavenia vyššie
 Con MSHV e NBMODES	S MSHV a NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	V režimoch meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) mieri anténa na zvolený HOT, počítaný ako v MSHV a NBMODES: tabuľka AMS, 13° do 1000 km, 11° pri 1250 km, 10° od 1500 km; A = vľavo od priamej cesty, B = vpravo. Platí aj pri vypnutom meteor scatter vyššie
 diretto	priamo
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizont {0}° na {1}° (prekážka vo {2} km)
+attenzione	pozor
+il punto caldo scelto	zvolené horúce miesto
+quello dall'altro lato	to na druhej strane
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} zakryté terénom (horizont {1}°, horúce miesto na {2}°); {3} voľné (horizont {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} a {1} zakryté terénom (horizont {2}° a {3}°, horúce miesto na {4}°)
+Calcola prima l'orizzonte dal terreno	Najprv vypočítaj horizont terénu
+terreno, orizzonte fino a {0}°	terén, horizont do {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Žiadny úsek s horizontom nad {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Navrhnutých {0} sektorov v poli zakázaných sektorov: skontroluj ich, odstráň nechcené a ulož. Záväzné sú až po uložení.
+Proponi settori dal terreno	Navrhnúť sektory z terénu
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Vloží do poľa zakázaných sektorov úseky, kde terén prekračuje prah; ty rozhodneš, ktoré zostanú
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Na mape a ružiciach: zelený pás tam, kde je horizont otvorený, oranžový pri prahu, červený tam, kde je zatvorený; červená čiarka pri doraze a oranžový oblúk na presahu. Model vidí terén, nie blízke budovy a stromy.

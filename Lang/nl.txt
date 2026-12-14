@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Berekening van YA-ROT (instellingen h
 Con MSHV e NBMODES	Met MSHV en NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	In de meteor-scatter-modi (MSK144, FSK441, JTMS, JT6M, ISCAT) gaat de antenne naar de gekozen HOT, berekend zoals in MSHV en NBMODES: AMS-tabel, 13° tot 1000 km, 11° bij 1250 km, 10° vanaf 1500 km; A = links van het directe pad, B = rechts. Geldt ook als meteor scatter hierboven uit staat
 diretto	direct
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizon {0}° op {1}° (obstakel op {2} km)
+attenzione	let op
+il punto caldo scelto	de gekozen hot spot
+quello dall'altro lato	die aan de andere kant
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} afgeschermd door het terrein (horizon {1}°, hot spot op {2}°); {3} vrij (horizon {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} en {1} afgeschermd door het terrein (horizon {2}° en {3}°, hot spot op {4}°)
+Calcola prima l'orizzonte dal terreno	Bereken eerst de terreinhorizon
+terreno, orizzonte fino a {0}°	terrein, horizon tot {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Geen stuk met de horizon boven {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sectoren voorgesteld in het vak verboden sectoren: controleer ze, verwijder wat je niet wilt en sla op. Ze worden pas bindend als je ze opslaat.
+Proponi settori dal terreno	Sectoren uit het terrein voorstellen
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Zet de stukken waar het terrein de drempel overschrijdt in het vak verboden sectoren; jij beslist welke blijven
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Op de kaart en de rozen: groene band waar de horizon open is, oranje bij de drempel, rood waar hij dicht is; rood streepje bij de aanslag en oranje boog op de overlap. Het model ziet het terrein, geen gebouwen en bomen dichtbij.

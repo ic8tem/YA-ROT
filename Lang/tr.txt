@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT hesabı (yukarıdaki ayarlar)
 Con MSHV e NBMODES	MSHV ve NBMODES ile
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Meteor scatter modlarında (MSK144, FSK441, JTMS, JT6M, ISCAT) anten, MSHV ve NBMODES'teki gibi hesaplanan seçili HOT'a döner: AMS tablosu, 1000 km'ye kadar 13°, 1250 km'de 11°, 1500 km'den itibaren 10°; A = doğrudan yolun solu, B = sağı. Yukarıda meteor scatter kapalıyken de geçerlidir
 diretto	doğrudan
+orizzonte {0}° a {1}° (ostacolo a {2} km)	ufuk {0}°, {1}° yönünde (engel {2} km'de)
+attenzione	dikkat
+il punto caldo scelto	seçilen sıcak nokta
+quello dall'altro lato	diğer taraftaki
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} arazi tarafından kapalı (ufuk {1}°, sıcak nokta {2}°); {3} açık (ufuk {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} ve {1} arazi tarafından kapalı (ufuk {2}° ve {3}°, sıcak nokta {4}°)
+Calcola prima l'orizzonte dal terreno	Önce arazi ufkunu hesapla
+terreno, orizzonte fino a {0}°	arazi, ufuk {0}°'ye kadar
+Nessun tratto con l'orizzonte oltre {0}°	Ufku {0}° üzerinde olan bölüm yok
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Yasak sektörler kutusuna {0} sektör önerildi: kontrol et, istemediklerini sil ve kaydet. Yalnızca kaydedersen bağlayıcı olur.
+Proponi settori dal terreno	Araziden sektör öner
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Arazinin eşiği aştığı bölümleri yasak sektörler kutusuna koyar; hangilerinin kalacağına sen karar verirsin
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Harita ve güllerde: ufkun açık olduğu yerde yeşil, eşiğe yakın turuncu, kapalı olduğu yerde kırmızı bant; durdurucuda kırmızı çizgi ve bindirmede turuncu yay. Model araziyi görür, yakındaki binaları ve ağaçları görmez.

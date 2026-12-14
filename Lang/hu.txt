@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT számítása (fenti beállít�
 Con MSHV e NBMODES	MSHV-vel és NBMODES-szal
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Meteor scatter üzemmódokban (MSK144, FSK441, JTMS, JT6M, ISCAT) az antenna a választott HOT-ra fordul, ahogy az MSHV és az NBMODES számolja: AMS-táblázat, 13° 1000 km-ig, 11° 1250 km-nél, 10° 1500 km-től; A = a közvetlen úttól balra, B = jobbra. Kikapcsolt meteor scatter mellett is érvényes
 diretto	közvetlen
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizont {0}° {1}°-nál (akadály {2} km-re)
+attenzione	figyelem
+il punto caldo scelto	a választott forró pont
+quello dall'altro lato	a másik oldali
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} a terep takarja (horizont {1}°, forró pont {2}°-on); {3} szabad (horizont {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} és {1} a terep takarja (horizont {2}° és {3}°, forró pont {4}°-on)
+Calcola prima l'orizzonte dal terreno	Előbb számold ki a terep horizontját
+terreno, orizzonte fino a {0}°	terep, horizont {0}°-ig
+Nessun tratto con l'orizzonte oltre {0}°	Nincs szakasz {0}° fölötti horizonttal
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} szektor javasolva a tiltott szektorok mezőjében: nézd át, töröld, amit nem akarsz, és mentsd. Csak mentés után kötelezőek.
+Proponi settori dal terreno	Szektorok javaslata a terepből
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	A tiltott szektorok mezőjébe írja azokat a szakaszokat, ahol a terep a küszöb fölött van; te döntöd el, melyik marad
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	A térképen és a rózsákon: zöld sáv, ahol nyitott a horizont, narancs a küszöb közelében, piros, ahol zárt; piros vonás a végállásnál és narancs ív az átfedésen. A modell a terepet látja, a közeli épületeket és fákat nem.

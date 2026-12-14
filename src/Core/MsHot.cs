@@ -71,6 +71,10 @@ namespace YaRot
         public static double Height(MsSettings s) =>
             s.HeightFromCollm && CollmHeight.ModeKm.HasValue && (DateTime.UtcNow - CollmHeight.Updated).TotalHours < 3 ? CollmHeight.ModeKm.Value : Math.Clamp(s.HeightKm, 70, 120);
 
+        /// <summary>1.0.1: elevazione verso il punto caldo con scostamento δ (HOT A/B di MSHV e NBMODES), alla quota delle scie.</summary>
+        public static double ProgramHotElevation(double km, double delta, MsSettings s) =>
+            Geometric(km, km / 2 * Math.Tan(delta * Math.PI / 180), Height(s)).El;
+
         static (double El, double Off) Geometric(double km, double sideKm, double H)
         {
             const double R = 6371;   // raggio terrestre (km)

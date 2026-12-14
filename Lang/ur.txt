@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT کا حساب (اوپر کی �
 Con MSHV e NBMODES	MSHV اور NBMODES کے ساتھ
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	meteor scatter موڈز (MSK144, FSK441, JTMS, JT6M, ISCAT) میں اینٹینا منتخب HOT کی طرف جاتا ہے، جیسا MSHV اور NBMODES میں حساب ہوتا ہے: AMS جدول، 1000 کلومیٹر تک 13°، 1250 پر 11°، 1500 سے 10°؛ A = براہِ راست راستے کے بائیں، B = دائیں۔ اوپر meteor scatter بند ہو تب بھی چلتا ہے
 diretto	براہِ راست
+orizzonte {0}° a {1}° (ostacolo a {2} km)	افق {0}° پر {1}° (رکاوٹ {2} کلومیٹر پر)
+attenzione	توجہ
+il punto caldo scelto	منتخب گرم مقام
+quello dall'altro lato	دوسری طرف والا
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} زمین سے ڈھکا (افق {1}°، گرم مقام {2}° پر)؛ {3} کھلا (افق {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} اور {1} زمین سے ڈھکے (افق {2}° اور {3}°، گرم مقام {4}° پر)
+Calcola prima l'orizzonte dal terreno	پہلے زمین کا افق نکالیں
+terreno, orizzonte fino a {0}°	زمین، افق {0}° تک
+Nessun tratto con l'orizzonte oltre {0}°	کوئی حصہ ایسا نہیں جہاں افق {0}° سے اوپر ہو
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	ممنوعہ سیکٹرز کے خانے میں {0} سیکٹر تجویز کیے گئے: انہیں دیکھیں، ناپسند ہٹائیں اور محفوظ کریں۔ محفوظ کرنے پر ہی لازمی ہوں گے۔
+Proponi settori dal terreno	زمین سے سیکٹر تجویز کریں
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	جہاں زمین حد سے اوپر ہو وہ حصے ممنوعہ سیکٹرز کے خانے میں ڈالتا ہے؛ کون سے رہیں یہ آپ طے کرتے ہیں
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	نقشے اور گلابوں پر: جہاں افق کھلا ہو سبز پٹی، حد کے قریب نارنجی، بند ہو تو سرخ؛ اسٹاپ پر سرخ لکیر اور اوورلیپ پر نارنجی قوس۔ ماڈل زمین دیکھتا ہے، قریبی عمارتیں اور درخت نہیں۔

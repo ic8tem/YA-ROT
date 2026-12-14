@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Calculul YA-ROT (setările de mai sus
 Con MSHV e NBMODES	Cu MSHV și NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	În modurile meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) antena merge pe HOT-ul ales, calculat ca în MSHV și NBMODES: tabelul AMS, 13° până la 1000 km, 11° la 1250 km, 10° de la 1500 km; A = la stânga traseului direct, B = la dreapta. Merge și cu meteor scatter oprit mai sus
 diretto	direct
+orizzonte {0}° a {1}° (ostacolo a {2} km)	orizont {0}° la {1}° (obstacol la {2} km)
+attenzione	atenție
+il punto caldo scelto	punctul fierbinte ales
+quello dall'altro lato	cel de pe partea cealaltă
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} acoperit de teren (orizont {1}°, punct fierbinte la {2}°); {3} liber (orizont {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} și {1} acoperite de teren (orizont {2}° și {3}°, punct fierbinte la {4}°)
+Calcola prima l'orizzonte dal terreno	Calculează mai întâi orizontul terenului
+terreno, orizzonte fino a {0}°	teren, orizont până la {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Niciun tronson cu orizontul peste {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sectoare propuse în caseta sectoarelor interzise: verifică-le, scoate-le pe cele nedorite și salvează. Devin obligatorii doar dacă le salvezi.
+Proponi settori dal terreno	Propune sectoare din teren
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Pune în caseta sectoarelor interzise tronsoanele unde terenul depășește pragul; tu decizi pe care le păstrezi
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Pe hartă și pe roze: bandă verde unde orizontul e deschis, portocalie lângă prag, roșie unde e închis; liniuță roșie la opritor și arc portocaliu pe suprapunere. Modelul vede terenul, nu clădirile și copacii din apropiere.

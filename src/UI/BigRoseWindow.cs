@@ -54,6 +54,7 @@ namespace YaRot
             var az = M.AntennaAz;
             _az.Text = az.HasValue ? $"{az.Value:0}°" : "---°";
             _dial.Heading = r.GeoAz; _dial.TargetAz = M.CommandedAntennaAz; _dial.Overlap = r.InOverlap;
+            _dial.Hz = M.Hz; (var stopAz, _dial.OverlapSpan) = r.StopAndOverlap; _dial.StopAz = r.Connected ? stopAz : null;
             _dial.InvalidateVisual();
             var lines = new List<string>();
             if (M.CommandedAntennaAz.HasValue) lines.Add("→ " + $"{M.CommandedAntennaAz.Value:0}°" + (r.Eta.HasValue ? "  ·  " + L.F("arrivo tra {0} s", r.Eta.Value.ToString("0")) : ""));

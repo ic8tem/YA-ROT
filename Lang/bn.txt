@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT-এর হিসাব (উপ
 Con MSHV e NBMODES	MSHV ও NBMODES-এর সাথে
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	meteor scatter মোডে (MSK144, FSK441, JTMS, JT6M, ISCAT) অ্যান্টেনা বাছাই করা HOT-এ যায়, MSHV ও NBMODES-এর মতো হিসাবে: AMS সারণি, 1000 কিমি পর্যন্ত 13°, 1250 কিমিতে 11°, 1500 কিমি থেকে 10°; A = সরাসরি পথের বাঁয়ে, B = ডানে। উপরে meteor scatter বন্ধ থাকলেও কাজ করে
 diretto	সরাসরি
+orizzonte {0}° a {1}° (ostacolo a {2} km)	দিগন্ত {0}° {1}°-এ (বাধা {2} কিমি দূরে)
+attenzione	সতর্কতা
+il punto caldo scelto	বাছাই করা উষ্ণ বিন্দু
+quello dall'altro lato	অন্য পাশেরটি
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} ভূখণ্ডে ঢাকা (দিগন্ত {1}°, উষ্ণ বিন্দু {2}°-এ); {3} খোলা (দিগন্ত {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} ও {1} ভূখণ্ডে ঢাকা (দিগন্ত {2}° ও {3}°, উষ্ণ বিন্দু {4}°-এ)
+Calcola prima l'orizzonte dal terreno	আগে ভূখণ্ডের দিগন্ত হিসাব করুন
+terreno, orizzonte fino a {0}°	ভূখণ্ড, দিগন্ত {0}° পর্যন্ত
+Nessun tratto con l'orizzonte oltre {0}°	এমন কোনো অংশ নেই যেখানে দিগন্ত {0}°-এর উপরে
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	নিষিদ্ধ সেক্টরের ঘরে {0}টি সেক্টর প্রস্তাব করা হয়েছে: দেখে নিন, অপ্রয়োজনীয়গুলো সরান ও সংরক্ষণ করুন। সংরক্ষণ করলেই কেবল বাধ্যতামূলক হবে।
+Proponi settori dal terreno	ভূখণ্ড থেকে সেক্টর প্রস্তাব
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	যেখানে ভূখণ্ড সীমা ছাড়ায় সেই অংশগুলো নিষিদ্ধ সেক্টরের ঘরে বসায়; কোনগুলো থাকবে আপনি ঠিক করেন
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	মানচিত্র ও গোলাপে: দিগন্ত খোলা হলে সবুজ পট্টি, সীমার কাছে কমলা, বন্ধ হলে লাল; স্টপে লাল দাগ ও ওভারল্যাপে কমলা বৃত্তচাপ। মডেল ভূখণ্ড দেখে, কাছের ভবন ও গাছ নয়।

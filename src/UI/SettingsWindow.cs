@@ -644,9 +644,24 @@ namespace YaRot
                 catch (Exception ex) { hzInfo.Text = "Orizzonte non calcolato: " + ex.Message; }
                 calc.IsEnabled = true;
             }, true);
+            // 1.0.1: proposta di settori dove il terreno chiude l'orizzonte; vanno nella casella dei settori vietati solo
+            // se l'utente la chiede, e diventano vincolanti solo se lui li lascia e salva
+            var propose = U.Pill("Proponi settori dal terreno", () =>
+            {
+                var h = Horizon ?? hz;
+                if (h == null || !h.Valid) { hzInfo.Text = L.T("Calcola prima l'orizzonte dal terreno"); return; }
+                double t = D(thr, 1);
+                var runs = h.ClosedRuns(t);
+                var have = (secText.Text ?? "").Split('\n').Select(x => x.Trim()).ToHashSet();
+                var add = runs.Select(r => $"{N(r.From)}-{N(r.To)} {L.F("terreno, orizzonte fino a {0}°", U.F(r.MaxEl, "0.0"))}").Where(x => !have.Contains(x)).ToList();
+                if (add.Count > 0) secText.Text = ((secText.Text ?? "").TrimEnd() + "\n" + string.Join("\n", add)).Trim();
+                hzInfo.Text = runs.Count == 0 ? L.F("Nessun tratto con l'orizzonte oltre {0}°", U.F(t, "0.#"))
+                    : L.F("Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.", add.Count);
+            }, false, null, "Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere");
             sp.Children.Add(U.Card("Orizzonte dal terreno (facoltativo, solo informativo)",
                 U.Lbl("Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.", 11.5, false, Pal.Muted),
-                U.Field("Chiuso oltre (° di elevazione)", thr), showHz, U.Row(calc), hzInfo));
+                U.Field("Chiuso oltre (° di elevazione)", thr), showHz, U.Row(calc, propose), hzInfo,
+                U.Lbl("Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.", 11.5, false, Pal.Muted)));
 
             _save.Add(() =>
             {

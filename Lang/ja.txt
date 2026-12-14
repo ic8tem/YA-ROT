@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT の計算（上の設定）
 Con MSHV e NBMODES	MSHV と NBMODES では
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	メテオスキャッターのモード (MSK144, FSK441, JTMS, JT6M, ISCAT) では、MSHV や NBMODES と同じ計算で選んだ HOT にアンテナを向けます：AMS 表、1000 km まで 13°、1250 km で 11°、1500 km から 10°。A = 直接経路の左、B = 右。上でメテオスキャッターをオフにしていても有効
 diretto	直接
+orizzonte {0}° a {1}° (ostacolo a {2} km)	地平線 {0}°（方位 {1}°、障害物まで {2} km）
+attenzione	注意
+il punto caldo scelto	選んだホットスポット
+quello dall'altro lato	反対側のホットスポット
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} は地形に隠れています（地平線 {1}°、ホットスポット {2}°）。{3} は開けています（地平線 {4}°）
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} と {1} は地形に隠れています（地平線 {2}° と {3}°、ホットスポット {4}°）
+Calcola prima l'orizzonte dal terreno	先に地形の地平線を計算してください
+terreno, orizzonte fino a {0}°	地形、地平線は最大 {0}°
+Nessun tratto con l'orizzonte oltre {0}°	地平線が {0}° を超える区間はありません
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	禁止セクターの欄に {0} 個のセクターを提案しました。確認して不要なものを消してから保存してください。保存したときだけ有効になります。
+Proponi settori dal terreno	地形からセクターを提案
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	地形がしきい値を超える区間を禁止セクターの欄に入れます。残すものはあなたが決めます
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	マップとローズ：地平線が開けている所は緑、しきい値付近はオレンジ、ふさがっている所は赤の帯。ストッパーに赤い線、オーバーラップにオレンジの弧。モデルは地形だけを見ており、近くの建物や木は見えません。

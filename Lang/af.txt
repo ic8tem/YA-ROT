@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT se berekening (instellings hie
 Con MSHV e NBMODES	Met MSHV en NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	In die meteor scatter-modusse (MSK144, FSK441, JTMS, JT6M, ISCAT) draai die antenna na die gekose HOT, bereken soos in MSHV en NBMODES: AMS-tabel, 13° tot 1000 km, 11° by 1250 km, 10° vanaf 1500 km; A = links van die direkte pad, B = regs. Geld ook met meteor scatter hierbo af
 diretto	direk
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horison {0}° by {1}° (hindernis op {2} km)
+attenzione	let op
+il punto caldo scelto	die gekose warm kol
+quello dall'altro lato	die een aan die ander kant
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} deur die terrein bedek (horison {1}°, warm kol op {2}°); {3} oop (horison {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} en {1} deur die terrein bedek (horison {2}° en {3}°, warm kol op {4}°)
+Calcola prima l'orizzonte dal terreno	Bereken eers die terreinhorison
+terreno, orizzonte fino a {0}°	terrein, horison tot {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Geen stuk met die horison bo {0}° nie
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sektore voorgestel in die blok vir verbode sektore: gaan hulle na, verwyder dié wat jy nie wil hê nie en stoor. Hulle word eers bindend as jy hulle stoor.
+Proponi settori dal terreno	Stel sektore uit die terrein voor
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Plaas die stukke waar die terrein die drempel oorskry in die blok vir verbode sektore; jy besluit watter bly
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Op die kaart en rose: groen band waar die horison oop is, oranje naby die drempel, rooi waar dit toe is; rooi streep by die stop en oranje boog op die oorvleueling. Die model sien die terrein, nie geboue en bome naby nie.

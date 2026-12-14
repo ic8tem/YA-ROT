@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Útreikningur YA-ROT (stillingarnar a
 Con MSHV e NBMODES	Með MSHV og NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Í meteor scatter-háttum (MSK144, FSK441, JTMS, JT6M, ISCAT) snýr loftnetið að völdum HOT, reiknuðum eins og í MSHV og NBMODES: AMS-tafla, 13° upp að 1000 km, 11° við 1250 km, 10° frá 1500 km; A = vinstra megin við beinu leiðina, B = hægra megin. Gildir líka þótt meteor scatter sé slökkt að ofan
 diretto	beint
+orizzonte {0}° a {1}° (ostacolo a {2} km)	sjóndeildarhringur {0}° við {1}° (hindrun í {2} km)
+attenzione	athugið
+il punto caldo scelto	valinn heitur blettur
+quello dall'altro lato	sá hinum megin
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} hulinn af landslagi (sjóndeildarhringur {1}°, heitur blettur í {2}°); {3} opinn (sjóndeildarhringur {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} og {1} huldir af landslagi (sjóndeildarhringur {2}° og {3}°, heitur blettur í {4}°)
+Calcola prima l'orizzonte dal terreno	Reiknaðu fyrst sjóndeildarhring landslagsins
+terreno, orizzonte fino a {0}°	landslag, sjóndeildarhringur upp í {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Enginn kafli með sjóndeildarhring yfir {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} svæði lögð til í reit bannaðra svæða: athugaðu þau, fjarlægðu þau sem þú vilt ekki og vistaðu. Þau verða aðeins bindandi ef þú vistar þau.
+Proponi settori dal terreno	Leggja til svæði út frá landslagi
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Setur kaflana þar sem landslag fer yfir þröskuldinn í reit bannaðra svæða; þú ákveður hvað verður eftir
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Á kortinu og rósunum: grænt band þar sem sjóndeildarhringurinn er opinn, appelsínugult nálægt þröskuldi, rautt þar sem hann er lokaður; rautt strik við endastopp og appelsínugulur bogi á skörun. Líkanið sér landslagið, ekki nálægar byggingar og tré.

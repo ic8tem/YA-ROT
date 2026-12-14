@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	חישוב של YA-ROT (ההגדרו�
 Con MSHV e NBMODES	עם MSHV ו-NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	באופני meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) האנטנה מכוונת ל-HOT שנבחר, מחושב כמו ב-MSHV וב-NBMODES: טבלת AMS,‏ 13° עד 1000 ק"מ, 11° ב-1250 ק"מ, 10° מ-1500 ק"מ; A = משמאל לנתיב הישיר, B = מימין. פועל גם כש-meteor scatter כבוי למעלה
 diretto	ישיר
+orizzonte {0}° a {1}° (ostacolo a {2} km)	אופק {0}° ב-{1}° (מכשול במרחק {2} ק"מ)
+attenzione	שים לב
+il punto caldo scelto	הנקודה החמה שנבחרה
+quello dall'altro lato	זו שבצד השני
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} מוסתר על ידי השטח (אופק {1}°, נקודה חמה ב-{2}°); {3} פנוי (אופק {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} ו-{1} מוסתרים על ידי השטח (אופק {2}° ו-{3}°, נקודה חמה ב-{4}°)
+Calcola prima l'orizzonte dal terreno	חשב קודם את אופק השטח
+terreno, orizzonte fino a {0}°	שטח, אופק עד {0}°
+Nessun tratto con l'orizzonte oltre {0}°	אין קטע שבו האופק מעל {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	הוצעו {0} גזרות בתיבת הגזרות האסורות: בדוק אותן, הסר את מה שאינך רוצה ושמור. הן מחייבות רק אם תשמור אותן.
+Proponi settori dal terreno	הצע גזרות לפי השטח
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	מכניס לתיבת הגזרות האסורות את הקטעים שבהם השטח עובר את הסף; אתה מחליט מה נשאר
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	במפה ובוורדים: פס ירוק היכן שהאופק פתוח, כתום ליד הסף, אדום היכן שהוא סגור; קו אדום בעוצר וקשת כתומה על החפיפה. המודל רואה את השטח, לא בניינים ועצים קרובים.

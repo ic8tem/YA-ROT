@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Розрахунок YA-ROT (нала
 Con MSHV e NBMODES	З MSHV і NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	У режимах meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) антена наводиться на вибраний HOT, як у MSHV і NBMODES: таблиця AMS, 13° до 1000 км, 11° на 1250 км, 10° від 1500 км; A = ліворуч від прямої траси, B = праворуч. Працює і з вимкненим meteor scatter вище
 diretto	прямо
+orizzonte {0}° a {1}° (ostacolo a {2} km)	горизонт {0}° на {1}° (перешкода за {2} км)
+attenzione	увага
+il punto caldo scelto	вибрана гаряча точка
+quello dall'altro lato	та, що з іншого боку
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} закрита рельєфом (горизонт {1}°, гаряча точка на {2}°); {3} вільна (горизонт {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} і {1} закриті рельєфом (горизонт {2}° і {3}°, гаряча точка на {4}°)
+Calcola prima l'orizzonte dal terreno	Спершу обчисліть горизонт за рельєфом
+terreno, orizzonte fino a {0}°	рельєф, горизонт до {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Немає ділянок з горизонтом вище {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Запропоновано {0} секторів у полі заборонених секторів: перевірте їх, вилучіть зайві й збережіть. Обов'язковими вони стануть лише після збереження.
+Proponi settori dal terreno	Запропонувати сектори за рельєфом
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Вносить у поле заборонених секторів ділянки, де рельєф вищий за поріг; ви вирішуєте, які залишити
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	На мапі та розах: зелена смуга де горизонт відкритий, помаранчева біля порогу, червона де закритий; червона риска біля упору й помаранчева дуга на перекритті. Модель бачить рельєф, а не близькі будівлі й дерева.

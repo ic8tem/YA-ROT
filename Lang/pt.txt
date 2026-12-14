@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Cálculo do YA-ROT (definições acim
 Con MSHV e NBMODES	Com MSHV e NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Nos modos meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) a antena vai para o HOT escolhido, calculado como no MSHV e no NBMODES: tabela AMS, 13° até 1000 km, 11° a 1250 km, 10° a partir de 1500 km; A = à esquerda do percurso direto, B = à direita. Vale também com o meteor scatter desligado acima
 diretto	direto
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizonte {0}° a {1}° (obstáculo a {2} km)
+attenzione	atenção
+il punto caldo scelto	o ponto quente escolhido
+quello dall'altro lato	o do outro lado
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} tapado pelo terreno (horizonte {1}°, ponto quente a {2}°); {3} livre (horizonte {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} e {1} tapados pelo terreno (horizonte {2}° e {3}°, ponto quente a {4}°)
+Calcola prima l'orizzonte dal terreno	Calcula primeiro o horizonte do terreno
+terreno, orizzonte fino a {0}°	terreno, horizonte até {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Nenhum troço com o horizonte acima de {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} setores propostos na caixa dos setores proibidos: verifica-os, tira os que não queres e guarda. Só se tornam vinculativos se os guardares.
+Proponi settori dal terreno	Propor setores do terreno
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Põe na caixa dos setores proibidos os troços onde o terreno ultrapassa o limiar; és tu que decides quais manter
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	No mapa e nas rosas: faixa verde onde o horizonte está aberto, laranja perto do limiar, vermelha onde está fechado; traço vermelho no batente e arco laranja na sobreposição. O modelo vê o terreno, não edifícios nem árvores próximos.

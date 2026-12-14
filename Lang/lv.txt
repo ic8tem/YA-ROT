@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT aprēķins (iestatījumi augst
 Con MSHV e NBMODES	Ar MSHV un NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Meteor scatter režīmos (MSK144, FSK441, JTMS, JT6M, ISCAT) antena vēršas uz izvēlēto HOT, kā MSHV un NBMODES: AMS tabula, 13° līdz 1000 km, 11° pie 1250 km, 10° no 1500 km; A = pa kreisi no tiešā ceļa, B = pa labi. Darbojas arī ar izslēgtu meteor scatter augstāk
 diretto	tiešais
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizonts {0}° pie {1}° (šķērslis {2} km attālumā)
+attenzione	uzmanību
+il punto caldo scelto	izvēlētais karstais punkts
+quello dall'altro lato	tas otrā pusē
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} aizsegts ar reljefu (horizonts {1}°, karstais punkts {2}°); {3} brīvs (horizonts {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} un {1} aizsegti ar reljefu (horizonts {2}° un {3}°, karstais punkts {4}°)
+Calcola prima l'orizzonte dal terreno	Vispirms aprēķini reljefa horizontu
+terreno, orizzonte fino a {0}°	reljefs, horizonts līdz {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Nav posma ar horizontu virs {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Aizliegto sektoru laukā ieteikti {0} sektori: pārbaudi tos, noņem nevajadzīgos un saglabā. Saistoši tie kļūst tikai pēc saglabāšanas.
+Proponi settori dal terreno	Ieteikt sektorus no reljefa
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Ieliek aizliegto sektoru laukā posmus, kur reljefs pārsniedz slieksni; tu izlem, kurus paturēt
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Kartē un rozēs: zaļa josla, kur horizonts atvērts, oranža pie sliekšņa, sarkana, kur slēgts; sarkana svītra pie atdures un oranžs loks uz pārklāšanās. Modelis redz reljefu, nevis tuvas ēkas un kokus.

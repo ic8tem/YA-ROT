@@ -667,3 +667,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)
 Con MSHV e NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra
 diretto
+orizzonte {0}° a {1}° (ostacolo a {2} km)
+attenzione
+il punto caldo scelto
+quello dall'altro lato
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)
+Calcola prima l'orizzonte dal terreno
+terreno, orizzonte fino a {0}°
+Nessun tratto con l'orizzonte oltre {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.
+Proponi settori dal terreno
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.

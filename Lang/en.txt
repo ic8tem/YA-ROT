@@ -684,3 +684,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT calculation (settings above)
 Con MSHV e NBMODES	With MSHV and NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	In meteor scatter modes (MSK144, FSK441, JTMS, JT6M, ISCAT) the antenna goes to the chosen HOT, calculated as in MSHV and NBMODES: AMS table, 13° up to 1000 km, 11° at 1250 km, 10° from 1500 km; A = left of the direct path, B = right. Works even with meteor scatter off above
 diretto	direct
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizon {0}° at {1}° (obstacle at {2} km)
+attenzione	warning
+il punto caldo scelto	the chosen hot spot
+quello dall'altro lato	the one on the other side
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} blocked by terrain (horizon {1}°, hot spot at {2}°); {3} clear (horizon {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} and {1} blocked by terrain (horizon {2}° and {3}°, hot spot at {4}°)
+Calcola prima l'orizzonte dal terreno	Calculate the terrain horizon first
+terreno, orizzonte fino a {0}°	terrain, horizon up to {0}°
+Nessun tratto con l'orizzonte oltre {0}°	No stretch with the horizon above {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sectors proposed in the forbidden sectors box: check them, remove the ones you don't want and save. They only become binding if you save them.
+Proponi settori dal terreno	Propose sectors from terrain
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Puts the stretches where terrain exceeds the threshold into the forbidden sectors box; you decide which to keep
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	On the map and the roses: green band where the horizon is open, orange near the threshold, red where it is closed; red tick at the end stop and orange arc on the overlap. The model sees the terrain, not nearby buildings and trees.

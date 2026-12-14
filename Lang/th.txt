@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	การคำนวณของ YA-
 Con MSHV e NBMODES	กับ MSHV และ NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	ในโหมด meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) สายอากาศจะชี้ไปที่ HOT ที่เลือก คำนวณแบบเดียวกับ MSHV และ NBMODES: ตาราง AMS 13° ถึง 1000 กม. 11° ที่ 1250 กม. 10° ตั้งแต่ 1500 กม.; A = ด้านซ้ายของเส้นทางตรง B = ด้านขวา ใช้ได้แม้ปิด meteor scatter ด้านบน
 diretto	ตรง
+orizzonte {0}° a {1}° (ostacolo a {2} km)	ขอบฟ้า {0}° ที่ {1}° (สิ่งกีดขวางห่าง {2} กม.)
+attenzione	ข้อควรระวัง
+il punto caldo scelto	จุดร้อนที่เลือก
+quello dall'altro lato	จุดที่อยู่อีกด้าน
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} ถูกภูมิประเทศบัง (ขอบฟ้า {1}° จุดร้อนที่ {2}°); {3} โล่ง (ขอบฟ้า {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} และ {1} ถูกภูมิประเทศบัง (ขอบฟ้า {2}° และ {3}° จุดร้อนที่ {4}°)
+Calcola prima l'orizzonte dal terreno	คำนวณขอบฟ้าจากภูมิประเทศก่อน
+terreno, orizzonte fino a {0}°	ภูมิประเทศ ขอบฟ้าสูงสุด {0}°
+Nessun tratto con l'orizzonte oltre {0}°	ไม่มีช่วงที่ขอบฟ้าสูงกว่า {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	เสนอ {0} เซกเตอร์ในช่องเซกเตอร์ต้องห้าม: ตรวจดู ลบที่ไม่ต้องการ แล้วบันทึก จะมีผลบังคับเมื่อบันทึกเท่านั้น
+Proponi settori dal terreno	เสนอเซกเตอร์จากภูมิประเทศ
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	ใส่ช่วงที่ภูมิประเทศสูงเกินเกณฑ์ลงในช่องเซกเตอร์ต้องห้าม คุณเป็นผู้เลือกว่าจะเก็บช่วงไหน
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	บนแผนที่และกุหลาบ: แถบเขียวที่ขอบฟ้าเปิด ส้มใกล้เกณฑ์ แดงที่ถูกบัง ขีดแดงที่จุดหยุดและส่วนโค้งสีส้มที่โอเวอร์แลป แบบจำลองเห็นภูมิประเทศ ไม่เห็นอาคารและต้นไม้ใกล้ๆ

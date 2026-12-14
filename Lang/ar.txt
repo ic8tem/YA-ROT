@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	حساب YA-ROT (الإعدادات �
 Con MSHV e NBMODES	مع MSHV وNBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	في أنماط انتثار الشهب (MSK144, FSK441, JTMS, JT6M, ISCAT) يتجه الهوائي إلى HOT المختار، محسوبًا كما في MSHV وNBMODES: جدول AMS، ‏13° حتى 1000 كم، 11° عند 1250 كم، 10° من 1500 كم؛ A = يسار المسار المباشر، B = يمينه. يعمل حتى مع إيقاف انتثار الشهب أعلاه
 diretto	مباشر
+orizzonte {0}° a {1}° (ostacolo a {2} km)	الأفق {0}° عند {1}° (عائق على {2} كم)
+attenzione	تنبيه
+il punto caldo scelto	البقعة الساخنة المختارة
+quello dall'altro lato	التي في الجهة الأخرى
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} مغطاة بالتضاريس (الأفق {1}°، البقعة الساخنة عند {2}°)؛ {3} مفتوحة (الأفق {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} و{1} مغطاتان بالتضاريس (الأفق {2}° و{3}°، البقعة الساخنة عند {4}°)
+Calcola prima l'orizzonte dal terreno	احسب أفق التضاريس أولًا
+terreno, orizzonte fino a {0}°	تضاريس، الأفق حتى {0}°
+Nessun tratto con l'orizzonte oltre {0}°	لا يوجد مقطع يتجاوز فيه الأفق {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	اقتُرح {0} قطاع في خانة القطاعات المحظورة: راجعها واحذف ما لا تريده واحفظ. لا تصبح ملزمة إلا إذا حفظتها.
+Proponi settori dal terreno	اقتراح قطاعات من التضاريس
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	يضع في خانة القطاعات المحظورة المقاطع التي تتجاوز فيها التضاريس العتبة؛ أنت تقرر ما يبقى
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	على الخريطة والورود: شريط أخضر حيث الأفق مفتوح، برتقالي قرب العتبة، أحمر حيث هو مغلق؛ خط أحمر عند المصدّ وقوس برتقالي على التداخل. النموذج يرى التضاريس لا المباني والأشجار القريبة.

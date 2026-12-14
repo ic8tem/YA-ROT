@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Perhitungan YA-ROT (pengaturan di ata
 Con MSHV e NBMODES	Dengan MSHV dan NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Dalam mode meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) antena diarahkan ke HOT yang dipilih, dihitung seperti di MSHV dan NBMODES: tabel AMS, 13° hingga 1000 km, 11° pada 1250 km, 10° mulai 1500 km; A = kiri jalur langsung, B = kanan. Berlaku juga saat meteor scatter di atas mati
 diretto	langsung
+orizzonte {0}° a {1}° (ostacolo a {2} km)	cakrawala {0}° pada {1}° (rintangan pada {2} km)
+attenzione	perhatian
+il punto caldo scelto	titik panas yang dipilih
+quello dall'altro lato	yang di sisi lain
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} tertutup medan (cakrawala {1}°, titik panas pada {2}°); {3} terbuka (cakrawala {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} dan {1} tertutup medan (cakrawala {2}° dan {3}°, titik panas pada {4}°)
+Calcola prima l'orizzonte dal terreno	Hitung dulu cakrawala medan
+terreno, orizzonte fino a {0}°	medan, cakrawala hingga {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Tidak ada bagian dengan cakrawala di atas {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} sektor diusulkan di kotak sektor terlarang: periksa, hapus yang tidak diinginkan, lalu simpan. Baru mengikat jika Anda menyimpannya.
+Proponi settori dal terreno	Usulkan sektor dari medan
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Menaruh bagian yang medannya melewati ambang ke kotak sektor terlarang; Anda yang memutuskan mana yang tetap
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Di peta dan mawar: pita hijau saat cakrawala terbuka, oranye dekat ambang, merah saat tertutup; garis merah di stop dan busur oranye pada overlap. Model melihat medan, bukan bangunan dan pohon di dekatnya.

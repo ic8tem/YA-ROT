@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Расчёт YA-ROT (настройк
 Con MSHV e NBMODES	С MSHV и NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	В режимах meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) антенна наводится на выбранный HOT, как в MSHV и NBMODES: таблица AMS, 13° до 1000 км, 11° на 1250 км, 10° от 1500 км; A = слева от прямой трассы, B = справа. Работает и при выключенном meteor scatter выше
 diretto	прямо
+orizzonte {0}° a {1}° (ostacolo a {2} km)	горизонт {0}° на {1}° (препятствие в {2} км)
+attenzione	внимание
+il punto caldo scelto	выбранная горячая точка
+quello dall'altro lato	та, что с другой стороны
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} закрыта рельефом (горизонт {1}°, горячая точка на {2}°); {3} свободна (горизонт {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} и {1} закрыты рельефом (горизонт {2}° и {3}°, горячая точка на {4}°)
+Calcola prima l'orizzonte dal terreno	Сначала рассчитайте горизонт по рельефу
+terreno, orizzonte fino a {0}°	рельеф, горизонт до {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Нет участков с горизонтом выше {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Предложено {0} секторов в поле запретных секторов: проверьте их, удалите ненужные и сохраните. Обязательными они станут только после сохранения.
+Proponi settori dal terreno	Предложить секторы по рельефу
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Вносит в поле запретных секторов участки, где рельеф выше порога; вы решаете, какие оставить
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	На карте и розах: зелёная полоса где горизонт открыт, оранжевая у порога, красная где закрыт; красная черта у упора и оранжевая дуга на перекрытии. Модель видит рельеф, но не близкие здания и деревья.

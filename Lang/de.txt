@@ -684,3 +684,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Berechnung von YA-ROT (Einstellungen 
 Con MSHV e NBMODES	Mit MSHV und NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	In den Meteor-Scatter-Modi (MSK144, FSK441, JTMS, JT6M, ISCAT) geht die Antenne auf den gewählten HOT, berechnet wie in MSHV und NBMODES: AMS-Tabelle, 13° bis 1000 km, 11° bei 1250 km, 10° ab 1500 km; A = links vom direkten Weg, B = rechts. Gilt auch bei ausgeschaltetem Meteor Scatter oben
 diretto	direkt
+orizzonte {0}° a {1}° (ostacolo a {2} km)	Horizont {0}° bei {1}° (Hindernis in {2} km)
+attenzione	Achtung
+il punto caldo scelto	der gewählte Hot Spot
+quello dall'altro lato	der auf der anderen Seite
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} vom Gelände verdeckt (Horizont {1}°, Hot Spot bei {2}°); {3} frei (Horizont {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} und {1} vom Gelände verdeckt (Horizont {2}° und {3}°, Hot Spot bei {4}°)
+Calcola prima l'orizzonte dal terreno	Zuerst den Geländehorizont berechnen
+terreno, orizzonte fino a {0}°	Gelände, Horizont bis {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Kein Abschnitt mit Horizont über {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} Sektoren im Feld der Sperrsektoren vorgeschlagen: prüfen, unerwünschte entfernen und speichern. Sie werden erst verbindlich, wenn du sie speicherst.
+Proponi settori dal terreno	Sektoren aus dem Gelände vorschlagen
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Trägt die Abschnitte, in denen das Gelände die Schwelle übersteigt, ins Feld der Sperrsektoren ein; du entscheidest, welche bleiben
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Auf Karte und Rosen: grünes Band wo der Horizont frei ist, orange nahe der Schwelle, rot wo er verdeckt ist; roter Strich am Anschlag und orangefarbener Bogen auf der Überlappung. Das Modell sieht das Gelände, nicht nahe Gebäude und Bäume.

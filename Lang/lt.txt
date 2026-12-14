@@ -683,3 +683,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT skaičiavimas (nustatymai auk�
 Con MSHV e NBMODES	Su MSHV ir NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Meteor scatter režimuose (MSK144, FSK441, JTMS, JT6M, ISCAT) antena nukreipiama į pasirinktą HOT, apskaičiuotą kaip MSHV ir NBMODES: AMS lentelė, 13° iki 1000 km, 11° ties 1250 km, 10° nuo 1500 km; A = kairėje nuo tiesioginio kelio, B = dešinėje. Veikia ir išjungus meteor scatter aukščiau
 diretto	tiesioginis
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizontas {0}° ties {1}° (kliūtis už {2} km)
+attenzione	dėmesio
+il punto caldo scelto	pasirinktas karštasis taškas
+quello dall'altro lato	esantis kitoje pusėje
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} uždengtas reljefo (horizontas {1}°, karštasis taškas {2}°); {3} laisvas (horizontas {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} ir {1} uždengti reljefo (horizontas {2}° ir {3}°, karštasis taškas {4}°)
+Calcola prima l'orizzonte dal terreno	Pirmiausia apskaičiuok reljefo horizontą
+terreno, orizzonte fino a {0}°	reljefas, horizontas iki {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Nėra atkarpos su horizontu virš {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Draudžiamų sektorių laukelyje pasiūlyta {0} sektorių: patikrink, pašalink nereikalingus ir įrašyk. Privalomi jie tampa tik įrašius.
+Proponi settori dal terreno	Pasiūlyti sektorius iš reljefo
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Įrašo į draudžiamų sektorių laukelį atkarpas, kur reljefas viršija slenkstį; tu sprendi, kurias palikti
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Žemėlapyje ir rožėse: žalia juosta, kur horizontas atviras, oranžinė prie slenksčio, raudona, kur uždarytas; raudonas brūkšnys ties ribotuvu ir oranžinis lankas ant persidengimo. Modelis mato reljefą, ne artimus pastatus ir medžius.

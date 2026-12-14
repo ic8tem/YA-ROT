@@ -684,3 +684,16 @@ Calcolo di YA-ROT (impostazioni qui sopra)	Calcul de YA-ROT (réglages ci-dessus
 Con MSHV e NBMODES	Avec MSHV et NBMODES
 Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	Dans les modes meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenne va sur le HOT choisi, calculé comme dans MSHV et NBMODES : table AMS, 13° jusqu'à 1000 km, 11° à 1250 km, 10° dès 1500 km ; A = à gauche du trajet direct, B = à droite. Vaut aussi avec le meteor scatter désactivé ci-dessus
 diretto	direct
+orizzonte {0}° a {1}° (ostacolo a {2} km)	horizon {0}° à {1}° (obstacle à {2} km)
+attenzione	attention
+il punto caldo scelto	le point chaud choisi
+quello dall'altro lato	celui de l'autre côté
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0} masqué par le relief (horizon {1}°, point chaud à {2}°) ; {3} dégagé (horizon {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} et {1} masqués par le relief (horizon {2}° et {3}°, point chaud à {4}°)
+Calcola prima l'orizzonte dal terreno	Calcule d'abord l'horizon du relief
+terreno, orizzonte fino a {0}°	relief, horizon jusqu'à {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Aucun tronçon avec l'horizon au-dessus de {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	{0} secteurs proposés dans la case des secteurs interdits : vérifie-les, enlève ceux que tu ne veux pas et enregistre. Ils ne deviennent contraignants que si tu les enregistres.
+Proponi settori dal terreno	Proposer des secteurs d'après le relief
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Met dans la case des secteurs interdits les tronçons où le relief dépasse le seuil ; tu décides lesquels garder
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Sur la carte et les roses : bande verte où l'horizon est dégagé, orange près du seuil, rouge où il est masqué ; trait rouge à la butée et arc orange sur le recouvrement. Le modèle voit le relief, pas les bâtiments ni les arbres proches.
