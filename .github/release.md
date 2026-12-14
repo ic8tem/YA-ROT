@@ -1,6 +1,10 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
-**Novità della 0.7.6**:
+**YA-ROT 1.0** — la prima versione completa: tutto quello che serviva per comandare uno o più rotori dalla stazione, dalla rete e dal telefono, in 37 lingue. La 1.0 raccoglie le novità preparate per la 0.7.6, mai pubblicata da sola.
+
+**Guide in PDF** (nella cartella docs del repository e sul sito): «Raspberry Pi come server dei rotori» e «Interfacce Arduino ed ESP32 per i rotori», con le spiegazioni, i protocolli, la diagnostica e i progetti che le hanno ispirate.
+
+**Novità della 1.0**:
 - **tre viste**: fascia orizzontale + finestra con la mappa, fascia verticale + finestra con la mappa, solo la finestra con la mappa; mappa e fascia si riducono a icona ognuna per conto suo (pulsante «–» della fascia). Chiudendo la mappa con la fascia aperta YA-ROT chiede se chiudere tutto o solo la mappa;
 - **più rotori** (fino a 4): rotori in più su altre porte (seriale, rete TCP, rotctld o libreria Hamlib), ognuno con escursione, overlap, correzione e **scostamento** (180 = direzione opposta). Con «Comanda» si muovono tutti insieme oppure uno solo, così puntano direzioni diverse; lancette colorate sulla mappa; STOP ferma sempre tutti;
 - **collegamento via rete TCP** per tutti i protocolli: ARCO microHAM in LAN, interfacce ESP32/NodeMCU, ser2net, kit Ethernet Prosistel (USR-TCP232-T2, porta 20108);
@@ -14,7 +18,8 @@
 - **velocità automatica GS-232B** (lenta sotto i 20°), velocità misurata e tempo d'arrivo;
 - **rosa grande** a schermo intero, **tema notte** al volo (🌙), **fascia semitrasparente**;
 - **esporta e importa le impostazioni**, **copia da PstRotatorAz.ini** (locatore, preset come memorie, scheda relè KMTronic);
-- **avvio automatico con il sistema operativo** (Windows, Linux, Mac).
+- **avvio automatico con il sistema operativo** (Windows, Linux, Mac);
+- **traduzioni complete** di tutte le voci nuove nelle 37 lingue dell'interfaccia.
 
 **Novità della 0.7.5**:
 - **riduzione a icona**: la striscia (che non ha la cornice di sistema) ha il pulsante «–» che riduce a icona YA-ROT; con la mappa e la striscia a lato le due finestre si riducono e tornano insieme dalla barra delle applicazioni.

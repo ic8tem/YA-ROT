@@ -1,6 +1,6 @@
 # Strisce e moduli
 
-YA-ROT nasce per gli schermi piccoli. Dalla 0.7.6 ci sono **tre viste** (Impostazioni › Viste e moduli, o la prima configurazione):
+YA-ROT nasce per gli schermi piccoli. Dalla 1.0 ci sono **tre viste** (Impostazioni › Viste e moduli, o la prima configurazione):
 - **fascia orizzontale e finestra con la mappa**;
 - **fascia verticale e finestra con la mappa**;
 - **solo la finestra con la mappa** (la fascia si apre comunque con il pulsante **Striscia** o il tasto M).

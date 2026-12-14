@@ -58,10 +58,20 @@ Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno n
 
 Le immagini sono schermate vere, fatte su Linux a ogni modifica.
 
+## Novità della 1.0
+
+- **Più rotori** (fino a 4) su porte diverse, mossi insieme o uno alla volta con «Comanda», ognuno con il suo scostamento e la sua lancetta colorata.
+- **Server per la rete e per il Raspberry**: `YA-ROT --server` senza finestre, un rotctld per rotore, UDP compatibile PstRotator, **pagina web** con mappa e password per il telefono.
+- **Rete TCP per tutti i protocolli** e **libreria Hamlib** (Hamlib 4 di serie, Hamlib 5 facoltativa).
+- **Prosistel secondo il documento ufficiale**: STOP 977/999, lettura e scrittura dei parametri del controllore.
+- **Meteor scatter**: puntamento sul punto caldo (HOT geometrico W8WN con quota dal radar di Collm, o tabella AMS).
+- **Sicurezza** (STOP se il rotore non si muove o gira troppo a lungo), percorso lungo dalla mappa, percorsi a tappe, cronologia, rosa grande, tema notte, tre viste, avvio con il sistema operativo, importazione da PstRotator.
+- Tutte le voci nuove tradotte nelle **37 lingue**. Note complete nella [pagina della release](https://github.com/ic8tem/YA-ROT/releases/latest).
+
 ## Guide in PDF
 
-- [Raspberry Pi come server dei rotori](docs/YA-ROT-Raspberry-server.pdf): YA-ROT senza finestre o rotctld di Hamlib, servizio systemd, PC della stazione, telefono, accesso da remoto.
-- [Interfacce Arduino ed ESP32 per i rotori](docs/YA-ROT-Arduino-ESP32.pdf): ponte Prosistel in rete, interfaccia GS-232 per rotori senza seriale, rotctld su ESP32 — protocolli, collegamenti e impostazioni di YA-ROT.
+- [Raspberry Pi come server dei rotori](docs/YA-ROT-Raspberry-server.pdf): YA-ROT senza finestre o rotctld di Hamlib, servizio systemd, protocolli del server, più rotori, telefono, accesso da remoto con VPN, diagnostica.
+- [Interfacce Arduino ed ESP32 per i rotori](docs/YA-ROT-Arduino-ESP32.pdf): ponte Prosistel in rete, interfaccia GS-232 per rotori senza seriale, rotctld su ESP32 — come è fatto un controllore, protocolli, lettura del potenziometro, comando dei motori, collaudo e impostazioni di YA-ROT.
 
 Le due guide citano i progetti che le hanno ispirate (IW7DMH, SpMakris, janakj, DL2SBA, EA1NK, timbornemann, PianetaRadio, Stephaneshm, Libre Space Foundation, microHAM, PRO.SIS.TEL., Hamlib): nessun codice è stato copiato.
 
@@ -79,6 +89,6 @@ Le prove di Simona su Arch Linux con KDE hanno portato queste modifiche:
 - **0.7.1** · nella prima configurazione, con il protocollo rotctld, si scelgono host e porta TCP.
 - **0.7.2** · nella prima configurazione è tornata la scelta della vista; le finestre di dialogo vengono portate in primo piano; nelle impostazioni c'è «Rifai la prima configurazione…» e il percorso del file delle impostazioni.
 - **0.7.3** · parametri da riga di comando: `--help`, `--version`, `--view-cfg` (dove sono impostazioni, registri e dati, con le porte seriali trovate) e `--force-setup` (riapre la prima configurazione).
-- **0.7.4** (in preparazione) · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.
+- **0.7.4** · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.
 
 Grazie Simona per l'aiuto.

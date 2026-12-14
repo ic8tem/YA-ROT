@@ -42,14 +42,14 @@ Il programma ti dice il motivo:
 I controllori Prosistel leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. In Impostazioni › Rotore scrivi l'overlap impostato nel menu del controllore: YA-ROT segue il passaggio per lo 0, mostra l'escursione vera (per esempio 0…450°) e il riquadro OVERLAP. Con 0 la striscia ricorda di impostarlo.
 
 ## Più rotori insieme
-Dalla 0.7.6, in **Impostazioni › Rotore › Altri rotori, mossi insieme al principale**, si aggiungono fino a **3 rotori in più**, ognuno sulla sua porta (seriale o rotctld) con protocollo, velocità, overlap Prosistel e correzione d'azimut propri.
+Dalla 1.0, in **Impostazioni › Rotore › Altri rotori, mossi insieme al principale**, si aggiungono fino a **3 rotori in più**, ognuno sulla sua porta (seriale o rotctld) con protocollo, velocità, overlap Prosistel e correzione d'azimut propri.
 
 - Ogni comando (clic sulla mappa, percorso lungo, zone, memorie, pulsanti rapidi, inseguimento, comandi UDP e rotctld, STOP, Collega/Scollega) va **a tutti insieme**, verso la stessa direzione; ognuno rispetta la sua escursione e i settori vietati.
 - Sulla mappa ogni rotore in più ha la sua **lancetta colorata** con il nome (arancio, viola, azzurro); nella riga del rotore e nella striscia c'è l'azimut di ognuno («432 123°»).
 - Se un rotore in più non può arrivare alla direzione voluta, il motivo va nel registro con il suo nome tra parentesi quadre.
 
 ## Collegamento via rete TCP
-Dalla 0.7.6 ogni protocollo (Prosistel, GS-232A/B, SPID, EasyComm, DCU-1) funziona anche **via rete**: in **Collegamento** scegli «Rete TCP» e scrivi indirizzo e porta. Serve per:
+Dalla 1.0 ogni protocollo (Prosistel, GS-232A/B, SPID, EasyComm, DCU-1) funziona anche **via rete**: in **Collegamento** scegli «Rete TCP» e scrivi indirizzo e porta. Serve per:
 - **ARCO** di microHAM in LAN (protocolli GS-232A, DCU-1/Rotor-EZ o SPID, porta scelta nel menu dell'ARCO);
 - interfacce **ESP32/NodeMCU** che parlano GS-232 su TCP (per esempio quelle di DL2SBA o il G-1000DXC su ESP32);
 - **ser2net** su un Raspberry e i convertitori seriale-Ethernet;

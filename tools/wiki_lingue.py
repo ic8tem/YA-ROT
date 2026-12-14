@@ -40,6 +40,7 @@ for lang in langs:
             "![](immagini/06-striscia-orizzontale.png)", "", "![](immagini/01-mappa-continentale.png)", ""]
     home += [f"{i + 1}. [[{t}|{p}-{lang}]]" for i, (p, t) in enumerate(titles)]
     home += THANKS.get(lang, THANKS["en"]).split("\n")
+    home += ["", "📄 PDF: [Raspberry Pi server](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino / ESP32](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)"]
     home += ["", f"⬇️ [{DL.get(lang, DL['en'])}](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]"]
     open(os.path.join(dst, f"Home-{lang}.md"), "w", encoding="utf-8").write("\n".join(home) + "\n")
 print("lingue del wiki:", ", ".join(langs))

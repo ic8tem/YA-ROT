@@ -25,6 +25,10 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 | ★ **Memorie e tasti** | Memorie di puntamento, parcheggio automatico, taratura guidata, scorciatoie, temi notturni. → [[Memorie, parcheggio, tasti|Memorie]] |
 | 🔌 **Scheda relè** | KMTronic 8/16 relè (rete o USB) e Modbus: antenne, settori, bande, blocco TX mentre gira. → [[Scheda relè|Rele]] |
 | ❓ **Aiuto e PDF** | Il manuale è dentro il programma (F1) e si esporta in PDF. → [[Aiuto e manuale PDF|Aiuto]] |
+| 🔁 **Più rotori** | Fino a 4, su porte diverse (seriale, rete TCP, Hamlib), insieme o uno alla volta, con scostamenti. → [[Rotori]] |
+| 🖥️ **Server e Raspberry** | `YA-ROT --server` vicino alla torre: rotctld per ogni rotore, UDP, pagina web con password per il telefono. → [[Server e Raspberry|Server-e-Raspberry]] |
+| ☄️ **Meteor scatter** | Punta sul punto caldo (HOT geometrico W8WN con quota dal radar di Collm, o tabella AMS). → [[Meteor scatter|Meteor-scatter]] |
+| 📄 **Guide in PDF** | [Raspberry Pi come server dei rotori](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Interfacce Arduino ed ESP32](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) |
 | 🗣️ **37 lingue** | L'interfaccia parla la tua lingua: si sceglie in Impostazioni › Stazione. |
 
 ![Mappa continentale](immagini/01-mappa-continentale.png)
@@ -33,6 +37,7 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 - [[Installazione]] · [[Primo avvio|Primo-avvio]] · [[Strisce e moduli|Strisce]]
 - [[La mappa|Mappa]] · [[Zone]] · [[Antenne]] · [[Rotori]] · [[Limiti, overlap e orizzonte|Limiti-e-overlap]]
 - [[Inseguimento]] · [[Propagazione]] · [[Altri programmi|Altri-programmi]] · [[Scheda relè|Rele]] · [[Aiuto e manuale PDF|Aiuto]] · [[CALL3.TXT]] · [[Dati e file|Dati-e-file]]
+- [[Server e Raspberry|Server-e-Raspberry]] · [[Meteor scatter|Meteor-scatter]]
 
 ## Ringraziamenti
 

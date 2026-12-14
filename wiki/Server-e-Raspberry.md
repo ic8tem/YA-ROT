@@ -2,7 +2,7 @@
 
 📄 Guide in PDF: [Raspberry Pi come server dei rotori](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Interfacce Arduino ed ESP32 per i rotori](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (con i progetti che le hanno ispirate).
 
-Dalla 0.7.6 YA-ROT può comandare i rotori da un PC (o da un **Raspberry Pi**) acceso vicino alla torre e offrirli agli altri PC della stazione, al telefono e, con una password, anche da internet.
+Dalla 1.0 YA-ROT può comandare i rotori da un PC (o da un **Raspberry Pi**) acceso vicino alla torre e offrirli agli altri PC della stazione, al telefono e, con una password, anche da internet.
 
 ## Lo schema
 ```
