@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Csak a térképablak
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	A sáv egy 1366×768-as képernyő kevesebb mint 15%-át foglalja és felül marad; a térkép és a sáv külön kicsinyíthető
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Oldalsáv megjelenítése vagy elrejtése (a térkép nyitva marad)
 Chiude la fascia (la mappa resta aperta)	Sáv bezárása (a térkép nyitva marad)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: megváltozott a grafikon formátuma ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: a magassághisztogram nem található
+Collm: quota delle scie {0} km (media {1} km)	Collm: a meteornyomok magassága {0} km (átlag {1} km)
+Collm non raggiungibile: {0}	Collm nem érhető el: {0}
+tutti	mind
+File: {0}	Fájl: {0}
+Locatore: {0}	Lokátor: {0}
+Preset ({0}): {1}	Előbeállítások ({0}): {1}
+Scheda relè {0} {1}:{2}	Relékártya {0} {1}:{2}
+Nomi dei relè: {0}	Relék nevei: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Semmi sem ismerhető fel: talán nem PstRotatorAz-fájl
+locatore {0}	lokátor {0}
+{0} memorie dai preset	{0} memória az előbeállításokból
+Relè {0}	Relé {0}
+scheda relè {0}:{1}	relékártya {0}:{1}
+e {0} nomi	és {0} név
+Pagina web: porta TCP {0} non disponibile ({1})	Weboldal: a(z) {0} TCP-port nem érhető el ({1})
+libreria Hamlib non trovata	a Hamlib könyvtár nem található
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	tedd a(z) {0} fájlt, a YA-ROT-tal azonos architektúrával, a program mappájába, vagy add meg a mappát
+installa il pacchetto libhamlib4 (o libhamlib-utils)	telepítsd a libhamlib4 csomagot (vagy a libhamlib-utils-t)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: a(z) {0} modell nincs ebben a könyvtárban
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} nem válaszol (rossz cím vagy port, kikapcsolt eszköz vagy inaktív TCP-port)
+serve un rotore Prosistel collegato	csatlakoztatott Prosistel rotor kell
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: a pozíció {1} s óta nem változik a parancs után (beragadt rotor, végállás, jeladó vagy kábel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: a forgás több mint {1} s óta tart, és nem ér célba
+fermato per sicurezza	biztonsági okból leállítva
+rosa grande	nagy rózsa
+Esci (Esc)	Kilépés (Esc)
+arrivo tra {0} s	érkezés {0} s múlva
+STOP 	STOP 
+di sicurezza	biztonsági
+dalla pagina web	a weboldalról
+Rosa grande a schermo intero (Esc per uscire)	Nagy rózsa teljes képernyőn (Esc a kilépéshez)
+Tema notte rosso su nero e ritorno al tema di prima	Éjszakai téma pirosan feketén, és vissza az előző témához
+ultime direzioni puntate	utolsó irányok
+Cronologia	Előzmények
+Ferma il percorso	Útvonal leállítása
+Percorsi a tappe	Útvonalak megállókkal
+pagina web	weboldal
+pagina web su http://{0}:{1}/	weboldal itt: http://{0}:{1}/
+con password	jelszóval
+rotctld di {0} sulla porta TCP {1}	{0} rotctld-je a(z) {1} TCP-porton
+Tutti insieme	Mind együtt
+con gli scostamenti	az eltolásokkal
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Melyik rotor kapja az irányparancsokat; a STOP mindig mindet leállítja
+comando a: {0}	parancsok ide: {0}
+Comanda	Vezérlés
+Chiudo YA-ROT o solo la finestra con la mappa?	Bezárjam a YA-ROT-ot, vagy csak a térképablakot?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Ha csak a térképet zárod be, a sáv marad; a térkép a sáv Térkép gombjával tér vissza.
+Solo la mappa	Csak a térkép
+tema notte	éjszakai téma
+tema {0}	téma: {0}
+percorso fermato	útvonal leállítva
+percorso «{0}»: {1}	útvonal «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: {1}/{2}. megálló → {3}°
+percorso {0} {1}/{2}	útvonal {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: {1}/{2}. megálló {3}°-on · még {4} s
+percorso «{0}» finito	«{0}» útvonal kész
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	{0}° eléréséhez a rotor {1}°-ot fordul. Folytassam?
+Sì, gira	Igen, forduljon
+No	Nem
+rotazione di {0}° annullata	{0}°-os forgatás megszakítva
+satellite sotto l'orizzonte	a műhold a horizont alatt van
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: ismeretlen rotor «{1}», parancsok ide: {2}
+Parametri del controllore Prosistel	A Prosistel vezérlő paraméterei
+in secondi	másodpercben
+Leggi dal controllore	Beolvasás a vezérlőből
+Scrivi nel controllore…	Írás a vezérlőbe…
+Chiudi	Bezárás
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	A paraméterek a vezérlő memóriájában maradnak. Bekapcsolt 1-es dip-kapcsolónál a MODE, LOWLIM, HILIM és ENA_PWM értékét a dip-kapcsoló adja, az írás nem változtatja meg.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Pozíció {0}°, állapot {1}, dip-kapcsoló {2}, kalibrációs tényező {3}
+in rotazione	forog
+fermo	áll
+acceso	be
+spento	ki
+valore non valido per {0}	érvénytelen érték: {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	érvénytelen határok: a LOWLIM legyen kisebb a HILIM-nél, 0 és 500 között
+POS_OFFSET tra −70 e 70	POS_OFFSET −70 és 70 között
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Beírjam a paramétereket a Prosistel vezérlő memóriájába? A hibás határok és rámpák megterhelhetik a rotort és az antennát.
+Sì, scrivi	Igen, írás
+scrittura…	írás…
+parametri scritti	paraméterek beírva
+Esporta impostazioni	Beállítások exportálása
+Impostazioni esportate in {0}	Beállítások exportálva ide: {0}
+Importa impostazioni	Beállítások importálása
+file di impostazioni non valido	érvénytelen beállításfájl
+Impostazioni importate: YA-ROT si riavvia	Beállítások importálva: a YA-ROT újraindul
+Importazione non riuscita: {0}	Az importálás nem sikerült: {0}
+Copia da PstRotator	Másolás a PstRotatorból
+Preset come memorie ★	Előbeállítások ★ memóriaként
+Scheda relè KMTronic e nomi	KMTronic relékártya és nevek
+Altro file…	Másik fájl…
+Copia	Másolás
+niente da copiare	nincs mit másolni
+Copiato da PstRotator: {0}	Átmásolva a PstRotatorból: {0}
+Esporta impostazioni…	Beállítások exportálása…
+Salva tutte le impostazioni in un file .json	Minden beállítás mentése egy .json fájlba
+Importa impostazioni…	Beállítások importálása…
+Carica le impostazioni da un file .json esportato da YA-ROT	Beállítások betöltése a YA-ROT által exportált .json fájlból
+Copia da PstRotator…	Másolás a PstRotatorból…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Beolvassa a PstRotatorAz.ini fájlt, és átmásolja a lokátort, előbeállításokat, reléket és portokat
+Opacità della fascia (%)	A sáv átlátszatlansága (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = teljes; 40…90 = félig átlátszó, látszik, ami alatta van (a sáv következő megnyitásakor érvényes)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: automatikus sebesség (20° alatt lassú, felette gyors)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut; az elevációhoz E (hivatalos CBOX-dokumentum) vagy B (Combi-Track, mint a Hamlibben)
+Parametri del controllore…	A vezérlő paraméterei…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Olvassa és írja a vezérlő memóriáját: határok, eltolás, rámpa, irányváltási késleltetés (csatlakoztatott rotor)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	A hivatalos Prosistel-dokumentum szerint: 977 = lágy leállás (PWM-rámpa), 999 = azonnali leállás. Ha a lágy leállás nem állítja meg a rotort, a YA-ROT azonnal a 999-et is elküldi
+scegli dall'elenco della libreria	válassz a könyvtár listájából
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Hamlib 5 (fejlesztés alatt) használata Hamlib 4 helyett
+{0} modelli da {1}	{0} modell innen: {1}
+Hamlib: modello	Hamlib: modell
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Ugyanaz a szám, mint a rotctl -m (1 = próbamodell). A lista a könyvtárból jön
+Hamlib: versione	Hamlib: verzió
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Alapból Hamlib 4, a stabil verzió (libhamlib-4.dll, libhamlib.so.4). A Hamlib 5 csak akkor, ha itt kiválasztod
+Hamlib: cartella della libreria	Hamlib: a könyvtár mappája
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Üres = a program mappája vagy a Hamlib telepítése. Windowson a DLL-nek a YA-ROT-tal azonos architektúrájúnak kell lennie (32 vagy 64 bit)
+Hamlib: parametri in più	Hamlib: további paraméterek
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Mint a rotctl --set-conf: név=érték vesszővel elválasztva (pl. post_write_delay=50)
+Collegamento	Kapcsolat
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	A vezérlő saját protokollja, soros porton vagy TCP-hálózaton
+Indirizzo e porta TCP	TCP-cím és port
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	A Hamlib rotctld-je vagy a választott protokollt beszélő hálózati eszköz
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	A magasság óránként a collmi meteorradarból (SKiYMET, Lipcsei Egyetem), mint a YA-MS-ben
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometriai HOT: forró pont az összekötő vonal mellett (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: a helyes forró pont kb. 150 km-re van a két állomást összekötő vonaltól
+Quota delle scie, punto di riflessione (km)	Nyommagasság, visszaverődési pont (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Az elevációhoz: jellemzően 90 km; a collmi radarral az utolsó óra leggyakoribb magassága
+Il rotore lavora in meteor scatter?	Meteorszórásban dolgozik a rotor?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Ismert távolságú állomásnál az antenna a forró pontra fordul a közvetlen irány helyett: lokátor NBMODES-ból, WSJT-X-ből, MSHV-ből vagy JTDX-ből, kattintás a térképen, keresés, memóriák. Mindkét állomásnak ugyanazt az oldalt kell használnia
+Lato del punto caldo	A forró pont oldala
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Automatikus: észak-déli útvonalaknál nyugati oldal helyi idő szerint 18 és 06 között, keleti 06 és 18 között; kelet-nyugati útvonalaknál északi oldal 00 és 12 között, déli 12 és 24 között
+Solo tra (km)	Csak ez között (km)
+rete	hálózat
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP-hálózat (ARCO LAN-on, ESP32, ser2net, soros-Ethernet átalakító)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Eltolás a közös irányhoz képest (180 = ellentétes irány)
+scost.	eltol.
+Nome del rotore principale	A fő rotor neve
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	A «Vezérlés» választáshoz és az N1MM-hez (<rotor>név</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	A «Vezérlés» választóval a térképablakban és a sávban eldöntöd, hogy minden rotor együtt mozogjon (mindegyik a saját eltolásával), vagy csak egy: így a rotorok különböző irányokba mutatnak.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Minden további rotorhoz is egy rotctld (következő portok: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Más PC-kről: YA-ROT «rotctld (Hamlib in rete)» protokollal ennek a PC-nek (vagy a Raspberrynek) a címére és a rotor portjára.
+Pagina web per comandare i rotori dal browser	Weboldal a rotorok böngészőből történő vezérléséhez
+Raggiungibile dagli altri dispositivi della rete	A hálózat többi eszközéről is elérhető
+nessuna	nincs
+Pagina web	Weboldal
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Telefonról: http://{0}:{1}/ — kattintható rózsa, Mehet, STOP, Park, rotorválasztás
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Kötelező, ha a routeren internet felé megnyitod a portot (a böngésző egyszer kéri; tetszőleges felhasználónév). Még biztonságosabb: VPN, például WireGuard vagy Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	név ; azimut/másodperc, azimut/másodperc, … ; ismétlés
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Útvonalanként egy sor: a rotor minden irányba elmegy, megvárja az érkezést, a megadott másodpercig marad, majd továbblép; az «; ismétlés» újrakezdi. Példa: Hallgatási kör ; 0/60, 90/60, 180/60, 270/60 ; ismétlés. A térképablakból indul; a STOP vagy a ■ leállítja.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Megerősítés kérése a kézzel adott, 180°-nál nagyobb forgatásokhoz
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Fő rotor: {0} óra forgás, {1} teljes fordulat ({2}°)
+Sicurezza della rotazione	A forgatás biztonsága
+STOP se la posizione non cambia per (s)	STOP, ha a pozíció ennyi ideig nem változik (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Parancs után: beragadt rotor, végállás, jeladó- vagy kábelhiba. 0 = kikapcsolva
+STOP se la rotazione dura più di (s)	STOP, ha a forgatás tovább tart, mint (s)
+Il rotore gira ma non arriva mai. 0 = spento	A rotor forog, de sosem ér célba. 0 = kikapcsolva
+Azzera i contatori	Számlálók nullázása
+contatori azzerati	számlálók nullázva
+Porta seriale (USB, RS-232)	Soros port (USB, RS-232)
+No, punta sulla direzione diretta	Nem, a közvetlen irányba mutasson
+Sì, HOT geometrico	Igen, geometriai HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Igen, HOT az AMS Bulletin 203. táblázatából
+Automatico (ora e direzione del percorso)	Automatikus (időpont és útvonalirány)
+Sempre a destra	Mindig jobbra
+Sempre a sinistra	Mindig balra
+Parametri Prosistel	Prosistel paraméterek
+Rosa grande	Nagy rózsa
+Tema notte	Éjszakai téma
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Csak akkor kell, ha a terep magassága nem olvasható be (hálózat nélkül): egyébként terep + antenna
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	szektoronként egy sor, például:\n120-150 a szomszéd teteje\n350-10 kábel
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	további útvonalak, soronként egy (pl. az MSHV mappája a mshv_status.txt-vel)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Az új verzió a YA-ROT következő indításakor lép életbe.
+non ancora controllato	még nincs ellenőrizve

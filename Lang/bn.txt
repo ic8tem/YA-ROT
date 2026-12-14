@@ -495,3 +495,178 @@ Solo la finestra con la mappa	শুধু মানচিত্র উইন্
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	স্ট্রিপটি 1366×768 পর্দার ১৫%-এর কম নেয় ও উপরে থাকে; মানচিত্র ও স্ট্রিপ আলাদাভাবে ছোট হয়
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	পাশের স্ট্রিপ দেখান বা লুকান (মানচিত্র খোলা থাকে)
 Chiude la fascia (la mappa resta aperta)	স্ট্রিপ বন্ধ করুন (মানচিত্র খোলা থাকে)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: গ্রাফের বিন্যাস বদলেছে ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: উচ্চতার হিস্টোগ্রাম পাওয়া যায়নি
+Collm: quota delle scie {0} km (media {1} km)	Collm: উল্কা রেখার উচ্চতা {0} কিমি (গড় {1} কিমি)
+Collm non raggiungibile: {0}	Collm-এ পৌঁছানো যাচ্ছে না: {0}
+tutti	সব
+File: {0}	ফাইল: {0}
+Locatore: {0}	লোকেটর: {0}
+Preset ({0}): {1}	প্রিসেট ({0}): {1}
+Scheda relè {0} {1}:{2}	রিলে বোর্ড {0} {1}:{2}
+Nomi dei relè: {0}	রিলের নাম: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	কিছুই চেনা যায়নি: সম্ভবত এটি PstRotatorAz ফাইল নয়
+locatore {0}	লোকেটর {0}
+{0} memorie dai preset	প্রিসেট থেকে {0}টি মেমরি
+Relè {0}	রিলে {0}
+scheda relè {0}:{1}	রিলে বোর্ড {0}:{1}
+e {0} nomi	এবং {0}টি নাম
+Pagina web: porta TCP {0} non disponibile ({1})	ওয়েব পেজ: TCP পোর্ট {0} পাওয়া যাচ্ছে না ({1})
+libreria Hamlib non trovata	Hamlib লাইব্রেরি পাওয়া যায়নি
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	YA-ROT-এর মতো একই আর্কিটেকচারের {0} প্রোগ্রাম ফোল্ডারে রাখুন বা তার ফোল্ডার বেছে নিন
+installa il pacchetto libhamlib4 (o libhamlib-utils)	libhamlib4 প্যাকেজ (বা libhamlib-utils) ইনস্টল করুন
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: মডেল {0} এই লাইব্রেরিতে নেই
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} সাড়া দিচ্ছে না (ভুল ঠিকানা বা পোর্ট, যন্ত্র বন্ধ, বা TCP পোর্ট সক্রিয় নয়)
+serve un rotore Prosistel collegato	সংযুক্ত Prosistel রোটেটর দরকার
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: কমান্ডের পর {1} সেকেন্ড ধরে অবস্থান বদলায়নি (রোটেটর আটকে, লিমিট সুইচ, এনকোডার বা কেবল?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: ঘূর্ণন {1} সেকেন্ডের বেশি চলছে কিন্তু পৌঁছায়নি
+fermato per sicurezza	নিরাপত্তার জন্য থামানো হয়েছে
+rosa grande	বড় গোলাপ
+Esci (Esc)	বেরোন (Esc)
+arrivo tra {0} s	{0} সেকেন্ডে পৌঁছাবে
+STOP 	STOP 
+di sicurezza	নিরাপত্তা
+dalla pagina web	ওয়েব পেজ থেকে
+Rosa grande a schermo intero (Esc per uscire)	পূর্ণ পর্দায় বড় গোলাপ (বেরোতে Esc)
+Tema notte rosso su nero e ritorno al tema di prima	কালোর উপর লাল রাতের থিম এবং আগের থিমে ফেরা
+ultime direzioni puntate	শেষ দিকগুলি
+Cronologia	ইতিহাস
+Ferma il percorso	রুট থামান
+Percorsi a tappe	বিরতিসহ রুট
+pagina web	ওয়েব পেজ
+pagina web su http://{0}:{1}/	ওয়েব পেজ http://{0}:{1}/
+con password	পাসওয়ার্ডসহ
+rotctld di {0} sulla porta TCP {1}	{0}-এর জন্য rotctld, TCP পোর্ট {1}
+Tutti insieme	সব একসাথে
+con gli scostamenti	অফসেটসহ
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	কোন রোটেটর দিক নির্দেশ পাবে; STOP সবসময় সবকটি থামায়
+comando a: {0}	নির্দেশ যায়: {0}
+Comanda	নিয়ন্ত্রণ
+Chiudo YA-ROT o solo la finestra con la mappa?	YA-ROT বন্ধ করবেন নাকি শুধু মানচিত্র উইন্ডো?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	শুধু মানচিত্র বন্ধ করলে স্ট্রিপ থাকে; স্ট্রিপের মানচিত্র বোতামে মানচিত্র ফেরে।
+Solo la mappa	শুধু মানচিত্র
+tema notte	রাতের থিম
+tema {0}	থিম {0}
+percorso fermato	রুট থামানো হয়েছে
+percorso «{0}»: {1}	রুট «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: বিরতি {1}/{2} → {3}°
+percorso {0} {1}/{2}	রুট {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: বিরতি {1}/{2}, {3}° · বাকি {4} সেকেন্ড
+percorso «{0}» finito	রুট «{0}» শেষ
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	{0}°-এ পৌঁছাতে রোটেটর {1}° ঘুরবে। চালিয়ে যাবেন?
+Sì, gira	হ্যাঁ, ঘোরান
+No	না
+rotazione di {0}° annullata	{0}°-এ ঘূর্ণন বাতিল
+satellite sotto l'orizzonte	উপগ্রহ দিগন্তের নিচে
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: অজানা রোটেটর «{1}», নির্দেশ: {2}
+Parametri del controllore Prosistel	Prosistel নিয়ন্ত্রকের প্যারামিটার
+in secondi	সেকেন্ডে
+Leggi dal controllore	নিয়ন্ত্রক থেকে পড়ুন
+Scrivi nel controllore…	নিয়ন্ত্রকে লিখুন…
+Chiudi	বন্ধ করুন
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	প্যারামিটার নিয়ন্ত্রকের মেমরিতে থাকে। DIP সুইচ 1 চালু থাকলে MODE, LOWLIM, HILIM ও ENA_PWM DIP সুইচ ঠিক করে এবং লেখায় সেগুলি বদলায় না।
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	অবস্থান {0}°, অবস্থা {1}, DIP সুইচ {2}, ক্যালিব্রেশন গুণক {3}
+in rotazione	ঘুরছে
+fermo	স্থির
+acceso	চালু
+spento	বন্ধ
+valore non valido per {0}	{0}-এর জন্য অবৈধ মান
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	অবৈধ সীমা: LOWLIM অবশ্যই HILIM-এর চেয়ে ছোট, 0 থেকে 500-এর মধ্যে
+POS_OFFSET tra −70 e 70	POS_OFFSET −70 থেকে 70-এর মধ্যে
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Prosistel নিয়ন্ত্রকের মেমরিতে প্যারামিটার লিখবেন? ভুল সীমা ও র‍্যাম্প রোটেটর ও অ্যান্টেনায় চাপ দিতে পারে।
+Sì, scrivi	হ্যাঁ, লিখুন
+scrittura…	লেখা হচ্ছে…
+parametri scritti	প্যারামিটার লেখা হয়েছে
+Esporta impostazioni	সেটিংস রপ্তানি
+Impostazioni esportate in {0}	সেটিংস {0}-এ রপ্তানি হয়েছে
+Importa impostazioni	সেটিংস আমদানি
+file di impostazioni non valido	অবৈধ সেটিংস ফাইল
+Impostazioni importate: YA-ROT si riavvia	সেটিংস আমদানি হয়েছে: YA-ROT আবার চালু হচ্ছে
+Importazione non riuscita: {0}	আমদানি ব্যর্থ: {0}
+Copia da PstRotator	PstRotator থেকে অনুলিপি
+Preset come memorie ★	প্রিসেট ★ মেমরি হিসেবে
+Scheda relè KMTronic e nomi	KMTronic রিলে বোর্ড ও নাম
+Altro file…	অন্য ফাইল…
+Copia	অনুলিপি
+niente da copiare	অনুলিপি করার কিছু নেই
+Copiato da PstRotator: {0}	PstRotator থেকে অনুলিপি হয়েছে: {0}
+Esporta impostazioni…	সেটিংস রপ্তানি…
+Salva tutte le impostazioni in un file .json	সব সেটিংস একটি .json ফাইলে সংরক্ষণ করুন
+Importa impostazioni…	সেটিংস আমদানি…
+Carica le impostazioni da un file .json esportato da YA-ROT	YA-ROT-এর রপ্তানি করা .json ফাইল থেকে সেটিংস লোড করুন
+Copia da PstRotator…	PstRotator থেকে অনুলিপি…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	PstRotatorAz.ini পড়ে লোকেটর, প্রিসেট, রিলে ও পোর্ট অনুলিপি করে
+Opacità della fascia (%)	স্ট্রিপের অস্বচ্ছতা (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = পূর্ণ; 40…90 = আধা-স্বচ্ছ, নিচেরটা দেখা যায় (পরের বার স্ট্রিপ খুললে কার্যকর)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: স্বয়ংক্রিয় গতি (20°-এর নিচে ধীর, উপরে দ্রুত)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = দিগংশ; উচ্চতার জন্য E (CBOX-এর সরকারি নথি) বা B (Combi-Track, Hamlib-এর মতো)
+Parametri del controllore…	নিয়ন্ত্রকের প্যারামিটার…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	নিয়ন্ত্রকের মেমরি পড়ে ও লেখে: সীমা, অফসেট, র‍্যাম্প, বিপরীত বিলম্ব (রোটেটর সংযুক্ত)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Prosistel-এর সরকারি নথি অনুযায়ী: 977 = নরম থামা (PWM র‍্যাম্প), 999 = তাৎক্ষণিক থামা। নরম থামায় রোটেটর না থামলে YA-ROT সঙ্গে সঙ্গে 999-ও পাঠায়
+scegli dall'elenco della libreria	লাইব্রেরির তালিকা থেকে বেছে নিন
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Hamlib 4-এর বদলে Hamlib 5 (উন্নয়নাধীন) ব্যবহার করুন
+{0} modelli da {1}	{1} থেকে {0}টি মডেল
+Hamlib: modello	Hamlib: মডেল
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	rotctl -m-এর একই নম্বর (1 = ডামি, পরীক্ষার জন্য)। তালিকা লাইব্রেরি থেকে পড়া হয়
+Hamlib: versione	Hamlib: সংস্করণ
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	ডিফল্ট Hamlib 4, স্থিতিশীল সংস্করণ (libhamlib-4.dll, libhamlib.so.4)। Hamlib 5 শুধু এখানে বাছলে
+Hamlib: cartella della libreria	Hamlib: লাইব্রেরি ফোল্ডার
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	খালি = প্রোগ্রাম ফোল্ডার বা Hamlib ইনস্টলেশন। Windows-এ DLL-এর আর্কিটেকচার YA-ROT-এর মতো হতে হবে (32 বা 64 বিট)
+Hamlib: parametri in più	Hamlib: অতিরিক্ত প্যারামিটার
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	rotctl --set-conf-এর মতো: নাম=মান কমা দিয়ে আলাদা (যেমন post_write_delay=50)
+Collegamento	সংযোগ
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	নিয়ন্ত্রকের নিজস্ব প্রোটোকল, সিরিয়াল পোর্ট বা TCP নেটওয়ার্কের মাধ্যমে
+Indirizzo e porta TCP	TCP ঠিকানা ও পোর্ট
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib-এর rotctld বা বাছাই করা প্রোটোকল বলা নেটওয়ার্ক যন্ত্র
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	উচ্চতা প্রতি ঘণ্টায় Collm উল্কা রাডার (SKiYMET, লাইপজিগ বিশ্ববিদ্যালয়) থেকে পড়া হয়, YA-MS-এর মতো
+HOT geometrico: punto caldo a lato della congiungente (km)	জ্যামিতিক HOT: পথের পাশে উষ্ণ বিন্দু (কিমি)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: সঠিক উষ্ণ বিন্দু দুই স্টেশনের সংযোগ রেখা থেকে প্রায় 150 কিমি দূরে
+Quota delle scie, punto di riflessione (km)	রেখার উচ্চতা, প্রতিফলন বিন্দু (কিমি)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	উন্নতি কোণের জন্য: সাধারণত 90 কিমি; Collm রাডারে শেষ ঘণ্টার সবচেয়ে সাধারণ উচ্চতা নেওয়া হয়
+Il rotore lavora in meteor scatter?	রোটেটর কি meteor scatter-এ কাজ করে?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	জানা দূরত্বের স্টেশনের দিকে অ্যান্টেনা সরাসরি দিকের বদলে উষ্ণ বিন্দুর দিকে ঘোরে: NBMODES, WSJT-X, MSHV বা JTDX থেকে লোকেটর, মানচিত্রে ক্লিক, অনুসন্ধান, মেমরি। দুই স্টেশনকে একই পাশ ব্যবহার করতে হবে
+Lato del punto caldo	উষ্ণ বিন্দুর পাশ
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	স্বয়ংক্রিয়: উত্তর–দক্ষিণ পথে স্থানীয় সময় 18–06 পশ্চিম পাশ, 06–18 পূর্ব পাশ; পূর্ব–পশ্চিম পথে 00–12 উত্তর পাশ, 12–24 দক্ষিণ পাশ
+Solo tra (km)	শুধু এর মধ্যে (কিমি)
+rete	নেটওয়ার্ক
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP নেটওয়ার্ক (LAN-এ ARCO, ESP32, ser2net, সিরিয়াল–ইথারনেট রূপান্তরক)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	সাধারণ দিক থেকে অফসেট (180 = বিপরীত দিক)
+scost.	অফ.
+Nome del rotore principale	প্রধান রোটেটরের নাম
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	«নিয়ন্ত্রণ» বাছাই ও N1MM-এর জন্য (<rotor>নাম</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	মানচিত্র উইন্ডো ও স্ট্রিপের «নিয়ন্ত্রণ» দিয়ে বেছে নেন সব রোটেটর একসাথে চলবে (প্রত্যেকে নিজের অফসেটে) নাকি শুধু একটি: এভাবে রোটেটরগুলি ভিন্ন ভিন্ন দিকে মুখ করতে পারে।
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	প্রতিটি অতিরিক্ত রোটেটরের জন্যও একটি rotctld (পরের পোর্ট: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	অন্য কম্পিউটার থেকে: YA-ROT «rotctld (Hamlib in rete)» প্রোটোকলে এই কম্পিউটার (বা Raspberry)-এর ঠিকানা ও রোটেটরের পোর্টে।
+Pagina web per comandare i rotori dal browser	ব্রাউজার থেকে রোটেটর চালানোর ওয়েব পেজ
+Raggiungibile dagli altri dispositivi della rete	নেটওয়ার্কের অন্য যন্ত্র থেকে পৌঁছানো যায়
+nessuna	নেই
+Pagina web	ওয়েব পেজ
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	ফোন থেকে: http://{0}:{1}/ — ক্লিকযোগ্য গোলাপ, যান, STOP, Park, রোটেটর বাছাই
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	রাউটারে ইন্টারনেটের জন্য পোর্ট খুললে বাধ্যতামূলক (ব্রাউজার একবার জিজ্ঞেস করে; ব্যবহারকারীর নাম যেকোনো)। আরও নিরাপদ: WireGuard বা Tailscale-এর মতো VPN
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	নাম ; দিগংশ/সেকেন্ড, দিগংশ/সেকেন্ড, … ; পুনরাবৃত্তি
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	প্রতি রুটে এক লাইন: রোটেটর প্রতিটি দিকে যায়, পৌঁছানো পর্যন্ত অপেক্ষা করে, নির্দিষ্ট সেকেন্ড থাকে ও এগিয়ে যায়; «; পুনরাবৃত্তি» আবার শুরু থেকে চালায়। উদাহরণ: শোনার পরিক্রমা ; 0/60, 90/60, 180/60, 270/60 ; পুনরাবৃত্তি। মানচিত্র উইন্ডো থেকে শুরু; STOP বা ■ থামায়।
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	180°-এর বেশি হাতে দেওয়া ঘূর্ণনে নিশ্চিতকরণ চাই
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	প্রধান রোটেটর: {0} ঘণ্টা ঘূর্ণন, {1}টি পূর্ণ পাক ({2}°)
+Sicurezza della rotazione	ঘূর্ণন নিরাপত্তা
+STOP se la posizione non cambia per (s)	অবস্থান এতক্ষণ না বদলালে STOP (সেকেন্ড)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	কমান্ডের পর: আটকে যাওয়া রোটেটর, লিমিট সুইচ, নষ্ট এনকোডার বা কেবল। 0 = বন্ধ
+STOP se la rotazione dura più di (s)	ঘূর্ণন এর বেশি চললে STOP (সেকেন্ড)
+Il rotore gira ma non arriva mai. 0 = spento	রোটেটর ঘোরে কিন্তু কখনো পৌঁছায় না। 0 = বন্ধ
+Azzera i contatori	কাউন্টার শূন্য করুন
+contatori azzerati	কাউন্টার শূন্য করা হয়েছে
+Porta seriale (USB, RS-232)	সিরিয়াল পোর্ট (USB, RS-232)
+No, punta sulla direzione diretta	না, সরাসরি দিকে তাক করুন
+Sì, HOT geometrico	হ্যাঁ, জ্যামিতিক HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	হ্যাঁ, AMS Bulletin নং 203-এর সারণি থেকে HOT
+Automatico (ora e direzione del percorso)	স্বয়ংক্রিয় (সময় ও পথের দিক)
+Sempre a destra	সবসময় ডানে
+Sempre a sinistra	সবসময় বাঁয়ে
+Parametri Prosistel	Prosistel প্যারামিটার
+Rosa grande	বড় গোলাপ
+Tema notte	রাতের থিম
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	শুধু তখন দরকার যখন মাটির উচ্চতা পড়া যায় না (নেটওয়ার্ক ছাড়া): নইলে মাটি + অ্যান্টেনা
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	প্রতি সেক্টরে এক লাইন, যেমন:\n120-150 প্রতিবেশীর ছাদ\n350-10 কেবল
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	অতিরিক্ত পথ, প্রতি লাইনে একটি (যেমন mshv_status.txt সহ MSHV ফোল্ডার)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	নতুন সংস্করণ YA-ROT-এর পরের চালুতে কার্যকর হবে।
+non ancora controllato	এখনো যাচাই হয়নি

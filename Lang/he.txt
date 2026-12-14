@@ -495,3 +495,178 @@ Solo la finestra con la mappa	חלון מפה בלבד
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	הפס תופס פחות מ-15% ממסך 1366×768 ונשאר עליון; המפה והפס ממוזערים כל אחד לחוד
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	הצג או הסתר את הפס הצדדי (המפה נשארת פתוחה)
 Chiude la fascia (la mappa resta aperta)	סגור את הפס (המפה נשארת פתוחה)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: תבנית הגרף השתנתה ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: היסטוגרמת הגבהים לא נמצאה
+Collm: quota delle scie {0} km (media {1} km)	Collm: גובה עקבות המטאורים {0} ק"מ (ממוצע {1} ק"מ)
+Collm non raggiungibile: {0}	Collm אינו זמין: {0}
+tutti	הכול
+File: {0}	קובץ: {0}
+Locatore: {0}	לוקטור: {0}
+Preset ({0}): {1}	קביעות מראש ({0}): {1}
+Scheda relè {0} {1}:{2}	לוח ממסרים {0} {1}:{2}
+Nomi dei relè: {0}	שמות ממסרים: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	לא זוהה דבר: אולי זה לא קובץ PstRotatorAz
+locatore {0}	לוקטור {0}
+{0} memorie dai preset	{0} זיכרונות מקביעות מראש
+Relè {0}	ממסר {0}
+scheda relè {0}:{1}	לוח ממסרים {0}:{1}
+e {0} nomi	ו-{0} שמות
+Pagina web: porta TCP {0} non disponibile ({1})	דף אינטרנט: פורט TCP {0} אינו זמין ({1})
+libreria Hamlib non trovata	ספריית Hamlib לא נמצאה
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	שים את {0} באותה ארכיטקטורה כמו YA-ROT בתיקיית התוכנית או בחר את תיקייתו
+installa il pacchetto libhamlib4 (o libhamlib-utils)	התקן את החבילה libhamlib4 (או libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: הדגם {0} אינו קיים בספרייה זו
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} אינו עונה (כתובת או פורט שגויים, ההתקן כבוי או פורט TCP אינו פעיל)
+serve un rotore Prosistel collegato	נדרש רוטור Prosistel מחובר
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: המיקום לא השתנה {1} ש' לאחר הפקודה (רוטור תקוע, מפסק גבול, מקודד או כבל?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: הסיבוב נמשך יותר מ-{1} ש' ללא הגעה
+fermato per sicurezza	נעצר מטעמי בטיחות
+rosa grande	ורד גדול
+Esci (Esc)	יציאה (Esc)
+arrivo tra {0} s	הגעה בעוד {0} ש'
+STOP 	STOP 
+di sicurezza	בטיחות
+dalla pagina web	מדף האינטרנט
+Rosa grande a schermo intero (Esc per uscire)	ורד גדול במסך מלא (Esc ליציאה)
+Tema notte rosso su nero e ritorno al tema di prima	ערכת לילה אדום על שחור וחזרה לערכה הקודמת
+ultime direzioni puntate	כיוונים אחרונים
+Cronologia	היסטוריה
+Ferma il percorso	עצור מסלול
+Percorsi a tappe	מסלולים עם עצירות
+pagina web	דף אינטרנט
+pagina web su http://{0}:{1}/	דף אינטרנט http://{0}:{1}/
+con password	עם סיסמה
+rotctld di {0} sulla porta TCP {1}	rotctld עבור {0} בפורט TCP {1}
+Tutti insieme	כולם יחד
+con gli scostamenti	עם היסטים
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	איזה רוטור מקבל את פקודות הכיוון; STOP עוצר תמיד את כולם
+comando a: {0}	פקודות אל: {0}
+Comanda	שליטה
+Chiudo YA-ROT o solo la finestra con la mappa?	לסגור את YA-ROT או רק את חלון המפה?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	אם סוגרים רק את המפה הרצועה נשארת; המפה חוזרת עם כפתור המפה ברצועה.
+Solo la mappa	רק מפה
+tema notte	ערכת לילה
+tema {0}	ערכה {0}
+percorso fermato	המסלול נעצר
+percorso «{0}»: {1}	מסלול «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: עצירה {1}/{2} ← {3}°
+percorso {0} {1}/{2}	מסלול {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: עצירה {1}/{2}, {3}° · נותרו {4} ש'
+percorso «{0}» finito	המסלול «{0}» הסתיים
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	כדי להגיע ל-{0}° הרוטור יסתובב {1}°. להמשיך?
+Sì, gira	כן, סובב
+No	לא
+rotazione di {0}° annullata	הסיבוב ל-{0}° בוטל
+satellite sotto l'orizzonte	הלוויין מתחת לאופק
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: רוטור לא מוכר «{1}», פקודות אל: {2}
+Parametri del controllore Prosistel	פרמטרים של בקר Prosistel
+in secondi	בשניות
+Leggi dal controllore	קרא מהבקר
+Scrivi nel controllore…	כתוב לבקר…
+Chiudi	סגור
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	הפרמטרים נשמרים בזיכרון הבקר. כשמתג DIP 1 מופעל, MODE,‏ LOWLIM,‏ HILIM ו-ENA_PWM נקבעים על ידי מתג ה-DIP והכתיבה אינה משנה אותם.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	מיקום {0}°, מצב {1}, מתג DIP {2}, מקדם כיול {3}
+in rotazione	מסתובב
+fermo	עומד
+acceso	מופעל
+spento	כבוי
+valore non valido per {0}	ערך לא תקין עבור {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	גבולות לא תקינים: LOWLIM חייב להיות קטן מ-HILIM, בין 0 ל-500
+POS_OFFSET tra −70 e 70	POS_OFFSET בין −70 ל-70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	לכתוב את הפרמטרים לזיכרון בקר Prosistel? גבולות ורמפות שגויים עלולים להעמיס על הרוטור והאנטנה.
+Sì, scrivi	כן, כתוב
+scrittura…	כותב…
+parametri scritti	הפרמטרים נכתבו
+Esporta impostazioni	ייצוא הגדרות
+Impostazioni esportate in {0}	ההגדרות יוצאו אל {0}
+Importa impostazioni	ייבוא הגדרות
+file di impostazioni non valido	קובץ הגדרות לא תקין
+Impostazioni importate: YA-ROT si riavvia	ההגדרות יובאו: YA-ROT מופעל מחדש
+Importazione non riuscita: {0}	הייבוא נכשל: {0}
+Copia da PstRotator	העתק מ-PstRotator
+Preset come memorie ★	קביעות מראש כזיכרונות ★
+Scheda relè KMTronic e nomi	לוח ממסרים KMTronic ושמות
+Altro file…	קובץ אחר…
+Copia	העתק
+niente da copiare	אין מה להעתיק
+Copiato da PstRotator: {0}	הועתק מ-PstRotator: {0}
+Esporta impostazioni…	ייצוא הגדרות…
+Salva tutte le impostazioni in un file .json	שמור את כל ההגדרות בקובץ ‎.json
+Importa impostazioni…	ייבוא הגדרות…
+Carica le impostazioni da un file .json esportato da YA-ROT	טען הגדרות מקובץ ‎.json שיוצא מ-YA-ROT
+Copia da PstRotator…	העתק מ-PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	קורא את PstRotatorAz.ini ומעתיק לוקטור, קביעות מראש, ממסרים ופורטים
+Opacità della fascia (%)	אטימות הרצועה (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = מלאה; 40…90 = שקופה למחצה, רואים מה שמתחת (חל בפתיחה הבאה של הרצועה)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: מהירות אוטומטית (איטית מתחת ל-20°, מהירה מעל)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = אזימוט; להגבהה E (מסמך CBOX הרשמי) או B (Combi-Track, כמו ב-Hamlib)
+Parametri del controllore…	פרמטרי הבקר…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	קורא וכותב את זיכרון הבקר: גבולות, היסט, רמפה, השהיית היפוך (רוטור מחובר)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	לפי המסמך הרשמי של Prosistel: ‏977 = עצירה רכה (רמפת PWM), ‏999 = עצירה מיידית. אם העצירה הרכה לא עוצרת את הרוטור, YA-ROT שולח מיד גם 999
+scegli dall'elenco della libreria	בחר מרשימת הספרייה
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	השתמש ב-Hamlib 5 (בפיתוח) במקום Hamlib 4
+{0} modelli da {1}	{0} דגמים מתוך {1}
+Hamlib: modello	Hamlib: דגם
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	אותו מספר כמו rotctl -m ‏(1 = דמה, לבדיקות). הרשימה נקראת מהספרייה
+Hamlib: versione	Hamlib: גרסה
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	ברירת המחדל Hamlib 4, הגרסה היציבה (libhamlib-4.dll,‏ libhamlib.so.4). Hamlib 5 רק אם תבחר כאן
+Hamlib: cartella della libreria	Hamlib: תיקיית הספרייה
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	ריק = תיקיית התוכנית או התקנת Hamlib. ב-Windows ה-DLL חייב להיות באותה ארכיטקטורה כמו YA-ROT ‏(32 או 64 סיביות)
+Hamlib: parametri in più	Hamlib: פרמטרים נוספים
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	כמו rotctl --set-conf: שם=ערך מופרדים בפסיקים (למשל post_write_delay=50)
+Collegamento	חיבור
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	הפרוטוקול של הבקר עצמו, דרך פורט טורי או רשת TCP
+Indirizzo e porta TCP	כתובת ופורט TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld של Hamlib או התקן רשת שמדבר את הפרוטוקול הנבחר
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	הגובה נקרא כל שעה ממכ"ם המטאורים של Collm ‏(SKiYMET, אונ' לייפציג), כמו ב-YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	HOT גיאומטרי: הנקודה החמה לצד הנתיב (ק"מ)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: הנקודה החמה הנכונה נמצאת כ-150 ק"מ מהקו המחבר את שתי התחנות
+Quota delle scie, punto di riflessione (km)	גובה העקבה, נקודת ההחזרה (ק"מ)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	לזווית ההגבהה: בדרך כלל 90 ק"מ; עם מכ"ם Collm משתמשים בגובה השכיח בשעה האחרונה
+Il rotore lavora in meteor scatter?	האם הרוטור פועל ב-meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	לתחנה במרחק ידוע האנטנה מכוונת לנקודה החמה במקום לכיוון הישיר: לוקטור מ-NBMODES,‏ WSJT-X,‏ MSHV או JTDX, לחיצה על המפה, חיפוש, זיכרונות. שתי התחנות חייבות להשתמש באותו צד
+Lato del punto caldo	צד הנקודה החמה
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	אוטומטי: בנתיבי צפון–דרום הצד המערבי 18–06 לפי שעון מקומי, המזרחי 06–18; בנתיבי מזרח–מערב הצד הצפוני 00–12, הדרומי 12–24
+Solo tra (km)	רק בין (ק"מ)
+rete	רשת
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	רשת TCP ‏(ARCO,‏ ESP32,‏ ser2net, ממיר טורי–Ethernet ב-LAN)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	היסט ביחס לכיוון המשותף (180 = כיוון הפוך)
+scost.	היסט
+Nome del rotore principale	שם הרוטור הראשי
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	לבחירת «שליטה» ול-N1MM ‏(<rotor>שם</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	עם «שליטה» בחלון המפה וברצועה בוחרים אם כל הרוטורים זזים יחד (כל אחד עם ההיסט שלו) או רק אחד: כך הרוטורים יכולים לפנות לכיוונים שונים.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	גם rotctld לכל רוטור נוסף (הפורטים הבאים: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	ממחשבים אחרים: YA-ROT עם הפרוטוקול «rotctld (Hamlib in rete)» לכתובת מחשב זה (או ה-Raspberry) ולפורט הרוטור.
+Pagina web per comandare i rotori dal browser	דף אינטרנט לשליטה ברוטורים מהדפדפן
+Raggiungibile dagli altri dispositivi della rete	נגיש מהתקנים אחרים ברשת
+nessuna	אין
+Pagina web	דף אינטרנט
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	מהטלפון: http://{0}:{1}/ — ורד לחיץ, סע, STOP,‏ Park, בחירת רוטור
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	חובה אם פותחים את הפורט בנתב לאינטרנט (הדפדפן שואל פעם אחת; שם משתמש חופשי). בטוח יותר: VPN כמו WireGuard או Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	שם ; אזימוט/שניות, אזימוט/שניות, … ; חזור
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	שורה לכל מסלול: הרוטור פונה לכל כיוון, ממתין להגעה, נשאר את השניות שצוינו וממשיך; «; חזור» מתחיל מההתחלה. דוגמה: סבב האזנה ; 0/60, 90/60, 180/60, 270/60 ; חזור. מופעל מחלון המפה; STOP או ■ עוצרים.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	בקש אישור לסיבובים ידניים מעל 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	רוטור ראשי: {0} שעות סיבוב, {1} סיבובים מלאים ({2}°)
+Sicurezza della rotazione	בטיחות סיבוב
+STOP se la posizione non cambia per (s)	STOP אם המיקום לא משתנה במשך (ש')
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	לאחר פקודה: רוטור תקוע, מפסק גבול, מקודד או כבל תקולים. 0 = כבוי
+STOP se la rotazione dura più di (s)	STOP אם הסיבוב נמשך יותר מ- (ש')
+Il rotore gira ma non arriva mai. 0 = spento	הרוטור מסתובב אך לא מגיע. 0 = כבוי
+Azzera i contatori	אפס מונים
+contatori azzerati	המונים אופסו
+Porta seriale (USB, RS-232)	פורט טורי (USB,‏ RS-232)
+No, punta sulla direzione diretta	לא, כוון לכיוון הישיר
+Sì, HOT geometrico	כן, HOT גיאומטרי
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	כן, HOT מטבלת AMS Bulletin מס' 203
+Automatico (ora e direzione del percorso)	אוטומטי (שעה וכיוון הנתיב)
+Sempre a destra	תמיד ימינה
+Sempre a sinistra	תמיד שמאלה
+Parametri Prosistel	פרמטרי Prosistel
+Rosa grande	ורד גדול
+Tema notte	ערכת לילה
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	נדרש רק אם לא ניתן לקרוא את גובה הקרקע (ללא רשת): אחרת קרקע + אנטנה
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	שורה לכל גזרה, למשל:\n120-150 גג השכן\n350-10 כבל
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	נתיבים נוספים, אחד בכל שורה (למשל תיקיית MSHV עם mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	הגרסה החדשה תיכנס לפעולה בהפעלה הבאה של YA-ROT.
+non ancora controllato	טרם נבדק

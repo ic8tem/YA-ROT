@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Yalnızca harita penceresi
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Şerit 1366×768 ekranın %15'inden azını kaplar ve üstte kalır; harita ve şerit ayrı ayrı küçültülür
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Yan şeridi göster veya gizle (harita açık kalır)
 Chiude la fascia (la mappa resta aperta)	Şeridi kapat (harita açık kalır)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: grafik biçimi değişti ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: yükseklik histogramı bulunamadı
+Collm: quota delle scie {0} km (media {1} km)	Collm: meteor izlerinin yüksekliği {0} km (ortalama {1} km)
+Collm non raggiungibile: {0}	Collm'a ulaşılamıyor: {0}
+tutti	tümü
+File: {0}	Dosya: {0}
+Locatore: {0}	Lokatör: {0}
+Preset ({0}): {1}	Hazır ayarlar ({0}): {1}
+Scheda relè {0} {1}:{2}	Röle kartı {0} {1}:{2}
+Nomi dei relè: {0}	Röle adları: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Hiçbir şey tanınmadı: belki bir PstRotatorAz dosyası değil
+locatore {0}	lokatör {0}
+{0} memorie dai preset	hazır ayarlardan {0} bellek
+Relè {0}	Röle {0}
+scheda relè {0}:{1}	röle kartı {0}:{1}
+e {0} nomi	ve {0} ad
+Pagina web: porta TCP {0} non disponibile ({1})	Web sayfası: TCP portu {0} kullanılamıyor ({1})
+libreria Hamlib non trovata	Hamlib kitaplığı bulunamadı
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	YA-ROT ile aynı mimarideki {0} dosyasını program klasörüne koy veya klasörünü seç
+installa il pacchetto libhamlib4 (o libhamlib-utils)	libhamlib4 paketini (veya libhamlib-utils) kur
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: {0} modeli bu kitaplıkta yok
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} yanıt vermiyor (yanlış adres veya port, cihaz kapalı veya TCP portu etkin değil)
+serve un rotore Prosistel collegato	bağlı bir Prosistel rotoru gerekli
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: komuttan sonra konum {1} sn'dir değişmiyor (rotor sıkıştı, sınır anahtarı, enkoder veya kablo?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: dönüş {1} sn'den uzun sürüyor ve ulaşamıyor
+fermato per sicurezza	güvenlik için durduruldu
+rosa grande	büyük gül
+Esci (Esc)	Çık (Esc)
+arrivo tra {0} s	{0} sn'de varış
+STOP 	STOP 
+di sicurezza	güvenlik
+dalla pagina web	web sayfasından
+Rosa grande a schermo intero (Esc per uscire)	Tam ekran büyük gül (çıkmak için Esc)
+Tema notte rosso su nero e ritorno al tema di prima	Siyah üzerine kırmızı gece teması ve önceki temaya dönüş
+ultime direzioni puntate	son yönler
+Cronologia	Geçmiş
+Ferma il percorso	Rotayı durdur
+Percorsi a tappe	Duraklı rotalar
+pagina web	web sayfası
+pagina web su http://{0}:{1}/	web sayfası: http://{0}:{1}/
+con password	parolalı
+rotctld di {0} sulla porta TCP {1}	{0} için rotctld, TCP portu {1}
+Tutti insieme	Hepsi birlikte
+con gli scostamenti	kaydırmalarla
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Yönlendirme komutlarını hangi rotor alır; STOP her zaman hepsini durdurur
+comando a: {0}	komutlar: {0}
+Comanda	Kumanda
+Chiudo YA-ROT o solo la finestra con la mappa?	YA-ROT'u mu kapatayım, yoksa yalnızca harita penceresini mi?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Yalnızca haritayı kapatırsan şerit kalır; harita şeritteki Harita düğmesiyle geri gelir.
+Solo la mappa	Yalnızca harita
+tema notte	gece teması
+tema {0}	tema {0}
+percorso fermato	rota durduruldu
+percorso «{0}»: {1}	rota «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: durak {1}/{2} → {3}°
+percorso {0} {1}/{2}	rota {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: durak {1}/{2}, {3}° · {4} sn kaldı
+percorso «{0}» finito	«{0}» rotası bitti
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	{0}° konumuna ulaşmak için rotor {1}° dönecek. Devam edilsin mi?
+Sì, gira	Evet, döndür
+No	Hayır
+rotazione di {0}° annullata	{0}° dönüş iptal edildi
+satellite sotto l'orizzonte	uydu ufkun altında
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: bilinmeyen rotor «{1}», komutlar: {2}
+Parametri del controllore Prosistel	Prosistel denetleyici parametreleri
+in secondi	saniye olarak
+Leggi dal controllore	Denetleyiciden oku
+Scrivi nel controllore…	Denetleyiciye yaz…
+Chiudi	Kapat
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parametreler denetleyicinin belleğinde kalır. 1 numaralı dip anahtarı açıkken MODE, LOWLIM, HILIM ve ENA_PWM değerlerini dip anahtarı belirler ve yazma onları değiştirmez.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Konum {0}°, durum {1}, dip anahtarı {2}, kalibrasyon katsayısı {3}
+in rotazione	dönüyor
+fermo	duruyor
+acceso	açık
+spento	kapalı
+valore non valido per {0}	{0} için geçersiz değer
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	geçersiz sınırlar: LOWLIM, HILIM'den küçük olmalı, 0 ile 500 arasında
+POS_OFFSET tra −70 e 70	POS_OFFSET −70 ile 70 arasında
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Parametreler Prosistel denetleyicinin belleğine yazılsın mı? Yanlış sınırlar ve rampalar rotoru ve anteni zorlayabilir.
+Sì, scrivi	Evet, yaz
+scrittura…	yazılıyor…
+parametri scritti	parametreler yazıldı
+Esporta impostazioni	Ayarları dışa aktar
+Impostazioni esportate in {0}	Ayarlar {0} konumuna aktarıldı
+Importa impostazioni	Ayarları içe aktar
+file di impostazioni non valido	geçersiz ayar dosyası
+Impostazioni importate: YA-ROT si riavvia	Ayarlar içe aktarıldı: YA-ROT yeniden başlıyor
+Importazione non riuscita: {0}	İçe aktarma başarısız: {0}
+Copia da PstRotator	PstRotator'dan kopyala
+Preset come memorie ★	Hazır ayarları ★ bellek olarak
+Scheda relè KMTronic e nomi	KMTronic röle kartı ve adlar
+Altro file…	Başka dosya…
+Copia	Kopyala
+niente da copiare	kopyalanacak bir şey yok
+Copiato da PstRotator: {0}	PstRotator'dan kopyalandı: {0}
+Esporta impostazioni…	Ayarları dışa aktar…
+Salva tutte le impostazioni in un file .json	Tüm ayarları bir .json dosyasına kaydet
+Importa impostazioni…	Ayarları içe aktar…
+Carica le impostazioni da un file .json esportato da YA-ROT	YA-ROT'un dışa aktardığı .json dosyasından ayarları yükle
+Copia da PstRotator…	PstRotator'dan kopyala…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	PstRotatorAz.ini dosyasını okur ve lokatör, hazır ayarlar, röleler ve portları kopyalar
+Opacità della fascia (%)	Şeridin opaklığı (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = tam; 40…90 = yarı saydam, altındaki görünür (şerit bir sonraki açılışında geçerli)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: otomatik hız (20° altında yavaş, üstünde hızlı)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut; yükseklik için E (resmi CBOX belgesi) veya B (Combi-Track, Hamlib'deki gibi)
+Parametri del controllore…	Denetleyici parametreleri…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Denetleyicinin belleğini okur ve yazar: sınırlar, kaydırma, rampa, yön değiştirme gecikmesi (rotor bağlı)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Resmi Prosistel belgesine göre: 977 = yumuşak duruş (PWM rampası), 999 = anında duruş. Yumuşak duruş rotoru durdurmazsa YA-ROT hemen 999 da gönderir
+scegli dall'elenco della libreria	kitaplık listesinden seç
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Hamlib 4 yerine Hamlib 5 (geliştirme aşamasında) kullan
+{0} modelli da {1}	{1} içinden {0} model
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	rotctl -m ile aynı numara (1 = sahte, deneme için). Liste kitaplıktan okunur
+Hamlib: versione	Hamlib: sürüm
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Varsayılan Hamlib 4, kararlı sürüm (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 yalnızca burada seçersen
+Hamlib: cartella della libreria	Hamlib: kitaplık klasörü
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Boş = program klasörü veya Hamlib kurulumu. Windows'ta DLL, YA-ROT ile aynı mimaride olmalı (32 veya 64 bit)
+Hamlib: parametri in più	Hamlib: ek parametreler
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	rotctl --set-conf gibi: ad=değer, virgülle ayrılmış (ör. post_write_delay=50)
+Collegamento	Bağlantı
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Denetleyicinin kendi protokolü, seri porttan veya TCP ağı üzerinden
+Indirizzo e porta TCP	TCP adresi ve portu
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib rotctld veya seçilen protokolü konuşan ağ cihazı
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Yükseklik her saat Collm meteor radarından okunur (SKiYMET, Leipzig Üniv.), YA-MS'deki gibi
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometrik HOT: bağlantı çizgisinin yanındaki sıcak nokta (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: doğru sıcak nokta iki istasyonu birleştiren çizgiden yaklaşık 150 km uzaktadır
+Quota delle scie, punto di riflessione (km)	İz yüksekliği, yansıma noktası (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Yükseklik açısı için: tipik 90 km; Collm radarıyla son saatin en sık yüksekliği kullanılır
+Il rotore lavora in meteor scatter?	Rotor meteor scatter'da mı çalışıyor?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Mesafesi bilinen bir istasyonda anten doğrudan yön yerine sıcak noktaya döner: NBMODES, WSJT-X, MSHV veya JTDX'ten lokatör, haritada tıklama, arama, bellekler. İki istasyon da aynı tarafı kullanmalı
+Lato del punto caldo	Sıcak noktanın tarafı
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Otomatik: Kuzey-Güney yollarda yerel saatle 18–06 batı tarafı, 06–18 doğu tarafı; Doğu-Batı yollarda 00–12 kuzey tarafı, 12–24 güney tarafı
+Solo tra (km)	Yalnızca şu aralıkta (km)
+rete	ağ
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP ağı (LAN'da ARCO, ESP32, ser2net, seri-Ethernet dönüştürücü)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Ortak yöne göre kaydırma (180 = ters yön)
+scost.	kayd.
+Nome del rotore principale	Ana rotorun adı
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	«Kumanda» seçimi ve N1MM için (<rotor>ad</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Harita penceresindeki ve şeritteki «Kumanda» ile tüm rotorların birlikte (her biri kendi kaydırmasıyla) mı yoksa yalnızca birinin mi hareket edeceğini seçersin: böylece rotorlar farklı yönlere bakar.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Her ek rotor için de bir rotctld (sonraki portlar: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Diğer bilgisayarlardan: «rotctld (Hamlib in rete)» protokolüyle YA-ROT, bu bilgisayarın (veya Raspberry'nin) adresine ve rotorun portuna.
+Pagina web per comandare i rotori dal browser	Rotorları tarayıcıdan yönetmek için web sayfası
+Raggiungibile dagli altri dispositivi della rete	Ağdaki diğer cihazlardan erişilebilir
+nessuna	yok
+Pagina web	Web sayfası
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Telefondan: http://{0}:{1}/ — tıklanabilir gül, Git, STOP, Park, rotor seçimi
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	İnternet için yönlendiricide portu açarsan zorunlu (tarayıcı bir kez sorar; kullanıcı adı serbest). Daha da güvenli: WireGuard veya Tailscale gibi bir VPN
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	ad ; azimut/saniye, azimut/saniye, … ; tekrarla
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Rota başına bir satır: rotor her yöne gider, varmayı bekler, belirtilen saniye kalır ve sonrakine geçer; «; tekrarla» baştan başlatır. Örnek: Dinleme turu ; 0/60, 90/60, 180/60, 270/60 ; tekrarla. Harita penceresinden başlatılır; STOP veya ■ durdurur.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Elle verilen 180°'den büyük dönüşler için onay iste
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Ana rotor: {0} saat dönüş, {1} tam tur ({2}°)
+Sicurezza della rotazione	Dönüş güvenliği
+STOP se la posizione non cambia per (s)	Konum şu süre değişmezse STOP (sn)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Komuttan sonra: rotor sıkışmış, sınır anahtarı, enkoder veya kablo arızası. 0 = kapalı
+STOP se la rotazione dura più di (s)	Dönüş şu süreden uzun sürerse STOP (sn)
+Il rotore gira ma non arriva mai. 0 = spento	Rotor dönüyor ama hiç varmıyor. 0 = kapalı
+Azzera i contatori	Sayaçları sıfırla
+contatori azzerati	sayaçlar sıfırlandı
+Porta seriale (USB, RS-232)	Seri port (USB, RS-232)
+No, punta sulla direzione diretta	Hayır, doğrudan yöne çevir
+Sì, HOT geometrico	Evet, geometrik HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Evet, AMS Bulletin No. 203 tablosundan HOT
+Automatico (ora e direzione del percorso)	Otomatik (saat ve yolun yönü)
+Sempre a destra	Her zaman sağa
+Sempre a sinistra	Her zaman sola
+Parametri Prosistel	Prosistel parametreleri
+Rosa grande	Büyük gül
+Tema notte	Gece teması
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Yalnızca zemin yüksekliği okunamıyorsa gerekir (ağ yokken): aksi halde zemin + anten
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	her sektör için bir satır, örneğin:\n120-150 komşunun çatısı\n350-10 kablo
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	ek yollar, satır başına bir tane (ör. mshv_status.txt içeren MSHV klasörü)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Yeni sürüm YA-ROT bir sonraki açılışında devreye girer.
+non ancora controllato	henüz denetlenmedi

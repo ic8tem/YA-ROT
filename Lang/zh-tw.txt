@@ -495,3 +495,178 @@ Solo la finestra con la mappa	僅地圖視窗
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	條狀視窗占 1366×768 螢幕不到 15%，並保持在最前；地圖和條狀視窗各自最小化
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	顯示或隱藏側邊條狀視窗（地圖保持開啟）
 Chiude la fascia (la mappa resta aperta)	關閉條狀視窗（地圖保持開啟）
+Collm: formato del grafico cambiato ({0}x{1})	Collm：圖表格式已變化（{0}x{1}）
+Collm: istogramma delle quote non trovato	Collm：未找到高度直方圖
+Collm: quota delle scie {0} km (media {1} km)	Collm：流星餘跡高度 {0} km（平均 {1} km）
+Collm non raggiungibile: {0}	無法訪問 Collm：{0}
+tutti	全部
+File: {0}	檔案：{0}
+Locatore: {0}	網格定位：{0}
+Preset ({0}): {1}	預設（{0}）：{1}
+Scheda relè {0} {1}:{2}	繼電器板 {0} {1}:{2}
+Nomi dei relè: {0}	繼電器名稱：{0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	未識別任何內容：可能不是 PstRotatorAz 檔案
+locatore {0}	網格定位 {0}
+{0} memorie dai preset	來自預設的 {0} 個記憶
+Relè {0}	繼電器 {0}
+scheda relè {0}:{1}	繼電器板 {0}:{1}
+e {0} nomi	和 {0} 個名稱
+Pagina web: porta TCP {0} non disponibile ({1})	網頁：TCP 連接埠 {0} 不可用（{1}）
+libreria Hamlib non trovata	未找到 Hamlib 庫
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	將與 YA-ROT 架構相同的 {0} 放到程式檔案夾，或指定其檔案夾
+installa il pacchetto libhamlib4 (o libhamlib-utils)	安裝 libhamlib4 套件（或 libhamlib-utils）
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib：此庫中沒有型號 {0}
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} 無响應（位址或連接埠錯誤、設備關閉或 TCP 連接埠未啟用）
+serve un rotore Prosistel collegato	需要已連接的 Prosistel 旋轉器
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}：命令後位置已 {1} 秒未變（旋轉器卡住、限位、編碼器或電纜？）
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}：旋轉已超過 {1} 秒仍未到達
+fermato per sicurezza	為安全已停止
+rosa grande	大羅盤
+Esci (Esc)	退出（Esc）
+arrivo tra {0} s	{0} 秒後到達
+STOP 	STOP 
+di sicurezza	安全
+dalla pagina web	來自網頁
+Rosa grande a schermo intero (Esc per uscire)	全屏大羅盤（按 Esc 退出）
+Tema notte rosso su nero e ritorno al tema di prima	夜間主題（黑底紅字），再次點擊回到原主題
+ultime direzioni puntate	最近方向
+Cronologia	歷史
+Ferma il percorso	停止路線
+Percorsi a tappe	分段路線
+pagina web	網頁
+pagina web su http://{0}:{1}/	網頁位址 http://{0}:{1}/
+con password	有密碼
+rotctld di {0} sulla porta TCP {1}	{0} 的 rotctld 位於 TCP 連接埠 {1}
+Tutti insieme	全部一起
+con gli scostamenti	帶偏移
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	哪個旋轉器接收指向命令；STOP 總是停止全部
+comando a: {0}	命令發往：{0}
+Comanda	控制
+Chiudo YA-ROT o solo la finestra con la mappa?	關閉 YA-ROT 還是只關閉地圖窗口？
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	只關閉地圖時條形窗口保留；用條形窗口的“地圖”按鈕可重新打開地圖。
+Solo la mappa	只關地圖
+tema notte	夜間主題
+tema {0}	主題 {0}
+percorso fermato	路線已停止
+percorso «{0}»: {1}	路線“{0}”：{1}
+{0}: tappa {1}/{2} → {3}°	{0}：第 {1}/{2} 站 → {3}°
+percorso {0} {1}/{2}	路線 {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}：第 {1}/{2} 站，{3}° · 還剩 {4} 秒
+percorso «{0}» finito	路線“{0}”完成
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	到達 {0}° 旋轉器需轉動 {1}°。繼續嗎？
+Sì, gira	是，轉動
+No	否
+rotazione di {0}° annullata	{0}° 的旋轉已取消
+satellite sotto l'orizzonte	衛星在地平線以下
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}：未知旋轉器“{1}”，命令發往：{2}
+Parametri del controllore Prosistel	Prosistel 控制器參數
+in secondi	以秒為單位
+Leggi dal controllore	從控制器讀取
+Scrivi nel controllore…	寫入控制器…
+Chiudi	關閉
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	參數保存在控制器存儲中。撥碼開關 1 打開時，MODE、LOWLIM、HILIM 和 ENA_PWM 由撥碼開關決定，寫入不會改變它們。
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	位置 {0}°，状態 {1}，撥碼開關 {2}，校准系數 {3}
+in rotazione	旋轉中
+fermo	靜止
+acceso	開
+spento	關
+valore non valido per {0}	{0} 的值無效
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	限值無效：LOWLIM 必須小於 HILIM，介於 0 與 500 之間
+POS_OFFSET tra −70 e 70	POS_OFFSET 介於 −70 與 70 之間
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	將參數寫入 Prosistel 控制器存儲嗎？錯誤的限值和斜坡可能損傷旋轉器和天線。
+Sì, scrivi	是，寫入
+scrittura…	寫入中…
+parametri scritti	參數已寫入
+Esporta impostazioni	匯出設定
+Impostazioni esportate in {0}	設定已匯出到 {0}
+Importa impostazioni	匯入設定
+file di impostazioni non valido	設定檔案無效
+Impostazioni importate: YA-ROT si riavvia	設定已匯入：YA-ROT 將重新啟動
+Importazione non riuscita: {0}	匯入失敗：{0}
+Copia da PstRotator	從 PstRotator 複製
+Preset come memorie ★	預設作為 ★ 記憶
+Scheda relè KMTronic e nomi	KMTronic 繼電器板及名稱
+Altro file…	其他檔案…
+Copia	複製
+niente da copiare	沒有可複製的內容
+Copiato da PstRotator: {0}	已從 PstRotator 複製：{0}
+Esporta impostazioni…	匯出設定…
+Salva tutte le impostazioni in un file .json	將所有設定保存到 .json 檔案
+Importa impostazioni…	匯入設定…
+Carica le impostazioni da un file .json esportato da YA-ROT	從 YA-ROT 匯出的 .json 檔案載入設定
+Copia da PstRotator…	從 PstRotator 複製…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	讀取 PstRotatorAz.ini 并複製網格定位、預設、繼電器和連接埠
+Opacità della fascia (%)	條形窗口不透明度（%）
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = 不透明；40…90 = 半透明，可看到下方內容（下次打開條形窗口時生效）
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B：自動速度（20° 以下慢速，以上快速）
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = 方位；仰角用 E（CBOX 官方文檔）或 B（Combi-Track，同 Hamlib）
+Parametri del controllore…	控制器參數…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	讀寫控制器存儲：限值、偏移、斜坡、反轉延時（需連接旋轉器）
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	根據 Prosistel 官方文檔：977 = 柔和停止（PWM 斜坡），999 = 立即停止。若柔和停止未能停下旋轉器，YA-ROT 立即再發送 999
+scegli dall'elenco della libreria	從庫列表中選擇
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	使用 Hamlib 5（開發中）代替 Hamlib 4
+{0} modelli da {1}	來自 {1} 的 {0} 個型號
+Hamlib: modello	Hamlib：型號
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	與 rotctl -m 相同的編號（1 = 虛擬，用於測試）。列表從庫中讀取
+Hamlib: versione	Hamlib：版本
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	預設 Hamlib 4（穩定版，libhamlib-4.dll、libhamlib.so.4）。只有在此選擇時才使用 Hamlib 5
+Hamlib: cartella della libreria	Hamlib：庫檔案夾
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	留空 = 程式檔案夾或 Hamlib 安裝目錄。在 Windows 上 DLL 必須與 YA-ROT 架構相同（32 或 64 位）
+Hamlib: parametri in più	Hamlib：附加參數
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	同 rotctl --set-conf：名稱=值，以逗號分隔（如 post_write_delay=50）
+Collegamento	連接
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	控制器自身的協定，經序列埠或 TCP 網路
+Indirizzo e porta TCP	TCP 位址和連接埠
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib 的 rotctld，或使用所選協定的網路設備
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	每小時從 Collm 流星雷達（SKiYMET，萊比錫大學）讀取高度，同 YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	幾何 HOT：連線旁的熱點（km）
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN：正确的熱點距兩站連線約 150 km
+Quota delle scie, punto di riflessione (km)	餘跡高度，反射點（km）
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	用於仰角：典型 90 km；使用 Collm 雷達時取最近一小時最常見的高度
+Il rotore lavora in meteor scatter?	旋轉器用於流星散射嗎？
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	對已知距離的電臺，天線指向熱點而不是直接方向：網格定位來自 NBMODES、WSJT-X、MSHV 或 JTDX，地圖點擊、搜索、記憶。兩站必須使用同一側
+Lato del punto caldo	熱點所在側
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	自動：南北路徑在當地時間 18–06 時取西側，06–18 時取東側；東西路徑 00–12 時取北側，12–24 時取南側
+Solo tra (km)	僅限於（km）
+rete	網路
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP 網路（區域網中的 ARCO、ESP32、ser2net、序列埠轉以太網）
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	相對共同方向的偏移（180 = 相反方向）
+scost.	偏移
+Nome del rotore principale	主旋轉器名稱
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	用於“控制”選擇和 N1MM（<rotor>名稱</rotor>）
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	通過地圖窗口和條形窗口中的“控制”，選擇所有旋轉器一起轉動（各帶偏移）或只轉一個：這樣旋轉器可指向不同方向。
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	每個附加旋轉器也各有一個 rotctld（後續連接埠：4534、4535、4536）
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	其他電腦：YA-ROT 使用“rotctld (Hamlib in rete)”協定，連到本機（或 Raspberry）的位址和旋轉器連接埠。
+Pagina web per comandare i rotori dal browser	用瀏覽器控制旋轉器的網頁
+Raggiungibile dagli altri dispositivi della rete	可從網路中其他設備訪問
+nessuna	無
+Pagina web	網頁
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	手機訪問：http://{0}:{1}/ — 可點擊羅盤、前往、STOP、Park、選擇旋轉器
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	如果在路由器上為互聯網打開連接埠則必須設定（瀏覽器只問一次；使用者名任意）。更安全：使用 WireGuard 或 Tailscale 等 VPN
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	名稱 ; 方位/秒, 方位/秒, … ; 重複
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	每條路線一行：旋轉器依次轉向各方向，等待到達，停留指定秒數後繼續；“; 重複”會重新開始。例：監聽巡回 ; 0/60, 90/60, 180/60, 270/60 ; 重複。在地圖窗口中啟動；STOP 或 ■ 停止。
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	手動命令超過 180° 的旋轉時要求确認
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	主旋轉器：旋轉 {0} 小時，整圈 {1} 次（{2}°）
+Sicurezza della rotazione	旋轉安全
+STOP se la posizione non cambia per (s)	位置在此時間內未變則 STOP（秒）
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	命令之後：旋轉器卡住、限位、編碼器或電纜故障。0 = 關閉
+STOP se la rotazione dura più di (s)	旋轉超過此時間則 STOP（秒）
+Il rotore gira ma non arriva mai. 0 = spento	旋轉器在轉但始終到不了。0 = 關閉
+Azzera i contatori	清零計數器
+contatori azzerati	計數器已清零
+Porta seriale (USB, RS-232)	序列埠（USB、RS-232）
+No, punta sulla direzione diretta	否，指向直接方向
+Sì, HOT geometrico	是，幾何 HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	是，AMS Bulletin 第 203 號表格中的 HOT
+Automatico (ora e direzione del percorso)	自動（時間和路徑方向）
+Sempre a destra	總在右側
+Sempre a sinistra	總在左側
+Parametri Prosistel	Prosistel 參數
+Rosa grande	大羅盤
+Tema notte	夜間主題
+park	停放
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	僅在無法讀取地面海拔（無網路）時需要：否則為地面 + 天線
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	每個扇區一行，例如：\n120-150 鄰居屋頂\n350-10 電纜
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	額外路徑，每行一個（如含 mshv_status.txt 的 MSHV 資料夾）
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	新版本將在下次啟動 YA-ROT 時生效。
+non ancora controllato	尚未檢查

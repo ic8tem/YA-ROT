@@ -498,3 +498,175 @@ Solo la finestra con la mappa	Только окно карты
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Полоса занимает менее 15% экрана 1366×768 и остаётся поверх; карта и полоса сворачиваются отдельно
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Показать или скрыть боковую полосу (карта остаётся открытой)
 Chiude la fascia (la mappa resta aperta)	Закрыть полосу (карта остаётся открытой)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: формат графика изменился ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: гистограмма высот не найдена
+Collm: quota delle scie {0} km (media {1} km)	Collm: высота метеорных следов {0} км (среднее {1} км)
+Collm non raggiungibile: {0}	Collm недоступен: {0}
+tutti	все
+File: {0}	Файл: {0}
+Locatore: {0}	Локатор: {0}
+Preset ({0}): {1}	Пресеты ({0}): {1}
+Scheda relè {0} {1}:{2}	Плата реле {0} {1}:{2}
+Nomi dei relè: {0}	Названия реле: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Ничего не распознано: возможно, это не файл PstRotatorAz
+locatore {0}	локатор {0}
+{0} memorie dai preset	{0} ячеек памяти из пресетов
+Relè {0}	Реле {0}
+scheda relè {0}:{1}	плата реле {0}:{1}
+e {0} nomi	и {0} названий
+Pagina web: porta TCP {0} non disponibile ({1})	Веб-страница: TCP-порт {0} недоступен ({1})
+libreria Hamlib non trovata	библиотека Hamlib не найдена
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	положите {0} той же разрядности, что и YA-ROT, в папку программы или укажите папку
+installa il pacchetto libhamlib4 (o libhamlib-utils)	установите пакет libhamlib4 (или libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: модели {0} нет в этой библиотеке
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} не отвечает (неверный адрес или порт, устройство выключено или TCP-порт не активен)
+serve un rotore Prosistel collegato	нужно подключённое поворотное устройство Prosistel
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: положение не меняется {1} с после команды (поворотное устройство заклинило, концевик, энкодер или кабель?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: поворот длится более {1} с и не завершается
+fermato per sicurezza	остановлено ради безопасности
+rosa grande	большая роза
+Esci (Esc)	Выход (Esc)
+arrivo tra {0} s	прибытие через {0} с
+STOP 	STOP 
+di sicurezza	безопасности
+dalla pagina web	с веб-страницы
+Rosa grande a schermo intero (Esc per uscire)	Большая роза во весь экран (Esc для выхода)
+Tema notte rosso su nero e ritorno al tema di prima	Ночная тема красным по чёрному и возврат к предыдущей теме
+ultime direzioni puntate	последние направления
+Cronologia	История
+Ferma il percorso	Остановить маршрут
+Percorsi a tappe	Маршруты с остановками
+pagina web	веб-страница
+pagina web su http://{0}:{1}/	веб-страница по адресу http://{0}:{1}/
+con password	с паролем
+rotctld di {0} sulla porta TCP {1}	rotctld для {0} на TCP-порту {1}
+Tutti insieme	Все вместе
+con gli scostamenti	со смещениями
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Какое поворотное устройство получает команды наведения; STOP всегда останавливает все
+comando a: {0}	команды для: {0}
+Comanda	Управлять
+Chiudo YA-ROT o solo la finestra con la mappa?	Закрыть YA-ROT или только окно карты?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Если закрыть только карту, полоса останется; карта вернётся кнопкой «Карта» на полосе.
+Solo la mappa	Только карту
+tema notte	ночная тема
+tema {0}	тема {0}
+percorso fermato	маршрут остановлен
+percorso «{0}»: {1}	маршрут «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: остановка {1}/{2} → {3}°
+percorso {0} {1}/{2}	маршрут {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: остановка {1}/{2} на {3}° · осталось {4} с
+percorso «{0}» finito	маршрут «{0}» завершён
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Чтобы дойти до {0}°, поворотное устройство повернёт на {1}°. Продолжить?
+Sì, gira	Да, повернуть
+No	Нет
+rotazione di {0}° annullata	поворот на {0}° отменён
+satellite sotto l'orizzonte	спутник под горизонтом
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: неизвестное поворотное устройство «{1}», команды для: {2}
+Parametri del controllore Prosistel	Параметры контроллера Prosistel
+in secondi	в секундах
+Leggi dal controllore	Прочитать из контроллера
+Scrivi nel controllore…	Записать в контроллер…
+Chiudi	Закрыть
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Параметры хранятся в памяти контроллера. При включённом dip-переключателе 1 значения MODE, LOWLIM, HILIM и ENA_PWM задаёт dip-переключатель, и запись их не меняет.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Положение {0}°, состояние {1}, dip-переключатель {2}, калибровочный коэффициент {3}
+in rotazione	вращается
+fermo	стоит
+acceso	вкл.
+spento	выкл.
+valore non valido per {0}	неверное значение для {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	неверные пределы: LOWLIM должен быть меньше HILIM, от 0 до 500
+POS_OFFSET tra −70 e 70	POS_OFFSET от −70 до 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Записать параметры в память контроллера Prosistel? Неверные пределы и разгон могут нагрузить поворотное устройство и антенну.
+Sì, scrivi	Да, записать
+scrittura…	запись…
+parametri scritti	параметры записаны
+Esporta impostazioni	Экспорт настроек
+Impostazioni esportate in {0}	Настройки экспортированы в {0}
+Importa impostazioni	Импорт настроек
+file di impostazioni non valido	неверный файл настроек
+Impostazioni importate: YA-ROT si riavvia	Настройки импортированы: YA-ROT перезапускается
+Importazione non riuscita: {0}	Импорт не удался: {0}
+Copia da PstRotator	Перенести из PstRotator
+Preset come memorie ★	Пресеты как ячейки памяти ★
+Scheda relè KMTronic e nomi	Плата реле KMTronic и названия
+Altro file…	Другой файл…
+Copia	Перенести
+niente da copiare	нечего переносить
+Copiato da PstRotator: {0}	Перенесено из PstRotator: {0}
+Esporta impostazioni…	Экспорт настроек…
+Salva tutte le impostazioni in un file .json	Сохранить все настройки в файл .json
+Importa impostazioni…	Импорт настроек…
+Carica le impostazioni da un file .json esportato da YA-ROT	Загрузить настройки из файла .json, экспортированного YA-ROT
+Copia da PstRotator…	Перенести из PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Читает PstRotatorAz.ini и переносит локатор, пресеты, реле и порты
+Opacità della fascia (%)	Непрозрачность полосы (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = непрозрачная; 40…90 = полупрозрачная, видно, что под ней (при следующем открытии полосы)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: автоматическая скорость (медленно до 20°, быстро свыше)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = азимут; для угла места E (официальный документ CBOX) или B (Combi-Track, как в Hamlib)
+Parametri del controllore…	Параметры контроллера…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Читает и записывает память контроллера: пределы, смещение, разгон, задержка реверса (устройство подключено)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	По официальному документу Prosistel: 977 = мягкая остановка (разгон PWM), 999 = мгновенная остановка. Если мягкая не останавливает, YA-ROT сразу отправляет и 999
+scegli dall'elenco della libreria	выберите из списка библиотеки
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Использовать Hamlib 5 (в разработке) вместо Hamlib 4
+{0} modelli da {1}	{0} моделей из {1}
+Hamlib: modello	Hamlib: модель
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Тот же номер, что и у rotctl -m (1 = фиктивная, для проверки). Список читается из библиотеки
+Hamlib: versione	Hamlib: версия
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	По умолчанию Hamlib 4, стабильная версия (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 — только если выбрать её здесь
+Hamlib: cartella della libreria	Hamlib: папка библиотеки
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Пусто = папка программы или установка Hamlib. В Windows DLL должна быть той же разрядности, что и YA-ROT (32 или 64 бит)
+Hamlib: parametri in più	Hamlib: дополнительные параметры
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Как rotctl --set-conf: имя=значение через запятую (например post_write_delay=50)
+Collegamento	Подключение
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Собственный протокол контроллера, через последовательный порт или по сети TCP
+Indirizzo e porta TCP	TCP-адрес и порт
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld из Hamlib или сетевое устройство, говорящее на выбранном протоколе
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Высота читается каждый час с метеорного радара в Коллме (SKiYMET, Лейпцигский университет), как в YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Геометрический HOT: горячая точка сбоку от линии трассы (км)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: правильная горячая точка лежит примерно в 150 км от линии между двумя станциями
+Quota delle scie, punto di riflessione (km)	Высота следов, точка отражения (км)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Нужна для угла места: обычно 90 км; с радаром Коллма берётся самая частая высота за последний час
+Il rotore lavora in meteor scatter?	Поворотное устройство работает в метеорном рассеянии?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Для станции на известном расстоянии антенна направляется на горячую точку, а не на прямое направление: локатор из NBMODES, WSJT-X, MSHV или JTDX, щелчок по карте, поиск, ячейки памяти. Обе станции должны использовать одну и ту же сторону
+Lato del punto caldo	Сторона горячей точки
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Автоматически: трассы север–юг — западная сторона с 18 до 06 по местному времени и восточная с 06 до 18; трассы восток–запад — северная сторона с 00 до 12 и южная с 12 до 24
+Solo tra (km)	Только между (км)
+rete	сеть
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Сеть TCP (ARCO в LAN, ESP32, ser2net, преобразователь RS-232–Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Смещение относительно общего направления (180 = противоположное направление)
+scost.	смещ.
+Nome del rotore principale	Имя главного поворотного устройства
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Для выбора «Управлять» и для N1MM (<rotor>имя</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Выбором «Управлять» в окне карты и на полосе вы решаете, двигать все поворотные устройства вместе (каждое со своим смещением) или только одно: так они смотрят в разные стороны.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Также rotctld для каждого дополнительного устройства (следующие порты: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	С других ПК: YA-ROT с протоколом «rotctld (Hamlib in rete)» на адрес этого ПК (или Raspberry) и порт устройства.
+Pagina web per comandare i rotori dal browser	Веб-страница для управления из браузера
+Raggiungibile dagli altri dispositivi della rete	Доступна с других устройств сети
+nessuna	нет
+Pagina web	Веб-страница
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	С телефона: http://{0}:{1}/ — кликабельная роза, Пуск, STOP, Park, выбор устройства
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Обязателен, если вы открываете порт на роутере для интернета (браузер спросит один раз; имя пользователя любое). Ещё надёжнее: VPN, например WireGuard или Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	имя ; азимут/секунды, азимут/секунды, … ; повтор
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Одна строка на маршрут: устройство идёт к каждому направлению, ждёт прибытия, стоит указанные секунды и идёт дальше; «; повтор» начинает заново. Пример: Круг прослушивания ; 0/60, 90/60, 180/60, 270/60 ; повтор. Запускается из окна карты; STOP или ■ останавливает его.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Запрашивать подтверждение для поворотов больше 180°, заданных вручную
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Главное устройство: {0} ч вращения, {1} полных оборотов ({2}°)
+Sicurezza della rotazione	Безопасность поворота
+STOP se la posizione non cambia per (s)	STOP, если положение не меняется в течение (с)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	После команды: устройство заклинило, концевик, неисправность энкодера или кабеля. 0 = выкл.
+STOP se la rotazione dura più di (s)	STOP, если поворот длится дольше (с)
+Il rotore gira ma non arriva mai. 0 = spento	Устройство вращается, но не доходит. 0 = выкл.
+Azzera i contatori	Сбросить счётчики
+contatori azzerati	счётчики сброшены
+Porta seriale (USB, RS-232)	Последовательный порт (USB, RS-232)
+No, punta sulla direzione diretta	Нет, наводить по прямому направлению
+Sì, HOT geometrico	Да, геометрический HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Да, HOT по таблице AMS Bulletin № 203
+Automatico (ora e direzione del percorso)	Автоматически (время и направление трассы)
+Sempre a destra	Всегда вправо
+Sempre a sinistra	Всегда влево
+Parametri Prosistel	Параметры Prosistel
+Rosa grande	Большая роза
+Tema notte	Ночная тема
+park	парковка
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Новая версия заработает при следующем запуске YA-ROT.
+non ancora controllato	ещё не проверено

@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Net die kaartvenster
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Die strook neem minder as 15% van 'n 1366×768-skerm en bly bo; kaart en strook minimeer apart
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Wys of versteek die systrook (die kaart bly oop)
 Chiude la fascia (la mappa resta aperta)	Sluit die strook (die kaart bly oop)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: grafiekformaat het verander ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: hoogtehistogram nie gevind nie
+Collm: quota delle scie {0} km (media {1} km)	Collm: hoogte van meteoorspore {0} km (gemiddeld {1} km)
+Collm non raggiungibile: {0}	Collm nie bereikbaar nie: {0}
+tutti	almal
+File: {0}	Lêer: {0}
+Locatore: {0}	Lokator: {0}
+Preset ({0}): {1}	Voorinstellings ({0}): {1}
+Scheda relè {0} {1}:{2}	Relaisbord {0} {1}:{2}
+Nomi dei relè: {0}	Relaisname: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Niks herken nie: dalk nie 'n PstRotatorAz-lêer nie
+locatore {0}	lokator {0}
+{0} memorie dai preset	{0} geheues uit voorinstellings
+Relè {0}	Relais {0}
+scheda relè {0}:{1}	relaisbord {0}:{1}
+e {0} nomi	en {0} name
+Pagina web: porta TCP {0} non disponibile ({1})	Webblad: TCP-poort {0} nie beskikbaar nie ({1})
+libreria Hamlib non trovata	Hamlib-biblioteek nie gevind nie
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	plaas {0} met dieselfde argitektuur as YA-ROT in die programgids of kies sy gids
+installa il pacchetto libhamlib4 (o libhamlib-utils)	installeer die pakket libhamlib4 (of libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: model {0} bestaan nie in hierdie biblioteek nie
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} antwoord nie (verkeerde adres of poort, toestel af, of TCP-poort nie aktief nie)
+serve un rotore Prosistel collegato	'n gekoppelde Prosistel-rotor is nodig
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: posisie verander al {1} s nie ná die opdrag nie (rotor vas, eindskakelaar, enkodeerder of kabel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: die draai duur al meer as {1} s sonder om aan te kom
+fermato per sicurezza	gestop vir veiligheid
+rosa grande	groot roos
+Esci (Esc)	Verlaat (Esc)
+arrivo tra {0} s	aankoms oor {0} s
+STOP 	STOP 
+di sicurezza	veiligheid
+dalla pagina web	van die webblad
+Rosa grande a schermo intero (Esc per uscire)	Groot roos op volskerm (Esc om te verlaat)
+Tema notte rosso su nero e ritorno al tema di prima	Nagtema rooi op swart en terug na die vorige tema
+ultime direzioni puntate	laaste rigtings
+Cronologia	Geskiedenis
+Ferma il percorso	Stop roete
+Percorsi a tappe	Roetes met stoppunte
+pagina web	webblad
+pagina web su http://{0}:{1}/	webblad http://{0}:{1}/
+con password	met wagwoord
+rotctld di {0} sulla porta TCP {1}	rotctld vir {0} op TCP-poort {1}
+Tutti insieme	Almal saam
+con gli scostamenti	met afwykings
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Watter rotor die rigtingopdragte ontvang; STOP stop altyd almal
+comando a: {0}	opdragte na: {0}
+Comanda	Beheer
+Chiudo YA-ROT o solo la finestra con la mappa?	Sluit YA-ROT of net die kaartvenster?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	As jy net die kaart sluit, bly die strook; die kaart kom terug met die Kaart-knoppie op die strook.
+Solo la mappa	Net kaart
+tema notte	nagtema
+tema {0}	tema {0}
+percorso fermato	roete gestop
+percorso «{0}»: {1}	roete «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: stoppunt {1}/{2} → {3}°
+percorso {0} {1}/{2}	roete {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: stoppunt {1}/{2}, {3}° · {4} s oor
+percorso «{0}» finito	roete «{0}» klaar
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Om {0}° te bereik sal die rotor {1}° draai. Gaan voort?
+Sì, gira	Ja, draai
+No	Nee
+rotazione di {0}° annullata	draai na {0}° gekanselleer
+satellite sotto l'orizzonte	satelliet onder die horison
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: onbekende rotor «{1}», opdragte na: {2}
+Parametri del controllore Prosistel	Parameters van die Prosistel-beheerder
+in secondi	in sekondes
+Leggi dal controllore	Lees uit beheerder
+Scrivi nel controllore…	Skryf na beheerder…
+Chiudi	Sluit
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Die parameters bly in die beheerder se geheue. Met DIP-skakelaar 1 aan word MODE, LOWLIM, HILIM en ENA_PWM deur die DIP-skakelaar bepaal en skryf verander hulle nie.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Posisie {0}°, toestand {1}, DIP-skakelaar {2}, kalibrasiefaktor {3}
+in rotazione	draai
+fermo	staan stil
+acceso	aan
+spento	af
+valore non valido per {0}	ongeldige waarde vir {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	ongeldige grense: LOWLIM moet kleiner as HILIM wees, tussen 0 en 500
+POS_OFFSET tra −70 e 70	POS_OFFSET tussen −70 en 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Skryf die parameters na die geheue van die Prosistel-beheerder? Verkeerde grense en hellings kan die rotor en antenna belas.
+Sì, scrivi	Ja, skryf
+scrittura…	skryf…
+parametri scritti	parameters geskryf
+Esporta impostazioni	Voer instellings uit
+Impostazioni esportate in {0}	Instellings uitgevoer na {0}
+Importa impostazioni	Voer instellings in
+file di impostazioni non valido	ongeldige instellingslêer
+Impostazioni importate: YA-ROT si riavvia	Instellings ingevoer: YA-ROT herbegin
+Importazione non riuscita: {0}	Invoer het misluk: {0}
+Copia da PstRotator	Kopieer van PstRotator
+Preset come memorie ★	Voorinstellings as ★-geheues
+Scheda relè KMTronic e nomi	KMTronic-relaisbord en name
+Altro file…	Ander lêer…
+Copia	Kopieer
+niente da copiare	niks om te kopieer nie
+Copiato da PstRotator: {0}	Gekopieer van PstRotator: {0}
+Esporta impostazioni…	Voer instellings uit…
+Salva tutte le impostazioni in un file .json	Stoor alle instellings in 'n .json-lêer
+Importa impostazioni…	Voer instellings in…
+Carica le impostazioni da un file .json esportato da YA-ROT	Laai instellings uit 'n .json-lêer wat YA-ROT uitgevoer het
+Copia da PstRotator…	Kopieer van PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Lees PstRotatorAz.ini en kopieer lokator, voorinstellings, relais en poorte
+Opacità della fascia (%)	Deursigtigheid van die strook (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = vol; 40…90 = halfdeursigtig, wat onder is bly sigbaar (geld die volgende keer dat die strook oopmaak)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: outomatiese spoed (stadig onder 20°, vinnig daarbo)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = asimut; vir elevasie E (amptelike CBOX-dokument) of B (Combi-Track, soos in Hamlib)
+Parametri del controllore…	Beheerderparameters…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Lees en skryf die beheerder se geheue: grense, afwyking, helling, omkeervertraging (rotor gekoppel)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Volgens die amptelike Prosistel-dokument: 977 = sagte stop (PWM-helling), 999 = onmiddellike stop. As die sagte stop die rotor nie stop nie, stuur YA-ROT dadelik ook 999
+scegli dall'elenco della libreria	kies uit die biblioteeklys
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Gebruik Hamlib 5 (in ontwikkeling) in plaas van Hamlib 4
+{0} modelli da {1}	{0} modelle uit {1}
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Dieselfde nommer as rotctl -m (1 = dummy, vir toetse). Die lys word uit die biblioteek gelees
+Hamlib: versione	Hamlib: weergawe
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Verstek Hamlib 4, die stabiele weergawe (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 slegs as jy dit hier kies
+Hamlib: cartella della libreria	Hamlib: biblioteekgids
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Leeg = programgids of Hamlib-installasie. Op Windows moet die DLL dieselfde argitektuur as YA-ROT hê (32 of 64 bis)
+Hamlib: parametri in più	Hamlib: ekstra parameters
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Soos rotctl --set-conf: naam=waarde geskei deur kommas (bv. post_write_delay=50)
+Collegamento	Verbinding
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Die beheerder se eie protokol, oor die seriële poort of die TCP-netwerk
+Indirizzo e porta TCP	TCP-adres en -poort
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib rotctld of netwerktoestel wat die gekose protokol praat
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Die hoogte word elke uur van die Collm-meteoorradar gelees (SKiYMET, Univ. Leipzig), soos in YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometriese HOT: warm kol langs die pad (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: die regte warm kol is sowat 150 km van die lyn tussen die twee stasies
+Quota delle scie, punto di riflessione (km)	Spoorhoogte, refleksiepunt (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Vir die elevasie: tipies 90 km; met die Collm-radar word die algemeenste hoogte van die laaste uur gebruik
+Il rotore lavora in meteor scatter?	Werk die rotor in meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Na 'n stasie met bekende afstand draai die antenna na die warm kol in plaas van die direkte rigting: lokator uit NBMODES, WSJT-X, MSHV of JTDX, klik op die kaart, soektog, geheues. Albei stasies moet dieselfde kant gebruik
+Lato del punto caldo	Kant van die warm kol
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Outomaties: Noord–Suid-paaie westekant 18–06 plaaslike tyd, oostekant 06–18; Oos–Wes-paaie noordekant 00–12, suidekant 12–24
+Solo tra (km)	Slegs tussen (km)
+rete	netwerk
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP-netwerk (ARCO, ESP32, ser2net, serieel-Ethernet-omsetter op die LAN)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Afwyking teenoor die gemeenskaplike rigting (180 = teenoorgestelde rigting)
+scost.	afw.
+Nome del rotore principale	Naam van die hoofrotor
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Vir die keuse «Beheer» en N1MM (<rotor>naam</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Met «Beheer» in die kaartvenster en die strook kies jy of al die rotors saam beweeg (elk met sy afwyking) of net een: so kan die rotors in verskillende rigtings wys.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Ook 'n rotctld vir elke ekstra rotor (volgende poorte: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Van ander rekenaars: YA-ROT met die protokol «rotctld (Hamlib in rete)» na die adres van hierdie rekenaar (of die Raspberry) en die rotor se poort.
+Pagina web per comandare i rotori dal browser	Webblad om die rotors uit die blaaier te beheer
+Raggiungibile dagli altri dispositivi della rete	Bereikbaar van ander toestelle op die netwerk
+nessuna	geen
+Pagina web	Webblad
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Van die foon: http://{0}:{1}/ — klikbare roos, Gaan, STOP, Park, rotorkeuse
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Verpligtend as jy die poort op die roeteerder vir die internet oopmaak (die blaaier vra een keer; gebruikersnaam vry). Nog veiliger: 'n VPN soos WireGuard of Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	naam ; asimut/sekondes, asimut/sekondes, … ; herhaal
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Een reël per roete: die rotor gaan na elke rigting, wag tot hy aankom, bly die aangeduide sekondes en gaan aan; «; herhaal» begin weer van voor. Voorbeeld: Luisterrondte ; 0/60, 90/60, 180/60, 270/60 ; herhaal. Begin vanuit die kaartvenster; STOP of ■ stop dit.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Vra bevestiging vir handmatige draaie groter as 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Hoofrotor: {0} uur draai, {1} volle draaie ({2}°)
+Sicurezza della rotazione	Draaiveiligheid
+STOP se la posizione non cambia per (s)	STOP as die posisie nie verander vir (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Ná 'n opdrag: rotor vas, eindskakelaar, defekte enkodeerder of kabel. 0 = af
+STOP se la rotazione dura più di (s)	STOP as die draai langer duur as (s)
+Il rotore gira ma non arriva mai. 0 = spento	Die rotor draai maar kom nooit aan nie. 0 = af
+Azzera i contatori	Stel tellers terug
+contatori azzerati	tellers teruggestel
+Porta seriale (USB, RS-232)	Seriële poort (USB, RS-232)
+No, punta sulla direzione diretta	Nee, wys na die direkte rigting
+Sì, HOT geometrico	Ja, geometriese HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Ja, HOT uit die tabel van AMS Bulletin No. 203
+Automatico (ora e direzione del percorso)	Outomaties (uur en rigting van die pad)
+Sempre a destra	Altyd regs
+Sempre a sinistra	Altyd links
+Parametri Prosistel	Prosistel-parameters
+Rosa grande	Groot roos
+Tema notte	Nagtema
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Net nodig as die grondhoogte nie gelees kan word nie (sonder netwerk): andersins grond + antenna
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	een reël per sektor, byvoorbeeld:\n120-150 die buurman se dak\n350-10 kabel
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	ekstra paaie, een per reël (bv. die MSHV-gids met mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Die nuwe weergawe tree in werking wanneer YA-ROT weer begin.
+non ancora controllato	nog nie nagegaan nie

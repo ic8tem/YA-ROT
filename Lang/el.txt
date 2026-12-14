@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Μόνο το παράθυρο χάρτη
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Η λωρίδα πιάνει λιγότερο από 15% μιας οθόνης 1366×768 και μένει μπροστά· χάρτης και λωρίδα ελαχιστοποιούνται χωριστά
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Εμφάνιση ή απόκρυψη πλευρικής λωρίδας (ο χάρτης μένει ανοιχτός)
 Chiude la fascia (la mappa resta aperta)	Κλείσιμο λωρίδας (ο χάρτης μένει ανοιχτός)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: άλλαξε η μορφή του γραφήματος ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: δεν βρέθηκε το ιστόγραμμα υψών
+Collm: quota delle scie {0} km (media {1} km)	Collm: ύψος ιχνών μετεώρων {0} km (μέσος όρος {1} km)
+Collm non raggiungibile: {0}	Το Collm δεν είναι προσβάσιμο: {0}
+tutti	όλοι
+File: {0}	Αρχείο: {0}
+Locatore: {0}	Locator: {0}
+Preset ({0}): {1}	Προεπιλογές ({0}): {1}
+Scheda relè {0} {1}:{2}	Κάρτα ρελέ {0} {1}:{2}
+Nomi dei relè: {0}	Ονόματα ρελέ: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Δεν αναγνωρίστηκε τίποτα: ίσως δεν είναι αρχείο PstRotatorAz
+locatore {0}	locator {0}
+{0} memorie dai preset	{0} μνήμες από τις προεπιλογές
+Relè {0}	Ρελέ {0}
+scheda relè {0}:{1}	κάρτα ρελέ {0}:{1}
+e {0} nomi	και {0} ονόματα
+Pagina web: porta TCP {0} non disponibile ({1})	Ιστοσελίδα: η θύρα TCP {0} δεν είναι διαθέσιμη ({1})
+libreria Hamlib non trovata	δεν βρέθηκε η βιβλιοθήκη Hamlib
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	βάλε το {0}, ίδιας αρχιτεκτονικής με το YA-ROT, στον φάκελο του προγράμματος ή όρισε τον φάκελο
+installa il pacchetto libhamlib4 (o libhamlib-utils)	εγκατάστησε το πακέτο libhamlib4 (ή libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: το μοντέλο {0} δεν υπάρχει σε αυτή τη βιβλιοθήκη
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} δεν απαντά (λάθος διεύθυνση ή θύρα, συσκευή σβηστή ή ανενεργή θύρα TCP)
+serve un rotore Prosistel collegato	χρειάζεται συνδεδεμένος περιστροφέας Prosistel
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: η θέση δεν αλλάζει εδώ και {1} s μετά την εντολή (κόλλησε ο περιστροφέας, τερματικός, κωδικοποιητής ή καλώδιο;)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: η περιστροφή κρατά πάνω από {1} s χωρίς να φτάνει
+fermato per sicurezza	σταμάτησε για ασφάλεια
+rosa grande	μεγάλο ρόδο
+Esci (Esc)	Έξοδος (Esc)
+arrivo tra {0} s	άφιξη σε {0} s
+STOP 	STOP 
+di sicurezza	ασφαλείας
+dalla pagina web	από την ιστοσελίδα
+Rosa grande a schermo intero (Esc per uscire)	Μεγάλο ρόδο σε πλήρη οθόνη (Esc για έξοδο)
+Tema notte rosso su nero e ritorno al tema di prima	Νυχτερινό θέμα κόκκινο σε μαύρο και επιστροφή στο προηγούμενο θέμα
+ultime direzioni puntate	τελευταίες κατευθύνσεις
+Cronologia	Ιστορικό
+Ferma il percorso	Διακοπή διαδρομής
+Percorsi a tappe	Διαδρομές με στάσεις
+pagina web	ιστοσελίδα
+pagina web su http://{0}:{1}/	ιστοσελίδα στο http://{0}:{1}/
+con password	με κωδικό
+rotctld di {0} sulla porta TCP {1}	rotctld του {0} στη θύρα TCP {1}
+Tutti insieme	Όλοι μαζί
+con gli scostamenti	με τις μετατοπίσεις
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Ποιος περιστροφέας παίρνει τις εντολές στόχευσης· το STOP σταματά πάντα όλους
+comando a: {0}	εντολές προς: {0}
+Comanda	Χειρισμός
+Chiudo YA-ROT o solo la finestra con la mappa?	Να κλείσει το YA-ROT ή μόνο το παράθυρο του χάρτη;
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Κλείνοντας μόνο τον χάρτη μένει η λωρίδα· ο χάρτης επιστρέφει με το κουμπί Χάρτης της λωρίδας.
+Solo la mappa	Μόνο ο χάρτης
+tema notte	νυχτερινό θέμα
+tema {0}	θέμα {0}
+percorso fermato	η διαδρομή σταμάτησε
+percorso «{0}»: {1}	διαδρομή «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: στάση {1}/{2} → {3}°
+percorso {0} {1}/{2}	διαδρομή {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: στάση {1}/{2} στις {3}° · απομένουν {4} s
+percorso «{0}» finito	η διαδρομή «{0}» ολοκληρώθηκε
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Για να φτάσει στις {0}° ο περιστροφέας γυρίζει {1}°. Συνέχεια;
+Sì, gira	Ναι, γύρισε
+No	Όχι
+rotazione di {0}° annullata	η περιστροφή {0}° ακυρώθηκε
+satellite sotto l'orizzonte	δορυφόρος κάτω από τον ορίζοντα
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: άγνωστος περιστροφέας «{1}», εντολές προς: {2}
+Parametri del controllore Prosistel	Παράμετροι του ελεγκτή Prosistel
+in secondi	σε δευτερόλεπτα
+Leggi dal controllore	Ανάγνωση από τον ελεγκτή
+Scrivi nel controllore…	Εγγραφή στον ελεγκτή…
+Chiudi	Κλείσιμο
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Οι παράμετροι μένουν στη μνήμη του ελεγκτή. Με το dip-switch 1 ενεργό, τα MODE, LOWLIM, HILIM και ENA_PWM τα ορίζει το dip-switch και η εγγραφή δεν τα αλλάζει.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Θέση {0}°, κατάσταση {1}, dip-switch {2}, συντελεστής βαθμονόμησης {3}
+in rotazione	περιστρέφεται
+fermo	ακίνητος
+acceso	ενεργό
+spento	ανενεργό
+valore non valido per {0}	μη έγκυρη τιμή για {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	μη έγκυρα όρια: το LOWLIM πρέπει να είναι μικρότερο από το HILIM, από 0 έως 500
+POS_OFFSET tra −70 e 70	POS_OFFSET από −70 έως 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Να γραφτούν οι παράμετροι στη μνήμη του ελεγκτή Prosistel; Λάθος όρια και ράμπες μπορεί να καταπονήσουν περιστροφέα και κεραία.
+Sì, scrivi	Ναι, γράψε
+scrittura…	εγγραφή…
+parametri scritti	οι παράμετροι γράφτηκαν
+Esporta impostazioni	Εξαγωγή ρυθμίσεων
+Impostazioni esportate in {0}	Οι ρυθμίσεις εξήχθησαν στο {0}
+Importa impostazioni	Εισαγωγή ρυθμίσεων
+file di impostazioni non valido	μη έγκυρο αρχείο ρυθμίσεων
+Impostazioni importate: YA-ROT si riavvia	Οι ρυθμίσεις εισήχθησαν: το YA-ROT ξεκινά ξανά
+Importazione non riuscita: {0}	Η εισαγωγή απέτυχε: {0}
+Copia da PstRotator	Αντιγραφή από PstRotator
+Preset come memorie ★	Προεπιλογές ως μνήμες ★
+Scheda relè KMTronic e nomi	Κάρτα ρελέ KMTronic και ονόματα
+Altro file…	Άλλο αρχείο…
+Copia	Αντιγραφή
+niente da copiare	τίποτα για αντιγραφή
+Copiato da PstRotator: {0}	Αντιγράφηκε από PstRotator: {0}
+Esporta impostazioni…	Εξαγωγή ρυθμίσεων…
+Salva tutte le impostazioni in un file .json	Αποθήκευση όλων των ρυθμίσεων σε αρχείο .json
+Importa impostazioni…	Εισαγωγή ρυθμίσεων…
+Carica le impostazioni da un file .json esportato da YA-ROT	Φόρτωση ρυθμίσεων από αρχείο .json που εξήγαγε το YA-ROT
+Copia da PstRotator…	Αντιγραφή από PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Διαβάζει το PstRotatorAz.ini και αντιγράφει locator, προεπιλογές, ρελέ και θύρες
+Opacità della fascia (%)	Αδιαφάνεια λωρίδας (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = πλήρης· 40…90 = ημιδιάφανη, φαίνεται ό,τι είναι από κάτω (ισχύει στο επόμενο άνοιγμα της λωρίδας)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: αυτόματη ταχύτητα (αργά κάτω από 20°, γρήγορα πάνω)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = αζιμούθιο· για την ανύψωση E (επίσημο έγγραφο CBOX) ή B (Combi-Track, όπως στο Hamlib)
+Parametri del controllore…	Παράμετροι του ελεγκτή…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Διαβάζει και γράφει τη μνήμη του ελεγκτή: όρια, μετατόπιση, ράμπα, καθυστέρηση αναστροφής (συνδεδεμένος περιστροφέας)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Κατά το επίσημο έγγραφο Prosistel: 977 = ομαλή στάση (ράμπα PWM), 999 = άμεση στάση. Αν η ομαλή δεν σταματήσει τον περιστροφέα, το YA-ROT στέλνει αμέσως και 999
+scegli dall'elenco della libreria	διάλεξε από τη λίστα της βιβλιοθήκης
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Χρήση Hamlib 5 (υπό ανάπτυξη) αντί για Hamlib 4
+{0} modelli da {1}	{0} μοντέλα από {1}
+Hamlib: modello	Hamlib: μοντέλο
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Ο ίδιος αριθμός με το rotctl -m (1 = εικονικό, για δοκιμή). Η λίστα διαβάζεται από τη βιβλιοθήκη
+Hamlib: versione	Hamlib: έκδοση
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Προεπιλογή Hamlib 4, η σταθερή έκδοση (libhamlib-4.dll, libhamlib.so.4). Το Hamlib 5 μόνο αν το επιλέξεις εδώ
+Hamlib: cartella della libreria	Hamlib: φάκελος βιβλιοθήκης
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Κενό = φάκελος προγράμματος ή εγκατάσταση Hamlib. Στα Windows το DLL πρέπει να έχει την ίδια αρχιτεκτονική με το YA-ROT (32 ή 64 bit)
+Hamlib: parametri in più	Hamlib: επιπλέον παράμετροι
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Όπως το rotctl --set-conf: όνομα=τιμή χωρισμένα με κόμμα (π.χ. post_write_delay=50)
+Collegamento	Σύνδεση
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Το δικό του πρωτόκολλο του ελεγκτή, από σειριακή θύρα ή μέσω δικτύου TCP
+Indirizzo e porta TCP	Διεύθυνση και θύρα TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld του Hamlib, ή η δικτυακή συσκευή που μιλά το επιλεγμένο πρωτόκολλο
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Ύψος που διαβάζεται κάθε ώρα από το ραντάρ μετεώρων του Collm (SKiYMET, Παν. Λειψίας), όπως στο YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Γεωμετρικό HOT: θερμό σημείο δίπλα στη γραμμή σύνδεσης (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: το σωστό θερμό σημείο απέχει περίπου 150 km από τη γραμμή που ενώνει τους δύο σταθμούς
+Quota delle scie, punto di riflessione (km)	Ύψος ιχνών, σημείο ανάκλασης (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Για την ανύψωση: τυπικά 90 km· με το ραντάρ Collm χρησιμοποιείται το συχνότερο ύψος της τελευταίας ώρας
+Il rotore lavora in meteor scatter?	Δουλεύει ο περιστροφέας σε meteor scatter;
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Με σταθμό σε γνωστή απόσταση η κεραία στρέφεται στο θερμό σημείο αντί για την άμεση κατεύθυνση: locator από NBMODES, WSJT-X, MSHV ή JTDX, κλικ στον χάρτη, αναζήτηση, μνήμες. Και οι δύο σταθμοί πρέπει να χρησιμοποιούν την ίδια πλευρά
+Lato del punto caldo	Πλευρά του θερμού σημείου
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Αυτόματα: διαδρομές Βορρά-Νότου δυτική πλευρά 18–06 τοπική ώρα και ανατολική 06–18· διαδρομές Ανατολής-Δύσης βόρεια πλευρά 00–12 και νότια 12–24
+Solo tra (km)	Μόνο μεταξύ (km)
+rete	δίκτυο
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Δίκτυο TCP (ARCO σε LAN, ESP32, ser2net, μετατροπέας σειριακού-Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Μετατόπιση από την κοινή κατεύθυνση (180 = αντίθετη κατεύθυνση)
+scost.	μετατ.
+Nome del rotore principale	Όνομα του κύριου περιστροφέα
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Για την επιλογή «Χειρισμός» και για το N1MM (<rotor>όνομα</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Με το «Χειρισμός» στο παράθυρο του χάρτη και στη λωρίδα επιλέγεις αν κινούνται όλοι οι περιστροφείς μαζί (ο καθένας με τη μετατόπισή του) ή μόνο ένας: έτσι δείχνουν σε διαφορετικές κατευθύνσεις.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Και ένα rotctld για κάθε επιπλέον περιστροφέα (επόμενες θύρες: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Από άλλους υπολογιστές: YA-ROT με το πρωτόκολλο «rotctld (Hamlib in rete)» προς τη διεύθυνση αυτού του υπολογιστή (ή του Raspberry) και τη θύρα του περιστροφέα.
+Pagina web per comandare i rotori dal browser	Ιστοσελίδα για χειρισμό των περιστροφέων από τον φυλλομετρητή
+Raggiungibile dagli altri dispositivi della rete	Προσβάσιμη από τις άλλες συσκευές του δικτύου
+nessuna	κανένας
+Pagina web	Ιστοσελίδα
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Από το τηλέφωνο: http://{0}:{1}/ — ρόδο με κλικ, Πάμε, STOP, Park, επιλογή περιστροφέα
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Υποχρεωτικός αν ανοίξεις τη θύρα στον δρομολογητή για το internet (ο φυλλομετρητής τον ζητά μία φορά· ελεύθερο όνομα χρήστη). Ακόμη πιο ασφαλές: VPN όπως WireGuard ή Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	όνομα ; αζιμούθιο/δευτερόλεπτα, αζιμούθιο/δευτερόλεπτα, … ; επανάληψη
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Μία γραμμή ανά διαδρομή: ο περιστροφέας πηγαίνει σε κάθε κατεύθυνση, περιμένει να φτάσει, μένει τα δευτερόλεπτα που ορίζονται και προχωρά· το «; επανάληψη» ξεκινά από την αρχή. Παράδειγμα: Γύρος ακρόασης ; 0/60, 90/60, 180/60, 270/60 ; επανάληψη. Ξεκινά από το παράθυρο του χάρτη· το STOP ή το ■ τη σταματά.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Ζήτηση επιβεβαίωσης για χειροκίνητες περιστροφές πάνω από 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Κύριος περιστροφέας: {0} ώρες περιστροφής, {1} πλήρεις στροφές ({2}°)
+Sicurezza della rotazione	Ασφάλεια περιστροφής
+STOP se la posizione non cambia per (s)	STOP αν η θέση δεν αλλάξει για (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Μετά από εντολή: κόλλησε ο περιστροφέας, τερματικός, βλάβη κωδικοποιητή ή καλωδίου. 0 = ανενεργό
+STOP se la rotazione dura più di (s)	STOP αν η περιστροφή διαρκεί πάνω από (s)
+Il rotore gira ma non arriva mai. 0 = spento	Ο περιστροφέας γυρίζει αλλά δεν φτάνει ποτέ. 0 = ανενεργό
+Azzera i contatori	Μηδενισμός μετρητών
+contatori azzerati	οι μετρητές μηδενίστηκαν
+Porta seriale (USB, RS-232)	Σειριακή θύρα (USB, RS-232)
+No, punta sulla direzione diretta	Όχι, στόχευση στην άμεση κατεύθυνση
+Sì, HOT geometrico	Ναι, γεωμετρικό HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Ναι, HOT από τον πίνακα του AMS Bulletin αρ. 203
+Automatico (ora e direzione del percorso)	Αυτόματα (ώρα και κατεύθυνση διαδρομής)
+Sempre a destra	Πάντα δεξιά
+Sempre a sinistra	Πάντα αριστερά
+Parametri Prosistel	Παράμετροι Prosistel
+Rosa grande	Μεγάλο ρόδο
+Tema notte	Νυχτερινό θέμα
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Χρειάζεται μόνο αν δεν μπορεί να διαβαστεί το υψόμετρο εδάφους (χωρίς δίκτυο): αλλιώς έδαφος + κεραία
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	μία γραμμή ανά τομέα, για παράδειγμα:\n120-150 στέγη γείτονα\n350-10 καλώδιο
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	επιπλέον διαδρομές, μία ανά γραμμή (π.χ. ο φάκελος του MSHV με mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Η νέα έκδοση ισχύει στην επόμενη εκκίνηση του YA-ROT.
+non ancora controllato	δεν ελέγχθηκε ακόμη

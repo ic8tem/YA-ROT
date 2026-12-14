@@ -495,3 +495,178 @@ Solo la finestra con la mappa	지도 창만
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	스트립은 1366×768 화면의 15% 미만을 차지하며 맨 위에 있습니다. 지도와 스트립은 따로 최소화됩니다
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	측면 스트립 표시/숨기기 (지도는 열린 상태 유지)
 Chiude la fascia (la mappa resta aperta)	스트립 닫기 (지도는 열린 상태 유지)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: 그래프 형식이 바뀌었습니다({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: 고도 히스토그램을 찾을 수 없습니다
+Collm: quota delle scie {0} km (media {1} km)	Collm: 유성 흔적 고도 {0} km(평균 {1} km)
+Collm non raggiungibile: {0}	Collm에 연결할 수 없습니다: {0}
+tutti	모두
+File: {0}	파일: {0}
+Locatore: {0}	로케이터: {0}
+Preset ({0}): {1}	프리셋({0}): {1}
+Scheda relè {0} {1}:{2}	릴레이 보드 {0} {1}:{2}
+Nomi dei relè: {0}	릴레이 이름: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	인식된 항목이 없습니다: PstRotatorAz 파일이 아닐 수 있습니다
+locatore {0}	로케이터 {0}
+{0} memorie dai preset	프리셋에서 메모리 {0}개
+Relè {0}	릴레이 {0}
+scheda relè {0}:{1}	릴레이 보드 {0}:{1}
+e {0} nomi	및 이름 {0}개
+Pagina web: porta TCP {0} non disponibile ({1})	웹 페이지: TCP 포트 {0}을(를) 사용할 수 없습니다({1})
+libreria Hamlib non trovata	Hamlib 라이브러리를 찾을 수 없습니다
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	YA-ROT와 같은 아키텍처의 {0}을(를) 프로그램 폴더에 두거나 해당 폴더를 지정하세요
+installa il pacchetto libhamlib4 (o libhamlib-utils)	libhamlib4 패키지(또는 libhamlib-utils)를 설치하세요
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: 이 라이브러리에 모델 {0}이(가) 없습니다
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} 응답 없음(주소나 포트 오류, 장치 꺼짐 또는 TCP 포트 비활성)
+serve un rotore Prosistel collegato	연결된 Prosistel 로테이터가 필요합니다
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: 명령 후 {1}초 동안 위치가 바뀌지 않습니다(로테이터 걸림, 리밋, 엔코더 또는 케이블?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: 회전이 {1}초를 넘어도 도달하지 않습니다
+fermato per sicurezza	안전을 위해 정지했습니다
+rosa grande	큰 로즈
+Esci (Esc)	나가기(Esc)
+arrivo tra {0} s	{0}초 후 도착
+STOP 	STOP 
+di sicurezza	안전
+dalla pagina web	웹 페이지에서
+Rosa grande a schermo intero (Esc per uscire)	전체 화면 큰 로즈(Esc로 나가기)
+Tema notte rosso su nero e ritorno al tema di prima	검정 바탕에 빨강 야간 테마, 다시 누르면 이전 테마
+ultime direzioni puntate	최근 방향
+Cronologia	기록
+Ferma il percorso	경로 정지
+Percorsi a tappe	정지점이 있는 경로
+pagina web	웹 페이지
+pagina web su http://{0}:{1}/	웹 페이지 http://{0}:{1}/
+con password	비밀번호 사용
+rotctld di {0} sulla porta TCP {1}	{0}용 rotctld, TCP 포트 {1}
+Tutti insieme	모두 함께
+con gli scostamenti	오프셋 적용
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	방향 명령을 받을 로테이터. STOP은 항상 모두 정지
+comando a: {0}	명령 대상: {0}
+Comanda	조작
+Chiudo YA-ROT o solo la finestra con la mappa?	YA-ROT를 닫을까요, 아니면 지도 창만 닫을까요?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	지도만 닫으면 스트립은 남고, 스트립의 지도 버튼으로 다시 열 수 있습니다.
+Solo la mappa	지도만
+tema notte	야간 테마
+tema {0}	테마 {0}
+percorso fermato	경로를 정지했습니다
+percorso «{0}»: {1}	경로 «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: 정지점 {1}/{2} → {3}°
+percorso {0} {1}/{2}	경로 {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: 정지점 {1}/{2}, {3}° · {4}초 남음
+percorso «{0}» finito	경로 «{0}» 완료
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	{0}°에 도달하려면 로테이터가 {1}° 회전합니다. 계속할까요?
+Sì, gira	예, 회전
+No	아니요
+rotazione di {0}° annullata	{0}° 회전을 취소했습니다
+satellite sotto l'orizzonte	위성이 지평선 아래에 있습니다
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: 알 수 없는 로테이터 «{1}», 명령 대상: {2}
+Parametri del controllore Prosistel	Prosistel 컨트롤러 매개변수
+in secondi	초 단위
+Leggi dal controllore	컨트롤러에서 읽기
+Scrivi nel controllore…	컨트롤러에 쓰기…
+Chiudi	닫기
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	매개변수는 컨트롤러 메모리에 저장됩니다. DIP 스위치 1이 켜져 있으면 MODE, LOWLIM, HILIM, ENA_PWM은 DIP 스위치가 정하며 쓰기로 바뀌지 않습니다.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	위치 {0}°, 상태 {1}, DIP 스위치 {2}, 보정 계수 {3}
+in rotazione	회전 중
+fermo	정지
+acceso	켜짐
+spento	꺼짐
+valore non valido per {0}	{0} 값이 잘못되었습니다
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	리밋이 잘못되었습니다: LOWLIM은 HILIM보다 작고 0~500 사이여야 합니다
+POS_OFFSET tra −70 e 70	POS_OFFSET은 −70~70 사이
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Prosistel 컨트롤러 메모리에 매개변수를 쓸까요? 잘못된 리밋과 램프는 로테이터와 안테나에 무리를 줄 수 있습니다.
+Sì, scrivi	예, 쓰기
+scrittura…	쓰는 중…
+parametri scritti	매개변수를 썼습니다
+Esporta impostazioni	설정 내보내기
+Impostazioni esportate in {0}	설정을 {0}(으)로 내보냈습니다
+Importa impostazioni	설정 가져오기
+file di impostazioni non valido	잘못된 설정 파일
+Impostazioni importate: YA-ROT si riavvia	설정을 가져왔습니다: YA-ROT를 다시 시작합니다
+Importazione non riuscita: {0}	가져오기 실패: {0}
+Copia da PstRotator	PstRotator에서 복사
+Preset come memorie ★	프리셋을 ★ 메모리로
+Scheda relè KMTronic e nomi	KMTronic 릴레이 보드와 이름
+Altro file…	다른 파일…
+Copia	복사
+niente da copiare	복사할 항목이 없습니다
+Copiato da PstRotator: {0}	PstRotator에서 복사함: {0}
+Esporta impostazioni…	설정 내보내기…
+Salva tutte le impostazioni in un file .json	모든 설정을 .json 파일로 저장
+Importa impostazioni…	설정 가져오기…
+Carica le impostazioni da un file .json esportato da YA-ROT	YA-ROT가 내보낸 .json 파일에서 설정 불러오기
+Copia da PstRotator…	PstRotator에서 복사…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	PstRotatorAz.ini를 읽어 로케이터, 프리셋, 릴레이, 포트를 복사
+Opacità della fascia (%)	스트립 불투명도(%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = 불투명, 40…90 = 반투명으로 아래가 보임(다음에 스트립을 열 때 적용)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: 자동 속도(20° 미만 저속, 이상 고속)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = 방위각. 앙각은 E(CBOX 공식 문서) 또는 B(Combi-Track, Hamlib과 동일)
+Parametri del controllore…	컨트롤러 매개변수…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	컨트롤러 메모리 읽기/쓰기: 리밋, 오프셋, 램프, 반전 지연(로테이터 연결 시)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Prosistel 공식 문서에 따르면 977 = 부드러운 정지(PWM 램프), 999 = 즉시 정지. 부드러운 정지로 멈추지 않으면 YA-ROT가 바로 999도 보냅니다
+scegli dall'elenco della libreria	라이브러리 목록에서 선택
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Hamlib 4 대신 Hamlib 5(개발 중) 사용
+{0} modelli da {1}	{1}의 모델 {0}개
+Hamlib: modello	Hamlib: 모델
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	rotctl -m과 같은 번호(1 = 더미, 테스트용). 목록은 라이브러리에서 읽습니다
+Hamlib: versione	Hamlib: 버전
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	기본은 안정판 Hamlib 4(libhamlib-4.dll, libhamlib.so.4). Hamlib 5는 여기서 선택한 경우에만
+Hamlib: cartella della libreria	Hamlib: 라이브러리 폴더
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	비움 = 프로그램 폴더 또는 Hamlib 설치 위치. Windows에서는 DLL이 YA-ROT와 같은 아키텍처(32 또는 64비트)여야 합니다
+Hamlib: parametri in più	Hamlib: 추가 매개변수
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	rotctl --set-conf와 같음: 이름=값, 쉼표로 구분(예: post_write_delay=50)
+Collegamento	연결
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	컨트롤러 고유 프로토콜, 직렬 포트 또는 TCP 네트워크 경유
+Indirizzo e porta TCP	TCP 주소와 포트
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib rotctld 또는 선택한 프로토콜을 쓰는 네트워크 장치
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	고도는 YA-MS처럼 Collm 유성 레이더(SKiYMET, 라이프치히 대학)에서 매시간 읽습니다
+HOT geometrico: punto caldo a lato della congiungente (km)	기하학적 HOT: 경로 옆의 핫스폿(km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: 올바른 핫스폿은 두 국을 잇는 선에서 약 150 km 떨어져 있습니다
+Quota delle scie, punto di riflessione (km)	유성 흔적 고도, 반사점(km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	앙각용: 보통 90 km. Collm 레이더 사용 시 최근 1시간 가장 흔한 고도
+Il rotore lavora in meteor scatter?	로테이터를 유성 산란에 사용합니까?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	거리를 아는 국에는 직접 방향 대신 핫스폿으로 안테나를 돌립니다: NBMODES, WSJT-X, MSHV, JTDX의 로케이터, 지도 클릭, 검색, 메모리. 두 국은 같은 쪽을 사용해야 합니다
+Lato del punto caldo	핫스폿 방향
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	자동: 남북 경로는 현지 시각 18–06시 서쪽, 06–18시 동쪽. 동서 경로는 00–12시 북쪽, 12–24시 남쪽
+Solo tra (km)	다음 범위만(km)
+rete	네트워크
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP 네트워크(LAN의 ARCO, ESP32, ser2net, 직렬-이더넷 변환기)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	공통 방향 대비 오프셋(180 = 반대 방향)
+scost.	오프셋
+Nome del rotore principale	메인 로테이터 이름
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	«조작» 선택과 N1MM용(<rotor>이름</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	지도 창과 스트립의 «조작»에서 모든 로테이터를 함께(각자 오프셋으로) 움직일지 하나만 움직일지 고릅니다: 그래서 로테이터들이 서로 다른 방향을 향할 수 있습니다.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	추가 로테이터마다 rotctld도 하나씩(다음 포트: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	다른 PC에서: YA-ROT에서 «rotctld (Hamlib in rete)» 프로토콜로 이 PC(또는 Raspberry)의 주소와 로테이터 포트를 지정.
+Pagina web per comandare i rotori dal browser	브라우저에서 로테이터를 조작하는 웹 페이지
+Raggiungibile dagli altri dispositivi della rete	네트워크의 다른 장치에서 접근 가능
+nessuna	없음
+Pagina web	웹 페이지
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	휴대폰에서: http://{0}:{1}/ — 클릭 가능한 로즈, 이동, STOP, Park, 로테이터 선택
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	라우터에서 인터넷용 포트를 열면 필수(브라우저가 한 번만 묻고 사용자 이름은 자유). 더 안전하게는 WireGuard나 Tailscale 같은 VPN
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	이름 ; 방위/초, 방위/초, … ; 반복
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	경로당 한 줄: 로테이터가 각 방향으로 가서 도착을 기다리고 지정한 초만큼 머문 뒤 다음으로 갑니다. «; 반복»은 처음부터 다시 시작합니다. 예: 수신 순회 ; 0/60, 90/60, 180/60, 270/60 ; 반복. 지도 창에서 시작하고 STOP 또는 ■로 정지.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	수동 명령의 180° 초과 회전은 확인 요청
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	메인 로테이터: 회전 {0}시간, {1}바퀴({2}°)
+Sicurezza della rotazione	회전 안전
+STOP se la posizione non cambia per (s)	위치가 이 시간 동안 바뀌지 않으면 STOP(초)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	명령 후: 로테이터 걸림, 리밋, 엔코더 또는 케이블 고장. 0 = 끔
+STOP se la rotazione dura più di (s)	회전이 이 시간을 넘으면 STOP(초)
+Il rotore gira ma non arriva mai. 0 = spento	로테이터가 돌지만 도착하지 않음. 0 = 끔
+Azzera i contatori	카운터 초기화
+contatori azzerati	카운터를 초기화했습니다
+Porta seriale (USB, RS-232)	직렬 포트(USB, RS-232)
+No, punta sulla direzione diretta	아니요, 직접 방향으로
+Sì, HOT geometrico	예, 기하학적 HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	예, AMS Bulletin No. 203 표의 HOT
+Automatico (ora e direzione del percorso)	자동(시각과 경로 방향)
+Sempre a destra	항상 오른쪽
+Sempre a sinistra	항상 왼쪽
+Parametri Prosistel	Prosistel 매개변수
+Rosa grande	큰 로즈
+Tema notte	야간 테마
+park	파크
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	지면 고도를 읽을 수 없을 때(오프라인)만 필요: 그 외에는 지면 + 안테나
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	섹터마다 한 줄, 예:\n120-150 이웃집 지붕\n350-10 케이블
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	추가 경로, 한 줄에 하나(예: mshv_status.txt가 있는 MSHV 폴더)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	새 버전은 다음 YA-ROT 시작 시 적용됩니다.
+non ancora controllato	아직 확인 안 됨

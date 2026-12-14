@@ -495,3 +495,178 @@ Solo la finestra con la mappa	หน้าต่างแผนที่อย�
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	แถบใช้พื้นที่น้อยกว่า 15% ของจอ 1366×768 และอยู่บนสุด แผนที่และแถบย่อแยกกัน
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	แสดงหรือซ่อนแถบด้านข้าง (แผนที่ยังเปิดอยู่)
 Chiude la fascia (la mappa resta aperta)	ปิดแถบ (แผนที่ยังเปิดอยู่)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: รูปแบบกราฟเปลี่ยนไป ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: ไม่พบฮิสโทแกรมความสูง
+Collm: quota delle scie {0} km (media {1} km)	Collm: ความสูงของรอยดาวตก {0} กม. (เฉลี่ย {1} กม.)
+Collm non raggiungibile: {0}	เข้าถึง Collm ไม่ได้: {0}
+tutti	ทั้งหมด
+File: {0}	ไฟล์: {0}
+Locatore: {0}	โลเคเตอร์: {0}
+Preset ({0}): {1}	ค่าที่ตั้งไว้ ({0}): {1}
+Scheda relè {0} {1}:{2}	บอร์ดรีเลย์ {0} {1}:{2}
+Nomi dei relè: {0}	ชื่อรีเลย์: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	ไม่รู้จักอะไรเลย: อาจไม่ใช่ไฟล์ PstRotatorAz
+locatore {0}	โลเคเตอร์ {0}
+{0} memorie dai preset	หน่วยความจำ {0} รายการจากค่าที่ตั้งไว้
+Relè {0}	รีเลย์ {0}
+scheda relè {0}:{1}	บอร์ดรีเลย์ {0}:{1}
+e {0} nomi	และชื่อ {0} รายการ
+Pagina web: porta TCP {0} non disponibile ({1})	หน้าเว็บ: พอร์ต TCP {0} ใช้ไม่ได้ ({1})
+libreria Hamlib non trovata	ไม่พบไลบรารี Hamlib
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	วาง {0} ที่สถาปัตยกรรมเดียวกับ YA-ROT ในโฟลเดอร์โปรแกรมหรือเลือกโฟลเดอร์ของมัน
+installa il pacchetto libhamlib4 (o libhamlib-utils)	ติดตั้งแพ็กเกจ libhamlib4 (หรือ libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: ไม่มีรุ่น {0} ในไลบรารีนี้
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} ไม่ตอบสนอง (ที่อยู่หรือพอร์ตผิด อุปกรณ์ปิดอยู่ หรือพอร์ต TCP ไม่ทำงาน)
+serve un rotore Prosistel collegato	ต้องมีโรเตเตอร์ Prosistel ที่เชื่อมต่ออยู่
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: ตำแหน่งไม่เปลี่ยนมา {1} วินาทีหลังคำสั่ง (โรเตเตอร์ติด ลิมิตสวิตช์ เอนโค้ดเดอร์ หรือสายเคเบิล?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: การหมุนนานกว่า {1} วินาทีแต่ยังไม่ถึง
+fermato per sicurezza	หยุดเพื่อความปลอดภัย
+rosa grande	กุหลาบใหญ่
+Esci (Esc)	ออก (Esc)
+arrivo tra {0} s	ถึงใน {0} วินาที
+STOP 	STOP 
+di sicurezza	ความปลอดภัย
+dalla pagina web	จากหน้าเว็บ
+Rosa grande a schermo intero (Esc per uscire)	กุหลาบใหญ่เต็มจอ (Esc เพื่อออก)
+Tema notte rosso su nero e ritorno al tema di prima	ธีมกลางคืนสีแดงบนดำ และกลับสู่ธีมก่อนหน้า
+ultime direzioni puntate	ทิศทางล่าสุด
+Cronologia	ประวัติ
+Ferma il percorso	หยุดเส้นทาง
+Percorsi a tappe	เส้นทางที่มีจุดพัก
+pagina web	หน้าเว็บ
+pagina web su http://{0}:{1}/	หน้าเว็บ http://{0}:{1}/
+con password	มีรหัสผ่าน
+rotctld di {0} sulla porta TCP {1}	rotctld สำหรับ {0} ที่พอร์ต TCP {1}
+Tutti insieme	ทั้งหมดพร้อมกัน
+con gli scostamenti	พร้อมออฟเซ็ต
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	โรเตเตอร์ตัวใดรับคำสั่งทิศทาง; STOP หยุดทั้งหมดเสมอ
+comando a: {0}	คำสั่งไปที่: {0}
+Comanda	ควบคุม
+Chiudo YA-ROT o solo la finestra con la mappa?	ปิด YA-ROT หรือเฉพาะหน้าต่างแผนที่?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	ถ้าปิดเฉพาะแผนที่ แถบจะยังอยู่; แผนที่กลับมาด้วยปุ่มแผนที่บนแถบ
+Solo la mappa	เฉพาะแผนที่
+tema notte	ธีมกลางคืน
+tema {0}	ธีม {0}
+percorso fermato	หยุดเส้นทางแล้ว
+percorso «{0}»: {1}	เส้นทาง «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: จุดพัก {1}/{2} → {3}°
+percorso {0} {1}/{2}	เส้นทาง {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: จุดพัก {1}/{2}, {3}° · เหลือ {4} วินาที
+percorso «{0}» finito	เส้นทาง «{0}» เสร็จสิ้น
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	เพื่อไปที่ {0}° โรเตเตอร์จะหมุน {1}° ดำเนินการต่อไหม?
+Sì, gira	ใช่ หมุน
+No	ไม่
+rotazione di {0}° annullata	ยกเลิกการหมุนไป {0}°
+satellite sotto l'orizzonte	ดาวเทียมอยู่ใต้ขอบฟ้า
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: ไม่รู้จักโรเตเตอร์ «{1}» คำสั่งไปที่: {2}
+Parametri del controllore Prosistel	พารามิเตอร์ตัวควบคุม Prosistel
+in secondi	เป็นวินาที
+Leggi dal controllore	อ่านจากตัวควบคุม
+Scrivi nel controllore…	เขียนลงตัวควบคุม…
+Chiudi	ปิด
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	พารามิเตอร์อยู่ในหน่วยความจำของตัวควบคุม เมื่อ DIP สวิตช์ 1 เปิด MODE, LOWLIM, HILIM และ ENA_PWM ถูกกำหนดโดย DIP สวิตช์ และการเขียนจะไม่เปลี่ยนค่าเหล่านี้
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	ตำแหน่ง {0}° สถานะ {1} DIP สวิตช์ {2} ตัวคูณสอบเทียบ {3}
+in rotazione	กำลังหมุน
+fermo	หยุดนิ่ง
+acceso	เปิด
+spento	ปิด
+valore non valido per {0}	ค่าไม่ถูกต้องสำหรับ {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	ขีดจำกัดไม่ถูกต้อง: LOWLIM ต้องน้อยกว่า HILIM อยู่ระหว่าง 0 ถึง 500
+POS_OFFSET tra −70 e 70	POS_OFFSET ระหว่าง −70 ถึง 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	เขียนพารามิเตอร์ลงหน่วยความจำตัวควบคุม Prosistel หรือไม่? ขีดจำกัดและแรมป์ที่ผิดอาจทำให้โรเตเตอร์และสายอากาศรับภาระ
+Sì, scrivi	ใช่ เขียน
+scrittura…	กำลังเขียน…
+parametri scritti	เขียนพารามิเตอร์แล้ว
+Esporta impostazioni	ส่งออกการตั้งค่า
+Impostazioni esportate in {0}	ส่งออกการตั้งค่าไปที่ {0} แล้ว
+Importa impostazioni	นำเข้าการตั้งค่า
+file di impostazioni non valido	ไฟล์การตั้งค่าไม่ถูกต้อง
+Impostazioni importate: YA-ROT si riavvia	นำเข้าการตั้งค่าแล้ว: YA-ROT กำลังเริ่มใหม่
+Importazione non riuscita: {0}	นำเข้าไม่สำเร็จ: {0}
+Copia da PstRotator	คัดลอกจาก PstRotator
+Preset come memorie ★	ค่าที่ตั้งไว้เป็นหน่วยความจำ ★
+Scheda relè KMTronic e nomi	บอร์ดรีเลย์ KMTronic และชื่อ
+Altro file…	ไฟล์อื่น…
+Copia	คัดลอก
+niente da copiare	ไม่มีอะไรให้คัดลอก
+Copiato da PstRotator: {0}	คัดลอกจาก PstRotator แล้ว: {0}
+Esporta impostazioni…	ส่งออกการตั้งค่า…
+Salva tutte le impostazioni in un file .json	บันทึกการตั้งค่าทั้งหมดเป็นไฟล์ .json
+Importa impostazioni…	นำเข้าการตั้งค่า…
+Carica le impostazioni da un file .json esportato da YA-ROT	โหลดการตั้งค่าจากไฟล์ .json ที่ YA-ROT ส่งออก
+Copia da PstRotator…	คัดลอกจาก PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	อ่าน PstRotatorAz.ini และคัดลอกโลเคเตอร์ ค่าที่ตั้งไว้ รีเลย์ และพอร์ต
+Opacità della fascia (%)	ความทึบของแถบ (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = ทึบ; 40…90 = โปร่งแสง มองเห็นสิ่งที่อยู่ด้านล่าง (มีผลเมื่อเปิดแถบครั้งถัดไป)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: ความเร็วอัตโนมัติ (ช้าเมื่อต่ำกว่า 20° เร็วเมื่อเกิน)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = แอซิมัท; สำหรับมุมเงย E (เอกสาร CBOX ทางการ) หรือ B (Combi-Track เหมือนใน Hamlib)
+Parametri del controllore…	พารามิเตอร์ตัวควบคุม…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	อ่านและเขียนหน่วยความจำตัวควบคุม: ขีดจำกัด ออฟเซ็ต แรมป์ หน่วงเวลากลับทิศ (ต่อโรเตเตอร์อยู่)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	ตามเอกสารทางการของ Prosistel: 977 = หยุดนุ่มนวล (แรมป์ PWM), 999 = หยุดทันที หากหยุดนุ่มนวลไม่หยุดโรเตเตอร์ YA-ROT จะส่ง 999 ทันทีด้วย
+scegli dall'elenco della libreria	เลือกจากรายการของไลบรารี
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	ใช้ Hamlib 5 (กำลังพัฒนา) แทน Hamlib 4
+{0} modelli da {1}	{0} รุ่นจาก {1}
+Hamlib: modello	Hamlib: รุ่น
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	หมายเลขเดียวกับ rotctl -m (1 = ดัมมี่ สำหรับทดสอบ) รายการอ่านจากไลบรารี
+Hamlib: versione	Hamlib: เวอร์ชัน
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	ค่าเริ่มต้น Hamlib 4 เวอร์ชันเสถียร (libhamlib-4.dll, libhamlib.so.4) Hamlib 5 เฉพาะเมื่อเลือกที่นี่
+Hamlib: cartella della libreria	Hamlib: โฟลเดอร์ไลบรารี
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	ว่าง = โฟลเดอร์โปรแกรมหรือที่ติดตั้ง Hamlib บน Windows DLL ต้องมีสถาปัตยกรรมเดียวกับ YA-ROT (32 หรือ 64 บิต)
+Hamlib: parametri in più	Hamlib: พารามิเตอร์เพิ่มเติม
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	เหมือน rotctl --set-conf: ชื่อ=ค่า คั่นด้วยจุลภาค (เช่น post_write_delay=50)
+Collegamento	การเชื่อมต่อ
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	โปรโตคอลของตัวควบคุมเอง ผ่านพอร์ตอนุกรมหรือเครือข่าย TCP
+Indirizzo e porta TCP	ที่อยู่และพอร์ต TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld ของ Hamlib หรืออุปกรณ์เครือข่ายที่ใช้โปรโตคอลที่เลือก
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	ความสูงอ่านทุกชั่วโมงจากเรดาร์ดาวตก Collm (SKiYMET, มหาวิทยาลัยไลพ์ซิก) เหมือนใน YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	HOT เชิงเรขาคณิต: จุดร้อนข้างเส้นทาง (กม.)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: จุดร้อนที่ถูกต้องอยู่ห่างจากเส้นที่เชื่อมสองสถานีราว 150 กม.
+Quota delle scie, punto di riflessione (km)	ความสูงของรอย จุดสะท้อน (กม.)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	สำหรับมุมเงย: ปกติ 90 กม.; เมื่อใช้เรดาร์ Collm จะใช้ความสูงที่พบบ่อยที่สุดในชั่วโมงล่าสุด
+Il rotore lavora in meteor scatter?	โรเตเตอร์ทำงานแบบ meteor scatter หรือไม่?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	ไปยังสถานีที่รู้ระยะทาง สายอากาศจะหันไปที่จุดร้อนแทนทิศตรง: โลเคเตอร์จาก NBMODES, WSJT-X, MSHV หรือ JTDX คลิกบนแผนที่ ค้นหา หน่วยความจำ ทั้งสองสถานีต้องใช้ด้านเดียวกัน
+Lato del punto caldo	ด้านของจุดร้อน
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	อัตโนมัติ: เส้นทางเหนือ–ใต้ เวลาท้องถิ่น 18–06 ด้านตะวันตก 06–18 ด้านตะวันออก; เส้นทางตะวันออก–ตะวันตก 00–12 ด้านเหนือ 12–24 ด้านใต้
+Solo tra (km)	เฉพาะระหว่าง (กม.)
+rete	เครือข่าย
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	เครือข่าย TCP (ARCO, ESP32, ser2net, ตัวแปลงอนุกรม–อีเทอร์เน็ตใน LAN)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	ออฟเซ็ตจากทิศร่วม (180 = ทิศตรงข้าม)
+scost.	ออฟ.
+Nome del rotore principale	ชื่อโรเตเตอร์หลัก
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	สำหรับการเลือก «ควบคุม» และ N1MM (<rotor>ชื่อ</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	ด้วย «ควบคุม» ในหน้าต่างแผนที่และแถบ คุณเลือกได้ว่าโรเตเตอร์ทั้งหมดเคลื่อนพร้อมกัน (แต่ละตัวมีออฟเซ็ตของตน) หรือตัวเดียว: โรเตเตอร์จึงหันไปคนละทิศได้
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	มี rotctld สำหรับโรเตเตอร์เพิ่มเติมแต่ละตัวด้วย (พอร์ตถัดไป: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	จากคอมพิวเตอร์อื่น: YA-ROT ด้วยโปรโตคอล «rotctld (Hamlib in rete)» ไปยังที่อยู่ของคอมพิวเตอร์นี้ (หรือ Raspberry) และพอร์ตของโรเตเตอร์
+Pagina web per comandare i rotori dal browser	หน้าเว็บควบคุมโรเตเตอร์จากเบราว์เซอร์
+Raggiungibile dagli altri dispositivi della rete	เข้าถึงได้จากอุปกรณ์อื่นในเครือข่าย
+nessuna	ไม่มี
+Pagina web	หน้าเว็บ
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	จากโทรศัพท์: http://{0}:{1}/ — กุหลาบที่คลิกได้ ไป STOP Park เลือกโรเตเตอร์
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	จำเป็นถ้าเปิดพอร์ตที่เราเตอร์สู่อินเทอร์เน็ต (เบราว์เซอร์ถามครั้งเดียว ชื่อผู้ใช้อิสระ) ปลอดภัยกว่า: VPN เช่น WireGuard หรือ Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	ชื่อ ; แอซิมัท/วินาที, แอซิมัท/วินาที, … ; ซ้ำ
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	หนึ่งบรรทัดต่อเส้นทาง: โรเตเตอร์ไปแต่ละทิศ รอจนถึง อยู่ตามวินาทีที่ระบุแล้วไปต่อ; «; ซ้ำ» เริ่มใหม่ตั้งแต่ต้น ตัวอย่าง: รอบฟัง ; 0/60, 90/60, 180/60, 270/60 ; ซ้ำ เริ่มจากหน้าต่างแผนที่; STOP หรือ ■ หยุด
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	ขอยืนยันเมื่อหมุนด้วยมือเกิน 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	โรเตเตอร์หลัก: หมุน {0} ชั่วโมง {1} รอบเต็ม ({2}°)
+Sicurezza della rotazione	ความปลอดภัยการหมุน
+STOP se la posizione non cambia per (s)	STOP หากตำแหน่งไม่เปลี่ยนเป็นเวลา (วินาที)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	หลังคำสั่ง: โรเตเตอร์ติด ลิมิตสวิตช์ เอนโค้ดเดอร์หรือสายเสีย 0 = ปิด
+STOP se la rotazione dura più di (s)	STOP หากหมุนนานกว่า (วินาที)
+Il rotore gira ma non arriva mai. 0 = spento	โรเตเตอร์หมุนแต่ไม่ถึงเสียที 0 = ปิด
+Azzera i contatori	รีเซ็ตตัวนับ
+contatori azzerati	รีเซ็ตตัวนับแล้ว
+Porta seriale (USB, RS-232)	พอร์ตอนุกรม (USB, RS-232)
+No, punta sulla direzione diretta	ไม่ หันไปทิศตรง
+Sì, HOT geometrico	ใช่ HOT เชิงเรขาคณิต
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	ใช่ HOT จากตาราง AMS Bulletin ฉบับที่ 203
+Automatico (ora e direzione del percorso)	อัตโนมัติ (เวลาและทิศเส้นทาง)
+Sempre a destra	ทางขวาเสมอ
+Sempre a sinistra	ทางซ้ายเสมอ
+Parametri Prosistel	พารามิเตอร์ Prosistel
+Rosa grande	กุหลาบใหญ่
+Tema notte	ธีมกลางคืน
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	จำเป็นเฉพาะเมื่ออ่านความสูงพื้นดินไม่ได้ (ไม่มีเครือข่าย): มิฉะนั้นคือพื้นดิน + สายอากาศ
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	หนึ่งบรรทัดต่อเซกเตอร์ เช่น:\n120-150 หลังคาเพื่อนบ้าน\n350-10 สายเคเบิล
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	เส้นทางเพิ่มเติม บรรทัดละหนึ่ง (เช่น โฟลเดอร์ MSHV ที่มี mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	เวอร์ชันใหม่จะมีผลเมื่อเริ่ม YA-ROT ครั้งถัดไป
+non ancora controllato	ยังไม่ได้ตรวจสอบ

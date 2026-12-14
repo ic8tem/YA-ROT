@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Hanya jendela peta
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Bilah memakai kurang dari 15% layar 1366×768 dan tetap di atas; peta dan bilah diperkecil sendiri-sendiri
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Tampilkan atau sembunyikan bilah samping (peta tetap terbuka)
 Chiude la fascia (la mappa resta aperta)	Tutup bilah (peta tetap terbuka)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: format grafik berubah ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: histogram ketinggian tidak ditemukan
+Collm: quota delle scie {0} km (media {1} km)	Collm: ketinggian jejak meteor {0} km (rata-rata {1} km)
+Collm non raggiungibile: {0}	Collm tidak dapat dijangkau: {0}
+tutti	semua
+File: {0}	File: {0}
+Locatore: {0}	Lokator: {0}
+Preset ({0}): {1}	Preset ({0}): {1}
+Scheda relè {0} {1}:{2}	Papan relai {0} {1}:{2}
+Nomi dei relè: {0}	Nama relai: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Tidak ada yang dikenali: mungkin bukan file PstRotatorAz
+locatore {0}	lokator {0}
+{0} memorie dai preset	{0} memori dari preset
+Relè {0}	Relai {0}
+scheda relè {0}:{1}	papan relai {0}:{1}
+e {0} nomi	dan {0} nama
+Pagina web: porta TCP {0} non disponibile ({1})	Halaman web: port TCP {0} tidak tersedia ({1})
+libreria Hamlib non trovata	Pustaka Hamlib tidak ditemukan
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	letakkan {0} dengan arsitektur yang sama dengan YA-ROT di folder program atau pilih foldernya
+installa il pacchetto libhamlib4 (o libhamlib-utils)	pasang paket libhamlib4 (atau libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: model {0} tidak ada di pustaka ini
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} tidak menjawab (alamat atau port salah, perangkat mati, atau port TCP tidak aktif)
+serve un rotore Prosistel collegato	perlu rotator Prosistel yang terhubung
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: posisi tidak berubah selama {1} dtk setelah perintah (rotator macet, sakelar batas, encoder atau kabel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: putaran berlangsung lebih dari {1} dtk tanpa sampai
+fermato per sicurezza	dihentikan demi keamanan
+rosa grande	mawar besar
+Esci (Esc)	Keluar (Esc)
+arrivo tra {0} s	tiba dalam {0} dtk
+STOP 	STOP 
+di sicurezza	keamanan
+dalla pagina web	dari halaman web
+Rosa grande a schermo intero (Esc per uscire)	Mawar besar layar penuh (Esc untuk keluar)
+Tema notte rosso su nero e ritorno al tema di prima	Tema malam merah di atas hitam dan kembali ke tema sebelumnya
+ultime direzioni puntate	arah terakhir
+Cronologia	Riwayat
+Ferma il percorso	Hentikan rute
+Percorsi a tappe	Rute dengan perhentian
+pagina web	halaman web
+pagina web su http://{0}:{1}/	halaman web http://{0}:{1}/
+con password	dengan kata sandi
+rotctld di {0} sulla porta TCP {1}	rotctld untuk {0} di port TCP {1}
+Tutti insieme	Semua bersama
+con gli scostamenti	dengan offset
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Rotator mana yang menerima perintah arah; STOP selalu menghentikan semuanya
+comando a: {0}	perintah ke: {0}
+Comanda	Kendali
+Chiudo YA-ROT o solo la finestra con la mappa?	Tutup YA-ROT atau hanya jendela peta?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Jika hanya peta yang ditutup, strip tetap ada; peta kembali dengan tombol Peta di strip.
+Solo la mappa	Hanya peta
+tema notte	tema malam
+tema {0}	tema {0}
+percorso fermato	rute dihentikan
+percorso «{0}»: {1}	rute «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: perhentian {1}/{2} → {3}°
+percorso {0} {1}/{2}	rute {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: perhentian {1}/{2}, {3}° · sisa {4} dtk
+percorso «{0}» finito	rute «{0}» selesai
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Untuk mencapai {0}° rotator akan berputar {1}°. Lanjutkan?
+Sì, gira	Ya, putar
+No	Tidak
+rotazione di {0}° annullata	putaran ke {0}° dibatalkan
+satellite sotto l'orizzonte	satelit di bawah cakrawala
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: rotator tidak dikenal «{1}», perintah ke: {2}
+Parametri del controllore Prosistel	Parameter pengendali Prosistel
+in secondi	dalam detik
+Leggi dal controllore	Baca dari pengendali
+Scrivi nel controllore…	Tulis ke pengendali…
+Chiudi	Tutup
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parameter tetap di memori pengendali. Dengan DIP switch 1 aktif, MODE, LOWLIM, HILIM dan ENA_PWM ditentukan oleh DIP switch dan penulisan tidak mengubahnya.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Posisi {0}°, status {1}, DIP switch {2}, faktor kalibrasi {3}
+in rotazione	berputar
+fermo	diam
+acceso	aktif
+spento	nonaktif
+valore non valido per {0}	nilai tidak valid untuk {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	batas tidak valid: LOWLIM harus lebih kecil dari HILIM, antara 0 dan 500
+POS_OFFSET tra −70 e 70	POS_OFFSET antara −70 dan 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Tulis parameter ke memori pengendali Prosistel? Batas dan ramp yang salah dapat membebani rotator dan antena.
+Sì, scrivi	Ya, tulis
+scrittura…	menulis…
+parametri scritti	parameter ditulis
+Esporta impostazioni	Ekspor pengaturan
+Impostazioni esportate in {0}	Pengaturan diekspor ke {0}
+Importa impostazioni	Impor pengaturan
+file di impostazioni non valido	file pengaturan tidak valid
+Impostazioni importate: YA-ROT si riavvia	Pengaturan diimpor: YA-ROT dimulai ulang
+Importazione non riuscita: {0}	Impor gagal: {0}
+Copia da PstRotator	Salin dari PstRotator
+Preset come memorie ★	Preset sebagai memori ★
+Scheda relè KMTronic e nomi	Papan relai KMTronic dan nama
+Altro file…	File lain…
+Copia	Salin
+niente da copiare	tidak ada yang disalin
+Copiato da PstRotator: {0}	Disalin dari PstRotator: {0}
+Esporta impostazioni…	Ekspor pengaturan…
+Salva tutte le impostazioni in un file .json	Simpan semua pengaturan ke file .json
+Importa impostazioni…	Impor pengaturan…
+Carica le impostazioni da un file .json esportato da YA-ROT	Muat pengaturan dari file .json yang diekspor YA-ROT
+Copia da PstRotator…	Salin dari PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Membaca PstRotatorAz.ini dan menyalin lokator, preset, relai dan port
+Opacità della fascia (%)	Opasitas strip (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = penuh; 40…90 = semi-transparan, yang di bawah terlihat (berlaku saat strip dibuka berikutnya)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: kecepatan otomatis (lambat di bawah 20°, cepat di atasnya)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut; untuk elevasi E (dokumen resmi CBOX) atau B (Combi-Track, seperti di Hamlib)
+Parametri del controllore…	Parameter pengendali…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Membaca dan menulis memori pengendali: batas, offset, ramp, jeda pembalikan (rotator terhubung)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Menurut dokumen resmi Prosistel: 977 = berhenti halus (ramp PWM), 999 = berhenti seketika. Jika berhenti halus tidak menghentikan rotator, YA-ROT langsung juga mengirim 999
+scegli dall'elenco della libreria	pilih dari daftar pustaka
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Gunakan Hamlib 5 (dalam pengembangan) alih-alih Hamlib 4
+{0} modelli da {1}	{0} model dari {1}
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Nomor sama seperti rotctl -m (1 = dummy, untuk uji). Daftar dibaca dari pustaka
+Hamlib: versione	Hamlib: versi
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Bawaan Hamlib 4, versi stabil (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 hanya jika dipilih di sini
+Hamlib: cartella della libreria	Hamlib: folder pustaka
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Kosong = folder program atau instalasi Hamlib. Di Windows DLL harus berarsitektur sama dengan YA-ROT (32 atau 64 bit)
+Hamlib: parametri in più	Hamlib: parameter tambahan
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Seperti rotctl --set-conf: nama=nilai dipisah koma (mis. post_write_delay=50)
+Collegamento	Koneksi
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Protokol pengendali sendiri, lewat port serial atau jaringan TCP
+Indirizzo e porta TCP	Alamat dan port TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld Hamlib atau perangkat jaringan dengan protokol yang dipilih
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Ketinggian dibaca setiap jam dari radar meteor Collm (SKiYMET, Univ. Leipzig), seperti di YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	HOT geometris: titik panas di samping jalur (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: titik panas yang benar sekitar 150 km dari garis yang menghubungkan kedua stasiun
+Quota delle scie, punto di riflessione (km)	Ketinggian jejak, titik pantul (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Untuk elevasi: umumnya 90 km; dengan radar Collm dipakai ketinggian paling sering dalam jam terakhir
+Il rotore lavora in meteor scatter?	Apakah rotator bekerja dalam meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Untuk stasiun yang jaraknya diketahui, antena diarahkan ke titik panas, bukan arah langsung: lokator dari NBMODES, WSJT-X, MSHV atau JTDX, klik peta, pencarian, memori. Kedua stasiun harus memakai sisi yang sama
+Lato del punto caldo	Sisi titik panas
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Otomatis: jalur Utara–Selatan sisi barat pukul 18–06 waktu setempat, sisi timur 06–18; jalur Timur–Barat sisi utara 00–12, sisi selatan 12–24
+Solo tra (km)	Hanya antara (km)
+rete	jaringan
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Jaringan TCP (ARCO, ESP32, ser2net, konverter serial-Ethernet di LAN)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Offset terhadap arah bersama (180 = arah berlawanan)
+scost.	off.
+Nome del rotore principale	Nama rotator utama
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Untuk pilihan «Kendali» dan N1MM (<rotor>nama</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Dengan «Kendali» di jendela peta dan strip Anda memilih apakah semua rotator bergerak bersama (masing-masing dengan offsetnya) atau hanya satu: jadi rotator dapat mengarah ke arah berbeda.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Juga satu rotctld untuk setiap rotator tambahan (port berikutnya: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Dari PC lain: YA-ROT dengan protokol «rotctld (Hamlib in rete)» ke alamat PC ini (atau Raspberry) dan port rotator.
+Pagina web per comandare i rotori dal browser	Halaman web untuk mengendalikan rotator dari peramban
+Raggiungibile dagli altri dispositivi della rete	Dapat diakses dari perangkat lain di jaringan
+nessuna	tidak ada
+Pagina web	Halaman web
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Dari ponsel: http://{0}:{1}/ — mawar yang dapat diklik, Pergi, STOP, Park, pilihan rotator
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Wajib jika Anda membuka port di router untuk internet (peramban bertanya sekali; nama pengguna bebas). Lebih aman lagi: VPN seperti WireGuard atau Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	nama ; azimut/detik, azimut/detik, … ; ulangi
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Satu baris per rute: rotator menuju setiap arah, menunggu sampai, tinggal selama detik yang ditentukan lalu lanjut; «; ulangi» memulai lagi dari awal. Contoh: Putaran dengar ; 0/60, 90/60, 180/60, 270/60 ; ulangi. Dimulai dari jendela peta; STOP atau ■ menghentikannya.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Minta konfirmasi untuk putaran manual lebih dari 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Rotator utama: {0} jam berputar, {1} putaran penuh ({2}°)
+Sicurezza della rotazione	Keamanan putaran
+STOP se la posizione non cambia per (s)	STOP jika posisi tidak berubah selama (dtk)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Setelah perintah: rotator macet, sakelar batas, encoder atau kabel rusak. 0 = mati
+STOP se la rotazione dura più di (s)	STOP jika putaran lebih lama dari (dtk)
+Il rotore gira ma non arriva mai. 0 = spento	Rotator berputar tetapi tidak pernah sampai. 0 = mati
+Azzera i contatori	Atur ulang penghitung
+contatori azzerati	penghitung diatur ulang
+Porta seriale (USB, RS-232)	Port serial (USB, RS-232)
+No, punta sulla direzione diretta	Tidak, arahkan ke arah langsung
+Sì, HOT geometrico	Ya, HOT geometris
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Ya, HOT dari tabel AMS Bulletin No. 203
+Automatico (ora e direzione del percorso)	Otomatis (jam dan arah jalur)
+Sempre a destra	Selalu ke kanan
+Sempre a sinistra	Selalu ke kiri
+Parametri Prosistel	Parameter Prosistel
+Rosa grande	Mawar besar
+Tema notte	Tema malam
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Hanya perlu jika ketinggian tanah tidak bisa dibaca (tanpa jaringan): selain itu tanah + antena
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	satu baris per sektor, misalnya:\n120-150 atap tetangga\n350-10 kabel
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	jalur tambahan, satu per baris (mis. folder MSHV dengan mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Versi baru berlaku saat YA-ROT dijalankan berikutnya.
+non ancora controllato	belum diperiksa

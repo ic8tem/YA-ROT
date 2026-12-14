@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Window ng mapa lamang
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Ang strip ay kumukuha ng mas mababa sa 15% ng 1366×768 na screen at nananatili sa ibabaw; magkahiwalay na nami-minimize ang mapa at strip
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Ipakita o itago ang side strip (nananatiling bukas ang mapa)
 Chiude la fascia (la mappa resta aperta)	Isara ang strip (nananatiling bukas ang mapa)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: nagbago ang format ng graph ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: hindi nakita ang histogram ng taas
+Collm: quota delle scie {0} km (media {1} km)	Collm: taas ng bakas ng meteor {0} km (karaniwan {1} km)
+Collm non raggiungibile: {0}	Hindi maabot ang Collm: {0}
+tutti	lahat
+File: {0}	File: {0}
+Locatore: {0}	Locator: {0}
+Preset ({0}): {1}	Mga preset ({0}): {1}
+Scheda relè {0} {1}:{2}	Relay board {0} {1}:{2}
+Nomi dei relè: {0}	Mga pangalan ng relay: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Walang nakilala: maaaring hindi ito PstRotatorAz file
+locatore {0}	locator {0}
+{0} memorie dai preset	{0} memorya mula sa mga preset
+Relè {0}	Relay {0}
+scheda relè {0}:{1}	relay board {0}:{1}
+e {0} nomi	at {0} pangalan
+Pagina web: porta TCP {0} non disponibile ({1})	Web page: hindi magamit ang TCP port {0} ({1})
+libreria Hamlib non trovata	Hindi nakita ang Hamlib library
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	ilagay ang {0} na kapareho ng arkitektura ng YA-ROT sa folder ng programa o piliin ang folder nito
+installa il pacchetto libhamlib4 (o libhamlib-utils)	i-install ang package na libhamlib4 (o libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: walang model {0} sa library na ito
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	Hindi sumasagot ang {0}:{1} (maling address o port, patay ang device, o hindi aktibo ang TCP port)
+serve un rotore Prosistel collegato	kailangan ng nakakonektang Prosistel rotator
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: hindi nagbabago ang posisyon nang {1} s matapos ang utos (naipit ang rotator, limit switch, encoder o kable?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: higit {1} s na ang ikot nang hindi umaabot
+fermato per sicurezza	itinigil para sa kaligtasan
+rosa grande	malaking rosa
+Esci (Esc)	Lumabas (Esc)
+arrivo tra {0} s	darating sa {0} s
+STOP 	STOP 
+di sicurezza	kaligtasan
+dalla pagina web	mula sa web page
+Rosa grande a schermo intero (Esc per uscire)	Malaking rosa na buong screen (Esc para lumabas)
+Tema notte rosso su nero e ritorno al tema di prima	Night theme na pula sa itim at balik sa dating theme
+ultime direzioni puntate	mga huling direksiyon
+Cronologia	Kasaysayan
+Ferma il percorso	Itigil ang ruta
+Percorsi a tappe	Mga ruta na may hinto
+pagina web	web page
+pagina web su http://{0}:{1}/	web page http://{0}:{1}/
+con password	may password
+rotctld di {0} sulla porta TCP {1}	rotctld para sa {0} sa TCP port {1}
+Tutti insieme	Lahat nang sabay
+con gli scostamenti	may offset
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Aling rotator ang tatanggap ng mga utos ng direksiyon; laging pinapahinto ng STOP ang lahat
+comando a: {0}	mga utos sa: {0}
+Comanda	Kontrol
+Chiudo YA-ROT o solo la finestra con la mappa?	Isara ang YA-ROT o ang window ng mapa lang?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Kung mapa lang ang isasara, mananatili ang strip; babalik ang mapa sa button na Mapa sa strip.
+Solo la mappa	Mapa lang
+tema notte	night theme
+tema {0}	theme {0}
+percorso fermato	itinigil ang ruta
+percorso «{0}»: {1}	ruta «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: hinto {1}/{2} → {3}°
+percorso {0} {1}/{2}	ruta {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: hinto {1}/{2}, {3}° · {4} s pa
+percorso «{0}» finito	tapos ang ruta «{0}»
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Para maabot ang {0}° iikot ang rotator nang {1}°. Ituloy?
+Sì, gira	Oo, iikot
+No	Hindi
+rotazione di {0}° annullata	kinansela ang ikot sa {0}°
+satellite sotto l'orizzonte	nasa ilalim ng abot-tanaw ang satellite
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: hindi kilalang rotator «{1}», mga utos sa: {2}
+Parametri del controllore Prosistel	Mga parameter ng Prosistel controller
+in secondi	sa segundo
+Leggi dal controllore	Basahin mula sa controller
+Scrivi nel controllore…	Isulat sa controller…
+Chiudi	Isara
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Nananatili ang mga parameter sa memorya ng controller. Kapag naka-on ang DIP switch 1, ang MODE, LOWLIM, HILIM at ENA_PWM ay itinatakda ng DIP switch at hindi ito binabago ng pagsulat.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Posisyon {0}°, estado {1}, DIP switch {2}, calibration factor {3}
+in rotazione	umiikot
+fermo	nakatigil
+acceso	on
+spento	off
+valore non valido per {0}	hindi wastong halaga para sa {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	hindi wastong limit: dapat mas mababa ang LOWLIM kaysa HILIM, sa pagitan ng 0 at 500
+POS_OFFSET tra −70 e 70	POS_OFFSET sa pagitan ng −70 at 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Isulat ang mga parameter sa memorya ng Prosistel controller? Ang maling limit at ramp ay maaaring makapinsala sa rotator at antena.
+Sì, scrivi	Oo, isulat
+scrittura…	nagsusulat…
+parametri scritti	naisulat ang mga parameter
+Esporta impostazioni	I-export ang mga setting
+Impostazioni esportate in {0}	Na-export ang mga setting sa {0}
+Importa impostazioni	I-import ang mga setting
+file di impostazioni non valido	hindi wastong file ng setting
+Impostazioni importate: YA-ROT si riavvia	Na-import ang mga setting: magre-restart ang YA-ROT
+Importazione non riuscita: {0}	Nabigo ang pag-import: {0}
+Copia da PstRotator	Kopyahin mula sa PstRotator
+Preset come memorie ★	Mga preset bilang ★ memorya
+Scheda relè KMTronic e nomi	KMTronic relay board at mga pangalan
+Altro file…	Ibang file…
+Copia	Kopyahin
+niente da copiare	walang makokopya
+Copiato da PstRotator: {0}	Nakopya mula sa PstRotator: {0}
+Esporta impostazioni…	I-export ang mga setting…
+Salva tutte le impostazioni in un file .json	I-save ang lahat ng setting sa isang .json file
+Importa impostazioni…	I-import ang mga setting…
+Carica le impostazioni da un file .json esportato da YA-ROT	I-load ang mga setting mula sa .json file na in-export ng YA-ROT
+Copia da PstRotator…	Kopyahin mula sa PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Binabasa ang PstRotatorAz.ini at kinokopya ang locator, preset, relay at port
+Opacità della fascia (%)	Opacity ng strip (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = buo; 40…90 = medyo transparent, kita ang nasa ilalim (gagana sa susunod na pagbukas ng strip)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: awtomatikong bilis (mabagal sa ilalim ng 20°, mabilis sa itaas)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimuth; para sa elevation E (opisyal na dokumento ng CBOX) o B (Combi-Track, tulad sa Hamlib)
+Parametri del controllore…	Mga parameter ng controller…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Binabasa at sinusulat ang memorya ng controller: limit, offset, ramp, delay ng pagbaliktad (nakakonektang rotator)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Ayon sa opisyal na dokumento ng Prosistel: 977 = malambot na hinto (PWM ramp), 999 = agarang hinto. Kung hindi napahinto ng malambot na hinto ang rotator, magpapadala agad ang YA-ROT ng 999
+scegli dall'elenco della libreria	pumili mula sa listahan ng library
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Gamitin ang Hamlib 5 (dine-develop pa) sa halip na Hamlib 4
+{0} modelli da {1}	{0} model mula sa {1}
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Parehong numero ng rotctl -m (1 = dummy, para sa pagsubok). Binabasa ang listahan mula sa library
+Hamlib: versione	Hamlib: bersyon
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Default ang Hamlib 4, stable na bersyon (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 lamang kung pipiliin dito
+Hamlib: cartella della libreria	Hamlib: folder ng library
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Walang laman = folder ng programa o instalasyon ng Hamlib. Sa Windows dapat kapareho ng arkitektura ng YA-ROT ang DLL (32 o 64 bit)
+Hamlib: parametri in più	Hamlib: dagdag na parameter
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Tulad ng rotctl --set-conf: pangalan=halaga na hinihiwalay ng kuwit (hal. post_write_delay=50)
+Collegamento	Koneksiyon
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Sariling protocol ng controller, sa serial port o sa TCP network
+Indirizzo e porta TCP	TCP address at port
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld ng Hamlib o network device na gumagamit ng napiling protocol
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Binabasa bawat oras ang taas mula sa Collm meteor radar (SKiYMET, Univ. Leipzig), tulad sa YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometric HOT: hot spot sa gilid ng landas (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: ang tamang hot spot ay mga 150 km mula sa linyang nag-uugnay sa dalawang istasyon
+Quota delle scie, punto di riflessione (km)	Taas ng bakas, punto ng pagtalbog (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Para sa elevation: karaniwan 90 km; sa Collm radar ginagamit ang pinakamadalas na taas sa huling oras
+Il rotore lavora in meteor scatter?	Gumagana ba ang rotator sa meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Sa istasyong alam ang layo, itinututok ang antena sa hot spot sa halip na sa direktang direksiyon: locator mula sa NBMODES, WSJT-X, MSHV o JTDX, klik sa mapa, paghahanap, memorya. Dapat parehong panig ang gamit ng dalawang istasyon
+Lato del punto caldo	Panig ng hot spot
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Awtomatiko: sa landas Hilaga–Timog kanlurang panig 18–06 lokal na oras, silangang panig 06–18; sa landas Silangan–Kanluran hilagang panig 00–12, timog na panig 12–24
+Solo tra (km)	Sa pagitan lamang ng (km)
+rete	network
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP network (ARCO, ESP32, ser2net, serial-Ethernet converter sa LAN)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Offset mula sa karaniwang direksiyon (180 = kabaligtarang direksiyon)
+scost.	off.
+Nome del rotore principale	Pangalan ng pangunahing rotator
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Para sa pagpili ng «Kontrol» at sa N1MM (<rotor>pangalan</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Sa «Kontrol» sa window ng mapa at strip pipiliin mo kung sabay-sabay gagalaw ang lahat ng rotator (bawat isa may sariling offset) o isa lang: kaya makakatutok ang mga rotator sa magkakaibang direksiyon.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	May rotctld din para sa bawat dagdag na rotator (mga susunod na port: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Mula sa ibang PC: YA-ROT na may protocol na «rotctld (Hamlib in rete)» sa address ng PC na ito (o ng Raspberry) at sa port ng rotator.
+Pagina web per comandare i rotori dal browser	Web page para kontrolin ang mga rotator mula sa browser
+Raggiungibile dagli altri dispositivi della rete	Maaabot mula sa ibang device sa network
+nessuna	wala
+Pagina web	Web page
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Mula sa telepono: http://{0}:{1}/ — rosang naki-klik, Pumunta, STOP, Park, pagpili ng rotator
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Kailangan kung bubuksan mo ang port sa router para sa internet (minsan lang magtatanong ang browser; malaya ang username). Mas ligtas pa: VPN tulad ng WireGuard o Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	pangalan ; azimuth/segundo, azimuth/segundo, … ; ulitin
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Isang linya bawat ruta: pupunta ang rotator sa bawat direksiyon, hihintaying makarating, mananatili nang ilang segundo at tutuloy; ang «; ulitin» ay magsisimula muli. Halimbawa: Ikot pakikinig ; 0/60, 90/60, 180/60, 270/60 ; ulitin. Sinisimulan mula sa window ng mapa; STOP o ■ ang nagpapahinto.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Humingi ng kumpirmasyon sa manwal na ikot na higit 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Pangunahing rotator: {0} oras na ikot, {1} buong ikot ({2}°)
+Sicurezza della rotazione	Kaligtasan ng ikot
+STOP se la posizione non cambia per (s)	STOP kung hindi nagbabago ang posisyon nang (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Pagkatapos ng utos: naipit na rotator, limit switch, sirang encoder o kable. 0 = off
+STOP se la rotazione dura più di (s)	STOP kung mas matagal ang ikot sa (s)
+Il rotore gira ma non arriva mai. 0 = spento	Umiikot ang rotator pero hindi umaabot. 0 = off
+Azzera i contatori	I-reset ang mga counter
+contatori azzerati	na-reset ang mga counter
+Porta seriale (USB, RS-232)	Serial port (USB, RS-232)
+No, punta sulla direzione diretta	Hindi, ituro sa direktang direksiyon
+Sì, HOT geometrico	Oo, geometric HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Oo, HOT mula sa talahanayan ng AMS Bulletin No. 203
+Automatico (ora e direzione del percorso)	Awtomatiko (oras at direksiyon ng landas)
+Sempre a destra	Laging pakanan
+Sempre a sinistra	Laging pakaliwa
+Parametri Prosistel	Mga parameter ng Prosistel
+Rosa grande	Malaking rosa
+Tema notte	Night theme
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Kailangan lamang kung hindi mabasa ang taas ng lupa (walang network): kung hindi ay lupa + antena
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	isang linya bawat sektor, halimbawa:\n120-150 bubong ng kapitbahay\n350-10 kable
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	dagdag na landas, isa bawat linya (hal. folder ng MSHV na may mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Gagana ang bagong bersyon sa susunod na pagbukas ng YA-ROT.
+non ancora controllato	hindi pa nasusuri

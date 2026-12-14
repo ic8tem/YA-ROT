@@ -670,3 +670,4 @@ Sempre a sinistra	Immer links
 Parametri Prosistel	Prosistel-Parameter
 Rosa grande	Große Rose
 Tema notte	Nachtthema
+park	Parken

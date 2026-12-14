@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Bare kartvinduet
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Stripen tar under 15 % av en 1366×768-skjerm og ligger øverst; kart og stripe minimeres hver for seg
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Vis eller skjul sidestripen (kartet forblir åpent)
 Chiude la fascia (la mappa resta aperta)	Lukk stripen (kartet forblir åpent)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: diagramformatet er endret ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: høydehistogrammet ble ikke funnet
+Collm: quota delle scie {0} km (media {1} km)	Collm: høyden på meteorsporene {0} km (snitt {1} km)
+Collm non raggiungibile: {0}	Collm kan ikke nås: {0}
+tutti	alle
+File: {0}	Fil: {0}
+Locatore: {0}	Lokator: {0}
+Preset ({0}): {1}	Forvalg ({0}): {1}
+Scheda relè {0} {1}:{2}	Relékort {0} {1}:{2}
+Nomi dei relè: {0}	Relénavn: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Ingenting gjenkjent: kanskje ikke en PstRotatorAz-fil
+locatore {0}	lokator {0}
+{0} memorie dai preset	{0} minner fra forvalgene
+Relè {0}	Relé {0}
+scheda relè {0}:{1}	relékort {0}:{1}
+e {0} nomi	og {0} navn
+Pagina web: porta TCP {0} non disponibile ({1})	Nettside: TCP-port {0} ikke tilgjengelig ({1})
+libreria Hamlib non trovata	Hamlib-biblioteket ble ikke funnet
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	legg {0}, med samme arkitektur som YA-ROT, i programmappen eller velg mappen
+installa il pacchetto libhamlib4 (o libhamlib-utils)	installer pakken libhamlib4 (eller libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: modell {0} finnes ikke i dette biblioteket
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} svarer ikke (feil adresse eller port, enheten av eller TCP-porten ikke aktiv)
+serve un rotore Prosistel collegato	en tilkoblet Prosistel-rotor trengs
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: posisjonen har ikke endret seg på {1} s etter kommandoen (rotor fastlåst, endestopp, giver eller kabel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: dreiningen har vart over {1} s uten å komme frem
+fermato per sicurezza	stoppet av sikkerhetshensyn
+rosa grande	stor rose
+Esci (Esc)	Avslutt (Esc)
+arrivo tra {0} s	fremme om {0} s
+STOP 	STOP 
+di sicurezza	sikkerhets-
+dalla pagina web	fra nettsiden
+Rosa grande a schermo intero (Esc per uscire)	Stor rose i fullskjerm (Esc for å avslutte)
+Tema notte rosso su nero e ritorno al tema di prima	Nattema rødt på svart, og tilbake til forrige tema
+ultime direzioni puntate	siste retninger
+Cronologia	Historikk
+Ferma il percorso	Stopp ruten
+Percorsi a tappe	Ruter med stopp
+pagina web	nettside
+pagina web su http://{0}:{1}/	nettside på http://{0}:{1}/
+con password	med passord
+rotctld di {0} sulla porta TCP {1}	rotctld for {0} på TCP-port {1}
+Tutti insieme	Alle sammen
+con gli scostamenti	med forskyvningene
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Hvilken rotor som får retningskommandoene; STOP stopper alltid alle
+comando a: {0}	kommandoer til: {0}
+Comanda	Styr
+Chiudo YA-ROT o solo la finestra con la mappa?	Lukke YA-ROT eller bare kartvinduet?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Lukker du bare kartet, blir stripen; kartet kommer tilbake med stripens knapp Kart.
+Solo la mappa	Bare kartet
+tema notte	nattema
+tema {0}	tema {0}
+percorso fermato	ruten stoppet
+percorso «{0}»: {1}	rute «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: stopp {1}/{2} → {3}°
+percorso {0} {1}/{2}	rute {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: stopp {1}/{2} på {3}° · {4} s igjen
+percorso «{0}» finito	ruten «{0}» ferdig
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	For å nå {0}° dreier rotoren {1}°. Fortsette?
+Sì, gira	Ja, drei
+No	Nei
+rotazione di {0}° annullata	dreining på {0}° avbrutt
+satellite sotto l'orizzonte	satellitten under horisonten
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: ukjent rotor «{1}», kommandoer til: {2}
+Parametri del controllore Prosistel	Parametere for Prosistel-styringen
+in secondi	i sekunder
+Leggi dal controllore	Les fra styringen
+Scrivi nel controllore…	Skriv til styringen…
+Chiudi	Lukk
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parameterne lagres i styringens minne. Med dipswitch 1 på bestemmer dipswitchen MODE, LOWLIM, HILIM og ENA_PWM, og skrivingen endrer dem ikke.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Posisjon {0}°, status {1}, dipswitch {2}, kalibreringsfaktor {3}
+in rotazione	dreier
+fermo	i ro
+acceso	på
+spento	av
+valore non valido per {0}	ugyldig verdi for {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	ugyldige grenser: LOWLIM må være mindre enn HILIM, mellom 0 og 500
+POS_OFFSET tra −70 e 70	POS_OFFSET mellom −70 og 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Skrive parameterne i Prosistel-styringens minne? Feil grenser og ramper kan belaste rotoren og antennen.
+Sì, scrivi	Ja, skriv
+scrittura…	skriver…
+parametri scritti	parametere skrevet
+Esporta impostazioni	Eksporter innstillinger
+Impostazioni esportate in {0}	Innstillinger eksportert til {0}
+Importa impostazioni	Importer innstillinger
+file di impostazioni non valido	ugyldig innstillingsfil
+Impostazioni importate: YA-ROT si riavvia	Innstillinger importert: YA-ROT starter på nytt
+Importazione non riuscita: {0}	Importen mislyktes: {0}
+Copia da PstRotator	Kopier fra PstRotator
+Preset come memorie ★	Forvalg som ★-minner
+Scheda relè KMTronic e nomi	KMTronic-relékort og navn
+Altro file…	Annen fil…
+Copia	Kopier
+niente da copiare	ingenting å kopiere
+Copiato da PstRotator: {0}	Kopiert fra PstRotator: {0}
+Esporta impostazioni…	Eksporter innstillinger…
+Salva tutte le impostazioni in un file .json	Lagre alle innstillinger i en .json-fil
+Importa impostazioni…	Importer innstillinger…
+Carica le impostazioni da un file .json esportato da YA-ROT	Last inn innstillinger fra en .json-fil eksportert av YA-ROT
+Copia da PstRotator…	Kopier fra PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Leser PstRotatorAz.ini og kopierer lokator, forvalg, releer og porter
+Opacità della fascia (%)	Stripens dekkevne (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = heldekkende; 40…90 = halvgjennomsiktig, man ser det som ligger under (gjelder neste gang stripen åpnes)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: automatisk hastighet (sakte under 20°, raskt over)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = asimut; for elevasjon E (offisielt CBOX-dokument) eller B (Combi-Track, som i Hamlib)
+Parametri del controllore…	Styringens parametere…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Leser og skriver styringens minne: grenser, forskyvning, rampe, reverseringsforsinkelse (rotor tilkoblet)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Ifølge det offisielle Prosistel-dokumentet: 977 = mykt stopp (PWM-rampe), 999 = umiddelbart stopp. Stopper ikke det myke stoppet rotoren, sender YA-ROT straks også 999
+scegli dall'elenco della libreria	velg fra bibliotekets liste
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Bruk Hamlib 5 (under utvikling) i stedet for Hamlib 4
+{0} modelli da {1}	{0} modeller fra {1}
+Hamlib: modello	Hamlib: modell
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Samme nummer som rotctl -m (1 = dummy, for test). Listen leses fra biblioteket
+Hamlib: versione	Hamlib: versjon
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Som standard Hamlib 4, den stabile versjonen (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 bare hvis du velger det her
+Hamlib: cartella della libreria	Hamlib: bibliotekets mappe
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Tom = programmappen eller Hamlib-installasjonen. På Windows må DLL-en ha samme arkitektur som YA-ROT (32 eller 64 bit)
+Hamlib: parametri in più	Hamlib: ekstra parametere
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Som rotctl --set-conf: navn=verdi skilt med komma (f.eks. post_write_delay=50)
+Collegamento	Tilkobling
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Styringens eget protokoll, via serieporten eller via et TCP-nettverk
+Indirizzo e porta TCP	TCP-adresse og port
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib rotctld, eller nettverksenheten som snakker den valgte protokollen
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Høyden leses hver time fra meteorradaren i Collm (SKiYMET, Univ. Leipzig), som i YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometrisk HOT: hotspot ved siden av forbindelseslinjen (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: riktig hotspot ligger omtrent 150 km fra linjen mellom de to stasjonene
+Quota delle scie, punto di riflessione (km)	Sporhøyde, refleksjonspunkt (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Brukes til elevasjonen: 90 km typisk; med Collm-radaren brukes den vanligste høyden i siste time
+Il rotore lavora in meteor scatter?	Arbeider rotoren i meteorscatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Med en stasjon på kjent avstand går antennen mot hotspoten i stedet for den direkte retningen: lokator fra NBMODES, WSJT-X, MSHV eller JTDX, klikk på kartet, søk, minner. Begge stasjonene må bruke samme side
+Lato del punto caldo	Hotspotens side
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Automatisk: nord-sør-baner vestsiden 18–06 lokal tid og østsiden 06–18; øst-vest-baner nordsiden 00–12 og sørsiden 12–24
+Solo tra (km)	Bare mellom (km)
+rete	nettverk
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP-nettverk (ARCO på LAN, ESP32, ser2net, seriell-Ethernet-omformer)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Forskyvning fra den felles retningen (180 = motsatt retning)
+scost.	forsk.
+Nome del rotore principale	Navn på hovedrotoren
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	For valget «Styr» og for N1MM (<rotor>navn</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Med «Styr» i kartvinduet og i stripen velger du om alle rotorene skal bevege seg sammen (hver med sin forskyvning) eller bare én: slik peker rotorene i forskjellige retninger.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Også en rotctld for hver ekstra rotor (neste porter: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Fra andre PC-er: YA-ROT med protokollen «rotctld (Hamlib in rete)» til adressen til denne PC-en (eller Raspberry) og rotorens port.
+Pagina web per comandare i rotori dal browser	Nettside for å styre rotorene fra nettleseren
+Raggiungibile dagli altri dispositivi della rete	Kan nås fra de andre enhetene i nettverket
+nessuna	ingen
+Pagina web	Nettside
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Fra telefonen: http://{0}:{1}/ — klikkbar rose, Kjør, STOP, Park, valg av rotor
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Påkrevd hvis du åpner porten i ruteren for internett (nettleseren spør én gang; fritt brukernavn). Enda tryggere: et VPN som WireGuard eller Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	navn ; asimut/sekunder, asimut/sekunder, … ; gjenta
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Én linje per rute: rotoren går til hver retning, venter til den er fremme, blir de angitte sekundene og går videre; «; gjenta» starter på nytt. Eksempel: Lytterunde ; 0/60, 90/60, 180/60, 270/60 ; gjenta. Startes fra kartvinduet; STOP eller ■ stopper den.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Be om bekreftelse for håndstyrte dreininger over 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Hovedrotor: {0} timer dreining, {1} hele omdreininger ({2}°)
+Sicurezza della rotazione	Dreiningens sikkerhet
+STOP se la posizione non cambia per (s)	STOP hvis posisjonen ikke endres i (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Etter en kommando: rotor fastlåst, endestopp, giver- eller kabelfeil. 0 = av
+STOP se la rotazione dura più di (s)	STOP hvis dreiningen varer lenger enn (s)
+Il rotore gira ma non arriva mai. 0 = spento	Rotoren dreier, men kommer aldri frem. 0 = av
+Azzera i contatori	Nullstill tellerne
+contatori azzerati	tellerne nullstilt
+Porta seriale (USB, RS-232)	Serieport (USB, RS-232)
+No, punta sulla direzione diretta	Nei, pek mot den direkte retningen
+Sì, HOT geometrico	Ja, geometrisk HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Ja, HOT fra tabellen i AMS Bulletin nr. 203
+Automatico (ora e direzione del percorso)	Automatisk (tid og banens retning)
+Sempre a destra	Alltid til høyre
+Sempre a sinistra	Alltid til venstre
+Parametri Prosistel	Prosistel-parametere
+Rosa grande	Stor rose
+Tema notte	Nattema
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Trengs bare hvis terrenghøyden ikke kan leses (uten nett): ellers er det terreng + antenne
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	én linje per sektor, for eksempel:\n120-150 naboens tak\n350-10 kabel
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	ekstra stier, én per linje (f.eks. MSHV-mappen med mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Den nye versjonen tas i bruk neste gang YA-ROT starter.
+non ancora controllato	ikke sjekket ennå

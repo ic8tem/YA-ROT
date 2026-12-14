@@ -498,3 +498,175 @@ Solo la finestra con la mappa	地図ウィンドウのみ
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	ストリップは 1366×768 画面の 15% 未満で常に手前に表示。地図とストリップは別々に最小化できます
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	サイドストリップの表示／非表示（地図は開いたまま）
 Chiude la fascia (la mappa resta aperta)	ストリップを閉じる（地図は開いたまま）
+Collm: formato del grafico cambiato ({0}x{1})	Collm：グラフの形式が変わりました（{0}x{1}）
+Collm: istogramma delle quote non trovato	Collm：高度ヒストグラムが見つかりません
+Collm: quota delle scie {0} km (media {1} km)	Collm：流星痕の高度 {0} km（平均 {1} km）
+Collm non raggiungibile: {0}	Collm に接続できません：{0}
+tutti	すべて
+File: {0}	ファイル：{0}
+Locatore: {0}	ロケーター：{0}
+Preset ({0}): {1}	プリセット（{0}）：{1}
+Scheda relè {0} {1}:{2}	リレーボード {0} {1}:{2}
+Nomi dei relè: {0}	リレー名：{0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	何も認識できません：PstRotatorAz ファイルではない可能性があります
+locatore {0}	ロケーター {0}
+{0} memorie dai preset	プリセットから {0} 件のメモリー
+Relè {0}	リレー {0}
+scheda relè {0}:{1}	リレーボード {0}:{1}
+e {0} nomi	と {0} 件の名前
+Pagina web: porta TCP {0} non disponibile ({1})	Web ページ：TCP ポート {0} が使用できません（{1}）
+libreria Hamlib non trovata	Hamlib ライブラリが見つかりません
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	YA-ROT と同じアーキテクチャの {0} をプログラムフォルダーに置くか、そのフォルダーを指定してください
+installa il pacchetto libhamlib4 (o libhamlib-utils)	libhamlib4 パッケージ（または libhamlib-utils）をインストールしてください
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib：このライブラリにモデル {0} はありません
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} が応答しません（アドレスまたはポートの誤り、機器の電源オフ、または TCP ポートが無効）
+serve un rotore Prosistel collegato	接続済みの Prosistel ローテーターが必要です
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}：コマンド後 {1} 秒間位置が変わりません（ローテーターの固着、リミット、エンコーダー、ケーブル？）
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}：回転が {1} 秒を超えても到達しません
+fermato per sicurezza	安全のため停止しました
+rosa grande	大きなローズ
+Esci (Esc)	終了（Esc）
+arrivo tra {0} s	到達まで {0} 秒
+STOP 	STOP 
+di sicurezza	安全
+dalla pagina web	Web ページから
+Rosa grande a schermo intero (Esc per uscire)	全画面の大きなローズ（Esc で終了）
+Tema notte rosso su nero e ritorno al tema di prima	黒地に赤のナイトテーマ、もう一度押すと元のテーマ
+ultime direzioni puntate	最近の方向
+Cronologia	履歴
+Ferma il percorso	ルートを停止
+Percorsi a tappe	停止点付きルート
+pagina web	Web ページ
+pagina web su http://{0}:{1}/	Web ページ http://{0}:{1}/
+con password	パスワード付き
+rotctld di {0} sulla porta TCP {1}	{0} 用 rotctld、TCP ポート {1}
+Tutti insieme	すべて同時
+con gli scostamenti	オフセット付き
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	どのローテーターが方向コマンドを受けるか。STOP は常に全部を停止
+comando a: {0}	コマンド先：{0}
+Comanda	操作
+Chiudo YA-ROT o solo la finestra con la mappa?	YA-ROT を終了しますか、それともマップウィンドウだけを閉じますか？
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	マップだけを閉じるとストリップは残ります。ストリップの「マップ」ボタンで再表示できます。
+Solo la mappa	マップのみ
+tema notte	ナイトテーマ
+tema {0}	テーマ {0}
+percorso fermato	ルートを停止しました
+percorso «{0}»: {1}	ルート「{0}」：{1}
+{0}: tappa {1}/{2} → {3}°	{0}：停止点 {1}/{2} → {3}°
+percorso {0} {1}/{2}	ルート {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}：停止点 {1}/{2}、{3}° · 残り {4} 秒
+percorso «{0}» finito	ルート「{0}」完了
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	{0}° に向けるにはローテーターが {1}° 回転します。続行しますか？
+Sì, gira	はい、回転
+No	いいえ
+rotazione di {0}° annullata	{0}° への回転を取り消しました
+satellite sotto l'orizzonte	衛星は地平線の下です
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}：不明なローテーター「{1}」、コマンド先：{2}
+Parametri del controllore Prosistel	Prosistel コントローラーのパラメーター
+in secondi	秒単位
+Leggi dal controllore	コントローラーから読み込む
+Scrivi nel controllore…	コントローラーに書き込む…
+Chiudi	閉じる
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	パラメーターはコントローラーのメモリーに保存されます。DIP スイッチ 1 がオンのとき、MODE、LOWLIM、HILIM、ENA_PWM は DIP スイッチで決まり、書き込みでは変わりません。
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	位置 {0}°、状態 {1}、DIP スイッチ {2}、校正係数 {3}
+in rotazione	回転中
+fermo	停止中
+acceso	オン
+spento	オフ
+valore non valido per {0}	{0} の値が無効です
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	リミットが無効です：LOWLIM は HILIM より小さく、0〜500 の範囲
+POS_OFFSET tra −70 e 70	POS_OFFSET は −70〜70 の範囲
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Prosistel コントローラーのメモリーにパラメーターを書き込みますか？誤ったリミットやランプはローテーターとアンテナに負担をかけます。
+Sì, scrivi	はい、書き込む
+scrittura…	書き込み中…
+parametri scritti	パラメーターを書き込みました
+Esporta impostazioni	設定のエクスポート
+Impostazioni esportate in {0}	設定を {0} にエクスポートしました
+Importa impostazioni	設定のインポート
+file di impostazioni non valido	設定ファイルが無効です
+Impostazioni importate: YA-ROT si riavvia	設定をインポートしました：YA-ROT を再起動します
+Importazione non riuscita: {0}	インポートに失敗しました：{0}
+Copia da PstRotator	PstRotator からコピー
+Preset come memorie ★	プリセットを ★ メモリーとして
+Scheda relè KMTronic e nomi	KMTronic リレーボードと名前
+Altro file…	別のファイル…
+Copia	コピー
+niente da copiare	コピーするものがありません
+Copiato da PstRotator: {0}	PstRotator からコピーしました：{0}
+Esporta impostazioni…	設定をエクスポート…
+Salva tutte le impostazioni in un file .json	すべての設定を .json ファイルに保存
+Importa impostazioni…	設定をインポート…
+Carica le impostazioni da un file .json esportato da YA-ROT	YA-ROT がエクスポートした .json ファイルから設定を読み込む
+Copia da PstRotator…	PstRotator からコピー…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	PstRotatorAz.ini を読み、ロケーター、プリセット、リレー、ポートをコピー
+Opacità della fascia (%)	ストリップの不透明度（%）
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = 不透明、40〜90 = 半透明で下が見える（次にストリップを開いたときに有効）
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B：自動速度（20° 未満は低速、それ以上は高速）
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = 方位角。仰角は E（CBOX 公式文書）または B（Combi-Track、Hamlib と同じ）
+Parametri del controllore…	コントローラーのパラメーター…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	コントローラーのメモリーを読み書き：リミット、オフセット、ランプ、反転遅延（ローテーター接続時）
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Prosistel 公式文書による：977 = ソフト停止（PWM ランプ）、999 = 即時停止。ソフト停止で止まらない場合、YA-ROT はすぐに 999 も送ります
+scegli dall'elenco della libreria	ライブラリの一覧から選択
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Hamlib 4 の代わりに Hamlib 5（開発中）を使用
+{0} modelli da {1}	{1} から {0} モデル
+Hamlib: modello	Hamlib：モデル
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	rotctl -m と同じ番号（1 = ダミー、テスト用）。一覧はライブラリから読み込まれます
+Hamlib: versione	Hamlib：バージョン
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	既定は安定版の Hamlib 4（libhamlib-4.dll、libhamlib.so.4）。Hamlib 5 はここで選んだ場合のみ
+Hamlib: cartella della libreria	Hamlib：ライブラリフォルダー
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	空 = プログラムフォルダーまたは Hamlib のインストール先。Windows では DLL は YA-ROT と同じアーキテクチャ（32 または 64 ビット）が必要
+Hamlib: parametri in più	Hamlib：追加パラメーター
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	rotctl --set-conf と同様：名前=値をカンマ区切り（例 post_write_delay=50）
+Collegamento	接続
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	コントローラー独自のプロトコル、シリアルポートまたは TCP ネットワーク経由
+Indirizzo e porta TCP	TCP アドレスとポート
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib の rotctld、または選択したプロトコルを話すネットワーク機器
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	高度は YA-MS と同様に、Collm 流星レーダー（SKiYMET、ライプツィヒ大学）から毎時読み込みます
+HOT geometrico: punto caldo a lato della congiungente (km)	幾何学的 HOT：パスの横のホットスポット（km）
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN：正しいホットスポットは 2 局を結ぶ線から約 150 km 離れています
+Quota delle scie, punto di riflessione (km)	流星痕の高度、反射点（km）
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	仰角用：通常 90 km。Collm レーダー使用時は直近 1 時間で最も多い高度
+Il rotore lavora in meteor scatter?	ローテーターはメテオスキャッターで使いますか？
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	距離のわかる局には、直接方向ではなくホットスポットへアンテナを向けます：NBMODES、WSJT-X、MSHV、JTDX のロケーター、マップのクリック、検索、メモリー。両局は同じ側を使う必要があります
+Lato del punto caldo	ホットスポットの側
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	自動：南北パスでは現地時刻 18〜06 時は西側、06〜18 時は東側。東西パスでは 00〜12 時は北側、12〜24 時は南側
+Solo tra (km)	次の範囲のみ（km）
+rete	ネットワーク
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP ネットワーク（LAN 上の ARCO、ESP32、ser2net、シリアル-イーサネット変換器）
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	共通方向に対するオフセット（180 = 逆方向）
+scost.	オフセット
+Nome del rotore principale	メインローテーターの名前
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	「操作」の選択と N1MM（<rotor>名前</rotor>）用
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	マップウィンドウとストリップの「操作」で、全ローテーターを同時に（各オフセット付きで）動かすか 1 台だけ動かすかを選べます：これでローテーターを別々の方向に向けられます。
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	追加ローテーターごとにも rotctld（続くポート：4534、4535、4536）
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	他の PC から：YA-ROT で「rotctld (Hamlib in rete)」プロトコルを使い、この PC（または Raspberry）のアドレスとローテーターのポートを指定。
+Pagina web per comandare i rotori dal browser	ブラウザーからローテーターを操作する Web ページ
+Raggiungibile dagli altri dispositivi della rete	ネットワーク上の他の機器からアクセス可能
+nessuna	なし
+Pagina web	Web ページ
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	スマートフォンから：http://{0}:{1}/ — クリックできるローズ、移動、STOP、Park、ローテーター選択
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	ルーターでインターネット向けにポートを開くなら必須（ブラウザーが一度だけ尋ねます。ユーザー名は任意）。さらに安全なのは WireGuard や Tailscale などの VPN
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	名前 ; 方位/秒, 方位/秒, … ; 繰り返し
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	1 行に 1 ルート：ローテーターは各方向へ向かい、到達を待って指定秒数とどまり、次へ進みます。「; 繰り返し」で最初から再開。例：受信巡回 ; 0/60, 90/60, 180/60, 270/60 ; 繰り返し。マップウィンドウから開始し、STOP または ■ で停止。
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	手動で 180° を超える回転は確認を求める
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	メインローテーター：回転 {0} 時間、{1} 周（{2}°）
+Sicurezza della rotazione	回転の安全
+STOP se la posizione non cambia per (s)	位置がこの時間変わらなければ STOP（秒）
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	コマンド後：ローテーターの固着、リミット、エンコーダーまたはケーブルの故障。0 = オフ
+STOP se la rotazione dura più di (s)	回転がこの時間を超えたら STOP（秒）
+Il rotore gira ma non arriva mai. 0 = spento	ローテーターは回るが到達しない。0 = オフ
+Azzera i contatori	カウンターをリセット
+contatori azzerati	カウンターをリセットしました
+Porta seriale (USB, RS-232)	シリアルポート（USB、RS-232）
+No, punta sulla direzione diretta	いいえ、直接方向に向ける
+Sì, HOT geometrico	はい、幾何学的 HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	はい、AMS Bulletin No. 203 の表による HOT
+Automatico (ora e direzione del percorso)	自動（時刻とパスの方向）
+Sempre a destra	常に右
+Sempre a sinistra	常に左
+Parametri Prosistel	Prosistel パラメーター
+Rosa grande	大きなローズ
+Tema notte	ナイトテーマ
+park	パーク
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	新しいバージョンは次回 YA-ROT 起動時に有効になります。
+non ancora controllato	未確認

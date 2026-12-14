@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Iba okno s mapou
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Lišta zaberá menej ako 15 % obrazovky 1366×768 a zostáva navrchu; mapa a lišta sa minimalizujú zvlášť
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Zobraziť alebo skryť bočnú lištu (mapa zostane otvorená)
 Chiude la fascia (la mappa resta aperta)	Zavrieť lištu (mapa zostane otvorená)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: zmenený formát grafu ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: histogram výšok sa nenašiel
+Collm: quota delle scie {0} km (media {1} km)	Collm: výška meteorických stôp {0} km (priemer {1} km)
+Collm non raggiungibile: {0}	Collm nedostupný: {0}
+tutti	všetky
+File: {0}	Súbor: {0}
+Locatore: {0}	Lokátor: {0}
+Preset ({0}): {1}	Predvoľby ({0}): {1}
+Scheda relè {0} {1}:{2}	Karta relé {0} {1}:{2}
+Nomi dei relè: {0}	Názvy relé: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Nič nerozpoznané: možno to nie je súbor PstRotatorAz
+locatore {0}	lokátor {0}
+{0} memorie dai preset	{0} pamätí z predvolieb
+Relè {0}	Relé {0}
+scheda relè {0}:{1}	karta relé {0}:{1}
+e {0} nomi	a {0} názvov
+Pagina web: porta TCP {0} non disponibile ({1})	Webová stránka: TCP port {0} nie je k dispozícii ({1})
+libreria Hamlib non trovata	knižnica Hamlib sa nenašla
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	daj {0} s rovnakou architektúrou ako YA-ROT do priečinka programu alebo vyber priečinok
+installa il pacchetto libhamlib4 (o libhamlib-utils)	nainštaluj balík libhamlib4 (alebo libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: model {0} v tejto knižnici nie je
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} neodpovedá (zlá adresa alebo port, zariadenie vypnuté alebo TCP port neaktívny)
+serve un rotore Prosistel collegato	je potrebný pripojený rotátor Prosistel
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: poloha sa nemení {1} s po príkaze (rotátor zablokovaný, koncový spínač, enkodér alebo kábel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: otáčanie trvá dlhšie ako {1} s a nedorazí
+fermato per sicurezza	zastavené z bezpečnostných dôvodov
+rosa grande	veľká ružica
+Esci (Esc)	Ukončiť (Esc)
+arrivo tra {0} s	príchod o {0} s
+STOP 	STOP 
+di sicurezza	bezpečnostné
+dalla pagina web	z webovej stránky
+Rosa grande a schermo intero (Esc per uscire)	Veľká ružica na celú obrazovku (Esc na ukončenie)
+Tema notte rosso su nero e ritorno al tema di prima	Nočná téma červená na čiernej a návrat k predchádzajúcej téme
+ultime direzioni puntate	posledné smery
+Cronologia	História
+Ferma il percorso	Zastaviť trasu
+Percorsi a tappe	Trasy so zastávkami
+pagina web	webová stránka
+pagina web su http://{0}:{1}/	webová stránka na http://{0}:{1}/
+con password	s heslom
+rotctld di {0} sulla porta TCP {1}	rotctld pre {0} na TCP porte {1}
+Tutti insieme	Všetky spolu
+con gli scostamenti	s posunmi
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Ktorý rotátor dostáva príkazy smeru; STOP vždy zastaví všetky
+comando a: {0}	príkazy pre: {0}
+Comanda	Ovládať
+Chiudo YA-ROT o solo la finestra con la mappa?	Zatvoriť YA-ROT alebo len okno s mapou?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Zatvorením len mapy zostane lišta; mapa sa vráti tlačidlom Mapa na lište.
+Solo la mappa	Len mapu
+tema notte	nočná téma
+tema {0}	téma {0}
+percorso fermato	trasa zastavená
+percorso «{0}»: {1}	trasa «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: zastávka {1}/{2} → {3}°
+percorso {0} {1}/{2}	trasa {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: zastávka {1}/{2} na {3}° · zostáva {4} s
+percorso «{0}» finito	trasa «{0}» dokončená
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Na dosiahnutie {0}° sa rotátor otočí o {1}°. Pokračovať?
+Sì, gira	Áno, otočiť
+No	Nie
+rotazione di {0}° annullata	otočenie o {0}° zrušené
+satellite sotto l'orizzonte	družica pod obzorom
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: neznámy rotátor «{1}», príkazy pre: {2}
+Parametri del controllore Prosistel	Parametre riadiacej jednotky Prosistel
+in secondi	v sekundách
+Leggi dal controllore	Načítať z jednotky
+Scrivi nel controllore…	Zapísať do jednotky…
+Chiudi	Zavrieť
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parametre zostávajú v pamäti jednotky. So zapnutým dip-switchom 1 určuje MODE, LOWLIM, HILIM a ENA_PWM dip-switch a zápis ich nemení.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Poloha {0}°, stav {1}, dip-switch {2}, kalibračný faktor {3}
+in rotazione	otáča sa
+fermo	stojí
+acceso	zapnuté
+spento	vypnuté
+valore non valido per {0}	neplatná hodnota pre {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	neplatné medze: LOWLIM musí byť menšie ako HILIM, medzi 0 a 500
+POS_OFFSET tra −70 e 70	POS_OFFSET medzi −70 a 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Zapísať parametre do pamäte jednotky Prosistel? Zlé medze a rampy môžu namáhať rotátor a anténu.
+Sì, scrivi	Áno, zapísať
+scrittura…	zápis…
+parametri scritti	parametre zapísané
+Esporta impostazioni	Exportovať nastavenia
+Impostazioni esportate in {0}	Nastavenia exportované do {0}
+Importa impostazioni	Importovať nastavenia
+file di impostazioni non valido	neplatný súbor nastavení
+Impostazioni importate: YA-ROT si riavvia	Nastavenia importované: YA-ROT sa reštartuje
+Importazione non riuscita: {0}	Import zlyhal: {0}
+Copia da PstRotator	Kopírovať z PstRotator
+Preset come memorie ★	Predvoľby ako pamäte ★
+Scheda relè KMTronic e nomi	Karta relé KMTronic a názvy
+Altro file…	Iný súbor…
+Copia	Kopírovať
+niente da copiare	nič na kopírovanie
+Copiato da PstRotator: {0}	Skopírované z PstRotator: {0}
+Esporta impostazioni…	Exportovať nastavenia…
+Salva tutte le impostazioni in un file .json	Uložiť všetky nastavenia do súboru .json
+Importa impostazioni…	Importovať nastavenia…
+Carica le impostazioni da un file .json esportato da YA-ROT	Načítať nastavenia zo súboru .json exportovaného YA-ROT
+Copia da PstRotator…	Kopírovať z PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Číta PstRotatorAz.ini a kopíruje lokátor, predvoľby, relé a porty
+Opacità della fascia (%)	Krytie lišty (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = plná; 40…90 = polopriehľadná, vidno, čo je pod ňou (platí pri ďalšom otvorení lišty)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: automatická rýchlosť (pomaly pod 20°, rýchlo nad)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut; pre eleváciu E (oficiálny dokument CBOX) alebo B (Combi-Track, ako v Hamlib)
+Parametri del controllore…	Parametre jednotky…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Číta a zapisuje pamäť jednotky: medze, posun, rampu, oneskorenie reverzácie (rotátor pripojený)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Podľa oficiálneho dokumentu Prosistel: 977 = mäkké zastavenie (rampa PWM), 999 = okamžité zastavenie. Ak mäkké zastavenie rotátor nezastaví, YA-ROT hneď pošle aj 999
+scegli dall'elenco della libreria	vyber zo zoznamu knižnice
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Použiť Hamlib 5 (vo vývoji) namiesto Hamlib 4
+{0} modelli da {1}	{0} modelov z {1}
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Rovnaké číslo ako rotctl -m (1 = fiktívny, na test). Zoznam sa číta z knižnice
+Hamlib: versione	Hamlib: verzia
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Predvolene Hamlib 4, stabilná verzia (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 len ak ho tu zvolíš
+Hamlib: cartella della libreria	Hamlib: priečinok knižnice
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Prázdne = priečinok programu alebo inštalácia Hamlib. Vo Windows musí mať DLL rovnakú architektúru ako YA-ROT (32 alebo 64 bitov)
+Hamlib: parametri in più	Hamlib: ďalšie parametre
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Ako rotctl --set-conf: názov=hodnota oddelené čiarkami (napr. post_write_delay=50)
+Collegamento	Pripojenie
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Vlastný protokol jednotky, cez sériový port alebo cez sieť TCP
+Indirizzo e porta TCP	TCP adresa a port
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld z Hamlib alebo sieťové zariadenie hovoriace zvoleným protokolom
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Výška čítaná každú hodinu z meteorického radaru v Collme (SKiYMET, Univ. Lipsko), ako v YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometrický HOT: horúce miesto vedľa spojnice (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: správne horúce miesto leží asi 150 km od spojnice oboch staníc
+Quota delle scie, punto di riflessione (km)	Výška stôp, bod odrazu (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Pre eleváciu: typicky 90 km; s radarom Collm sa použije najčastejšia výška za poslednú hodinu
+Il rotore lavora in meteor scatter?	Pracuje rotátor v meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Pri stanici v známej vzdialenosti mieri anténa na horúce miesto namiesto priameho smeru: lokátor z NBMODES, WSJT-X, MSHV alebo JTDX, klik na mape, hľadanie, pamäte. Obe stanice musia použiť rovnakú stranu
+Lato del punto caldo	Strana horúceho miesta
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Automaticky: trasy sever-juh západná strana od 18 do 06 miestneho času a východná od 06 do 18; trasy východ-západ severná strana od 00 do 12 a južná od 12 do 24
+Solo tra (km)	Len medzi (km)
+rete	sieť
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Sieť TCP (ARCO v LAN, ESP32, ser2net, prevodník sériový-Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Posun voči spoločnému smeru (180 = opačný smer)
+scost.	posun
+Nome del rotore principale	Názov hlavného rotátora
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Pre voľbu «Ovládať» a pre N1MM (<rotor>názov</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Voľbou «Ovládať» v okne mapy a na lište zvolíš, či sa pohybujú všetky rotátory spolu (každý so svojím posunom), alebo len jeden: tak mieria rotátory rôznymi smermi.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Aj rotctld pre každý ďalší rotátor (ďalšie porty: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Z iných PC: YA-ROT s protokolom «rotctld (Hamlib in rete)» na adresu tohto PC (alebo Raspberry) a port rotátora.
+Pagina web per comandare i rotori dal browser	Webová stránka na ovládanie rotátorov z prehliadača
+Raggiungibile dagli altri dispositivi della rete	Dostupná z ostatných zariadení v sieti
+nessuna	žiadne
+Pagina web	Webová stránka
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Z telefónu: http://{0}:{1}/ — klikacia ružica, Choď, STOP, Park, voľba rotátora
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Povinné, ak otvoríš port v routeri pre internet (prehliadač sa spýta raz; ľubovoľné používateľské meno). Ešte bezpečnejšie: VPN ako WireGuard alebo Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	názov ; azimut/sekundy, azimut/sekundy, … ; opakovať
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Jeden riadok na trasu: rotátor ide do každého smeru, počká na dojazd, zostane uvedené sekundy a pokračuje; «; opakovať» začne znova. Príklad: Počúvacie kolo ; 0/60, 90/60, 180/60, 270/60 ; opakovať. Spúšťa sa z okna mapy; STOP alebo ■ ju zastaví.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Žiadať potvrdenie otočení nad 180° zadaných ručne
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Hlavný rotátor: {0} hodín otáčania, {1} celých otáčok ({2}°)
+Sicurezza della rotazione	Bezpečnosť otáčania
+STOP se la posizione non cambia per (s)	STOP, ak sa poloha nezmení počas (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Po príkaze: rotátor zablokovaný, koncový spínač, porucha enkodéra alebo kábla. 0 = vypnuté
+STOP se la rotazione dura più di (s)	STOP, ak otáčanie trvá dlhšie ako (s)
+Il rotore gira ma non arriva mai. 0 = spento	Rotátor sa otáča, ale nikdy nedorazí. 0 = vypnuté
+Azzera i contatori	Vynulovať počítadlá
+contatori azzerati	počítadlá vynulované
+Porta seriale (USB, RS-232)	Sériový port (USB, RS-232)
+No, punta sulla direzione diretta	Nie, mieriť priamym smerom
+Sì, HOT geometrico	Áno, geometrický HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Áno, HOT z tabuľky AMS Bulletin č. 203
+Automatico (ora e direzione del percorso)	Automaticky (čas a smer trasy)
+Sempre a destra	Vždy vpravo
+Sempre a sinistra	Vždy vľavo
+Parametri Prosistel	Parametre Prosistel
+Rosa grande	Veľká ružica
+Tema notte	Nočná téma
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Potrebné len vtedy, keď nemožno načítať nadmorskú výšku terénu (bez siete): inak terén + anténa
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	jeden riadok na sektor, napríklad:\n120-150 strecha suseda\n350-10 kábel
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	ďalšie cesty, jedna na riadok (napr. priečinok MSHV s mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Nová verzia začne platiť pri ďalšom spustení YA-ROT.
+non ancora controllato	ešte neskontrolované

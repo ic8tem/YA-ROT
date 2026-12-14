@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Ainult kaardiaken
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Riba võtab alla 15% 1366×768 ekraanist ja jääb pealmiseks; kaart ja riba minimeeritakse eraldi
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Näita või peida külgriba (kaart jääb avatuks)
 Chiude la fascia (la mappa resta aperta)	Sulge riba (kaart jääb avatuks)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: graafiku vorming muutus ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: kõrguse histogrammi ei leitud
+Collm: quota delle scie {0} km (media {1} km)	Collm: meteoorijälgede kõrgus {0} km (keskmine {1} km)
+Collm non raggiungibile: {0}	Collm pole kättesaadav: {0}
+tutti	kõik
+File: {0}	Fail: {0}
+Locatore: {0}	Lokaator: {0}
+Preset ({0}): {1}	Eelseaded ({0}): {1}
+Scheda relè {0} {1}:{2}	Releeplaat {0} {1}:{2}
+Nomi dei relè: {0}	Releede nimed: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Midagi ei tuvastatud: ehk pole see PstRotatorAz-fail
+locatore {0}	lokaator {0}
+{0} memorie dai preset	{0} mälu eelseadetest
+Relè {0}	Relee {0}
+scheda relè {0}:{1}	releeplaat {0}:{1}
+e {0} nomi	ja {0} nime
+Pagina web: porta TCP {0} non disponibile ({1})	Veebileht: TCP-port {0} pole saadaval ({1})
+libreria Hamlib non trovata	Hamlibi teeki ei leitud
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	pane {0} sama arhitektuuriga kui YA-ROT programmikausta või vali selle kaust
+installa il pacchetto libhamlib4 (o libhamlib-utils)	paigalda pakett libhamlib4 (või libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: mudelit {0} selles teegis pole
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} ei vasta (vale aadress või port, seade väljas või TCP-port pole aktiivne)
+serve un rotore Prosistel collegato	vaja on ühendatud Prosisteli rootorit
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: asend pole pärast käsku {1} s muutunud (rootor kinni, piirlüliti, enkooder või kaabel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: pööre kestab üle {1} s ja kohale ei jõua
+fermato per sicurezza	peatatud ohutuse huvides
+rosa grande	suur roos
+Esci (Esc)	Välju (Esc)
+arrivo tra {0} s	kohal {0} s pärast
+STOP 	STOP 
+di sicurezza	ohutus
+dalla pagina web	veebilehelt
+Rosa grande a schermo intero (Esc per uscire)	Suur roos täisekraanil (väljumiseks Esc)
+Tema notte rosso su nero e ritorno al tema di prima	Öine teema punane mustal ja tagasi eelmisele teemale
+ultime direzioni puntate	viimased suunad
+Cronologia	Ajalugu
+Ferma il percorso	Peata marsruut
+Percorsi a tappe	Peatustega marsruudid
+pagina web	veebileht
+pagina web su http://{0}:{1}/	veebileht http://{0}:{1}/
+con password	parooliga
+rotctld di {0} sulla porta TCP {1}	rotctld rootorile {0} TCP-pordil {1}
+Tutti insieme	Kõik koos
+con gli scostamenti	nihetega
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Milline rootor saab suunakäsud; STOP peatab alati kõik
+comando a: {0}	käsud: {0}
+Comanda	Juhtimine
+Chiudo YA-ROT o solo la finestra con la mappa?	Kas sulgeda YA-ROT või ainult kaardiaken?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Kui sulged ainult kaardi, jääb riba alles; kaart tuleb tagasi riba nupuga Kaart.
+Solo la mappa	Ainult kaart
+tema notte	öine teema
+tema {0}	teema {0}
+percorso fermato	marsruut peatatud
+percorso «{0}»: {1}	marsruut «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: peatus {1}/{2} → {3}°
+percorso {0} {1}/{2}	marsruut {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: peatus {1}/{2}, {3}° · jäänud {4} s
+percorso «{0}» finito	marsruut «{0}» lõpetatud
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	{0}° saavutamiseks pöörab rootor {1}°. Jätkata?
+Sì, gira	Jah, pööra
+No	Ei
+rotazione di {0}° annullata	pööre {0}° tühistatud
+satellite sotto l'orizzonte	satelliit on horisondi all
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: tundmatu rootor «{1}», käsud: {2}
+Parametri del controllore Prosistel	Prosisteli kontrolleri parameetrid
+in secondi	sekundites
+Leggi dal controllore	Loe kontrollerist
+Scrivi nel controllore…	Kirjuta kontrollerisse…
+Chiudi	Sulge
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parameetrid jäävad kontrolleri mällu. Kui DIP-lüliti 1 on sees, määrab MODE, LOWLIM, HILIM ja ENA_PWM DIP-lüliti ja kirjutamine neid ei muuda.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Asend {0}°, olek {1}, DIP-lüliti {2}, kalibreerimistegur {3}
+in rotazione	pöörleb
+fermo	seisab
+acceso	sees
+spento	väljas
+valore non valido per {0}	vigane väärtus: {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	vigased piirid: LOWLIM peab olema väiksem kui HILIM, vahemikus 0–500
+POS_OFFSET tra −70 e 70	POS_OFFSET vahemikus −70 kuni 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Kas kirjutada parameetrid Prosisteli kontrolleri mällu? Valed piirid ja rambid võivad rootorit ja antenni koormata.
+Sì, scrivi	Jah, kirjuta
+scrittura…	kirjutan…
+parametri scritti	parameetrid kirjutatud
+Esporta impostazioni	Ekspordi seaded
+Impostazioni esportate in {0}	Seaded eksporditi faili {0}
+Importa impostazioni	Impordi seaded
+file di impostazioni non valido	vigane seadete fail
+Impostazioni importate: YA-ROT si riavvia	Seaded imporditud: YA-ROT taaskäivitub
+Importazione non riuscita: {0}	Import ebaõnnestus: {0}
+Copia da PstRotator	Kopeeri PstRotatorist
+Preset come memorie ★	Eelseaded ★ mäludena
+Scheda relè KMTronic e nomi	KMTronicu releeplaat ja nimed
+Altro file…	Muu fail…
+Copia	Kopeeri
+niente da copiare	pole midagi kopeerida
+Copiato da PstRotator: {0}	Kopeeritud PstRotatorist: {0}
+Esporta impostazioni…	Ekspordi seaded…
+Salva tutte le impostazioni in un file .json	Salvesta kõik seaded .json-faili
+Importa impostazioni…	Impordi seaded…
+Carica le impostazioni da un file .json esportato da YA-ROT	Laadi seaded YA-ROT-i eksporditud .json-failist
+Copia da PstRotator…	Kopeeri PstRotatorist…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Loeb PstRotatorAz.ini ja kopeerib lokaatori, eelseaded, releed ja pordid
+Opacità della fascia (%)	Riba läbipaistmatus (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = täielik; 40…90 = poolläbipaistev, all olev paistab läbi (kehtib riba järgmisel avamisel)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: automaatne kiirus (alla 20° aeglane, üle selle kiire)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = asimuut; kõrgusnurga jaoks E (ametlik CBOX-i dokument) või B (Combi-Track, nagu Hamlibis)
+Parametri del controllore…	Kontrolleri parameetrid…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Loeb ja kirjutab kontrolleri mälu: piirid, nihe, ramp, suunamuutuse viide (rootor ühendatud)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Prosisteli ametliku dokumendi järgi: 977 = pehme peatus (PWM-ramp), 999 = kohene peatus. Kui pehme peatus rootorit ei peata, saadab YA-ROT kohe ka 999
+scegli dall'elenco della libreria	vali teegi loendist
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Kasuta Hamlib 4 asemel Hamlib 5 (arenduses)
+{0} modelli da {1}	{0} mudelit teegist {1}
+Hamlib: modello	Hamlib: mudel
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Sama number nagu rotctl -m (1 = näidis, testimiseks). Loend loetakse teegist
+Hamlib: versione	Hamlib: versioon
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Vaikimisi Hamlib 4, stabiilne versioon (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 ainult siis, kui siin valid
+Hamlib: cartella della libreria	Hamlib: teegi kaust
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Tühi = programmikaust või Hamlibi paigaldus. Windowsis peab DLL olema sama arhitektuuriga kui YA-ROT (32 või 64 bitti)
+Hamlib: parametri in più	Hamlib: lisaparameetrid
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Nagu rotctl --set-conf: nimi=väärtus, komadega eraldatud (nt post_write_delay=50)
+Collegamento	Ühendus
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Kontrolleri oma protokoll, jadapordi või TCP-võrgu kaudu
+Indirizzo e porta TCP	TCP-aadress ja port
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlibi rotctld või valitud protokolli kasutav võrguseade
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Kõrgus loetakse igal tunnil Collmi meteoorradarist (SKiYMET, Leipzigi Ülikool), nagu YA-MS-is
+HOT geometrico: punto caldo a lato della congiungente (km)	Geomeetriline HOT: kuum punkt raja kõrval (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: õige kuum punkt on umbes 150 km kaugusel kaht jaama ühendavast joonest
+Quota delle scie, punto di riflessione (km)	Jälje kõrgus, peegelduspunkt (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Kõrgusnurga jaoks: tavaliselt 90 km; Collmi radariga kasutatakse viimase tunni sagedaimat kõrgust
+Il rotore lavora in meteor scatter?	Kas rootor töötab meteor scatteris?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Teadaoleva kaugusega jaama poole pöörab antenn otsesuuna asemel kuuma punkti poole: lokaator NBMODESist, WSJT-Xist, MSHV-st või JTDX-ist, kaardiklõps, otsing, mälud. Mõlemad jaamad peavad kasutama sama poolt
+Lato del punto caldo	Kuuma punkti pool
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Automaatne: põhja–lõuna radadel kohaliku aja järgi 18–06 lääne pool, 06–18 ida pool; ida–lääne radadel 00–12 põhja pool, 12–24 lõuna pool
+Solo tra (km)	Ainult vahemikus (km)
+rete	võrk
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP-võrk (ARCO, ESP32, ser2net, jada-Etherneti muundur kohtvõrgus)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Nihe ühise suuna suhtes (180 = vastassuund)
+scost.	nihe
+Nome del rotore principale	Põhirootori nimi
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Valiku «Juhtimine» ja N1MM jaoks (<rotor>nimi</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Kaardiakna ja riba «Juhtimine» abil valid, kas kõik rootorid liiguvad koos (igaüks oma nihkega) või ainult üks: nii saavad rootorid osutada eri suundadesse.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Iga lisarootori jaoks ka rotctld (järgmised pordid: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Teistest arvutitest: YA-ROT protokolliga «rotctld (Hamlib in rete)» selle arvuti (või Raspberry) aadressile ja rootori pordile.
+Pagina web per comandare i rotori dal browser	Veebileht rootorite juhtimiseks brauserist
+Raggiungibile dagli altri dispositivi della rete	Kättesaadav teistest võrguseadmetest
+nessuna	puudub
+Pagina web	Veebileht
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Telefonist: http://{0}:{1}/ — klõpsatav roos, Mine, STOP, Park, rootori valik
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Kohustuslik, kui avad ruuteris pordi internetile (brauser küsib korra; kasutajanimi vaba). Veel turvalisem: VPN nagu WireGuard või Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	nimi ; asimuut/sekundid, asimuut/sekundid, … ; korda
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Üks rida marsruudi kohta: rootor läheb igasse suunda, ootab kohalejõudmist, püsib määratud sekundid ja liigub edasi; «; korda» alustab uuesti algusest. Näide: Kuulamisring ; 0/60, 90/60, 180/60, 270/60 ; korda. Käivitatakse kaardiaknast; STOP või ■ peatab.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Küsi kinnitust käsitsi pööretele üle 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Põhirootor: {0} tundi pöörlemist, {1} täispööret ({2}°)
+Sicurezza della rotazione	Pöörde ohutus
+STOP se la posizione non cambia per (s)	STOP, kui asend ei muutu (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Pärast käsku: rootor kinni, piirlüliti, rikkis enkooder või kaabel. 0 = väljas
+STOP se la rotazione dura più di (s)	STOP, kui pööre kestab kauem kui (s)
+Il rotore gira ma non arriva mai. 0 = spento	Rootor pöörleb, aga ei jõua kohale. 0 = väljas
+Azzera i contatori	Lähtesta loendurid
+contatori azzerati	loendurid lähtestatud
+Porta seriale (USB, RS-232)	Jadaport (USB, RS-232)
+No, punta sulla direzione diretta	Ei, suuna otsesuunda
+Sì, HOT geometrico	Jah, geomeetriline HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Jah, HOT AMS Bulletin nr 203 tabelist
+Automatico (ora e direzione del percorso)	Automaatne (kellaaeg ja raja suund)
+Sempre a destra	Alati paremale
+Sempre a sinistra	Alati vasakule
+Parametri Prosistel	Prosisteli parameetrid
+Rosa grande	Suur roos
+Tema notte	Öine teema
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Vajalik ainult siis, kui maapinna kõrgust ei saa lugeda (võrguta): muidu maapind + antenn
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	üks rida sektori kohta, näiteks:\n120-150 naabri katus\n350-10 kaabel
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	lisateed, üks rea kohta (nt MSHV kaust failiga mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Uus versioon hakkab kehtima YA-ROT-i järgmisel käivitamisel.
+non ancora controllato	veel kontrollimata

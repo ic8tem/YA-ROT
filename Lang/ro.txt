@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Doar fereastra cu harta
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Bara ocupă sub 15% dintr-un ecran 1366×768 și rămâne deasupra; harta și bara se minimizează separat
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Arată sau ascunde bara laterală (harta rămâne deschisă)
 Chiude la fascia (la mappa resta aperta)	Închide bara (harta rămâne deschisă)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: formatul graficului s-a schimbat ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: histograma altitudinilor nu a fost găsită
+Collm: quota delle scie {0} km (media {1} km)	Collm: altitudinea urmelor meteorice {0} km (medie {1} km)
+Collm non raggiungibile: {0}	Collm inaccesibil: {0}
+tutti	toate
+File: {0}	Fișier: {0}
+Locatore: {0}	Locator: {0}
+Preset ({0}): {1}	Preseturi ({0}): {1}
+Scheda relè {0} {1}:{2}	Placă de relee {0} {1}:{2}
+Nomi dei relè: {0}	Numele releelor: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Nimic recunoscut: poate nu este un fișier PstRotatorAz
+locatore {0}	locator {0}
+{0} memorie dai preset	{0} memorii din preseturi
+Relè {0}	Releu {0}
+scheda relè {0}:{1}	placă de relee {0}:{1}
+e {0} nomi	și {0} nume
+Pagina web: porta TCP {0} non disponibile ({1})	Pagina web: portul TCP {0} nu este disponibil ({1})
+libreria Hamlib non trovata	biblioteca Hamlib nu a fost găsită
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	pune {0}, cu aceeași arhitectură ca YA-ROT, în dosarul programului sau alege dosarul
+installa il pacchetto libhamlib4 (o libhamlib-utils)	instalează pachetul libhamlib4 (sau libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: modelul {0} nu există în această bibliotecă
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} nu răspunde (adresă sau port greșit, aparat oprit sau port TCP inactiv)
+serve un rotore Prosistel collegato	este nevoie de un rotor Prosistel conectat
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: poziția nu se schimbă de {1} s după comandă (rotor blocat, limitator, encoder sau cablu?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: rotirea durează de peste {1} s fără să ajungă
+fermato per sicurezza	oprit din motive de siguranță
+rosa grande	roză mare
+Esci (Esc)	Ieșire (Esc)
+arrivo tra {0} s	sosire în {0} s
+STOP 	STOP 
+di sicurezza	de siguranță
+dalla pagina web	din pagina web
+Rosa grande a schermo intero (Esc per uscire)	Roză mare pe tot ecranul (Esc pentru ieșire)
+Tema notte rosso su nero e ritorno al tema di prima	Temă de noapte roșu pe negru și revenire la tema anterioară
+ultime direzioni puntate	ultimele direcții
+Cronologia	Istoric
+Ferma il percorso	Oprește traseul
+Percorsi a tappe	Trasee cu opriri
+pagina web	pagina web
+pagina web su http://{0}:{1}/	pagina web la http://{0}:{1}/
+con password	cu parolă
+rotctld di {0} sulla porta TCP {1}	rotctld pentru {0} pe portul TCP {1}
+Tutti insieme	Toate împreună
+con gli scostamenti	cu decalajele
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Ce rotor primește comenzile de orientare; STOP le oprește mereu pe toate
+comando a: {0}	comenzi către: {0}
+Comanda	Comandă
+Chiudo YA-ROT o solo la finestra con la mappa?	Închid YA-ROT sau doar fereastra cu harta?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Închizând doar harta rămâne bara; harta revine cu butonul Hartă al barei.
+Solo la mappa	Doar harta
+tema notte	temă de noapte
+tema {0}	tema {0}
+percorso fermato	traseu oprit
+percorso «{0}»: {1}	traseu «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: oprirea {1}/{2} → {3}°
+percorso {0} {1}/{2}	traseu {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: oprirea {1}/{2} la {3}° · mai sunt {4} s
+percorso «{0}» finito	traseul «{0}» terminat
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Pentru a ajunge la {0}°, rotorul se rotește cu {1}°. Continui?
+Sì, gira	Da, rotește
+No	Nu
+rotazione di {0}° annullata	rotirea de {0}° anulată
+satellite sotto l'orizzonte	satelit sub orizont
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: rotor necunoscut «{1}», comenzi către: {2}
+Parametri del controllore Prosistel	Parametrii controlerului Prosistel
+in secondi	în secunde
+Leggi dal controllore	Citește din controler
+Scrivi nel controllore…	Scrie în controler…
+Chiudi	Închide
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parametrii rămân în memoria controlerului. Cu dip-switch 1 pornit, MODE, LOWLIM, HILIM și ENA_PWM sunt date de dip-switch și scrierea nu îi schimbă.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Poziția {0}°, starea {1}, dip-switch {2}, factor de calibrare {3}
+in rotazione	se rotește
+fermo	oprit
+acceso	pornit
+spento	oprit
+valore non valido per {0}	valoare invalidă pentru {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	limite invalide: LOWLIM trebuie să fie mai mic decât HILIM, între 0 și 500
+POS_OFFSET tra −70 e 70	POS_OFFSET între −70 și 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Scriu parametrii în memoria controlerului Prosistel? Limitele și rampele greșite pot forța rotorul și antena.
+Sì, scrivi	Da, scrie
+scrittura…	se scrie…
+parametri scritti	parametri scriși
+Esporta impostazioni	Exportă setările
+Impostazioni esportate in {0}	Setări exportate în {0}
+Importa impostazioni	Importă setările
+file di impostazioni non valido	fișier de setări invalid
+Impostazioni importate: YA-ROT si riavvia	Setări importate: YA-ROT repornește
+Importazione non riuscita: {0}	Importul a eșuat: {0}
+Copia da PstRotator	Copiază din PstRotator
+Preset come memorie ★	Preseturi ca memorii ★
+Scheda relè KMTronic e nomi	Placa de relee KMTronic și numele
+Altro file…	Alt fișier…
+Copia	Copiază
+niente da copiare	nimic de copiat
+Copiato da PstRotator: {0}	Copiat din PstRotator: {0}
+Esporta impostazioni…	Exportă setările…
+Salva tutte le impostazioni in un file .json	Salvează toate setările într-un fișier .json
+Importa impostazioni…	Importă setările…
+Carica le impostazioni da un file .json esportato da YA-ROT	Încarcă setările dintr-un fișier .json exportat de YA-ROT
+Copia da PstRotator…	Copiază din PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Citește PstRotatorAz.ini și copiază locatorul, preseturile, releele și porturile
+Opacità della fascia (%)	Opacitatea barei (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = plină; 40…90 = semitransparentă, se vede ce e dedesubt (se aplică la următoarea deschidere a barei)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: viteză automată (lentă sub 20°, rapidă peste)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut; pentru elevație E (document oficial CBOX) sau B (Combi-Track, ca în Hamlib)
+Parametri del controllore…	Parametrii controlerului…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Citește și scrie memoria controlerului: limite, decalaj, rampă, întârziere la inversare (rotor conectat)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Conform documentului oficial Prosistel: 977 = oprire lină (rampă PWM), 999 = oprire imediată. Dacă oprirea lină nu oprește rotorul, YA-ROT trimite imediat și 999
+scegli dall'elenco della libreria	alege din lista bibliotecii
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Folosește Hamlib 5 (în dezvoltare) în loc de Hamlib 4
+{0} modelli da {1}	{0} modele din {1}
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Același număr ca la rotctl -m (1 = fictiv, pentru probă). Lista se citește din bibliotecă
+Hamlib: versione	Hamlib: versiune
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Implicit Hamlib 4, versiunea stabilă (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 doar dacă îl alegi aici
+Hamlib: cartella della libreria	Hamlib: dosarul bibliotecii
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Gol = dosarul programului sau instalarea Hamlib. Pe Windows DLL-ul trebuie să aibă aceeași arhitectură ca YA-ROT (32 sau 64 de biți)
+Hamlib: parametri in più	Hamlib: parametri suplimentari
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Ca rotctl --set-conf: nume=valoare separate prin virgulă (ex. post_write_delay=50)
+Collegamento	Conexiune
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Protocolul propriu al controlerului, pe portul serial sau prin rețea TCP
+Indirizzo e porta TCP	Adresă și port TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld din Hamlib sau aparatul din rețea care vorbește protocolul ales
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Altitudine citită în fiecare oră de la radarul de meteori din Collm (SKiYMET, Univ. Leipzig), ca în YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	HOT geometric: punct fierbinte lângă linia de legătură (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: punctul fierbinte corect este la circa 150 km de linia care unește cele două stații
+Quota delle scie, punto di riflessione (km)	Altitudinea urmelor, punct de reflexie (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Servește la elevație: 90 km tipic; cu radarul din Collm se folosește altitudinea cea mai frecventă din ultima oră
+Il rotore lavora in meteor scatter?	Rotorul lucrează în meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Cu un corespondent la distanță cunoscută antena merge pe punctul fierbinte și nu pe direcția directă: locator din NBMODES, WSJT-X, MSHV sau JTDX, clic pe hartă, căutare, memorii. Ambele stații trebuie să folosească aceeași parte
+Lato del punto caldo	Partea punctului fierbinte
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Automat: trasee Nord-Sud partea de Vest între 18 și 06 ora locală și de Est între 06 și 18; trasee Est-Vest partea de Nord între 00 și 12 și de Sud între 12 și 24
+Solo tra (km)	Doar între (km)
+rete	rețea
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Rețea TCP (ARCO în LAN, ESP32, ser2net, convertor serial-Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Decalaj față de direcția comună (180 = direcție opusă)
+scost.	decal.
+Nome del rotore principale	Numele rotorului principal
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Pentru alegerea «Comandă» și pentru N1MM (<rotor>nume</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Cu «Comandă» în fereastra hărții și în bară alegi dacă toate rotoarele se mișcă împreună (fiecare cu decalajul său) sau doar unul: astfel rotoarele indică direcții diferite.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Câte un rotctld și pentru fiecare rotor suplimentar (porturile următoare: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	De pe alte PC-uri: YA-ROT cu protocolul «rotctld (Hamlib in rete)» spre adresa acestui PC (sau a Raspberry) și portul rotorului.
+Pagina web per comandare i rotori dal browser	Pagină web pentru comanda rotoarelor din browser
+Raggiungibile dagli altri dispositivi della rete	Accesibilă de pe celelalte dispozitive din rețea
+nessuna	niciuna
+Pagina web	Pagină web
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	De pe telefon: http://{0}:{1}/ — roză apăsabilă, Mergi, STOP, Park, alegerea rotorului
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Obligatorie dacă deschizi portul pe router pentru internet (browserul o cere o dată; nume de utilizator liber). Și mai sigur: un VPN ca WireGuard sau Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	nume ; azimut/secunde, azimut/secunde, … ; repetă
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	O linie pe traseu: rotorul merge la fiecare direcție, așteaptă să ajungă, stă secundele indicate și trece la următoarea; «; repetă» o ia de la capăt. Exemplu: Tur de ascultare ; 0/60, 90/60, 180/60, 270/60 ; repetă. Se pornește din fereastra hărții; STOP sau ■ îl oprește.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Cere confirmare pentru rotiri peste 180° comandate manual
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Rotor principal: {0} ore de rotire, {1} ture complete ({2}°)
+Sicurezza della rotazione	Siguranța rotirii
+STOP se la posizione non cambia per (s)	STOP dacă poziția nu se schimbă timp de (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	După o comandă: rotor blocat, limitator, defect de encoder sau cablu. 0 = oprit
+STOP se la rotazione dura più di (s)	STOP dacă rotirea durează mai mult de (s)
+Il rotore gira ma non arriva mai. 0 = spento	Rotorul se rotește dar nu ajunge niciodată. 0 = oprit
+Azzera i contatori	Resetează contoarele
+contatori azzerati	contoare resetate
+Porta seriale (USB, RS-232)	Port serial (USB, RS-232)
+No, punta sulla direzione diretta	Nu, orientează pe direcția directă
+Sì, HOT geometrico	Da, HOT geometric
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Da, HOT din tabelul AMS Bulletin nr. 203
+Automatico (ora e direzione del percorso)	Automat (ora și direcția traseului)
+Sempre a destra	Mereu la dreapta
+Sempre a sinistra	Mereu la stânga
+Parametri Prosistel	Parametri Prosistel
+Rosa grande	Roză mare
+Tema notte	Temă de noapte
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Necesar doar dacă altitudinea terenului nu poate fi citită (fără rețea): altfel teren + antenă
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	o linie pe sector, de exemplu:\n120-150 acoperișul vecinului\n350-10 cablu
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	căi suplimentare, una pe linie (de ex. dosarul MSHV cu mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Versiunea nouă intră în funcțiune la următoarea pornire a YA-ROT.
+non ancora controllato	încă neverificat

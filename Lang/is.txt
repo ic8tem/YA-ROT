@@ -495,3 +495,178 @@ Solo la finestra con la mappa	Aðeins kortaglugginn
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Stikan tekur minna en 15% af 1366×768 skjá og er efst; kort og stika lágmarkast hvort fyrir sig
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Sýna eða fela hliðarstikuna (kortið helst opið)
 Chiude la fascia (la mappa resta aperta)	Loka stikunni (kortið helst opið)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: snið grafsins breyttist ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: hæðarstuðlarit fannst ekki
+Collm: quota delle scie {0} km (media {1} km)	Collm: hæð loftsteinaslóða {0} km (meðaltal {1} km)
+Collm non raggiungibile: {0}	Ekki næst í Collm: {0}
+tutti	allir
+File: {0}	Skrá: {0}
+Locatore: {0}	Staðsetning: {0}
+Preset ({0}): {1}	Forstillingar ({0}): {1}
+Scheda relè {0} {1}:{2}	Liðaspjald {0} {1}:{2}
+Nomi dei relè: {0}	Heiti liða: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Ekkert þekktist: kannski ekki PstRotatorAz-skrá
+locatore {0}	staðsetning {0}
+{0} memorie dai preset	{0} minni úr forstillingum
+Relè {0}	Liði {0}
+scheda relè {0}:{1}	liðaspjald {0}:{1}
+e {0} nomi	og {0} heiti
+Pagina web: porta TCP {0} non disponibile ({1})	Vefsíða: TCP-gátt {0} ekki tiltæk ({1})
+libreria Hamlib non trovata	Hamlib-safn fannst ekki
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	settu {0} með sama högun og YA-ROT í forritsmöppuna eða veldu möppu þess
+installa il pacchetto libhamlib4 (o libhamlib-utils)	settu upp pakkann libhamlib4 (eða libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: líkan {0} er ekki í þessu safni
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} svarar ekki (rangt vistfang eða gátt, tæki slökkt eða TCP-gátt óvirk)
+serve un rotore Prosistel collegato	tengdur Prosistel-snúningsmótor þarf
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: staðan hefur ekki breyst í {1} s eftir skipun (mótor fastur, endarofi, kóðari eða kapall?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: snúningurinn hefur staðið yfir í meira en {1} s án þess að ná
+fermato per sicurezza	stöðvað af öryggisástæðum
+rosa grande	stór rós
+Esci (Esc)	Hætta (Esc)
+arrivo tra {0} s	kemur eftir {0} s
+STOP 	STOP 
+di sicurezza	öryggi
+dalla pagina web	frá vefsíðunni
+Rosa grande a schermo intero (Esc per uscire)	Stór rós á öllum skjánum (Esc til að hætta)
+Tema notte rosso su nero e ritorno al tema di prima	Næturþema rautt á svörtu og aftur í fyrra þema
+ultime direzioni puntate	síðustu stefnur
+Cronologia	Saga
+Ferma il percorso	Stöðva leið
+Percorsi a tappe	Leiðir með stoppum
+pagina web	vefsíða
+pagina web su http://{0}:{1}/	vefsíða http://{0}:{1}/
+con password	með lykilorði
+rotctld di {0} sulla porta TCP {1}	rotctld fyrir {0} á TCP-gátt {1}
+Tutti insieme	Allir saman
+con gli scostamenti	með hliðrun
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Hvaða snúningsmótor fær stefnuskipanir; STOP stöðvar alltaf alla
+comando a: {0}	skipanir til: {0}
+Comanda	Stjórn
+Chiudo YA-ROT o solo la finestra con la mappa?	Loka YA-ROT eða bara kortaglugganum?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Ef þú lokar bara kortinu verður ræman eftir; kortið kemur aftur með Kort-hnappinum á ræmunni.
+Solo la mappa	Bara kort
+tema notte	næturþema
+tema {0}	þema {0}
+percorso fermato	leið stöðvuð
+percorso «{0}»: {1}	leið «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: stopp {1}/{2} → {3}°
+percorso {0} {1}/{2}	leið {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: stopp {1}/{2}, {3}° · {4} s eftir
+percorso «{0}» finito	leið «{0}» lokið
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Til að ná {0}° snýst mótorinn um {1}°. Halda áfram?
+Sì, gira	Já, snúa
+No	Nei
+rotazione di {0}° annullata	snúningi að {0}° hætt
+satellite sotto l'orizzonte	gervihnöttur undir sjóndeildarhring
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: óþekktur snúningsmótor «{1}», skipanir til: {2}
+Parametri del controllore Prosistel	Stillingar Prosistel-stýringar
+in secondi	í sekúndum
+Leggi dal controllore	Lesa úr stýringu
+Scrivi nel controllore…	Skrifa í stýringu…
+Chiudi	Loka
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Stillingarnar haldast í minni stýringarinnar. Með DIP-rofa 1 á ákvarðar DIP-rofinn MODE, LOWLIM, HILIM og ENA_PWM og skrif breytir þeim ekki.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Staða {0}°, ástand {1}, DIP-rofi {2}, kvörðunarstuðull {3}
+in rotazione	snýst
+fermo	kyrr
+acceso	á
+spento	af
+valore non valido per {0}	ógilt gildi fyrir {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	ógild mörk: LOWLIM verður að vera minna en HILIM, milli 0 og 500
+POS_OFFSET tra −70 e 70	POS_OFFSET milli −70 og 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Skrifa stillingarnar í minni Prosistel-stýringarinnar? Röng mörk og hröðunarferlar geta reynt á mótor og loftnet.
+Sì, scrivi	Já, skrifa
+scrittura…	skrifar…
+parametri scritti	stillingar skrifaðar
+Esporta impostazioni	Flytja út stillingar
+Impostazioni esportate in {0}	Stillingar fluttar út í {0}
+Importa impostazioni	Flytja inn stillingar
+file di impostazioni non valido	ógild stillingaskrá
+Impostazioni importate: YA-ROT si riavvia	Stillingar fluttar inn: YA-ROT endurræsist
+Importazione non riuscita: {0}	Innflutningur mistókst: {0}
+Copia da PstRotator	Afrita úr PstRotator
+Preset come memorie ★	Forstillingar sem ★ minni
+Scheda relè KMTronic e nomi	KMTronic-liðaspjald og heiti
+Altro file…	Önnur skrá…
+Copia	Afrita
+niente da copiare	ekkert að afrita
+Copiato da PstRotator: {0}	Afritað úr PstRotator: {0}
+Esporta impostazioni…	Flytja út stillingar…
+Salva tutte le impostazioni in un file .json	Vista allar stillingar í .json-skrá
+Importa impostazioni…	Flytja inn stillingar…
+Carica le impostazioni da un file .json esportato da YA-ROT	Hlaða stillingum úr .json-skrá sem YA-ROT flutti út
+Copia da PstRotator…	Afrita úr PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Les PstRotatorAz.ini og afritar staðsetningu, forstillingar, liða og gáttir
+Opacità della fascia (%)	Ógagnsæi ræmunnar (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = fullt; 40…90 = hálfgagnsætt, það sem er undir sést (gildir næst þegar ræman opnast)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: sjálfvirkur hraði (hægt undir 20°, hratt yfir)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = áttarhorn; fyrir hæðarhorn E (opinbert CBOX-skjal) eða B (Combi-Track, eins og í Hamlib)
+Parametri del controllore…	Stillingar stýringar…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Les og skrifar minni stýringarinnar: mörk, hliðrun, hröðun, töf við viðsnúning (mótor tengdur)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Samkvæmt opinberu Prosistel-skjali: 977 = mjúk stöðvun (PWM-ferill), 999 = tafarlaus stöðvun. Ef mjúka stöðvunin stöðvar ekki mótorinn sendir YA-ROT strax einnig 999
+scegli dall'elenco della libreria	velja úr lista safnsins
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Nota Hamlib 5 (í þróun) í stað Hamlib 4
+{0} modelli da {1}	{0} líkön úr {1}
+Hamlib: modello	Hamlib: líkan
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Sama númer og rotctl -m (1 = gervi, til prófana). Listinn er lesinn úr safninu
+Hamlib: versione	Hamlib: útgáfa
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Sjálfgefið Hamlib 4, stöðuga útgáfan (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 aðeins ef þú velur það hér
+Hamlib: cartella della libreria	Hamlib: mappa safns
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Autt = forritsmappa eða Hamlib-uppsetning. Á Windows þarf DLL-skráin sama högun og YA-ROT (32 eða 64 bita)
+Hamlib: parametri in più	Hamlib: aukastillingar
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Eins og rotctl --set-conf: heiti=gildi aðskilið með kommum (t.d. post_write_delay=50)
+Collegamento	Tenging
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Eigin samskiptaregla stýringarinnar, um raðtengi eða TCP-net
+Indirizzo e porta TCP	TCP-vistfang og gátt
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlib rotctld eða nettæki sem talar valda samskiptareglu
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Hæðin er lesin á klukkutíma fresti úr Collm-loftsteinaratsjánni (SKiYMET, Háskólinn í Leipzig), eins og í YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Rúmfræðilegur HOT: heiti bletturinn við hlið leiðarinnar (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: rétti heiti bletturinn er um 150 km frá línunni milli stöðvanna tveggja
+Quota delle scie, punto di riflessione (km)	Hæð slóðar, endurvarpspunktur (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Fyrir hæðarhornið: venjulega 90 km; með Collm-ratsjánni er algengasta hæð síðustu klukkustundar notuð
+Il rotore lavora in meteor scatter?	Vinnur snúningsmótorinn í meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Að stöð með þekkta fjarlægð snýr loftnetið að heita blettinum í stað beinnar stefnu: staðsetning úr NBMODES, WSJT-X, MSHV eða JTDX, smellur á kort, leit, minni. Báðar stöðvar verða að nota sömu hlið
+Lato del punto caldo	Hlið heita blettsins
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Sjálfvirkt: á norður–suður leiðum vesturhlið 18–06 staðartíma, austurhlið 06–18; á austur–vestur leiðum norðurhlið 00–12, suðurhlið 12–24
+Solo tra (km)	Aðeins milli (km)
+rete	net
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	TCP-net (ARCO, ESP32, ser2net, rað-Ethernet-breytir á staðarneti)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Hliðrun miðað við sameiginlega stefnu (180 = gagnstæð stefna)
+scost.	hliðr.
+Nome del rotore principale	Heiti aðalmótors
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Fyrir valið «Stjórn» og N1MM (<rotor>heiti</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Með «Stjórn» í kortaglugganum og ræmunni velur þú hvort allir mótorar hreyfist saman (hver með sína hliðrun) eða aðeins einn: þannig geta mótorarnir vísað í mismunandi áttir.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Einnig rotctld fyrir hvern aukamótor (næstu gáttir: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Frá öðrum tölvum: YA-ROT með samskiptareglunni «rotctld (Hamlib in rete)» á vistfang þessarar tölvu (eða Raspberry) og gátt mótorsins.
+Pagina web per comandare i rotori dal browser	Vefsíða til að stjórna mótorunum úr vafra
+Raggiungibile dagli altri dispositivi della rete	Aðgengileg frá öðrum tækjum á netinu
+nessuna	ekkert
+Pagina web	Vefsíða
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Úr símanum: http://{0}:{1}/ — smellanleg rós, Fara, STOP, Park, val mótors
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Skylda ef þú opnar gáttina á beininum fyrir internetið (vafrinn spyr einu sinni; notandanafn frjálst). Enn öruggara: VPN eins og WireGuard eða Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	heiti ; áttarhorn/sekúndur, áttarhorn/sekúndur, … ; endurtaka
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Ein lína á hverja leið: mótorinn fer í hverja stefnu, bíður þar til hann nær, dvelur tilgreindar sekúndur og heldur áfram; «; endurtaka» byrjar aftur frá upphafi. Dæmi: Hlustunarhringur ; 0/60, 90/60, 180/60, 270/60 ; endurtaka. Ræst úr kortaglugganum; STOP eða ■ stöðvar.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Biðja um staðfestingu á handvirkum snúningi yfir 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Aðalmótor: {0} klst. snúningur, {1} heilir hringir ({2}°)
+Sicurezza della rotazione	Öryggi snúnings
+STOP se la posizione non cambia per (s)	STOP ef staðan breytist ekki í (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Eftir skipun: mótor fastur, endarofi, bilaður kóðari eða kapall. 0 = af
+STOP se la rotazione dura più di (s)	STOP ef snúningur tekur lengur en (s)
+Il rotore gira ma non arriva mai. 0 = spento	Mótorinn snýst en nær aldrei. 0 = af
+Azzera i contatori	Núllstilla teljara
+contatori azzerati	teljarar núllstilltir
+Porta seriale (USB, RS-232)	Raðtengi (USB, RS-232)
+No, punta sulla direzione diretta	Nei, beina í beina stefnu
+Sì, HOT geometrico	Já, rúmfræðilegur HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Já, HOT úr töflu AMS Bulletin nr. 203
+Automatico (ora e direzione del percorso)	Sjálfvirkt (tími og stefna leiðar)
+Sempre a destra	Alltaf til hægri
+Sempre a sinistra	Alltaf til vinstri
+Parametri Prosistel	Prosistel-stillingar
+Rosa grande	Stór rós
+Tema notte	Næturþema
+park	park
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Aðeins þörf ef ekki er hægt að lesa landhæð (án nets): annars land + loftnet
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	ein lína á geira, til dæmis:\n120-150 þak nágrannans\n350-10 kapall
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	aukaslóðir, ein á línu (t.d. mappa MSHV með mshv_status.txt)
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Nýja útgáfan tekur gildi næst þegar YA-ROT ræsist.
+non ancora controllato	ekki athugað enn
