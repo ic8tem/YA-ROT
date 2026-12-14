@@ -1,0 +1,22 @@
+# Meteor scatter: puntamento sul punto caldo
+
+In meteor scatter le riflessioni delle meteore sporadiche non arrivano dal centro del percorso ma da due zone **a lato del punto di mezzo**. Con **Impostazioni › Rotore › Meteor scatter** YA-ROT gira l'antenna sul punto caldo invece che sulla direzione diretta, ogni volta che conosce la distanza del corrispondente:
+
+- locatore preso da **NBMODES, WSJT-X, MSHV, JTDX** (stazione scelta nel programma, file di stato o UDP);
+- clic sulla mappa, ricerca di un nominativo o locatore, memorie con un locatore, città e zone.
+
+Vale tra 300 e 2400 km (si cambia): più vicino non c'è geometria utile, più lontano il punto caldo è uno solo, a metà percorso. Sulla mappa la direzione del punto caldo è tratteggiata in arancio con la scritta «MS HOT»; nel registro c'è la direzione diretta tra parentesi.
+
+## HOT geometrico
+Lo scostamento si calcola dalla geometria: il punto caldo è a **150 km dalla linea che unisce le due stazioni** (W8WN), a metà percorso: scostamento = atan(150 km / metà distanza). A 500 km sono 31°, a 1000 km 17°, a 2000 km 9°.
+
+L'**elevazione** (se il rotore ha l'elevazione) viene dalla quota del punto di riflessione: 90 km tipici, oppure **letta ogni ora dal radar meteorico di Collm** (SKiYMET, Università di Lipsia), come in YA-MS: si usa la quota più frequente dell'ultima ora.
+
+## HOT dalla tabella AMS
+La tabella dell'**AMS Bulletin n. 203** (American Meteor Society, Radiometeor Project): 500 km → 21° di scostamento e 18° di elevazione, 1000 km → 13° e 8°, 2000 km → 10° e 1°; i valori intermedi sono interpolati.
+
+## Il lato
+- **Automatico**, secondo l'ora solare locale e la direzione del percorso: percorsi Nord-Sud lato **Ovest** dalle 18 alle 06 e lato **Est** dalle 06 alle 18; percorsi Est-Ovest lato **Nord** dalle 00 alle 12 e lato **Sud** dalle 12 alle 24 (nell'emisfero australe Nord e Sud si scambiano).
+- **Sempre a destra** o **sempre a sinistra**.
+
+Le due stazioni devono usare **lo stesso lato** del percorso.

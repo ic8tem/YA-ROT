@@ -13,6 +13,8 @@
 - [[Inseguimento]]
 - [[Propagazione]]
 - [[Altri programmi|Altri-programmi]]
+- [[Server e Raspberry|Server-e-Raspberry]]
+- [[Meteor scatter|Meteor-scatter]]
 - [[Scheda relè|Rele]]
 - [[Beacon]]
 - [[Memorie, parcheggio, tasti|Memorie]]

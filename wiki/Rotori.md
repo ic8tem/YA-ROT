@@ -47,3 +47,35 @@ Dalla 0.7.6, in **Impostazioni › Rotore › Altri rotori, mossi insieme al pri
 - Ogni comando (clic sulla mappa, percorso lungo, zone, memorie, pulsanti rapidi, inseguimento, comandi UDP e rotctld, STOP, Collega/Scollega) va **a tutti insieme**, verso la stessa direzione; ognuno rispetta la sua escursione e i settori vietati.
 - Sulla mappa ogni rotore in più ha la sua **lancetta colorata** con il nome (arancio, viola, azzurro); nella riga del rotore e nella striscia c'è l'azimut di ognuno («432 123°»).
 - Se un rotore in più non può arrivare alla direzione voluta, il motivo va nel registro con il suo nome tra parentesi quadre.
+
+## Collegamento via rete TCP
+Dalla 0.7.6 ogni protocollo (Prosistel, GS-232A/B, SPID, EasyComm, DCU-1) funziona anche **via rete**: in **Collegamento** scegli «Rete TCP» e scrivi indirizzo e porta. Serve per:
+- **ARCO** di microHAM in LAN (protocolli GS-232A, DCU-1/Rotor-EZ o SPID, porta scelta nel menu dell'ARCO);
+- interfacce **ESP32/NodeMCU** che parlano GS-232 su TCP (per esempio quelle di DL2SBA o il G-1000DXC su ESP32);
+- **ser2net** su un Raspberry e i convertitori seriale-Ethernet;
+- il **kit Ethernet Prosistel** (USR-TCP232-T2): di serie indirizzo 192.168.0.7, porta **20108**, modo «TCP server».
+
+## Libreria Hamlib (tutti i modelli)
+Con il protocollo «Hamlib (libreria, tutti i modelli)» YA-ROT usa direttamente la libreria di Hamlib, senza rotctld: scegli il **modello** dall'elenco letto dalla libreria (lo stesso numero di `rotctl -m`), la porta o l'indirizzo e, se servono, i parametri in più (`nome=valore`, come `rotctl --set-conf`).
+- **Windows**: `libhamlib-4.dll` nella cartella del programma o nella cartella di Hamlib (C:\Program Files\hamlib-…\bin). La DLL deve avere **la stessa architettura** di YA-ROT: a 32 bit con la versione x86, a 64 bit con la x64.
+- **Linux**: pacchetto `libhamlib4` (o `libhamlib-utils`). **Mac**: Homebrew (`brew install hamlib`).
+- Di serie **Hamlib 4**, la versione stabile; **Hamlib 5** (in sviluppo, `libhamlib-5.dll`) si usa solo se la scegli.
+
+## Prosistel: quello che dice il documento ufficiale
+Dal documento Prosistel «USB-RS232 philosophy» (controllore CBOX, firmware 3.22):
+- **STOP**: `G977` arresto dolce (con la rampa PWM), `G999` arresto immediato. Il `997` usato da Hamlib non è un comando del controllore: il controllore risponde «errore» e non si ferma. YA-ROT manda 977 e, se il rotore resta in rotazione, subito 999.
+- `S` spegne solo l'invio continuo della posizione (CPM): **non ferma il motore**.
+- Al collegamento YA-ROT legge **firmware** (`V`) e **parametri** (`L`): dall'escursione assoluta (0…500) ricava l'**overlap** se non l'hai scritto, controlla nord-stop/sud-stop e adatta i tempi d'attesa al **ritardo d'inversione** (di serie 3 s, durante il quale il controllore non risponde).
+- Per l'elevazione l'identificativo ufficiale è **E**; il Combi-Track (come in Hamlib) usa **B**.
+
+### Parametri del controllore
+**Impostazioni › Rotore › Parametri del controllore…** (o tasto destro sulla fascia › Parametri Prosistel) legge e scrive nella memoria del controllore, come il programma «RotorVxxx» di Prosistel: MODE (nord/sud-stop), limiti assoluti, ritardo d'inversione, rampa PWM, ottimizzazione del percorso, ritardo della manopola, offset di posizione, controllo del senso di rotazione e tempo massimo. Prima di scrivere YA-ROT chiede conferma. Con il dip-switch 1 acceso, MODE, limiti e PWM li decide il dip-switch.
+
+## Rotori in più: comandi separati e scostamento
+Ogni rotore in più ha uno **scostamento**: con «Comanda: Tutti insieme» va alla direzione comune più lo scostamento (180 = antenna rivolta all'indietro). Con «Comanda» nella finestra della mappa, nella fascia e nella pagina web scegli invece **un solo rotore**: così i rotori puntano direzioni diverse. Lo **STOP** ferma sempre tutti. Il nome del rotore principale (di serie R1) si cambia in **Impostazioni › Rotore**.
+
+## Sicurezza della rotazione
+In **Impostazioni › Memorie**: STOP se la posizione **non cambia per 10 s** dopo un comando (rotore bloccato, fine corsa, encoder o cavo), STOP se la rotazione **dura più di 120 s** senza arrivare, **conferma** per le rotazioni oltre 180° comandate a mano. YA-ROT conta anche le **ore di rotazione e i giri** del rotore principale, per la manutenzione.
+
+## Velocità
+Con il GS-232B YA-ROT sceglie da sé la velocità: lenta (X1) per gli spostamenti sotto i 20°, veloce (X4) per i grandi giri. Per tutti i rotori che leggono la posizione mostra la velocità misurata e il tempo d'arrivo.

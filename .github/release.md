@@ -1,11 +1,20 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
 **Novità della 0.7.6**:
-- **più rotori insieme**: in Impostazioni › Rotore fino a 3 rotori in più su altre porte (seriale o rotctld), mossi tutti insieme verso la stessa direzione, ognuno con la sua escursione, il suo overlap e la sua lancetta colorata sulla mappa;
-- **percorso lungo dalla mappa**: scelto un punto compare il riquadro «LP» sull'azimut opposto; un clic lo punta. Maiusc + doppio clic su un punto = percorso lungo diretto;
-- **avvio automatico con il sistema operativo**: in Impostazioni › Viste e moduli, «Avvia YA-ROT con il sistema operativo». Windows: voce dell'utente in Esecuzione automatica (senza permessi di amministratore); Linux: ~/.config/autostart (KDE, GNOME, XFCE…), anche da AppImage; Mac: LaunchAgent dell'utente. Ogni istanza ha la sua voce;
-- il pulsante «–» della striscia riduce a icona solo la striscia: la mappa resta aperta;
-- all'avvio si apre anche la finestra «Mappa»: con la vista a striscia (orizzontale o verticale) compaiono insieme la striscia e la mappa, come premendo il pulsante Mappa.
+- **tre viste**: fascia orizzontale + finestra con la mappa, fascia verticale + finestra con la mappa, solo la finestra con la mappa; mappa e fascia si riducono a icona ognuna per conto suo (pulsante «–» della fascia). Chiudendo la mappa con la fascia aperta YA-ROT chiede se chiudere tutto o solo la mappa;
+- **più rotori** (fino a 4): rotori in più su altre porte (seriale, rete TCP, rotctld o libreria Hamlib), ognuno con escursione, overlap, correzione e **scostamento** (180 = direzione opposta). Con «Comanda» si muovono tutti insieme oppure uno solo, così puntano direzioni diverse; lancette colorate sulla mappa; STOP ferma sempre tutti;
+- **collegamento via rete TCP** per tutti i protocolli: ARCO microHAM in LAN, interfacce ESP32/NodeMCU, ser2net, kit Ethernet Prosistel (USR-TCP232-T2, porta 20108);
+- **libreria Hamlib** (protocollo «Hamlib (libreria, tutti i modelli)»): tutti i rotori di Hamlib senza rotctld; elenco dei modelli letto dalla libreria; di serie Hamlib 4, Hamlib 5 solo se scelta;
+- **Prosistel secondo il documento ufficiale** («USB-RS232 philosophy»): STOP G977 dolce e, se il rotore non si ferma, G999 immediato (il 997 di Hamlib non è un comando del controllore); al collegamento si leggono firmware e parametri (overlap dai limiti assoluti, nord/sud-stop, ritardo d'inversione); **finestra dei parametri** per leggerli e scriverli nella memoria del controllore;
+- **meteor scatter**: il rotore punta sul punto caldo invece che sulla direzione diretta, con il locatore preso da NBMODES, WSJT-X, MSHV, JTDX o dalla mappa: HOT geometrico (punto caldo a 150 km dalla congiungente, W8WN; quota delle scie letta ogni ora dal radar di Collm come in YA-MS) o tabella dell'AMS Bulletin n. 203; lato automatico secondo ora e direzione del percorso o fisso;
+- **server per gli altri PC e per il Raspberry**: `YA-ROT --server` senza finestre (servizio systemd pronto), un rotctld per ogni rotore (4533, 4534, 4535, 4536), UDP compatibile PstRotator, **pagina web** con mappa e rosa cliccabili e password facoltativa;
+- **PreviSat** (inseguimento satelliti) e **rotore per nome da N1MM** (`<rotor>nome</rotor>`), numero del rotore da Win-Test e AirScout;
+- **percorso lungo dalla mappa** (riquadro «LP», o Maiusc + doppio clic), **percorsi a tappe** (direzioni con sosta, ripetibili), **cronologia** delle ultime 20 direzioni;
+- **sicurezza**: STOP se la posizione non cambia per 10 s dopo un comando o se la rotazione dura più di 120 s; conferma per le rotazioni oltre 180° comandate a mano; contatori di ore e giri per la manutenzione;
+- **velocità automatica GS-232B** (lenta sotto i 20°), velocità misurata e tempo d'arrivo;
+- **rosa grande** a schermo intero, **tema notte** al volo (🌙), **fascia semitrasparente**;
+- **esporta e importa le impostazioni**, **copia da PstRotatorAz.ini** (locatore, preset come memorie, scheda relè KMTronic);
+- **avvio automatico con il sistema operativo** (Windows, Linux, Mac).
 
 **Novità della 0.7.5**:
 - **riduzione a icona**: la striscia (che non ha la cornice di sistema) ha il pulsante «–» che riduce a icona YA-ROT; con la mappa e la striscia a lato le due finestre si riducono e tornano insieme dalla barra delle applicazioni.

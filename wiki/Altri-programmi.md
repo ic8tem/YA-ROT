@@ -31,3 +31,16 @@ Con **«Accetta i comandi»** spento, YA-ROT mostra cosa arriva ma non muove l'a
 ## Controllo esterno rotctld (Hamlib)
 
 YA-ROT fa da server rotctld sulla porta TCP 4533 (Impostazioni › UDP e FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib leggono la posizione e comandano il rotore, qualunque esso sia. In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost, porta 4533. Comandi: p, P az el, S, K, M, _, \dump_state. Di serie accetta solo da questo PC; c'è l'opzione per la rete locale. Se anche il rotore è un rotctld sulla 4533 di questo PC, YA-ROT usa la 4534.
+
+## PreviSat
+PreviSat manda la posizione del satellite in UDP nel formato di PstRotator, insieme al nome del satellite e all'AOS: YA-ROT lo insegue sulla porta UDP di PstRotator (12000) e non si muove quando il satellite è sotto l'orizzonte.
+
+## Più rotori da N1MM, Win-Test e AirScout
+- **N1MM Logger+**: il campo `<rotor>nome</rotor>` sceglie il rotore con quel nome (il principale o uno dei rotori in più); con un nome sconosciuto vale il rotore scelto in «Comanda».
+- **Win-Test e AirScout**: il numero del rotore `00` è quello scelto in «Comanda», `01`, `02`, `03` i rotori in più.
+
+## Server per gli altri PC
+Un rotctld per ogni rotore (4533, 4534, 4535, 4536), UDP compatibile PstRotator e pagina web: vedi [[Server e Raspberry|Server-e-Raspberry]].
+
+## Copia da PstRotator
+**Impostazioni › Stazione › Copia da PstRotator…** cerca `PstRotatorAz.ini` (cartella del programma, VirtualStore, AppData; su Linux anche Wine) e mostra cosa ha trovato: locatore, i 12 pulsanti preset (diventano memorie ★), la scheda relè KMTronic con indirizzo e nomi. Si copia solo quello che spunti.
