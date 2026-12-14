@@ -343,7 +343,7 @@ namespace YaRot
             lblSearch = U.Lbl("", 12, false, Pal.Fore);
             side.Children.Add(U.Card("Cerca una stazione",
                 U.Row(txtSearch, U.Pill("Cerca", Search)), lblSearch,
-                U.Row(U.Pill("Ruota", () => { if (_pt.HasValue) GoTarget(_ptAz, null, _ptCall != "" ? _ptCall : _ptGrid); }, true),
+                U.Row(U.Pill("Ruota", () => { if (_pt.HasValue) GoStation(_ptAz, _ptKm, _ptCall != "" ? _ptCall : _ptGrid); }, true),
                       U.Pill("Lungo", () => { if (_pt.HasValue) GoTarget(Geo.Norm360(_ptAz + 180), null, "percorso lungo"); }, false, null, "Percorso lungo: azimut opposto"),
                       U.Pill("Salva", SaveManual, false, null, "Salva nominativo e locatore nel CALL3.TXT (voci a mano)"))));
 
@@ -405,7 +405,7 @@ namespace YaRot
             // mappa
             Map = new AzMap { S = S, Data = Data, Hz = Hz, Kc2g = Kc2g, Aurora = Aurora, Margin = new Thickness(6) };
             Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8));
-            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); GoTarget(az, null, "mappa"); };
+            Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); GoStation(az, km, "mappa"); };
             Map.LongPathClicked += lp => GoTarget(lp, null, "percorso lungo" + (_ptCall != "" ? " " + _ptCall : _ptGrid != "" ? " " + _ptGrid : ""));
             Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
             root.Children.Add(Map);
@@ -554,7 +554,7 @@ namespace YaRot
             if (!Locator.TryParse(S.Locator, out var me)) return;
             double az = Geo.Azimuth(me, c.Pos), km = Geo.DistKm(me, c.Pos);
             if (lblSearch != null) SetPoint(c.Pos, az, km, "", c.Name);
-            GoTarget(az, null, c.Name);
+            GoStation(az, km, c.Name);
         }
 
         public void GoZone(Zone z)
@@ -562,7 +562,7 @@ namespace YaRot
             if (!Locator.TryParse(S.Locator, out var me)) return;
             double az = Geo.Azimuth(me, z.Pos), km = Geo.DistKm(me, z.Pos);
             if (lblSearch != null) SetPoint(z.Pos, az, km, z.Prefix, z.City);
-            GoTarget(az, null, z.Prefix + " " + z.City);
+            GoStation(az, km, z.Prefix + " " + z.City);
         }
 
         // ============================================================ viste
@@ -847,7 +847,10 @@ namespace YaRot
         public void GoMemory(Memory m)
         {
             var az = MemoryAz(m);
-            if (az.HasValue) GoTarget(az.Value, null, "★ " + m.Name);
+            var t = (m.Target ?? "").Trim();
+            if (az.HasValue && Locator.TryParse(S.Locator, out var me) && Locator.TryParse(t, out var p) && !U.Num(t.TrimEnd('°')).HasValue)
+                GoStation(az.Value, Geo.DistKm(me, p), "★ " + m.Name);
+            else if (az.HasValue) GoTarget(az.Value, null, "★ " + m.Name);
             else Alert(L.F("Memoria «{0}»: scrivi un azimut o un locatore", m.Name));
         }
 
@@ -1052,6 +1055,25 @@ namespace YaRot
         /// Punta l'antenna scelta («Punta con») verso un azimut geografico: il rotore va a (azimut − offset dell'antenna); per
         /// un'antenna bidirezionale vale anche la soluzione opposta, e si prende quella possibile più vicina alla posizione attuale.
         /// </summary>
+        /// <summary>
+        /// Punta verso un corrispondente: se è acceso il meteor scatter e la distanza è tra 300 e 2400 km,
+        /// si gira sul punto caldo (HOT geometrico o tabella AMS) invece che sul percorso diretto.
+        /// </summary>
+        public bool GoStation(double az, double km, string why)
+        {
+            if (Locator.TryParse(S.Locator, out var me))
+            {
+                var h = MsHot.Adjust(S.Ms, az, km, me.Lat, me.Lon, DateTime.UtcNow);
+                if (h.HasValue)
+                {
+                    Map.MsAz = h.Value.Az;
+                    return GoTarget(h.Value.Az, Rot.HasElevation ? h.Value.El : null, why + $" · {h.Value.Note} (diretto {az:0}°)");
+                }
+            }
+            Map.MsAz = null;
+            return GoTarget(az, null, why);
+        }
+
         public bool GoTarget(double target, double? el, string why)
         {
             DiagLog.Write("punta", $"{Geo.Norm360(target):0.0}° ({why}) · rotore {(Rot.Connected ? "collegato" : "scollegato")} · finestra mappa {(IsVisible ? "visibile" : "nascosta")} · striscia {(_strip != null ? "aperta" : "chiusa")}");
@@ -1328,7 +1350,7 @@ namespace YaRot
                 SetPoint(p, az, km, c.Call, grid);
                 lblRemote.Text += $" → {az:0.0}° {km:0.0} km";
                 bool follow = c.Source == "PstRotator" || S.Udp.FollowStatusFiles;   // QRA da PstRotator-UDP: si gira sempre
-                if (S.Udp.AcceptRemote && follow && Rot.Connected) GoTarget(az, null, c.Source + " " + Map.DxLabel);
+                if (S.Udp.AcceptRemote && follow && Rot.Connected) GoStation(az, km, c.Source + " " + Map.DxLabel);
                 return;
             }
             if (!S.Udp.AcceptRemote) { lblRemote.Text += " (ignorato: comandi non accettati)"; return; }

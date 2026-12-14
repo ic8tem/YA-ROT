@@ -38,6 +38,7 @@ namespace YaRot
         /// <summary>0.7.6: clic sul riquadro «LP» del punto scelto (o Maiusc + doppio clic): percorso lungo, azimut opposto.</summary>
         public event Action<double> LongPathClicked;
         public double? MarkerAz;
+        public double? MsAz;   // 0.7.6: direzione del punto caldo meteor scatter (tratteggio arancio)
         Rect _lpBox;
         /// <summary>Come un clic sul riquadro «LP» (per la prova della CI).</summary>
         public void ClickLongPath() { if (MarkerAz.HasValue) LongPathClicked?.Invoke(Geo.Norm360(MarkerAz.Value + 180)); }
@@ -495,6 +496,11 @@ namespace YaRot
                 var px = ProjPx(Marker.Value, out bool inside);
                 if (px != null && inside) ctx.DrawLine(Pal.P(Pal.A(170, Pal.Red), 1.2), new Point(_cx, _cy), px.Value);
                 Dot(ctx, Marker.Value, Pal.Red, 5, MarkerLabel);
+            }
+            if (MsAz.HasValue && Marker.HasValue)
+            {
+                ctx.DrawLine(Pal.P(Pal.Orange, 1.6, Pal.Dash), new Point(_cx, _cy), PolarPx(MsAz.Value, _R * 0.9));
+                ctx.DrawText(Txt("MS HOT", 10, Pal.Orange, true), PolarPx(MsAz.Value, _R * 0.62));
             }
             _lpBox = default;
             if (Marker.HasValue && MarkerAz.HasValue)

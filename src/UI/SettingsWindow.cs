@@ -345,7 +345,35 @@ namespace YaRot
                 RotorChanged = before != after;
             });
             sp.Children.Add(ExtraRotorsCard());
+            sp.Children.Add(MeteorScatterCard());
             return sp;
+        }
+
+        // 0.7.6: meteor scatter: puntamento sul punto caldo invece che sulla direzione diretta
+        Control MeteorScatterCard()
+        {
+            var m = S.Ms;
+            string[] modes = { "No, punta sulla direzione diretta", "Sì, HOT geometrico", "Sì, HOT dalla tabella dell'AMS Bulletin n. 203" };
+            var mode = U.Combo(modes, m.Mode == "geometrico" ? modes[1] : m.Mode == "AMS" ? modes[2] : modes[0], 380); mode.ItemTemplate = U.TrTemplate;
+            string[] sides = { "Automatico (ora e direzione del percorso)", "Sempre a destra", "Sempre a sinistra" };
+            var side = U.Combo(sides, m.Side == "destra" ? sides[1] : m.Side == "sinistra" ? sides[2] : sides[0], 320); side.ItemTemplate = U.TrTemplate;
+            var km = Text(N(m.SideKm), 60);
+            var min = Text(N(m.MinKm), 60); var max = Text(N(m.MaxKm), 60);
+            var kmRow = U.Field("HOT geometrico: punto caldo a lato del percorso (km)", km, "Le scie delle meteore sporadiche riflettono soprattutto da due zone 50-150 km a lato del punto di mezzo");
+            void Vis() { kmRow.IsVisible = mode.SelectedIndex == 1; side.IsEnabled = min.IsEnabled = max.IsEnabled = mode.SelectedIndex > 0; }
+            mode.SelectionChanged += (_, _) => Vis(); Vis();
+            _save.Add(() =>
+            {
+                m.Mode = mode.SelectedIndex == 1 ? "geometrico" : mode.SelectedIndex == 2 ? "AMS" : "";
+                m.Side = side.SelectedIndex == 1 ? "destra" : side.SelectedIndex == 2 ? "sinistra" : "auto";
+                m.SideKm = Math.Clamp(D(km, 100), 10, 300);
+                m.MinKm = Math.Clamp(D(min, 300), 0, 3000); m.MaxKm = Math.Clamp(D(max, 2400), m.MinKm + 100, 4000);
+            });
+            return U.Card("Meteor scatter",
+                U.Field("Il rotore lavora in meteor scatter?", mode, "Con un corrispondente a distanza nota (clic sulla mappa, locatore, memoria, stazione dal programma FT8/MSK144) l'antenna va sul punto caldo e non sulla direzione diretta. Le due stazioni devono usare lo stesso lato"),
+                U.Field("Lato del punto caldo", side, "Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24"),
+                kmRow,
+                U.Field("Solo tra (km)", U.Row(min, U.Lbl("e", 12), max)));
         }
 
         // 0.7.6: fino a 3 rotori in più su altre porte, mossi insieme al principale (stessa direzione, ognuno con la sua escursione)

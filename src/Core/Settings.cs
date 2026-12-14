@@ -179,6 +179,7 @@ namespace YaRot
         public List<Sector> Sectors = new List<Sector>();
         public RotorSettings Rotor = new RotorSettings();
         public UdpSettings Udp = new UdpSettings();
+        public MsSettings Ms = new MsSettings();   // 0.7.6: meteor scatter, puntamento sul punto caldo
         public string Call3Path = "";              // vuoto = Dati/CALL3.TXT accanto al programma
         public List<Preset> Presets = new List<Preset>
         {
@@ -293,6 +294,7 @@ namespace YaRot
             if (View == "orizzontale" || View == "verticale") { SideStrip = View; View = "mappa"; }
             View = "mappa"; SideStrip ??= "";
             ExtraRotors ??= new List<ExtraRotor>();
+            Ms ??= new MsSettings();
             ExtraRotors.RemoveAll(x => x == null);
             foreach (var x in ExtraRotors) { x.R ??= new RotorSettings(); x.Name ??= ""; x.Color ??= "#E8A33D"; }
             if (ExtraRotors.Count > 3) ExtraRotors.RemoveRange(3, ExtraRotors.Count - 3);
