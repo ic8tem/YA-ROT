@@ -31,7 +31,8 @@ namespace YaRot
             Out($"YA-ROT {typeof(Headless).Assembly.GetName().Version?.ToString(3)} server · {s.Rotor.Type} · {s.ExtraRotors.Count(x => x.Enabled)} rotori in più · impostazioni {AppSettings.FilePath}");
 
             var rot = new RotorController(s);
-            rot.Trace += t => Out("rotore: " + t);
+            bool debug = args.Contains("--debug");
+            rot.Trace += t => { if (debug || !(t.StartsWith("TX ") || t.StartsWith("RX ") || t.Contains("] TX ") || t.Contains("] RX "))) Out("rotore: " + t); };
             string lastState = "";
             rot.Changed += () =>
             {

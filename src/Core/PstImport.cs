@@ -116,7 +116,9 @@ namespace YaRot
                 int k = i; var names = new List<string>();
                 while (k < l.Length && T(k) != "" && T(k).Length <= 20 && !Int(T(k)).HasValue && !Dec(T(k)).HasValue && T(k) is not ("Vero" or "Falso" or "True" or "False") && !Ip.IsMatch(T(k)) && !T(k).Contains('\\')) { names.Add(T(k)); k++; }
                 var real = names.Where(n => !Regex.IsMatch(n, @"^(Relay|CMD|Rel[eè])\s*\d+$", RegexOptions.IgnoreCase)).ToList();
-                if (names.Count >= 4 && real.Count >= 3 && real.Count < names.Count + 1 && !names.SequenceEqual(f.Presets.Select(p => p.Name).Take(names.Count))) f.RelayNames = real;
+                // i preset non sono nomi di relè: si scartano i blocchi fatti di etichette dei preset
+                var presetNames = new HashSet<string>(f.Presets.Select(p => p.Name), StringComparer.OrdinalIgnoreCase);
+                if (names.Count >= 4 && real.Count >= 3 && real.Count(n => presetNames.Contains(n)) * 2 < real.Count) f.RelayNames = real;
                 if (k > i) i = k;
             }
             if (f.Locator == "" && f.Presets.Count == 0) f.Notes.Add(L.T("Nessun dato riconosciuto: forse non è un file di PstRotatorAz"));

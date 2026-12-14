@@ -55,7 +55,8 @@ namespace YaRot
                 o.WriteLine("  -i, --instance N    run instance number N (own settings, UDP ports +10*(N-1), own rotator)");
                 o.WriteLine("      --server        no windows: connect the rotators and serve them on the network");
                 o.WriteLine("                      (rotctld 4533 + one port per extra rotator, PstRotator/N1MM UDP, web page)");
-                o.WriteLine("                      e.g. on a Raspberry Pi; --web forces the web page, --solo-locale = this PC only");
+                o.WriteLine("                      e.g. on a Raspberry Pi; --web forces the web page, --solo-locale = this PC only,");
+                o.WriteLine("                      --debug shows every byte sent to and received from the controllers");
                 o.WriteLine();
                 o.WriteLine("Italian aliases: --aiuto, --versione, --mostra-cfg, --forza-setup, --istanza N, --senza-finestre");
                 o.WriteLine("Docs: https://github.com/ic8tem/YA-ROT/wiki");
