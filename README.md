@@ -45,6 +45,13 @@ Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno n
 - Messaggi Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) di DL2ALF.
 - Luna, Sole e radiosorgenti: YAEC di IC8TEM.
 
+## Guide in PDF
+
+- [Raspberry Pi come server dei rotori](docs/YA-ROT-Raspberry-server.pdf): YA-ROT senza finestre o rotctld di Hamlib, servizio systemd, PC della stazione, telefono, accesso da remoto.
+- [Interfacce Arduino ed ESP32 per i rotori](docs/YA-ROT-Arduino-ESP32.pdf): ponte Prosistel in rete, interfaccia GS-232 per rotori senza seriale, rotctld su ESP32 — protocolli, collegamenti e impostazioni di YA-ROT.
+
+Le due guide citano i progetti che le hanno ispirate (IW7DMH, SpMakris, janakj, DL2SBA, EA1NK, timbornemann, PianetaRadio, Stephaneshm, Libre Space Foundation, microHAM, PRO.SIS.TEL., Hamlib): nessun codice è stato copiato.
+
 ## Ringraziamenti
 
 - IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
