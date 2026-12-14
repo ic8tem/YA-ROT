@@ -54,6 +54,16 @@ jobs:
           n=$(grep -h "\[clic\]" pub/YA-ROT/Dati/log/*.log | grep -c "Mondiale\|Continentale\|Collega\|STOP\|+10\|Impostazioni" || true)
           echo "clic veri arrivati ai pulsanti: $n"
           rm -f pub/YA-ROT/Dati/pulsanti.txt
+          # più rotori insieme (0.7.6): due rotctld simulati di Hamlib, il principale sulla 4540 e uno in più sulla 4541
+          sudo apt-get install -y -qq libhamlib-utils > /dev/null || true
+          rotctld -m 1 -t 4540 > /dev/null 2>&1 & R1=$!
+          rotctld -m 1 -t 4541 > /dev/null 2>&1 & R2=$!
+          sleep 1
+          timeout 90 xvfb-run -a -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --prova-rotori || true
+          echo "--- prova-rotori"; cat pub/YA-ROT/Dati/prova-rotori.txt || echo "manca prova-rotori.txt"
+          echo "rotctld 4540: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4540 p | tr '\n' ' ')  rotctld 4541: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4541 p | tr '\n' ' ')"
+          kill $R1 $R2 || true
+          rm -f pub/YA-ROT/Dati/prova-rotori.txt pub/YA-ROT/Dati/YA-ROT.json
           # avvio automatico (0.7.6): voce .desktop scritta e tolta
           ./pub/YA-ROT/YA-ROT --prova-avvio-auto || true
           # parametri da riga di comando (0.7.3)

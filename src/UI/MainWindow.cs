@@ -139,6 +139,13 @@ namespace YaRot
                 if (_started) return;
                 _started = true;
                 if (TestMapSwitch) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; }
+                if (TestRotors)
+                {
+                    // --prova-rotori: due rotctld simulati (Hamlib, porte 4540 e 4541): il principale e uno in più
+                    S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; S.AutoConnect = true; S.ModUdp = false;
+                    S.Rotor.Type = "rotctld (Hamlib in rete)"; S.Rotor.Host = "127.0.0.1"; S.Rotor.TcpPort = 4540; S.Rotor.RangeAuto = false; S.Rotor.MinAz = 0; S.Rotor.MaxAz = 360;
+                    S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } } };
+                }
                 if (TestRealClicks) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; }
                 if (!S.FirstRunDone && !Screenshots)
                 {
@@ -181,6 +188,21 @@ namespace YaRot
                             DiagLog.Write("prova-clic", $"finestra {w.GetType().Name} «{w.Title}» visibile {w.IsVisible} pos {w.Position} dim {w.Bounds.Width:0}x{w.Bounds.Height:0} topmost {w.Topmost} abilitata {w.IsEnabled} attiva {w.IsActive}");
                     DiagLog.Write("prova-clic", $"{lines.Count} pulsanti, finestra {Position} scala {RenderScaling}");
                     await Task.Delay(45000);
+                    (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
+                }
+                if (TestRotors)
+                {
+                    var f = Path.Combine(AppSettings.DataDir, "prova-rotori.txt");
+                    await Task.Delay(4000);
+                    File.AppendAllText(f, $"collegati: principale {Rot.Connected}, in più {Rot.Followers.Count} {string.Join(",", Rot.Followers.Select(x => x.Connected))}\n");
+                    GoTarget(123, null, "prova");
+                    await Task.Delay(9000);
+                    File.AppendAllText(f, $"dopo 123°: principale {Rot.GeoAz:0} · {Rot.FollowersText}\n");
+                    SetPoint(new LatLon(-33.9, 18.4), 165, 7700, "ZS1", "JF96");   // punto scelto, poi il riquadro LP della mappa
+                    Map.ClickLongPath();
+                    await Task.Delay(9000);
+                    File.AppendAllText(f, $"dopo LP di 165° (345°): principale {Rot.GeoAz:0} · {Rot.FollowersText}\n");
+                    Rot.Stop();
                     (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Shutdown();
                 }
                 if (TestMapSwitch)
@@ -1352,7 +1374,8 @@ namespace YaRot
         // ============================================================ immagini per README e wiki (--schermate)
 
         public static bool Screenshots;
-        public static bool TestRealClicks;  // --prova-clic: clic veri del mouse dalla CI (xdotool)
+        public static bool TestRealClicks;
+        public static bool TestRotors;      // --prova-rotori: principale + rotore in più su due rotctld simulati  // --prova-clic: clic veri del mouse dalla CI (xdotool)
         public static bool TestMapSwitch;   // --prova-mappa: avvio normale con la striscia, poi clic su Mappa (prova automatica)
 
         static async Task Shot(Visual v, string dir, string name)

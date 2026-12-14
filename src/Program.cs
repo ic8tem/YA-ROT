@@ -16,6 +16,7 @@ namespace YaRot
             MainWindow.Screenshots = args.Contains("--schermate");   // immagini per README e wiki (Dati/schermate), poi si chiude
             MainWindow.TestMapSwitch = args.Contains("--prova-mappa");
             MainWindow.TestRealClicks = args.Contains("--prova-clic");
+            MainWindow.TestRotors = args.Contains("--prova-rotori");
             Instance.Init(args, MainWindow.Screenshots || MainWindow.TestMapSwitch);             // più istanze sullo stesso PC
             BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
         }

@@ -39,6 +39,8 @@ namespace YaRot
         public event Action<double> LongPathClicked;
         public double? MarkerAz;
         Rect _lpBox;
+        /// <summary>Come un clic sul riquadro «LP» (per la prova della CI).</summary>
+        public void ClickLongPath() { if (MarkerAz.HasValue) LongPathClicked?.Invoke(Geo.Norm360(MarkerAz.Value + 180)); }
 
         AzProjection _proj;
         string _key = "";
