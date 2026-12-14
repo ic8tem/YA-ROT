@@ -1082,6 +1082,8 @@ namespace YaRot
 
         public int RelayCount => S.Relay.Channels > 8 ? 16 : 8;
 
+        void StopRelaysForShots() { try { Relays?.Dispose(); } catch { } Relays = null; }
+
         void StartRelays()
         {
             try { Relays?.Dispose(); } catch { }
@@ -1807,6 +1809,53 @@ namespace YaRot
                     await Shot(st, dir, "06-striscia-" + v);
                     st.CloseForSwitch();
                 }
+                // 0.7.6: più rotori, meteor scatter e percorso lungo, tema notte, rosa grande, parametri Prosistel, pagina web
+                S.Antennas.RemoveAll(a => a.Name == "Dipolo 20 m"); S.ActiveAntenna = 0;
+                S.ModRelays = false; StopRelaysForShots();
+                S.ExtraRotors = new List<ExtraRotor>
+                {
+                    new ExtraRotor { Name = "432", Color = "#E8A33D", Offset = 0, R = new RotorSettings { Type = "GS-232B", Network = true, Host = "192.168.1.50", TcpPort = 4001 } },
+                    new ExtraRotor { Name = "HF", Color = "#D46BD9", Offset = 180, R = new RotorSettings { Type = "Prosistel", Port = "COM5" } },
+                };
+                S.MainRotorName = "144"; S.RotorTarget = -1;
+                BuildUi(); Map.Rebuild();
+                Map.AntennaAz = 40; Map.TargetAz = 40;
+                Map.Extra = new List<(string, double?, string)> { ("432", 40, "#E8A33D"), ("HF", 220, "#D46BD9") };
+                Map.Refresh();
+                await Shot(this, dir, "30-piu-rotori");
+                // meteor scatter verso un corrispondente a circa 1100 km (JO40, Francoforte): punto caldo e percorso lungo
+                Map.Extra = new List<(string, double?, string)>();
+                S.Ms.Mode = "geometrico";
+                txtSearch.Text = "JO40HD"; Search();
+                if (_pt.HasValue && Locator.TryParse(S.Locator, out var meS))
+                {
+                    var h = MsHot.Adjust(S.Ms, _ptAz, _ptKm, meS.Lat, meS.Lon, new DateTime(2026, 12, 14, 3, 0, 0, DateTimeKind.Utc));
+                    if (h.HasValue) { Map.MsAz = h.Value.Az; Map.AntennaAz = h.Value.Az; Map.TargetAz = h.Value.Az; }
+                }
+                Map.Refresh();
+                await Shot(this, dir, "31-meteor-scatter");
+                Map.MsAz = null;
+                // tema notte
+                ToggleNight(); await Task.Delay(500); Map.AntennaAz = 40; Map.Refresh();
+                await Shot(this, dir, "32-tema-notte");
+                ToggleNight(); await Task.Delay(300);
+                // rosa grande a schermo intero
+                BigRoseWindow.Open(this);
+                await Task.Delay(1200);
+                var br = (Avalonia.Application.Current?.ApplicationLifetime as Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)?.Windows.OfType<BigRoseWindow>().FirstOrDefault();
+                if (br != null) { await Shot(br, dir, "33-rosa-grande"); br.Close(); }
+                // parametri del controllore Prosistel (valori d'esempio: in CI non c'è un controllore)
+                var pw = ProsistelWindow.ForShot(this);
+                pw.Show(this); pw.FillExample();
+                await Task.Delay(800);
+                await Shot(pw, dir, "34-parametri-prosistel"); pw.Close();
+                // pagina web: la CI la fotografa con un browser alla misura di un telefono (Dati/schermate/web-pronta.txt)
+                Web.Password = ""; Web.Start(8075, false);
+                Map.AntennaAz = 40; Map.Refresh();
+                File.WriteAllText(Path.Combine(dir, "web-pronta.txt"), "8075");
+                for (int i = 0; i < 60 && !File.Exists(Path.Combine(dir, "web-fatta.txt")); i++) await Task.Delay(500);
+                Web.StopServer();
+                S.ExtraRotors = new List<ExtraRotor>(); S.Ms.Mode = ""; BuildUi();
                 // prova del passaggio striscia → mappa (segnalato da un utente: il programma si chiudeva)
                 S.View = "orizzontale"; ShowStrip(); await Task.Delay(1500);
                 _strip?.UpdateNow();

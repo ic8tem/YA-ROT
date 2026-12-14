@@ -62,8 +62,19 @@ namespace YaRot
             sp.Children.Add(U.Lbl("I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.", 11.5, false, Pal.Muted));
             sp.Children.Add(grid); sp.Children.Add(_info); sp.Children.Add(row);
             Content = sp;
-            Opened += (_, _) => Read();
+            Opened += (_, _) => { if (!_noRead) Read(); };
         }
+
+        /// <summary>Per le schermate del wiki: valori di serie di un controllore D con 500° di escursione.</summary>
+        public void FillExample()
+        {
+            string[] v = { "1", "0", "500", "3.0", "1", "100", "10", "10", "30", "1", "3.0", "0", "1", "2", "5.0" };
+            for (int i = 0; i < 15; i++) _box[i].Text = v[i];
+            _info.Text = L.F("Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}", "040", L.T("fermo"), L.T("spento"), "8000");
+        }
+
+        public static ProsistelWindow ForShot(MainWindow m) { var w = new ProsistelWindow(m.Rot); w._noRead = true; return w; }
+        bool _noRead;
 
         static string Sec(string ticks) => int.TryParse(ticks, out int t) ? (t * 1.64 / 1000).ToString("0.0#", CultureInfo.InvariantCulture) : ticks;
         static int Ticks(string sec) => (int)Math.Round((U.Num(sec) ?? 0) * 1000 / 1.64);

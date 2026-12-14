@@ -28,7 +28,19 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb fonts-dejavu-core fonts-noto-core > /dev/null
           chmod +x pub/YA-ROT/YA-ROT
           echo "=== $(date +%T) schermate"
-          timeout 600 xvfb-run -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --schermate || true
+          ( timeout 600 xvfb-run -s "-screen 0 1600x1000x24" ./pub/YA-ROT/YA-ROT --schermate || true ) & SCH=$!
+          # pagina web come la vede un telefono (412x915), fotografata con Chrome senza finestre
+          for i in $(seq 1 400); do [ -f pub/YA-ROT/Dati/schermate/web-pronta.txt ] && break; kill -0 $SCH 2>/dev/null || break; sleep 1; done
+          if [ -f pub/YA-ROT/Dati/schermate/web-pronta.txt ]; then
+            sleep 3
+            CH=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
+            echo "browser: $CH"
+            timeout 60 "$CH" --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=412,915 --virtual-time-budget=6000 \
+              --screenshot=pub/YA-ROT/Dati/schermate/35-pagina-web.png http://127.0.0.1:8075/ 2>&1 | tail -2 || true
+            touch pub/YA-ROT/Dati/schermate/web-fatta.txt
+          fi
+          wait $SCH || true
+          rm -f pub/YA-ROT/Dati/schermate/web-pronta.txt pub/YA-ROT/Dati/schermate/web-fatta.txt
           ls -la pub/YA-ROT/Dati/schermate || true
           cat pub/YA-ROT/Dati/schermate/errore.txt 2>/dev/null || true
           cat pub/YA-ROT/Dati/schermate/beacon.txt 2>/dev/null || true
