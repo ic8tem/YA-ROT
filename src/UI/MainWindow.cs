@@ -352,6 +352,7 @@ namespace YaRot
             if (!beams.Contains(cur)) beams.Insert(0, cur);
             cbBeam = U.Combo(beams, cur, 76);
             cbBeam.SelectionChanged += (_, _) => { var v = U.Num((cbBeam.SelectedItem as string ?? "").TrimEnd('°')); if (v.HasValue) { S.Antenna.BeamWidth = v.Value; Map.Refresh(); Refreshed?.Invoke(); } };
+            var rotSel = RotorSelector(); if (rotSel != null) side.Children.Add(U.Card("Rotori", rotSel));
             side.Children.Add(U.Card("Antenne sul rotore", U.Row(U.Lbl("Punta con", 12), cbAnt), U.Row(U.Lbl("Lobo", 12), cbBeam, U.Check("mostra", S.ShowLobe, v => { S.ShowLobe = v; Map.Refresh(); }))));
 
             // ricerca
@@ -564,6 +565,19 @@ namespace YaRot
             Rctl.Start(port, S.Udp.RotctldLan);
             if (Rctl.Error != "") Alert(Rctl.Error);
             else Log(L.F("rotctld in ascolto sulla porta TCP {0}", port) + (clash ? " " + L.T("(la 4533 la usa il rotore)") : ""), false);
+        }
+
+        /// <summary>0.7.6: scelta del rotore da comandare (tutti insieme o uno solo); null con un solo rotore.</summary>
+        public Control RotorSelector(double width = 200)
+        {
+            var extra = S.ExtraRotors.Where(x => x.Enabled).Take(RotorController.MaxFollowers).ToList();
+            if (extra.Count == 0) return null;
+            var items = new List<string> { L.T("Tutti insieme") + (extra.Any(x => x.Offset != 0) ? " (" + L.T("con gli scostamenti") + ")" : ""), string.IsNullOrWhiteSpace(S.MainRotorName) ? "R1" : S.MainRotorName };
+            items.AddRange(extra.Select((x, i) => (x.Name is { Length: > 0 } n ? n : "R" + (i + 2)) + (x.Offset != 0 ? $" ({x.Offset:+0;-0}°)" : "")));
+            var cb = new ComboBox { ItemsSource = items, SelectedIndex = Math.Clamp(S.RotorTarget + 1, 0, items.Count - 1), Width = width };
+            ToolTip.SetTip(cb, L.T("Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti"));
+            cb.SelectionChanged += (_, _) => { if (cb.SelectedIndex < 0) return; Rot.Target = cb.SelectedIndex - 1; S.Save(); Log(L.F("comando a: {0}", Rot.TargetName), false); Refreshed?.Invoke(); };
+            return U.Row(U.Lbl("Comanda", 12), cb);
         }
 
         public void GoCity(City c)
@@ -1097,7 +1111,8 @@ namespace YaRot
             RelaySectors(target);
             if (!Rot.Connected && S.ModRelays && S.Relay.SectorsWithoutRotor && S.Relay.Relays.Any(r => r.Sector != ""))
             { Log($"→ {Geo.Norm360(target):0.0}° ({why}): antenna fissa scelta con i relè", true); return true; }
-            var a = S.Antenna;
+            // con un solo rotore in più scelto, le antenne del rotore principale (scostamenti, bidirezionali) non contano
+            var a = Rot.Target > 0 ? new AntennaDef { Name = Rot.TargetName } : S.Antenna;
             var cand = new List<double> { Geo.Norm360(target - a.Offset) };
             if (a.Bidirectional) cand.Add(Geo.Norm360(target - a.Offset + 180));
             double cur = Rot.GeoAz ?? 0;

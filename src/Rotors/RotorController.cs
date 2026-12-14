@@ -42,7 +42,29 @@ namespace YaRot
         public readonly List<RotorController> Followers = new List<RotorController>();
         public const int MaxFollowers = 3;
 
-        RotorController(AppSettings s, ExtraRotor x, int index) { _s = s; _own = x.R; Label = x.Name; Color = x.Color; Index = index; }
+        RotorController(AppSettings s, ExtraRotor x, int index) { _s = s; _own = x.R; Label = x.Name; Color = x.Color; Index = index; Offset = x.Offset; }
+        public double Offset { get; private set; }
+
+        /// <summary>
+        /// Quale rotore riceve i comandi di puntamento: -1 tutti insieme (ognuno con il suo scostamento), 0 solo il principale,
+        /// 1…3 solo quel rotore in più. Così i rotori possono puntare direzioni diverse. Lo STOP va sempre a tutti.
+        /// </summary>
+        public int Target
+        {
+            get => Math.Clamp(_s.RotorTarget, -1, Followers.Count);
+            set { _s.RotorTarget = value; Changed?.Invoke(); }
+        }
+        public string TargetName => Target < 0 ? L.T("tutti") : Target == 0 ? MainName : Followers[Target - 1].Label;
+        public string MainName => string.IsNullOrWhiteSpace(_s.MainRotorName) ? "R1" : _s.MainRotorName;
+
+        /// <summary>Sceglie il rotore da un nome (N1MM &lt;rotor&gt;): restituisce l'indice o null se il nome non c'è.</summary>
+        public int? FindByName(string name)
+        {
+            if (string.IsNullOrWhiteSpace(name)) return null;
+            if (name.Trim().Equals(MainName, StringComparison.OrdinalIgnoreCase)) return 0;
+            for (int i = 0; i < Followers.Count; i++) if (Followers[i].Label.Equals(name.Trim(), StringComparison.OrdinalIgnoreCase)) return i + 1;
+            return null;
+        }
 
         /// <summary>Riga di stato dei rotori in più: «R2 123° · R3 scollegato».</summary>
         public string FollowersText => string.Join(" · ", Followers.Select(f => f.Label + " " + (f.Connected ? (f.GeoAz.HasValue ? $"{f.GeoAz.Value:0}°" : "--°") + (f.Error != "" ? " ⚠ " + f.Error : "") : L.T("scollegato") + (f.Error != "" ? " (" + f.Error + ")" : ""))));
@@ -245,11 +267,24 @@ namespace YaRot
         void Enqueue(Action a) { if (Connected) _q.Add(a); }
 
         /// <summary>Gira verso un azimut geografico (ed elevazione, se il rotore ce l'ha). Restituisce il motivo se non si può.</summary>
-        public string GoTo(double geoAz, double? el = null)
+        public string GoTo(double geoAz, double? el = null) => GoTo(geoAz, el, _own == null ? Target : 0);
+
+        /// <summary>Punta il rotore scelto (target come <see cref="Target"/>).</summary>
+        public string GoTo(double geoAz, double? el, int target)
         {
-            // i rotori in più girano verso la stessa direzione, ognuno con la sua escursione; un loro errore va nel registro
-            foreach (var f in Followers)
-                if (f.Connected) { var fw = f.GoTo(geoAz, el); if (fw != "") Trace?.Invoke("[" + f.Label + "] " + fw); }
+            if (_own == null && target != 0)
+            {
+                // rotori in più: tutti insieme (con il loro scostamento) o uno solo; un loro errore va nel registro
+                for (int i = 0; i < Followers.Count; i++)
+                {
+                    var f = Followers[i];
+                    if (target > 0 && target != i + 1) continue;
+                    if (!f.Connected) { if (target > 0) return f.Label + ": " + L.T("rotore non collegato"); continue; }
+                    var fw = f.GoTo(Geo.Norm360(geoAz + (target < 0 ? f.Offset : 0)), el, 0);
+                    if (fw != "") { if (target > 0) return f.Label + ": " + fw; Trace?.Invoke("[" + f.Label + "] " + fw); }
+                }
+                if (target > 0) { Changed?.Invoke(); return ""; }
+            }
             if (!Connected) return L.T("rotore non collegato");
             double? rot = Plan(geoAz, out string why);
             if (rot == null) return why;

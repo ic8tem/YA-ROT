@@ -410,7 +410,7 @@ namespace YaRot
         Control ExtraRotorsCard()
         {
             var rows = new StackPanel { Spacing = 6 };
-            string sig() => string.Join(";", S.ExtraRotors.Select(x => $"{x.R.Network}|{x.Enabled}|{x.R.Type}|{x.R.Port}|{x.R.Baud}|{x.R.Host}|{x.R.TcpPort}|{x.R.ProsistelOverlap}|{x.R.AzOffset}|{x.Name}"));
+            string sig() => string.Join(";", S.ExtraRotors.Select(x => $"{x.Offset}|{x.R.Network}|{x.Enabled}|{x.R.Type}|{x.R.Port}|{x.R.Baud}|{x.R.Host}|{x.R.TcpPort}|{x.R.ProsistelOverlap}|{x.R.AzOffset}|{x.Name}"));
             string before = sig();
             for (int i = 0; i < 3; i++)
             {
@@ -425,6 +425,7 @@ namespace YaRot
                 var netC = U.Check("rete", r.Network); ToolTip.SetTip(netC, L.T("Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)"));
                 var ov = Text(r.ProsistelOverlap.ToString(), 46); ToolTip.SetTip(ov, L.T("Prosistel: overlap del controllore (°)"));
                 var off = Text(N(r.AzOffset), 46); ToolTip.SetTip(off, L.T("Correzione azimut (°)"));
+                var dirOff = Text(N(x?.Offset ?? 0), 46); ToolTip.SetTip(dirOff, L.T("Scostamento rispetto alla direzione comune (180 = direzione opposta)"));
                 var sw = new Border { Width = 12, Height = 12, CornerRadius = new CornerRadius(6), Background = new SolidColorBrush(Color.Parse(ExtraColors[i])), VerticalAlignment = VerticalAlignment.Center };
                 var serial = U.Row(port, baud); var netw = U.Row(host, tcp); var pros = U.Row(U.Lbl("overlap", 11, false, Pal.Muted), ov);
                 void Vis() { string t = type.SelectedItem as string ?? ""; bool rc = t.StartsWith("rotctld"), tm = !rc && netC.IsChecked == true; serial.IsVisible = !rc && !tm; netw.IsVisible = rc || tm; netC.IsVisible = !rc; pros.IsVisible = t == "Prosistel"; }
@@ -432,7 +433,7 @@ namespace YaRot
                 type.SelectionChanged += (_, _) => { Vis(); baud.SelectedItem = Rotor.DefaultBaud(type.SelectedItem as string ?? "").ToString(); };
                 Vis();
                 var row = new WrapPanel();
-                foreach (var c in new Control[] { on, sw, name, type, netC, serial, netw, pros, U.Lbl("corr.", 11, false, Pal.Muted), off })
+                foreach (var c in new Control[] { on, sw, name, type, netC, serial, netw, pros, U.Lbl("corr.", 11, false, Pal.Muted), off, U.Lbl("scost.", 11, false, Pal.Muted), dirOff })
                 { c.Margin = new Thickness(0, 0, 6, 2); c.VerticalAlignment = VerticalAlignment.Center; row.Children.Add(c); }
                 rows.Children.Add(row);
                 int idx = i;
@@ -449,11 +450,15 @@ namespace YaRot
                     e.R.Network = netC.IsChecked == true && !e.R.Type.StartsWith("rotctld");
                     e.R.Host = (host.Text ?? "").Trim(); e.R.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
                     e.R.ProsistelOverlap = int.TryParse(ov.Text, out int pov) ? (pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov)) : 0;
-                    e.R.AzOffset = D(off, 0);
+                    e.R.AzOffset = D(off, 0); e.Offset = Math.Clamp(D(dirOff, 0), -359, 359);
                 });
             }
             _save.Add(() => RotorChanged |= sig() != before);
+            var mainName = Text(S.MainRotorName, 80);
+            _save.Add(() => S.MainRotorName = (mainName.Text ?? "").Trim() is { Length: > 0 } mn ? mn : "R1");
             return U.Card("Altri rotori, mossi insieme al principale",
+                U.Field("Nome del rotore principale", mainName, "Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)"),
+                U.Lbl("Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.", 11.5, false, Pal.Muted),
                 U.Lbl("Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.", 11.5, false, Pal.Muted), rows);
         }
 

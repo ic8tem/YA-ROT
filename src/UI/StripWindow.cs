@@ -423,6 +423,7 @@ namespace YaRot
                 body.Children.Add(U.Row(txtAz, vai));
                 body.Children.Add(U.Row(stop, minus, plus));
                 body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
+                if (M.RotorSelector(StripVW - 90) is Control rsv) body.Children.Add(rsv);
                 body.Children.Add(panelSwitch); body.Children.Add(wp); body.Children.Add(cbOther);
                 if (S.ModRelays) { body.Children.Add(U.Lbl("Relè", 11, true, Pal.Muted)); body.Children.Add(relWrap); body.Children.Add(lblRelay); }
                 body.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
@@ -458,7 +459,7 @@ namespace YaRot
                 c1.Children.Add(lblAz); c1.Children.Add(lblTarget); c1.Children.Add(lblRotor); c1.Children.Add(overlap);
                 Col(c1, 1);
                 var c2 = new StackPanel { Spacing = 5, Margin = new Thickness(6, 8, 6, 0) };
-                c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, plus)); c2.Children.Add(cbAnt); cbAnt.Width = 180;
+                c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, plus)); c2.Children.Add(M.RotorSelector(118) ?? (Control)cbAnt); cbAnt.Width = 180;
                 Col(c2, 2);
                 var c3 = new DockPanel { Margin = new Thickness(10, 6, 6, 4) };
                 var zt = U.Row(panelSwitch, cbOther); cbOther.Width = 150;

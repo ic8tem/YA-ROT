@@ -66,6 +66,7 @@ namespace YaRot
         public bool Enabled = true;
         public string Name = "";
         public string Color = "#E8A33D";
+        public double Offset;   // 0.7.6: gradi aggiunti alla direzione comune (180 = direzione opposta, antenna posteriore)
         public RotorSettings R = new RotorSettings();
     }
 
@@ -166,7 +167,9 @@ namespace YaRot
         // moduli: quello che non serve si spegne e non scarica niente (programma snello)
         public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false, ModTray = true;
         public bool AutoStartOs;
-        public List<ExtraRotor> ExtraRotors = new List<ExtraRotor>();   // 0.7.6: fino a 3 rotori in più   // 0.7.6: avvio automatico con il sistema operativo
+        public List<ExtraRotor> ExtraRotors = new List<ExtraRotor>();
+        public string MainRotorName = "R1";     // 0.7.6: nome del rotore principale (scelta del rotore, N1MM <rotor>)
+        public int RotorTarget = -1;            // 0.7.6: quale rotore comandare: -1 tutti, 0 il principale, 1…3 i rotori in più   // 0.7.6: fino a 3 rotori in più   // 0.7.6: avvio automatico con il sistema operativo
         public RelaySettings Relay = new RelaySettings();
         public string Language = "";               // vuoto = quella del sistema
         public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio
