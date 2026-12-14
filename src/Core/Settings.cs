@@ -56,6 +56,15 @@ namespace YaRot
         public double ParkAz = 0;
     }
 
+    /// <summary>0.7.6: un rotore in più su un'altra porta, mosso insieme al principale.</summary>
+    public sealed class ExtraRotor
+    {
+        public bool Enabled = true;
+        public string Name = "";
+        public string Color = "#E8A33D";
+        public RotorSettings R = new RotorSettings();
+    }
+
     /// <summary>Un relè della scheda: nome, antenna collegata, settore per le antenne fisse, bande, blocco TX.</summary>
     public sealed class Memory
     {
@@ -152,7 +161,8 @@ namespace YaRot
         public string Continent = "";              // vuoto = dal cty.dat o dal locatore
         // moduli: quello che non serve si spegne e non scarica niente (programma snello)
         public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false, ModTray = true;
-        public bool AutoStartOs;   // 0.7.6: avvio automatico con il sistema operativo
+        public bool AutoStartOs;
+        public List<ExtraRotor> ExtraRotors = new List<ExtraRotor>();   // 0.7.6: fino a 3 rotori in più   // 0.7.6: avvio automatico con il sistema operativo
         public RelaySettings Relay = new RelaySettings();
         public string Language = "";               // vuoto = quella del sistema
         public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio
@@ -277,6 +287,10 @@ namespace YaRot
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
             ZonesShown ??= new List<string>();
+            ExtraRotors ??= new List<ExtraRotor>();
+            ExtraRotors.RemoveAll(x => x == null);
+            foreach (var x in ExtraRotors) { x.R ??= new RotorSettings(); x.Name ??= ""; x.Color ??= "#E8A33D"; }
+            if (ExtraRotors.Count > 3) ExtraRotors.RemoveRange(3, ExtraRotors.Count - 3);
             Memories ??= new List<Memory>();
             QuickSlots ??= new List<Memory>(); while (QuickSlots.Count < 6) QuickSlots.Add(new Memory()); if (QuickSlots.Count > 6) QuickSlots.RemoveRange(6, QuickSlots.Count - 6);
             for (int i = 0; i < 6; i++) QuickSlots[i] ??= new Memory(); StripVWPx = Math.Max(150, Math.Min(400, StripVWPx)); MapTextScale = Math.Max(0.7, Math.Min(2.5, MapTextScale));

@@ -387,6 +387,7 @@ namespace YaRot
             Map = new AzMap { S = S, Data = Data, Hz = Hz, Kc2g = Kc2g, Aurora = Aurora, Margin = new Thickness(6) };
             Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8));
             Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); GoTarget(az, null, "mappa"); };
+            Map.LongPathClicked += lp => GoTarget(lp, null, "percorso lungo" + (_ptCall != "" ? " " + _ptCall : _ptGrid != "" ? " " + _ptGrid : ""));
             Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
             root.Children.Add(Map);
 
@@ -437,9 +438,11 @@ namespace YaRot
             btnConnect.Content = L.T(Rot.Connected ? "Scollega" : "Collega");
             lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
                                           : L.T("rotore scollegato") + (Rot.Error != "" ? " · " + Rot.Error : "");
+            if (Rot.Followers.Count > 0) lblRotor.Text += " · " + Rot.FollowersText;
             lblRotor.Foreground = Pal.B(Rot.Error != "" ? Pal.Rgb(255, 150, 120) : Rot.Connected ? Pal.Rgb(140, 230, 160) : Pal.BarMuted);
             Map.AntennaAz = az;
             Map.TargetAz = CommandedAntennaAz;
+            Map.Extra = Rot.Followers.Select(f => (f.Label, f.GeoAz, f.Color)).ToList();
             Map.Overlap = Rot.InOverlap;
             UpdateAlert();
             Map.Refresh();
@@ -1081,7 +1084,7 @@ namespace YaRot
         void SetPoint(LatLon p, double az, double km, string call, string grid)
         {
             _pt = p; _ptAz = az; _ptKm = km; _ptCall = call; _ptGrid = grid;
-            Map.Marker = p; Map.MarkerLabel = call != "" ? call : grid;
+            Map.Marker = p; Map.MarkerLabel = call != "" ? call : grid; Map.MarkerAz = az;
             string hz = Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "";
             string blocked = Rot.BlockedGeo(az) ? " · DENTRO UN SETTORE VIETATO" : "";
             lblSearch.Text = $"{(call != "" ? call + " · " : "")}{grid}\n{km:0.0} km · az {az:0.0}° ({L.T("lungo")} {Geo.Norm360(az + 180):0.0}°){hz}{blocked}";

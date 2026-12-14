@@ -22,7 +22,7 @@ namespace YaRot
         public double? CommandedRotorAz { get; private set; }
         public double? CommandedEl { get; private set; }
         public bool CanRead => _r?.CanRead ?? false;
-        public bool HasElevation => _r?.HasElevation ?? _s.Rotor.HasElevation;
+        public bool HasElevation => _r?.HasElevation ?? RS.HasElevation;
         public DateTime LastRead { get; private set; }
 
         public event Action Changed;
@@ -30,13 +30,47 @@ namespace YaRot
 
         public RotorController(AppSettings s) { _s = s; }
 
+        // ------------------------------------------------------------ 0.7.6: più rotori su più porte, mossi insieme
+        // Il rotore principale ha fino a 3 «seguaci» (Impostazioni › Rotore › Altri rotori): ognuno con la sua porta, il suo
+        // protocollo, la sua escursione e il suo offset. Ogni comando (punta, STOP, collega/scollega) va a tutti insieme.
+
+        readonly RotorSettings _own;
+        RotorSettings RS => _own ?? _s.Rotor;
+        public string Label { get; private set; } = "";
+        public string Color { get; private set; } = "";
+        public int Index { get; private set; }
+        public readonly List<RotorController> Followers = new List<RotorController>();
+        public const int MaxFollowers = 3;
+
+        RotorController(AppSettings s, ExtraRotor x, int index) { _s = s; _own = x.R; Label = x.Name; Color = x.Color; Index = index; }
+
+        /// <summary>Riga di stato dei rotori in più: «R2 123° · R3 scollegato».</summary>
+        public string FollowersText => string.Join(" · ", Followers.Select(f => f.Label + " " + (f.Connected ? (f.GeoAz.HasValue ? $"{f.GeoAz.Value:0}°" : "--°") + (f.Error != "" ? " ⚠ " + f.Error : "") : L.T("scollegato") + (f.Error != "" ? " (" + f.Error + ")" : ""))));
+
+        /// <summary>Ricrea i rotori in più dalle impostazioni (scollegando quelli vecchi).</summary>
+        public void SyncFollowers()
+        {
+            foreach (var f in Followers) { try { f.Dispose(); } catch { } }
+            Followers.Clear();
+            int i = 1;
+            foreach (var x in _s.ExtraRotors.Where(x => x.Enabled).Take(MaxFollowers))
+            {
+                var f = new RotorController(_s, x, i++);
+                if (f.Label == "") f.Label = "R" + (f.Index + 1);
+                f.Changed += () => Changed?.Invoke();
+                var lbl = f.Label;
+                f.Trace += t => Trace?.Invoke("[" + lbl + "] " + t);
+                Followers.Add(f);
+            }
+        }
+
         // ------------------------------------------------------------ escursione
 
         public (double minAz, double maxAz, double minEl, double maxEl) Range
         {
             get
             {
-                var rs = _s.Rotor;
+                var rs = RS;
                 if (!rs.RangeAuto) return (rs.MinAz, rs.MaxAz, rs.MinEl, rs.MaxEl);
                 var r = _r?.Range ?? Rotor.Create(rs).Range;
                 return (r.Item1, r.Item2, Math.Max(r.Item3, rs.MinEl), Math.Min(r.Item4, rs.MaxEl));
@@ -49,7 +83,7 @@ namespace YaRot
             get
             {
                 double? r = RotorAz ?? (CanRead ? null : CommandedRotorAz);
-                return r.HasValue ? Geo.Norm360(r.Value + _s.Rotor.AzOffset) : null;
+                return r.HasValue ? Geo.Norm360(r.Value + RS.AzOffset) : null;
             }
         }
 
@@ -69,8 +103,8 @@ namespace YaRot
         /// </summary>
         double Unwrap(double raw)
         {
-            int ov = _s.Rotor.ProsistelOverlap;
-            if (!_s.Rotor.Type.StartsWith("Prosistel") || ov <= 0 || raw < 0 || raw > 360.5) return raw;
+            int ov = RS.ProsistelOverlap;
+            if (!RS.Type.StartsWith("Prosistel") || ov <= 0 || raw < 0 || raw > 360.5) return raw;
             if (!RotorAz.HasValue) return raw;
             double prev = RotorAz.Value, d = ((raw - Geo.Norm360(prev)) % 360 + 540) % 360 - 180;   // passo più breve
             double u = prev + d;
@@ -90,23 +124,23 @@ namespace YaRot
             geoTarget = Geo.Norm360(geoTarget);
             if (BlockedGeo(geoTarget)) { why = L.F("{0:0}° è dentro un settore vietato", geoTarget); return null; }
             var (min, max, _, _) = Range;
-            double off = _s.Rotor.AzOffset;
+            double off = RS.AzOffset;
             double baseRot = geoTarget - off;                      // in coordinate del rotore
-            double cur = RotorAz ?? CommandedRotorAz ?? (_s.Rotor.ParkAz - off);
+            double cur = RotorAz ?? CommandedRotorAz ?? (RS.ParkAz - off);
             var cand = new List<double>();
             for (int k = -2; k <= 2; k++)
             {
                 double c = baseRot + 360 * k;
                 if (c >= min - 0.01 && c <= max + 0.01) cand.Add(Math.Max(min, Math.Min(max, c)));
             }
-            if (!_s.Rotor.UseOverlap)
+            if (!RS.UseOverlap)
             {
                 var plain = cand.Where(c => c >= 0 && c < 360).ToList();
                 if (plain.Count > 0) cand = plain;
             }
             // rotore «nord passante» (fine corsa a Sud) con escursione di un giro: il percorso va da 180° a 540° passando per il Nord;
             // al controllore si manda sempre l'angolo 0…360, è lui che gira dal lato giusto
-            if (_s.Rotor.NorthPassing && max - min <= 360.5)
+            if (RS.NorthPassing && max - min <= 360.5)
             {
                 double U(double x) { x = Geo.Norm360(x); return x < 180 ? x + 360 : x; }
                 double tgt = Geo.Norm360(baseRot), from = U(cur), to = U(tgt);
@@ -132,13 +166,15 @@ namespace YaRot
         public void Connect()
         {
             Disconnect();
+            if (_own == null) { SyncFollowers(); foreach (var f in Followers) f.Connect(); }
             _run = true;
-            _t = new Thread(Loop) { IsBackground = true, Name = "rotore" };
+            _t = new Thread(Loop) { IsBackground = true, Name = _own == null ? "rotore" : "rotore " + Label };
             _t.Start();
         }
 
         public void Disconnect()
         {
+            if (_own == null) foreach (var f in Followers) { try { f.Disconnect(); } catch { } }
             _run = false;
             try { _t?.Join(3000); } catch { }
             _t = null;
@@ -151,7 +187,7 @@ namespace YaRot
         {
             try
             {
-                _r = Rotor.Create(_s.Rotor);
+                _r = Rotor.Create(RS);
                 _r.Trace = t => Trace?.Invoke(t);
                 _r.Open();
                 Connected = true; Error = "";
@@ -174,7 +210,7 @@ namespace YaRot
                 {
                     if (_q.TryTake(out var cmd, 50)) { cmd(); continue; }
                     if (DateTime.UtcNow < next) continue;
-                    next = DateTime.UtcNow.AddMilliseconds(Math.Max(200, _s.Rotor.PollMs));
+                    next = DateTime.UtcNow.AddMilliseconds(Math.Max(200, RS.PollMs));
                     if (!_r.CanRead) continue;
                     var p = _r.Read();
                     if (p.HasValue)
@@ -199,6 +235,9 @@ namespace YaRot
         /// <summary>Gira verso un azimut geografico (ed elevazione, se il rotore ce l'ha). Restituisce il motivo se non si può.</summary>
         public string GoTo(double geoAz, double? el = null)
         {
+            // i rotori in più girano verso la stessa direzione, ognuno con la sua escursione; un loro errore va nel registro
+            foreach (var f in Followers)
+                if (f.Connected) { var why = f.GoTo(geoAz, el); if (why != "") Trace?.Invoke("[" + f.Label + "] " + why); }
             if (!Connected) return L.T("rotore non collegato");
             double? rot = Plan(geoAz, out string why);
             if (rot == null) return why;
@@ -212,6 +251,7 @@ namespace YaRot
 
         public void Stop()
         {
+            foreach (var f in Followers) f.Stop();
             CommandedRotorAz = RotorAz ?? CommandedRotorAz;
             Enqueue(() => { _r.Stop(); Trace?.Invoke("STOP"); });
         }

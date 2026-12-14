@@ -339,7 +339,57 @@ namespace YaRot
                 string after = $"{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
                 RotorChanged = before != after;
             });
+            sp.Children.Add(ExtraRotorsCard());
             return sp;
+        }
+
+        // 0.7.6: fino a 3 rotori in più su altre porte, mossi insieme al principale (stessa direzione, ognuno con la sua escursione)
+        static readonly string[] ExtraColors = { "#E8A33D", "#D46BD9", "#3DC7D9" };
+        Control ExtraRotorsCard()
+        {
+            var rows = new StackPanel { Spacing = 6 };
+            string sig() => string.Join(";", S.ExtraRotors.Select(x => $"{x.Enabled}|{x.R.Type}|{x.R.Port}|{x.R.Baud}|{x.R.Host}|{x.R.TcpPort}|{x.R.ProsistelOverlap}|{x.R.AzOffset}|{x.Name}"));
+            string before = sig();
+            for (int i = 0; i < 3; i++)
+            {
+                var x = i < S.ExtraRotors.Count ? S.ExtraRotors[i] : null;
+                var r = x?.R ?? new RotorSettings { Port = SerialPorts.Default() };
+                var on = U.Check("", x?.Enabled == true);
+                var name = Text(x?.Name is { Length: > 0 } nm ? nm : "R" + (i + 2), 56);
+                var type = U.Combo(Rotor.Types, Rotor.Types.FirstOrDefault(t => t == r.Type || (r.Type.StartsWith("rotctld") && t.StartsWith("rotctld"))) ?? Rotor.Types[0], 170);
+                var port = SerialPorts.Combo(r.Port, OperatingSystem.IsWindows() ? 100 : 170);
+                var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, r.Baud.ToString(), 86);
+                var host = Text(r.Host, 110); var tcp = Text(r.TcpPort.ToString(), 60);
+                var ov = Text(r.ProsistelOverlap.ToString(), 46); ToolTip.SetTip(ov, L.T("Prosistel: overlap del controllore (°)"));
+                var off = Text(N(r.AzOffset), 46); ToolTip.SetTip(off, L.T("Correzione azimut (°)"));
+                var sw = new Border { Width = 12, Height = 12, CornerRadius = new CornerRadius(6), Background = new SolidColorBrush(Color.Parse(ExtraColors[i])), VerticalAlignment = VerticalAlignment.Center };
+                var serial = U.Row(port, baud); var netw = U.Row(host, tcp); var pros = U.Row(U.Lbl("overlap", 11, false, Pal.Muted), ov);
+                void Vis() { string t = type.SelectedItem as string ?? ""; serial.IsVisible = !t.StartsWith("rotctld"); netw.IsVisible = t.StartsWith("rotctld"); pros.IsVisible = t == "Prosistel"; }
+                type.SelectionChanged += (_, _) => { Vis(); baud.SelectedItem = Rotor.DefaultBaud(type.SelectedItem as string ?? "").ToString(); };
+                Vis();
+                var row = new WrapPanel();
+                foreach (var c in new Control[] { on, sw, name, type, serial, netw, pros, U.Lbl("corr.", 11, false, Pal.Muted), off })
+                { c.Margin = new Thickness(0, 0, 6, 2); c.VerticalAlignment = VerticalAlignment.Center; row.Children.Add(c); }
+                rows.Children.Add(row);
+                int idx = i;
+                _save.Add(() =>
+                {
+                    bool want = on.IsChecked == true;
+                    if (!want && idx >= S.ExtraRotors.Count) return;
+                    while (S.ExtraRotors.Count <= idx) S.ExtraRotors.Add(new ExtraRotor { Enabled = false, Color = ExtraColors[S.ExtraRotors.Count] });
+                    var e = S.ExtraRotors[idx];
+                    e.Enabled = want; e.Color = ExtraColors[idx]; e.Name = (name.Text ?? "").Trim();
+                    e.R.Type = type.SelectedItem as string ?? e.R.Type;
+                    e.R.Port = port.SelectedItem as string ?? e.R.Port;
+                    e.R.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : Rotor.DefaultBaud(e.R.Type);
+                    e.R.Host = (host.Text ?? "").Trim(); e.R.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
+                    e.R.ProsistelOverlap = int.TryParse(ov.Text, out int pov) ? (pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov)) : 0;
+                    e.R.AzOffset = D(off, 0);
+                });
+            }
+            _save.Add(() => RotorChanged |= sig() != before);
+            return U.Card("Altri rotori, mossi insieme al principale",
+                U.Lbl("Fino a 3 rotori su altre porte: ogni comando (clic sulla mappa, zone, memorie, inseguimento, STOP, Collega) va a tutti, verso la stessa direzione; ognuno rispetta la sua escursione. Sulla mappa ognuno ha la sua lancetta colorata.", 11.5, false, Pal.Muted), rows);
         }
 
         // ------------------------------------------------------------ mappe

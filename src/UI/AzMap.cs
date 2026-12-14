@@ -22,6 +22,8 @@ namespace YaRot
 
         // stato da disegnare (lo aggiorna la finestra principale)
         public double? AntennaAz, TargetAz;
+        /// <summary>0.7.6: rotori in più (nome, azimut, colore), disegnati con la loro lancetta.</summary>
+        public List<(string Name, double? Az, string Color)> Extra = new();
         public bool Overlap;
         public LatLon? Marker; public string MarkerLabel = "";
         public LatLon? Dx; public string DxLabel = "";
@@ -33,6 +35,10 @@ namespace YaRot
         public event Action<double, LatLon, double> Clicked;        // azimut, punto, km
         public event Action<double, LatLon, double> DoubleClicked;
         public event Action ZoomChanged;
+        /// <summary>0.7.6: clic sul riquadro «LP» del punto scelto (o Maiusc + doppio clic): percorso lungo, azimut opposto.</summary>
+        public event Action<double> LongPathClicked;
+        public double? MarkerAz;
+        Rect _lpBox;
 
         AzProjection _proj;
         string _key = "";
@@ -440,6 +446,14 @@ namespace YaRot
                 }
                 if (S.Antennas.Count > 1) ctx.DrawText(Txt(a.Name, 10, c, true), PolarPx(az, _R * 0.55));
             }
+            foreach (var x in Extra)
+            {
+                if (!x.Az.HasValue) continue;
+                Color c; try { c = Color.Parse(x.Color); } catch { c = Pal.Orange; }
+                if (S.ShowLobe) ctx.DrawGeometry(Pal.B(Pal.A(26, c)), Pal.P(Pal.A(90, c), 1), Wedge(x.Az.Value - S.Antenna.BeamWidth / 2, x.Az.Value + S.Antenna.BeamWidth / 2, 0, _R));
+                ctx.DrawLine(Pal.P(c, 1.8), new Point(_cx, _cy), PolarPx(x.Az.Value, _R));
+                ctx.DrawText(Txt(x.Name, 10, c, true), PolarPx(x.Az.Value, _R * 0.42));
+            }
             ctx.DrawEllipse(Pal.B(Overlap ? Pal.Orange : Pal.Accent), null, new Point(_cx, _cy), 4, 4);
         }
 
@@ -479,6 +493,19 @@ namespace YaRot
                 var px = ProjPx(Marker.Value, out bool inside);
                 if (px != null && inside) ctx.DrawLine(Pal.P(Pal.A(170, Pal.Red), 1.2), new Point(_cx, _cy), px.Value);
                 Dot(ctx, Marker.Value, Pal.Red, 5, MarkerLabel);
+            }
+            _lpBox = default;
+            if (Marker.HasValue && MarkerAz.HasValue)
+            {
+                // percorso lungo: linea tratteggiata verso l'azimut opposto e un riquadro «LP» cliccabile sul bordo
+                double lp = Geo.Norm360(MarkerAz.Value + 180);
+                ctx.DrawLine(Pal.P(Pal.A(150, Pal.Red), 1.2, Pal.Dash), new Point(_cx, _cy), PolarPx(lp, _R));
+                var t = Txt($"LP {lp:0}°", 11, Pal.Rgb(255, 255, 255), true);
+                var c = PolarPx(lp, _R * 0.82);
+                double w = t.Width + 12, h = t.Height + 6;
+                _lpBox = new Rect(c.X - w / 2, c.Y - h / 2, w, h);
+                ctx.DrawRectangle(Pal.B(Pal.A(220, Pal.Red)), Pal.P(Pal.Rgb(255, 255, 255), 1), _lpBox, 5, 5);
+                ctx.DrawText(t, new Point(_lpBox.X + 6, _lpBox.Y + 3));
             }
         }
 
@@ -536,7 +563,10 @@ namespace YaRot
         {
             base.OnPointerPressed(e);
             if (!e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) return;
-            if (!At(e.GetPosition(this), out double az, out var g, out double km)) return;
+            var pos = e.GetPosition(this);
+            if (_lpBox.Width > 0 && _lpBox.Contains(pos) && MarkerAz.HasValue) { LongPathClicked?.Invoke(Geo.Norm360(MarkerAz.Value + 180)); e.Handled = true; return; }
+            if (!At(pos, out double az, out var g, out double km)) return;
+            if (e.ClickCount >= 2 && e.KeyModifiers.HasFlag(KeyModifiers.Shift)) { Clicked?.Invoke(az, g, km); LongPathClicked?.Invoke(Geo.Norm360(az + 180)); return; }
             if (e.ClickCount >= 2) DoubleClicked?.Invoke(az, g, km);
             else Clicked?.Invoke(az, g, km);
         }
