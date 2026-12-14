@@ -1,3 +1,4 @@
+using System.Linq;
 // YA-ROT - meteor scatter: puntamento sul «punto caldo» (hot spot) invece che sulla direzione diretta (0.7.6)
 //
 // Le riflessioni delle meteore sporadiche non arrivano dal centro del percorso ma da due zone a lato del punto di mezzo,
@@ -20,10 +21,33 @@ namespace YaRot
         public double HeightKm = 90;    // quota delle scie (SCP): 90 km tipici (moda SKiYMET 89,5 km)
         public bool HeightFromCollm = true;   // quota letta ogni ora dal radar di Collm (come in YA-MS)
         public double MinKm = 300, MaxKm = 2400;
+        // 1.0.1 (IC8TEM 14/12/2026): con MSHV e NBMODES nei modi MS si segue l'HOT di quei programmi: tabella AMS come loro
+        // (13° fino a 1000 km, 11° a 1250, 10° da 1500), lato A = azimut − δ o B = azimut + δ; "" = calcolo di YA-ROT
+        public string ProgramHot = "A";
     }
 
     public static class MsHot
     {
+        /// <summary>Modi meteor scatter in cui MSHV e NBMODES mostrano HOT A e B.</summary>
+        public static bool IsMsMode(string mode) =>
+            mode != null && new[] { "MSK144", "FSK441", "JTMS", "JT6M", "ISCAT", "FSK315", "MSKMS" }.Any(m => mode.Trim().StartsWith(m, StringComparison.OrdinalIgnoreCase));
+
+        /// <summary>Programmi che mostrano HOT A/B (azimut diretto ± δ) nelle righe dei modi MS.</summary>
+        public static bool IsHotProgram(string source) =>
+            source != null && (source.StartsWith("MSHV", StringComparison.OrdinalIgnoreCase) || source.StartsWith("NBMODES", StringComparison.OrdinalIgnoreCase));
+
+        /// <summary>
+        /// 1.0.1: HOT A o B come in MSHV e NBMODES (metodo AMS, J. Richardson, «Some Notes and Equations for Forward Scatter»):
+        /// δ = 13° fino a 1000 km, da 13° a 11° tra 1000 e 1250 km, da 11° a 10° tra 1250 e 1500 km, 10° oltre.
+        /// A = azimut − δ (a sinistra), B = azimut + δ (a destra). Gli angoli sono interi, come in quei programmi.
+        /// </summary>
+        public static (double Az, double Delta) ProgramHot(double az, double km, string side)
+        {
+            double delta = km <= 1000 ? 13 : km <= 1250 ? 13 + (11 - 13.0) * (km - 1000) / 250 : km <= 1500 ? 11 + (10 - 11.0) * (km - 1250) / 250 : 10;
+            double a = side == "B" ? az + delta : az - delta;
+            return ((Math.Round(a) % 360 + 360) % 360, delta);
+        }
+
         // AMS Bulletin No. 203: distanza (km), elevazione (°), scostamento d'azimut (°)
         static readonly (double Km, double El, double Off)[] Ams =
         {

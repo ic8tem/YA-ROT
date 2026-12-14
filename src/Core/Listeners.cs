@@ -19,6 +19,7 @@ namespace YaRot
         public double? Az, El;
         public bool Stop, Park;
         public string Grid = "", Call = "";
+        public string Mode = "";   // 1.0.1: modo del programma FT8 (MSK144, FSK441…), per seguire l'HOT di MSHV e NBMODES
         public double FreqMHz;   // frequenza della radio (dai programmi FT8), 0 = sconosciuta
         public string Rotor = "";   // 0.7.6: nome del rotore (N1MM <rotor>), vuoto = quello scelto in YA-ROT
         public int RotorNumber = -1;   // 0.7.6: numero del rotore (Win-Test/AirScout: 0 = il primo)
@@ -167,7 +168,7 @@ namespace YaRot
 
         // ------------------------------------------------------------ WSJT-X / JTDX / MSHV (QDataStream big-endian)
 
-        string _lastDx = "", _lastGrid = "";
+        string _lastDx = "", _lastGrid = "", _lastMode = "";
         double _lastFreq;
 
         void OnWsjt(byte[] data, IPEndPoint from, UdpClient sock, string name)
@@ -181,7 +182,7 @@ namespace YaRot
             U32(); uint type = U32(); string id = Str();
             if (type != 1) return;   // solo Status
             ulong dial = (ulong)U32() << 32 | U32();
-            Str();                   // modo
+            string mode = Str();     // modo
             string dx = Str().Trim().ToUpperInvariant();
             Str(); Str();            // rapporto, modo TX
             p += 3;                  // TX abilitata, in trasmissione, in decodifica
@@ -189,11 +190,11 @@ namespace YaRot
             Str(); Str();            // DE call, DE grid
             string grid = p < data.Length ? Str().Trim().ToUpperInvariant() : "";
             if (dial > 0 && Math.Abs(dial / 1e6 - _lastFreq) > 0.0005) { _lastFreq = dial / 1e6; Command?.Invoke(new RemoteCommand { Source = string.IsNullOrEmpty(id) ? "WSJT-X" : id, FreqMHz = _lastFreq }); }
-            if (dx == _lastDx && grid == _lastGrid) return;
-            _lastDx = dx; _lastGrid = grid;
+            if (dx == _lastDx && grid == _lastGrid && mode == _lastMode) return;
+            _lastDx = dx; _lastGrid = grid; _lastMode = mode;
             if (dx == "") return;
             Log?.Invoke($"{id}: DX {dx} {grid}");
-            Command?.Invoke(new RemoteCommand { Source = string.IsNullOrEmpty(id) ? "WSJT-X" : id, Call = dx, Grid = grid });
+            Command?.Invoke(new RemoteCommand { Source = string.IsNullOrEmpty(id) ? "WSJT-X" : id, Call = dx, Grid = grid, Mode = mode });
         }
     }
 
@@ -203,7 +204,7 @@ namespace YaRot
     /// </summary>
     public sealed class StatusFileWatcher
     {
-        readonly Dictionary<string, (DateTime t, string dx, string grid)> _seen = new Dictionary<string, (DateTime, string, string)>();
+        readonly Dictionary<string, (DateTime t, string dx, string grid, string mode)> _seen = new Dictionary<string, (DateTime, string, string, string)>();
         readonly Dictionary<string, double> _freq = new Dictionary<string, double>();
         public event Action<RemoteCommand> Command;
 
@@ -237,11 +238,12 @@ namespace YaRot
                         if (!_freq.TryGetValue(f, out double of) || Math.Abs(of - mhz) > 0.0005)
                         { _freq[f] = mhz; Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), FreqMHz = mhz }); }
                     }
+                    string mode = p.Length > 1 ? p[1].Trim() : "";
                     bool first = !_seen.ContainsKey(f);
-                    bool changed = !first && (old.dx != dx || old.grid != grid);
-                    _seen[f] = (t, dx, grid);
+                    bool changed = !first && (old.dx != dx || old.grid != grid || old.mode != mode);
+                    _seen[f] = (t, dx, grid, mode);
                     if (changed && dx != "")
-                        Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), Call = dx, Grid = grid });
+                        Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), Call = dx, Grid = grid, Mode = mode });
                 }
                 catch { }
             }

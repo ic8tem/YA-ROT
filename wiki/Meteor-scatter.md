@@ -22,3 +22,8 @@ La tabella dell'**AMS Bulletin n. 203** (American Meteor Society, Radiometeor Pr
 - **Sempre a destra** o **sempre a sinistra**.
 
 Le due stazioni devono usare **lo stesso lato** del percorso.
+
+
+## Con MSHV e NBMODES: HOT A o HOT B
+
+MSHV e NBMODES mostrano, sulle righe dei modi meteor scatter, due angoli: **HOT A** (azimut diretto − δ, a sinistra) e **HOT B** (azimut diretto + δ, a destra), con δ dalla tabella AMS (13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km). In **Impostazioni › Rotore › Meteor scatter › Con MSHV e NBMODES** scegli quale seguire: quando uno di questi programmi è in MSK144, FSK441, JTMS, JT6M o ISCAT e scegli una stazione, YA-ROT gira l'antenna sull'HOT scelto, con lo stesso calcolo, e scrive nel registro l'HOT, δ e l'azimut diretto. Con «Calcolo di YA-ROT» vale invece l'HOT geometrico o AMS impostato più sopra. Negli altri modi (FT8, Q65…) l'antenna va sulla direzione diretta.

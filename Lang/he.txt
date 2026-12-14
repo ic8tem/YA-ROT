@@ -677,3 +677,9 @@ Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 gir
 Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	הערך בתפריט הבקר (0 = אין); בדרך כלל YA-ROT קורא אותו לבד. עם עוצר בצפון החפיפה בצפון, עם עוצר בדרום («דרך הצפון») בדרום. הבקר קורא 0…359 ובוחר את הסיבוב; YA-ROT עוקב ומציג OVERLAP
 Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	עם עוצר בצפון מ-283° ל-87° עוברים דרך הדרום והחפיפה בצפון; עם עוצר בדרום («דרך הצפון») עוברים דרך הצפון והחפיפה בדרום. חשוב לגזרות אסורות, לדרך שנבחרה ולחיווי OVERLAP. ב-Prosistel‏ YA-ROT קורא זאת מהבקר
 Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	חפיפה (°): Prosistel כמו בבקר; Yaesu ‏90 או 0
+HOT A (azimut − δ)	HOT A (אזימוט − δ)
+HOT B (azimut + δ)	HOT B (אזימוט + δ)
+Calcolo di YA-ROT (impostazioni qui sopra)	חישוב של YA-ROT (ההגדרות למעלה)
+Con MSHV e NBMODES	עם MSHV ו-NBMODES
+Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	באופני meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) האנטנה מכוונת ל-HOT שנבחר, מחושב כמו ב-MSHV וב-NBMODES: טבלת AMS,‏ 13° עד 1000 ק"מ, 11° ב-1250 ק"מ, 10° מ-1500 ק"מ; A = משמאל לנתיב הישיר, B = מימין. פועל גם כש-meteor scatter כבוי למעלה
+diretto	ישיר

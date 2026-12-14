@@ -479,6 +479,8 @@ namespace YaRot
             string[] sides = { "Automatico (ora e direzione del percorso)", "Sempre a destra", "Sempre a sinistra" };
             var side = U.Combo(sides, m.Side == "destra" ? sides[1] : m.Side == "sinistra" ? sides[2] : sides[0], 320); side.ItemTemplate = U.TrTemplate;
             var km = Text(N(m.SideKm), 60);
+            string[] progHot = { "HOT A (azimut − δ)", "HOT B (azimut + δ)", "Calcolo di YA-ROT (impostazioni qui sopra)" };
+            var pHot = U.Combo(progHot, m.ProgramHot == "A" ? progHot[0] : m.ProgramHot == "B" ? progHot[1] : progHot[2], 320); pHot.ItemTemplate = U.TrTemplate;
             var hKm = Text(N(m.HeightKm), 60);
             var collm = U.Check("Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS", m.HeightFromCollm);
             var hLbl = U.Lbl(CollmHeight.ModeKm.HasValue ? CollmHeight.Status : "", 11, false, Pal.Muted);
@@ -491,6 +493,7 @@ namespace YaRot
             {
                 m.Mode = mode.SelectedIndex == 1 ? "geometrico" : mode.SelectedIndex == 2 ? "AMS" : "";
                 m.Side = side.SelectedIndex == 1 ? "destra" : side.SelectedIndex == 2 ? "sinistra" : "auto";
+                m.ProgramHot = pHot.SelectedIndex == 0 ? "A" : pHot.SelectedIndex == 1 ? "B" : "";
                 m.SideKm = Math.Clamp(D(km, 150), 10, 300);
                 m.HeightKm = Math.Clamp(D(hKm, 90), 70, 120); m.HeightFromCollm = collm.IsChecked == true;
                 m.MinKm = Math.Clamp(D(min, 300), 0, 3000); m.MaxKm = Math.Clamp(D(max, 2400), m.MinKm + 100, 4000);
@@ -498,6 +501,7 @@ namespace YaRot
             return U.Card("Meteor scatter",
                 U.Field("Il rotore lavora in meteor scatter?", mode, "Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato"),
                 U.Field("Lato del punto caldo", side, "Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24"),
+                U.Field("Con MSHV e NBMODES", pHot, "Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra"),
                 kmRow, hRow, hLbl,
                 U.Field("Solo tra (km)", U.Row(min, U.Lbl("e", 12), max)));
         }

@@ -229,6 +229,9 @@ namespace YaRot
                                 var r = MsHot.Adjust(ms, 0, dk, 41, 15, new DateTime(2026, 12, 14, hh, 0, 0, DateTimeKind.Utc));
                                 File.AppendAllText(f, $"MS {mode} {hh:00} UTC {dk} km verso 0°: {(r.HasValue ? $"{r.Value.Az:0.0}° el {r.Value.El:0.0}° ({r.Value.Note})" : "-")}\n");
                             }
+                    // 1.0.1: HOT A/B come MSHV e NBMODES (stesso calcolo: diretto 45°, 800/1200/2000 km)
+                    foreach (var dk in new[] { 800.0, 1200, 2000 })
+                        File.AppendAllText(f, $"HOT programma {dk} km verso 45°: A {MsHot.ProgramHot(45, dk, "A").Az:0}° B {MsHot.ProgramHot(45, dk, "B").Az:0}° · MS {MsHot.IsMsMode("MSK144")} {MsHot.IsMsMode("FT8")} · {MsHot.IsHotProgram("MSHV")} {MsHot.IsHotProgram("NBMODES-IC8TEM")} {MsHot.IsHotProgram("WSJT-X")}\n");
                     Rot.Stop();
                     await Task.Delay(2500);
                     File.AppendAllText(f, $"dopo STOP: {Rot.FollowersText}\n");
@@ -1622,6 +1625,16 @@ namespace YaRot
                 SetPoint(p, az, km, c.Call, grid);
                 lblRemote.Text += $" → {az:0.0}° {km:0.0} km";
                 bool follow = c.Source == "PstRotator" || S.Udp.FollowStatusFiles;   // QRA da PstRotator-UDP: si gira sempre
+                // 1.0.1: MSHV e NBMODES nei modi MS: si segue l'HOT A o B scelto, calcolato come in quei programmi
+                if (S.Ms.ProgramHot is "A" or "B" && MsHot.IsHotProgram(c.Source) && MsHot.IsMsMode(c.Mode))
+                {
+                    var h = MsHot.ProgramHot(az, km, S.Ms.ProgramHot);
+                    Map.MsAz = h.Az;
+                    lblRemote.Text += $" · HOT {S.Ms.ProgramHot} {h.Az:0}°";
+                    if (S.Udp.AcceptRemote && follow && Rot.Connected)
+                        GoTarget(h.Az, null, $"{c.Source} {Map.DxLabel} · HOT {S.Ms.ProgramHot} {h.Az:0}° (δ {h.Delta:0.#}°, {L.T("diretto")} {az:0}°)");
+                    return;
+                }
                 if (S.Udp.AcceptRemote && follow && Rot.Connected) GoStation(az, km, c.Source + " " + Map.DxLabel);
                 return;
             }
