@@ -135,16 +135,16 @@ namespace YaRot
             if (v.Length != 15) throw new ArgumentException("servono 15 valori");
             var r = Fields(Tx(IdAz, "W", 2000));
             if (r.Length < 3 || r[1].Trim() != "W") throw new IOException("risposta W non valida");
-            if (r[2].Trim() == "B") throw new IOException(L.T("il controllore sta girando: parametri non scritti"));
+            if (r[2].Trim() == "B") throw new IOException(YaRot.L.T("il controllore sta girando: parametri non scritti"));
             if (r[2].Trim() != "R") throw new IOException("W: " + string.Join(",", r));
             for (int i = 0; i < 15; i++)
             {
                 var n = L.ReadUntil((byte)'N', 1500);
-                if (n == null || !n.Contains((byte)'N')) throw new IOException(L.F("il controllore non ha chiesto il parametro {0}", i + 1));
+                if (n == null || !n.Contains((byte)'N')) throw new IOException(YaRot.L.F("il controllore non ha chiesto il parametro {0}", i + 1));
                 L.Write(v[i].ToString(CultureInfo.InvariantCulture) + "\r");
             }
             var end = L.ReadUntil(CR, 2000);
-            if (end != null && end.Contains((byte)'T')) throw new IOException(L.T("il controllore ha annullato la scrittura (tempo scaduto)"));
+            if (end != null && end.Contains((byte)'T')) throw new IOException(YaRot.L.T("il controllore ha annullato la scrittura (tempo scaduto)"));
             Trace?.Invoke("parametri scritti nella EEPROM del controllore");
             ReadParameters();
         }
