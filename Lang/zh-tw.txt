@@ -670,3 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	每個
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	額外路徑，每行一個（如含 mshv_status.txt 的 MSHV 資料夾）
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	新版本將在下次啟動 YA-ROT 時生效。
 non ancora controllato	尚未檢查
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 共 450°（G-800DXA, G-1000DXC, G-2800DXC…）
+Nessuno · 360° (G-450C)	無 · 360°（G-450C）
+Yaesu: overlap	Yaesu：重疊
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	根據 Yaesu 手冊，G-800DXA、G-1000DXC 和 G-2800DXC 可轉 450°，即越過止點 90° 的重疊；G-450C 轉 360°，無重疊
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	控制器選單中設定的值（0 = 無）；YA-ROT 通常會自行讀取。止點在北時重疊區在北，止點在南（「經北轉動」）時重疊區在南。控制器讀 0…359 並自行選擇圈；YA-ROT 追蹤並顯示 OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	止點在北時，從 283° 到 87° 經南轉動，重疊區在北；止點在南（「經北轉動」）時經北轉動，重疊區在南。影響禁區、所選路徑和 OVERLAP 指示。Prosistel 由 YA-ROT 從控制器讀取
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	重疊（°）：Prosistel 同控制器；Yaesu 90 或 0（G-450C）

@@ -670,3 +670,10 @@ Tema notte	ナイトテーマ
 park	パーク
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	新しいバージョンは次回 YA-ROT 起動時に有効になります。
 non ancora controllato	未確認
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 合計 450°（G-800DXA, G-1000DXC, G-2800DXC…）
+Nessuno · 360° (G-450C)	なし · 360°（G-450C）
+Yaesu: overlap	Yaesu：オーバーラップ
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Yaesu のマニュアルによると G-800DXA、G-1000DXC、G-2800DXC は 450° 回転、つまりストッパーを越えて 90° のオーバーラップ。G-450C は 360° でオーバーラップなし
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	コントローラーのメニューで設定した値（0 = なし）。通常は YA-ROT が自動で読み取ります。ストッパーが北ならオーバーラップは北、南（「北通過」）なら南。コントローラーは 0〜359 を読み自分で周回を選びます。YA-ROT は周回を追って OVERLAP を表示
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	ストッパーが北なら 283° から 87° へは南を通り、オーバーラップは北。ストッパーが南（「北通過」）なら北を通り、オーバーラップは南。禁止セクター、経路の選択、OVERLAP 表示に影響します。Prosistel は YA-ROT がコントローラーから読み取ります
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	オーバーラップ（°）：Prosistel はコントローラーどおり、Yaesu は 90 か 0（G-450C）

@@ -37,9 +37,20 @@ Il programma ti dice il motivo:
 - **Correzione azimut**: si somma all'azimut letto. Serve se il nord del rotore non coincide con il nord vero.
 - **Scarto per inseguire**: in inseguimento il rotore si muove solo quando lo scarto supera questo valore. Così non si consuma il motore.
 
-## Prosistel con overlap
+## Overlap: dove sta e quanto vale
 
-I controllori Prosistel leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. In Impostazioni › Rotore scrivi l'overlap impostato nel menu del controllore: YA-ROT segue il passaggio per lo 0, mostra l'escursione vera (per esempio 0…450°) e il riquadro OVERLAP. Con 0 la striscia ricorda di impostarlo.
+L'overlap è la parte di giro oltre i 360°: il rotore può arrivare a una stessa direzione in due modi. **Sta sempre dalla parte del fine corsa**: con il fine corsa a Nord l'overlap è a Nord, con il fine corsa a Sud («nord passante») è a Sud. YA-ROT lo usa per scegliere il giro più corto e mostra il riquadro **OVERLAP** quando il rotore è nella zona doppia.
+
+| Rotore | Escursione | Overlap | Fonte |
+|---|---|---|---|
+| Yaesu G-800DXA, G-1000DXC, G-2800DXC | 450° | 90°, dalla parte del fine corsa (Nord o Sud, si sceglie in installazione) | manuale Yaesu G-1000DXC/G-2800DXC |
+| Yaesu G-450C | 360° | nessuno | |
+| Hy-Gain HAM-IV, T2X | 360° | nessuno (di serie fine corsa a Sud, scala centrata a Nord) | manuale HAM-IV |
+| Prosistel | fino a 500° | quello impostato nel controllore (LOWLIM…HILIM), dalla parte del fine corsa: nord-stop → a Nord, sud-stop → a Sud | documento CBOX, manuale ARCO |
+
+**Yaesu (GS-232A/B).** In Impostazioni › Rotore scegli «Yaesu: overlap»: 90° (450° in tutto) per G-800DXA, G-1000DXC, G-2800DXC; nessuno (360°) per il G-450C.
+
+**Prosistel.** I controllori leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. Al collegamento YA-ROT legge dal controllore l'escursione (LOWLIM…HILIM) e il modo nord-stop/sud-stop e si regola da solo: con il **sud-stop** il giro va da Sud a Sud passando per il Nord (180…540°) e l'overlap continua oltre il Sud (540…540 + overlap); con il **nord-stop** il giro va da 0 a 360° e l'overlap è oltre il Nord. Se nelle impostazioni c'è il lato sbagliato, YA-ROT lo corregge e lo scrive nel registro.
 
 ## Più rotori insieme
 Dalla 1.0, in **Impostazioni › Rotore › Altri rotori, mossi insieme al principale**, si aggiungono fino a **3 rotori in più**, ognuno sulla sua porta (seriale o rotctld) con protocollo, velocità, overlap Prosistel e correzione d'azimut propri.

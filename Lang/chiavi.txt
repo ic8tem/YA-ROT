@@ -390,9 +390,7 @@ Nazione
 L'elenco delle città (Natural Earth) si scarica al primo uso.
 Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.
 Prosistel: overlap del controllore (°)
-Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP
 Fine corsa
-Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta
 PstRotator (UDP)
 Server rotctld (Hamlib)
 Accetta anche dagli altri PC della rete
@@ -656,3 +654,10 @@ Sempre a sinistra
 Parametri Prosistel
 Rosa grande
 Tema notte
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)
+Yaesu: overlap
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)

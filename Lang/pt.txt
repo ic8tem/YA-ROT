@@ -670,3 +670,10 @@ Tema notte	Tema noite
 park	estacionar
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	A nova versão entra em funcionamento no próximo arranque do YA-ROT.
 non ancora controllato	ainda não verificado
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 450° no total (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	Nenhum · 360° (G-450C)
+Yaesu: overlap	Yaesu: sobreposição
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Segundo os manuais Yaesu: G-800DXA, G-1000DXC e G-2800DXC rodam 450°, ou seja 90° de sobreposição além do batente; o G-450C roda 360° sem sobreposição
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	O valor definido no menu do controlador (0 = nenhum); normalmente o YA-ROT lê-o sozinho do controlador. Com o batente a Norte a sobreposição fica a Norte, com o batente a Sul («passagem pelo Norte») fica a Sul. O controlador lê 0…359 e escolhe a volta; o YA-ROT segue a volta e mostra OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Com o batente a Norte, de 283° a 87° passa-se pelo Sul e a sobreposição fica a Norte; com o batente a Sul («passagem pelo Norte») passa-se pelo Norte e a sobreposição fica a Sul. Conta para os setores proibidos, o caminho escolhido e a indicação OVERLAP. Nos Prosistel o YA-ROT lê-o do controlador
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Sobreposição (°): Prosistel como no controlador; Yaesu 90 ou 0 (G-450C)

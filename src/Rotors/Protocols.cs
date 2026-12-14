@@ -71,8 +71,10 @@ namespace YaRot
         const byte STX = 0x02, CR = 0x0D;
         public ProsistelRotor(RotorSettings s) : base(s) { }
         public override string Name => "Prosistel";
-        // con l'overlap del controllore l'escursione va da 0 a 360 + overlap (YA-ROT segue il giro dalle letture successive)
-        public override (double, double, double, double) Range => (0, 360 + Math.Max(0, S.ProsistelOverlap), 0, 90);
+        // con l'overlap del controllore l'escursione va da 0 a 360 + overlap (YA-ROT segue il giro dalle letture successive);
+        // 1.0.1: sud-stop («nord passante»): il giro parte dal fine corsa a Sud, 180…540 passando per il Nord, e l'overlap
+        // sta di nuovo a Sud, 540…540 + overlap (IC8TEM 14/12/2026)
+        public override (double, double, double, double) Range => S.NorthPassing ? (180, 540 + Math.Max(0, S.ProsistelOverlap), 0, 90) : (0, 360 + Math.Max(0, S.ProsistelOverlap), 0, 90);
         char IdAz => string.IsNullOrEmpty(S.ProsistelIdAz) ? 'A' : char.ToUpperInvariant(S.ProsistelIdAz[0]);
         char IdEl => string.IsNullOrEmpty(S.ProsistelIdEl) ? 'B' : char.ToUpperInvariant(S.ProsistelIdEl[0]);
         double Mult => S.ProsistelMult <= 0 ? 1 : S.ProsistelMult;
@@ -214,7 +216,8 @@ namespace YaRot
         static readonly Regex Num = new Regex(@"(?:AZ\s*=|EL\s*=|\+)\s*(-?\d+(?:\.\d+)?)", RegexOptions.Compiled | RegexOptions.IgnoreCase);
         public Gs232Rotor(RotorSettings s, bool b) : base(s) { _b = b; }
         public override string Name => _b ? "Yaesu GS-232B" : "Yaesu GS-232A";
-        public override (double, double, double, double) Range => (0, 450, 0, 180);
+        // 1.0.1: overlap dopo il Nord dalle impostazioni (di solito 90°, al massimo 90°); 0 = rotore da 360° come il G-450C
+        public override (double, double, double, double) Range => (0, 360 + Math.Clamp(S.YaesuOverlap, 0, 90), 0, 180);
 
         public override RotorPos? Read()
         {

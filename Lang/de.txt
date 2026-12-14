@@ -671,3 +671,10 @@ Parametri Prosistel	Prosistel-Parameter
 Rosa grande	Große Rose
 Tema notte	Nachtthema
 park	Parken
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 450° gesamt (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	Keiner · 360° (G-450C)
+Yaesu: overlap	Yaesu: Überlappung
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Laut Yaesu-Handbüchern drehen G-800DXA, G-1000DXC und G-2800DXC 450°, also 90° Überlappung über den Anschlag; der G-450C dreht 360° ohne Überlappung
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	Der im Menü des Steuergeräts eingestellte Wert (0 = keiner); meist liest YA-ROT ihn selbst aus. Mit Anschlag im Norden liegt die Überlappung im Norden, mit Anschlag im Süden («Nord durchlaufend») im Süden. Das Steuergerät liest 0…359 und wählt die Runde selbst; YA-ROT verfolgt die Runde und zeigt OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Mit Anschlag im Norden dreht man von 283° nach 87° über Süden und die Überlappung liegt im Norden; mit Anschlag im Süden («Nord durchlaufend») über Norden und die Überlappung liegt im Süden. Wichtig für Sperrsektoren, den gewählten Weg und die OVERLAP-Anzeige. Bei Prosistel liest YA-ROT es aus dem Steuergerät
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Überlappung (°): Prosistel wie im Steuergerät; Yaesu 90 oder 0 (G-450C)

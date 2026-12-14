@@ -41,6 +41,8 @@ namespace YaRot
         public string ProsistelIdAz = "A", ProsistelIdEl = "B";
         public double ProsistelMult = 1;    // 1 modelli D, 10 Combi-Track
         public int ProsistelStop = 977;    // 0.7.6: G977 arresto dolce, G999 immediato (documento ufficiale CBOX); 997 non è previsto
+        // 1.0.1 (IC8TEM 14/12/2026): Yaesu GS-232: overlap dopo il Nord, di solito 90° (G-1000DXC, G-2800DXC: 450°); 0 = rotore da 360° (G-450C)
+        public int YaesuOverlap = 90;
         public int ProsistelOverlap = 0;     // 0.7.0: overlap impostato nel controllore Prosistel (°); il controllore legge e accetta 0…359 e sceglie lui il giro
         // rotctld (Hamlib in rete)
         public string Host = "127.0.0.1";

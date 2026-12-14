@@ -670,3 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	jeden 
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	ďalšie cesty, jedna na riadok (napr. priečinok MSHV s mshv_status.txt)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Nová verzia začne platiť pri ďalšom spustení YA-ROT.
 non ancora controllato	ešte neskontrolované
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · spolu 450° (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	Žiadny · 360° (G-450C)
+Yaesu: overlap	Yaesu: presah
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Podľa manuálov Yaesu sa G-800DXA, G-1000DXC a G-2800DXC otáčajú o 450°, teda 90° presahu za doraz; G-450C sa otáča o 360° bez presahu
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	Hodnota nastavená v menu riadiacej jednotky (0 = žiadny); zvyčajne ju YA-ROT prečíta sám. S dorazom na severe je presah na severe, s dorazom na juhu («cez sever») na juhu. Jednotka číta 0…359 a otáčku volí sama; YA-ROT otáčku sleduje a ukazuje OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	S dorazom na severe sa z 283° na 87° točí cez juh a presah je na severe; s dorazom na juhu («cez sever») cez sever a presah je na juhu. Platí pre zakázané sektory, zvolenú cestu a ukazovateľ OVERLAP. Pri Prosistel to YA-ROT číta z jednotky
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Presah (°): Prosistel ako v jednotke; Yaesu 90 alebo 0 (G-450C)

@@ -670,3 +670,10 @@ Tema notte	Ночная тема
 park	парковка
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Новая версия заработает при следующем запуске YA-ROT.
 non ancora controllato	ещё не проверено
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · всего 450° (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	Нет · 360° (G-450C)
+Yaesu: overlap	Yaesu: перекрытие
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	По руководствам Yaesu, G-800DXA, G-1000DXC и G-2800DXC поворачиваются на 450°, то есть 90° перекрытия за упор; G-450C — на 360° без перекрытия
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	Значение из меню контроллера (0 = нет); обычно YA-ROT читает его сам. С упором на севере перекрытие на севере, с упором на юге («через север») — на юге. Контроллер читает 0…359 и сам выбирает оборот; YA-ROT следит за оборотом и показывает OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	С упором на севере с 283° на 87° поворот идёт через юг и перекрытие на севере; с упором на юге («через север») — через север, и перекрытие на юге. Важно для запретных секторов, выбранного пути и индикации OVERLAP. У Prosistel YA-ROT читает это из контроллера
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Перекрытие (°): Prosistel как в контроллере; Yaesu 90 или 0 (G-450C)

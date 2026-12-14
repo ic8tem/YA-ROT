@@ -670,3 +670,10 @@ Tema notte	夜间主题
 park	停放
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	新版本将在下次启动 YA-ROT 时生效。
 non ancora controllato	尚未检查
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 共 450°（G-800DXA, G-1000DXC, G-2800DXC…）
+Nessuno · 360° (G-450C)	无 · 360°（G-450C）
+Yaesu: overlap	Yaesu：重叠
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	根据 Yaesu 手册，G-800DXA、G-1000DXC 和 G-2800DXC 可转 450°，即越过止点 90° 的重叠；G-450C 转 360°，无重叠
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	控制器菜单中设置的值（0 = 无）；YA-ROT 通常会自行读取。止点在北时重叠区在北，止点在南（“经北转动”）时重叠区在南。控制器读 0…359 并自行选择圈；YA-ROT 跟踪并显示 OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	止点在北时，从 283° 到 87° 经南转动，重叠区在北；止点在南（“经北转动”）时经北转动，重叠区在南。影响禁区、所选路径和 OVERLAP 指示。Prosistel 由 YA-ROT 从控制器读取
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	重叠（°）：Prosistel 同控制器；Yaesu 90 或 0（G-450C）

@@ -670,3 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	سطر
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	مسارات إضافية، واحد في كل سطر (مثل مجلد MSHV مع mshv_status.txt)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	يعمل الإصدار الجديد عند التشغيل التالي لـ YA-ROT.
 non ancora controllato	لم يُفحص بعد
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · ‏450° إجمالًا (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	بلا · ‏360° (G-450C)
+Yaesu: overlap	Yaesu: التداخل
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	حسب أدلة Yaesu تدور G-800DXA وG-1000DXC وG-2800DXC بمقدار 450°، أي 90° تداخل بعد المصدّ؛ ويدور G-450C بمقدار 360° بلا تداخل
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	القيمة المضبوطة في قائمة وحدة التحكم (0 = بلا)؛ يقرؤها YA-ROT عادة بنفسه. مع المصدّ في الشمال يكون التداخل في الشمال، ومع المصدّ في الجنوب («عبر الشمال») يكون في الجنوب. تقرأ وحدة التحكم 0…359 وتختار الدورة؛ يتابعها YA-ROT ويعرض OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	مع المصدّ في الشمال يدور من 283° إلى 87° عبر الجنوب ويكون التداخل في الشمال؛ ومع المصدّ في الجنوب («عبر الشمال») يدور عبر الشمال ويكون التداخل في الجنوب. يهم للقطاعات المحظورة والمسار المختار ومؤشر OVERLAP. في Prosistel يقرؤه YA-ROT من وحدة التحكم
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	التداخل (°): Prosistel كما في وحدة التحكم؛ Yaesu ‏90 أو 0 (G-450C)

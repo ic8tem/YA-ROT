@@ -671,3 +671,10 @@ Sempre a sinistra	Always to the left
 Parametri Prosistel	Prosistel parameters
 Rosa grande	Big compass
 Tema notte	Night theme
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 450° total (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	None · 360° (G-450C)
+Yaesu: overlap	Yaesu: overlap
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	From the Yaesu manuals: G-800DXA, G-1000DXC and G-2800DXC turn 450°, i.e. 90° of overlap past the stop; the G-450C turns 360° with no overlap
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	The value set in the controller menu (0 = none); YA-ROT usually reads it from the controller by itself. With the stop at North the overlap is at North, with the stop at South («north passing») it is at South. The controller reads 0…359 and picks the turn itself; YA-ROT follows the turn and shows OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	With the stop at North, from 283° to 87° the antenna turns through South and any overlap is at North; with the stop at South («north passing») it turns through North and the overlap is at South. It matters for forbidden sectors, the path chosen and the OVERLAP indication. For Prosistel YA-ROT reads it from the controller
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Overlap (°): Prosistel as in the controller; Yaesu 90 or 0 (G-450C)

@@ -671,3 +671,10 @@ Parametri Prosistel	Parámetros Prosistel
 Rosa grande	Rosa grande
 Tema notte	Tema noche
 park	aparcar
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · 450° en total (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	Ninguno · 360° (G-450C)
+Yaesu: overlap	Yaesu: solapamiento
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Según los manuales Yaesu: G-800DXA, G-1000DXC y G-2800DXC giran 450°, es decir 90° de solapamiento más allá del tope; el G-450C gira 360° sin solapamiento
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	El valor fijado en el menú del controlador (0 = ninguno); normalmente YA-ROT lo lee solo del controlador. Con el tope al Norte el solapamiento está al Norte, con el tope al Sur («paso por el Norte») está al Sur. El controlador lee 0…359 y elige la vuelta; YA-ROT sigue la vuelta y muestra OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Con el tope al Norte, de 283° a 87° se pasa por el Sur y el solapamiento está al Norte; con el tope al Sur («paso por el Norte») se pasa por el Norte y el solapamiento está al Sur. Cuenta para los sectores prohibidos, el camino elegido y la indicación OVERLAP. En los Prosistel YA-ROT lo lee del controlador
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Solapamiento (°): Prosistel como en el controlador; Yaesu 90 o 0 (G-450C)

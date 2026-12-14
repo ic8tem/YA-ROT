@@ -43,7 +43,7 @@ namespace YaRot
         // protocollo, la sua escursione e il suo offset. Ogni comando (punta, STOP, collega/scollega) va a tutti insieme.
 
         readonly RotorSettings _own;
-        RotorSettings RS => _own ?? _s.Rotor;
+        public RotorSettings RS => _own ?? _s.Rotor;
         public string Label { get; private set; } = "";
         public string Color { get; private set; } = "";
         public int Index { get; private set; }
@@ -129,7 +129,11 @@ namespace YaRot
             get
             {
                 double? r = RotorAz ?? (CanRead ? null : CommandedRotorAz);
-                return r.HasValue && (r.Value > 360.5 || r.Value < -0.5);
+                if (!r.HasValue) return false;
+                var (min, max, _, _) = Range;
+                if (max - min <= 360.5) return false;                  // un giro solo: niente overlap
+                double start = RS.NorthPassing ? 180 : 0;             // 1.0.1: «nord passante» = giro da Sud a Sud, overlap a Sud
+                return r.Value > start + 360.5 || r.Value < start - 0.5;
             }
         }
 
@@ -141,10 +145,13 @@ namespace YaRot
         {
             int ov = RS.ProsistelOverlap;
             if (!RS.Type.StartsWith("Prosistel") || ov <= 0 || raw < 0 || raw > 360.5) return raw;
-            if (!RotorAz.HasValue) return raw;
+            // 1.0.1: sud-stop («nord passante»): il primo giro va da 180 a 540 passando per il Nord; l'overlap è 540…540+ov, a Sud
+            double start = RS.NorthPassing ? 180 : 0;
+            double first = raw < start ? raw + 360 : raw;
+            if (!RotorAz.HasValue) return first;
             double prev = RotorAz.Value, d = ((raw - Geo.Norm360(prev)) % 360 + 540) % 360 - 180;   // passo più breve
             double u = prev + d;
-            if (u < -0.5 || u > 360 + ov + 2) u = raw;   // fuori escursione: la lettura del controllore ha ragione
+            if (u < start - 0.5 || u > start + 360 + ov + 2) u = first;   // fuori escursione: la lettura del controllore ha ragione
             return u;
         }
 
@@ -171,7 +178,8 @@ namespace YaRot
             }
             if (!RS.UseOverlap)
             {
-                var plain = cand.Where(c => c >= 0 && c < 360).ToList();
+                double st0 = RS.NorthPassing ? 180 : 0;
+                var plain = cand.Where(c => c >= st0 && c < st0 + 360).ToList();
                 if (plain.Count > 0) cand = plain;
             }
             // rotore «nord passante» (fine corsa a Sud) con escursione di un giro: il percorso va da 180° a 540° passando per il Nord;
@@ -237,8 +245,12 @@ namespace YaRot
                         if (RS.ProsistelOverlap == 0) RS.ProsistelOverlap = ov;
                     }
                     // sud-stop Prosistel = fine corsa a Sud = «nord passante» in YA-ROT (conta solo con escursione di un giro)
-                    if (pr.DetectedNorthStop is bool ns && ns == RS.NorthPassing && RS.ProsistelOverlap <= 0)
-                        Trace?.Invoke(ns ? "attenzione: il controllore è in nord-stop (fine corsa a Nord), nelle impostazioni c'è «nord passante»" : "attenzione: il controllore è in sud-stop (fine corsa a Sud): nelle impostazioni scegli «Nord passante»");
+                    // 1.0.1: conta anche con l'overlap (sud-stop = overlap a Sud): vale quello che dice il controllore
+                    if (pr.DetectedNorthStop is bool ns && ns == RS.NorthPassing)
+                    {
+                        RS.NorthPassing = !ns; RotorAz = null;
+                        Trace?.Invoke(ns ? "il controllore è in nord-stop (fine corsa a Nord, overlap a Nord): impostato «Sud passante»" : "il controllore è in sud-stop (fine corsa a Sud, overlap a Sud): impostato «Nord passante»");
+                    }
                 }
                 Changed?.Invoke();
             }

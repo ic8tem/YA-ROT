@@ -670,3 +670,10 @@ una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	viena 
 percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	papildu ceļi, pa vienam rindā (piem. MSHV mape ar mshv_status.txt)
 La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Jaunā versija stāsies spēkā nākamajā YA-ROT palaišanā.
 non ancora controllato	vēl nav pārbaudīts
+90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)	90° · kopā 450° (G-800DXA, G-1000DXC, G-2800DXC…)
+Nessuno · 360° (G-450C)	Nav · 360° (G-450C)
+Yaesu: overlap	Yaesu: pārklāšanās
+Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap	Pēc Yaesu rokasgrāmatām G-800DXA, G-1000DXC un G-2800DXC griežas 450°, t.i., 90° pārklāšanās aiz atdures; G-450C griežas 360° bez pārklāšanās
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	Kontrollera izvēlnē iestatītā vērtība (0 = nav); parasti YA-ROT to nolasa pats. Ar atduri ziemeļos pārklāšanās ir ziemeļos, ar atduri dienvidos («caur ziemeļiem») dienvidos. Kontrolleris lasa 0…359 un pats izvēlas apgriezienu; YA-ROT to seko un rāda OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	Ar atduri ziemeļos no 283° uz 87° griežas caur dienvidiem un pārklāšanās ir ziemeļos; ar atduri dienvidos («caur ziemeļiem») caur ziemeļiem un pārklāšanās ir dienvidos. Svarīgi aizliegtajiem sektoriem, izvēlētajam ceļam un OVERLAP norādei. Prosistel gadījumā YA-ROT to nolasa no kontrollera
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)	Pārklāšanās (°): Prosistel kā kontrollerī; Yaesu 90 vai 0 (G-450C)

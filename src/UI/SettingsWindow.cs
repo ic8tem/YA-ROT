@@ -371,6 +371,10 @@ namespace YaRot
             var mult = U.Combo(new[] { "1", "10" }, N(r.ProsistelMult), 70);
             var stop = U.Combo(new[] { "977", "999" }, r.ProsistelStop == 999 ? "999" : "977", 90);
             var pOv = Text(r.ProsistelOverlap.ToString(), 60);
+            // 1.0.1: Yaesu GS-232: overlap dopo il Nord dai manuali (G-800/G-1000/G-2800 DXA/DXC: 90°, 450° in tutto; G-450C: nessuno)
+            string[] yOv = { "90° · 450° in tutto (G-800DXA, G-1000DXC, G-2800DXC…)", "Nessuno · 360° (G-450C)" };
+            var yOvC = U.Combo(yOv, r.YaesuOverlap > 0 ? yOv[0] : yOv[1], 360); yOvC.ItemTemplate = U.TrTemplate;
+            var yae = U.Field("Yaesu: overlap", yOvC, "Dai manuali Yaesu: G-800DXA, G-1000DXC e G-2800DXC girano 450°, cioè 90° di overlap oltre il fine corsa; il G-450C gira 360° senza overlap");
             var host = Text(r.Host, 160); var tcp = Text(r.TcpPort.ToString(), 70);
             var poll = Text(r.PollMs.ToString(), 70);
             var off = Text(N(r.AzOffset), 70);
@@ -379,7 +383,7 @@ namespace YaRot
             var pros = new StackPanel { Spacing = 4 };
             pros.Children.Add(U.Field("Prosistel: ID azimut / elev.", U.Row(idAz, idEl), "A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)"));
             pros.Children.Add(U.Field("Prosistel: moltiplicatore", mult, "1 per i modelli D, 10 per il Combi-Track (decimi di grado)"));
-            pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", U.Row(pOv, U.Lbl("oltre 360 = escursione totale (500 → 140)", 11, false, Pal.Muted)), "Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP"));
+            pros.Children.Add(U.Field("Prosistel: overlap del controllore (°)", U.Row(pOv, U.Lbl("oltre 360 = escursione totale (500 → 140)", 11, false, Pal.Muted)), "Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP"));
             pros.Children.Add(U.Row(U.Pill("Parametri del controllore…", () => { var m = MainWindow.Current; if (m != null) ProsistelWindow.Open(m); }, false, null, "Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)")));
             pros.Children.Add(U.Field("Prosistel: valore di STOP", stop, "Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999"));
             // 0.7.6: libreria Hamlib, tutti i modelli
@@ -419,7 +423,7 @@ namespace YaRot
             {
                 string t = type.SelectedItem as string ?? "";
                 bool rc = t.StartsWith("rotctld"), tcpM = !rc && link.SelectedIndex == 1;
-                pros.IsVisible = t == "Prosistel"; net.IsVisible = rc || tcpM; ser.IsVisible = !rc && !tcpM; linkRow.IsVisible = !rc;
+                pros.IsVisible = t == "Prosistel"; yae.IsVisible = t.StartsWith("GS-232"); net.IsVisible = rc || tcpM; ser.IsVisible = !rc && !tcpM; linkRow.IsVisible = !rc;
                 ham.IsVisible = t.StartsWith("Hamlib");
             }
             type.SelectionChanged += (_, _) =>
@@ -431,8 +435,8 @@ namespace YaRot
             link.SelectionChanged += (_, _) => Vis();
             Vis();
             sp.Children.Add(U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"));
-            sp.Children.Add(U.Field("Fine corsa", stopSide, "Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta"));
-            sp.Children.Add(ham); sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros);
+            sp.Children.Add(U.Field("Fine corsa", stopSide, "Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore"));
+            sp.Children.Add(ham); sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros); sp.Children.Add(yae);
             sp.Children.Add(el); sp.Children.Add(autoSp);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
             sp.Children.Add(U.Field("Correzione azimut (°)", off, "Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)"));
@@ -448,6 +452,7 @@ namespace YaRot
                 r.Dtr = dtr.IsChecked == true; r.Rts = rts.IsChecked == true; r.HasElevation = el.IsChecked == true;
                 r.ProsistelIdAz = (idAz.Text ?? "A").Trim().ToUpperInvariant(); r.ProsistelIdEl = (idEl.Text ?? "B").Trim().ToUpperInvariant();
                 r.ProsistelMult = U.Num(mult.SelectedItem as string) ?? 1; r.ProsistelStop = int.TryParse(stop.SelectedItem as string, out int st) ? st : 977;
+                r.YaesuOverlap = yOvC.SelectedIndex == 1 ? 0 : 90;
                 r.ProsistelOverlap = int.TryParse(pOv.Text, out int pov) ? (pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov)) : 0;   // oltre 360 = escursione totale (per es. 500 → overlap 140)
                 r.Host = (host.Text ?? "").Trim(); r.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
                 r.PollMs = int.TryParse(poll.Text, out int pm) ? Math.Max(200, pm) : 1000;
@@ -502,7 +507,7 @@ namespace YaRot
         Control ExtraRotorsCard()
         {
             var rows = new StackPanel { Spacing = 6 };
-            string sig() => string.Join(";", S.ExtraRotors.Select(x => $"{x.Offset}|{x.R.Network}|{x.Enabled}|{x.R.Type}|{x.R.Port}|{x.R.Baud}|{x.R.Host}|{x.R.TcpPort}|{x.R.ProsistelOverlap}|{x.R.AzOffset}|{x.Name}"));
+            string sig() => string.Join(";", S.ExtraRotors.Select(x => $"{x.Offset}|{x.R.Network}|{x.Enabled}|{x.R.Type}|{x.R.Port}|{x.R.Baud}|{x.R.Host}|{x.R.TcpPort}|{x.R.ProsistelOverlap}|{x.R.YaesuOverlap}|{x.R.AzOffset}|{x.Name}"));
             string before = sig();
             for (int i = 0; i < 3; i++)
             {
@@ -515,12 +520,12 @@ namespace YaRot
                 var baud = U.Combo(new[] { "600", "1200", "2400", "4800", "9600", "19200", "38400", "57600", "115200" }, r.Baud.ToString(), 86);
                 var host = Text(r.Host, 110); var tcp = Text(r.TcpPort.ToString(), 60);
                 var netC = U.Check("rete", r.Network); ToolTip.SetTip(netC, L.T("Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)"));
-                var ov = Text(r.ProsistelOverlap.ToString(), 46); ToolTip.SetTip(ov, L.T("Prosistel: overlap del controllore (°)"));
+                var ov = Text((r.Type.StartsWith("GS-232") ? r.YaesuOverlap : r.ProsistelOverlap).ToString(), 46); ToolTip.SetTip(ov, L.T("Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0 (G-450C)"));
                 var off = Text(N(r.AzOffset), 46); ToolTip.SetTip(off, L.T("Correzione azimut (°)"));
                 var dirOff = Text(N(x?.Offset ?? 0), 46); ToolTip.SetTip(dirOff, L.T("Scostamento rispetto alla direzione comune (180 = direzione opposta)"));
                 var sw = new Border { Width = 12, Height = 12, CornerRadius = new CornerRadius(6), Background = new SolidColorBrush(Color.Parse(ExtraColors[i])), VerticalAlignment = VerticalAlignment.Center };
                 var serial = U.Row(port, baud); var netw = U.Row(host, tcp); var pros = U.Row(U.Lbl("overlap", 11, false, Pal.Muted), ov);
-                void Vis() { string t = type.SelectedItem as string ?? ""; bool rc = t.StartsWith("rotctld"), tm = !rc && netC.IsChecked == true; serial.IsVisible = !rc && !tm; netw.IsVisible = rc || tm; netC.IsVisible = !rc; pros.IsVisible = t == "Prosistel"; }
+                void Vis() { string t = type.SelectedItem as string ?? ""; bool rc = t.StartsWith("rotctld"), tm = !rc && netC.IsChecked == true; serial.IsVisible = !rc && !tm; netw.IsVisible = rc || tm; netC.IsVisible = !rc; pros.IsVisible = t == "Prosistel" || t.StartsWith("GS-232"); }
                 netC.IsCheckedChanged += (_, _) => Vis();
                 type.SelectionChanged += (_, _) => { Vis(); baud.SelectedItem = Rotor.DefaultBaud(type.SelectedItem as string ?? "").ToString(); };
                 Vis();
@@ -541,7 +546,9 @@ namespace YaRot
                     e.R.Baud = int.TryParse(baud.SelectedItem as string, out int b) ? b : Rotor.DefaultBaud(e.R.Type);
                     e.R.Network = netC.IsChecked == true && !e.R.Type.StartsWith("rotctld");
                     e.R.Host = (host.Text ?? "").Trim(); e.R.TcpPort = int.TryParse(tcp.Text, out int tp) ? tp : 4533;
-                    e.R.ProsistelOverlap = int.TryParse(ov.Text, out int pov) ? (pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov)) : 0;
+                    int.TryParse(ov.Text, out int pov);
+                    if (e.R.Type.StartsWith("GS-232")) e.R.YaesuOverlap = pov > 0 ? 90 : 0;   // Yaesu: 90° o nessuno (G-450C)
+                    else e.R.ProsistelOverlap = pov > 360 ? Math.Clamp(pov - 360, 0, 360) : Math.Max(0, pov);
                     e.R.AzOffset = D(off, 0); e.Offset = Math.Clamp(D(dirOff, 0), -359, 359);
                 });
             }

@@ -208,6 +208,9 @@ namespace YaRot
                     await Task.Delay(4000);
                     File.AppendAllText(f, $"principale: {S.Rotor.Type} {Rot.RotorName} {Rot.Error}\n");
                     File.AppendAllText(f, $"collegati: principale {Rot.Connected}, in più {Rot.Followers.Count} {string.Join(",", Rot.Followers.Select(x => x.Connected))}\n");
+                    // 1.0.1: il Prosistel dell'emulatore è in sud-stop con limiti 0…500: nord passante, overlap 140° a Sud (180…680)
+                    foreach (var x in Rot.Followers.Where(x => x.RS.Type == "Prosistel"))
+                    { var (mi, ma, _, _) = x.Range; File.AppendAllText(f, $"Prosistel: nord passante {x.RS.NorthPassing}, overlap {x.RS.ProsistelOverlap}, escursione {mi:0}…{ma:0}, posizione {x.RotorAz:0}, in overlap {x.InOverlap}\n"); }
                     GoTarget(123, null, "prova");
                     await Task.Delay(9000);
                     File.AppendAllText(f, $"dopo 123°: principale {Rot.GeoAz:0} · {Rot.FollowersText}\n");
