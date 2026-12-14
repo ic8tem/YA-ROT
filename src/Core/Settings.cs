@@ -114,6 +114,8 @@ namespace YaRot
         public bool FollowWsjtDx = false;   // ruota da solo verso il DX scelto in WSJT-X
         public bool AcceptRemote = true;    // i comandi da UDP e dai file di stato muovono il rotore
         public bool RotctldEnabled = true; public int RotctldPort = 4533; public bool RotctldLan = false;   // 0.7.0: server rotctld (Hamlib)
+        public bool RotctldPerRotor = true;   // 0.7.6: un rotctld in più per ogni rotore in più (porta +1, +2, +3)
+        public bool WebEnabled = false; public int WebPort = 8073; public bool WebLan = true; public string WebPassword = "";   // 0.7.6: pagina web
         // file di stato dei programmi FT8 (wsjtx_status.txt di WSJT-X, JTDX, NBMODES-IC8TEM; mshv_status.txt di MSHV)
         public bool StatusFilesEnabled = true;
         public List<string> StatusFiles = new List<string>();

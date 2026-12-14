@@ -1,0 +1,22 @@
+# YA-ROT come server senza finestre (Raspberry Pi o PC Linux sempre acceso vicino ai rotori)
+# Installazione:
+#   sudo cp ya-rot.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now ya-rot
+# Registro: journalctl -u ya-rot -f   ·   Impostazioni: prima configura YA-ROT con le finestre (anche via VNC) oppure
+# copia Dati/YA-ROT.json da un PC; poi il servizio usa quelle.
+[Unit]
+Description=YA-ROT rotator server (IC8TEM)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# utente con accesso alle porte seriali (gruppo dialout); cambia «pi» con il tuo utente
+User=pi
+SupplementaryGroups=dialout
+ExecStart=/opt/YA-ROT/YA-ROT --server
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

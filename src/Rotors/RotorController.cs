@@ -44,6 +44,7 @@ namespace YaRot
 
         RotorController(AppSettings s, ExtraRotor x, int index) { _s = s; _own = x.R; Label = x.Name; Color = x.Color; Index = index; Offset = x.Offset; }
         public double Offset { get; private set; }
+        public double AzOffsetForJson => RS.AzOffset;
 
         /// <summary>
         /// Quale rotore riceve i comandi di puntamento: -1 tutti insieme (ognuno con il suo scostamento), 0 solo il principale,

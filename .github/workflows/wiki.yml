@@ -73,6 +73,32 @@ jobs:
           echo "rotctld 4540: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4540 p | tr '\n' ' ')  rotctld 4541: $(timeout 5 rotctl -m 2 -r 127.0.0.1:4541 p | tr '\n' ' ')"
           kill $R1 $R2 || true
           rm -f pub/YA-ROT/Dati/prova-rotori.txt pub/YA-ROT/Dati/YA-ROT.json
+          # modalità server senza finestre (0.7.6, Raspberry): rotore = rotctld finto 4540, un rotore in più = rotctld 4541;
+          # YA-ROT --server li offre su 4533/4534 e con la pagina web (8073, password «prova»)
+          rotctld -m 1 -t 4540 > /dev/null 2>&1 & R1=$!
+          rotctld -m 1 -t 4541 > /dev/null 2>&1 & R2=$!
+          python3 - <<'PY'
+          import json
+          p = "pub/YA-ROT/Dati/YA-ROT.json"
+          s = {"FirstRunDone": True, "Locator": "JN70CN83CL", "ModUdp": True,
+               "Rotor": {"Type": "rotctld (Hamlib in rete)", "Host": "127.0.0.1", "TcpPort": 4540, "RangeAuto": False, "MinAz": 0, "MaxAz": 360},
+               "ExtraRotors": [{"Enabled": True, "Name": "432", "R": {"Type": "rotctld (Hamlib in rete)", "Host": "127.0.0.1", "TcpPort": 4541, "RangeAuto": False, "MinAz": 0, "MaxAz": 360}}],
+               "Udp": {"RotctldEnabled": True, "RotctldPort": 4533, "WebEnabled": True, "WebPort": 8073, "WebPassword": "prova"}}
+          json.dump(s, open(p, "w"))
+          PY
+          ( timeout 40 ./pub/YA-ROT/YA-ROT --server > /tmp/server.txt 2>&1 ) & SV=$!
+          sleep 6
+          echo "--- server: rotctl verso 4533 (principale) e 4534 (432)"
+          timeout 5 rotctl -m 2 -r 127.0.0.1:4533 P 90 0; timeout 5 rotctl -m 2 -r 127.0.0.1:4534 P 270 0
+          echo "--- pagina web senza password: $(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8073/api/stato)"
+          echo "--- pagina web con password: $(curl -s -u x:prova http://127.0.0.1:8073/api/stato)"
+          curl -s -u x:prova -X POST "http://127.0.0.1:8073/api/punta?az=45&rotore=1"; echo
+          sleep 8
+          echo "--- dopo 8 s: $(curl -s -u x:prova http://127.0.0.1:8073/api/stato)"
+          curl -s -u x:prova http://127.0.0.1:8073/ | head -c 200; echo
+          kill -INT $SV 2>/dev/null; sleep 2; kill $R1 $R2 || true
+          echo "--- registro del server"; cat /tmp/server.txt | tail -25
+          rm -f pub/YA-ROT/Dati/YA-ROT.json
           # avvio automatico (0.7.6): voce .desktop scritta e tolta
           ./pub/YA-ROT/YA-ROT --prova-avvio-auto || true
           # parametri da riga di comando (0.7.3)

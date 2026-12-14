@@ -586,10 +586,27 @@ namespace YaRot
 
             var rc = U.Check("Server rotctld (Hamlib)", u.RotctldEnabled); var rcP = Text(u.RotctldPort.ToString(), 70);
             var rcLan = U.Check("Accetta anche dagli altri PC della rete", u.RotctldLan);
+            var rcPer = U.Check("Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)", u.RotctldPerRotor);
             sp.Children.Add(U.Card("Controllo esterno rotctld (TCP)",
                 U.Field("Porta TCP", U.Row(rc, rcP), "Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano"),
-                rcLan,
+                rcLan, rcPer,
+                U.Lbl("Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.", 11.5, false, Pal.Muted),
                 U.Lbl("In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).", 11.5, false, Pal.Muted)));
+
+            // 0.7.6: pagina web (telefono, tablet, altro PC), con password per l'uso da internet
+            var web = U.Check("Pagina web per comandare i rotori dal browser", u.WebEnabled); var webP = Text(u.WebPort.ToString(), 70);
+            var webLan = U.Check("Raggiungibile dagli altri dispositivi della rete", u.WebLan);
+            var webPw = new TextBox { Width = 180, PasswordChar = '•', Text = u.WebPassword ?? "", Watermark = L.T("nessuna") };
+            sp.Children.Add(U.Card("Pagina web",
+                U.Field("Porta TCP", U.Row(web, webP), L.F("Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore", MainWindow.LocalIp(), u.WebPort)),
+                webLan,
+                U.Field("Password", webPw, "Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale")));
+            _save.Add(() =>
+            {
+                u.WebEnabled = web.IsChecked == true; u.WebPort = int.TryParse(webP.Text, out int wp) && wp > 0 && wp < 65536 ? wp : 8073;
+                u.WebLan = webLan.IsChecked == true; u.WebPassword = webPw.Text ?? "";
+                u.RotctldPerRotor = rcPer.IsChecked == true;
+            });
 
             var ws = U.Check("Ascolta WSJT-X / JTDX / MSHV in UDP", u.WsjtEnabled);
             var wsA = Text(u.WsjtAddress, 130); var wsP = Text(u.WsjtPort.ToString(), 70);

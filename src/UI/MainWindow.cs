@@ -17,11 +17,14 @@ namespace YaRot
         public readonly RotorController Rot;
         readonly Listeners Udp = new Listeners();
         readonly RotctldServer Rctl = new RotctldServer();
+        readonly List<RotctldServer> RctlExtra = new List<RotctldServer>();   // 0.7.6: un rotctld per ogni rotore in più
+        readonly WebServer Web = new WebServer();
         readonly StatusFileWatcher StatusFiles = new StatusFileWatcher();
         public readonly MapData Data = new MapData();
         public readonly Satellites Sats = new Satellites();
         readonly Kc2gData Kc2g = new Kc2gData();
         readonly AuroraData Aurora = new AuroraData();
+        string _previSat = ""; bool? _previAos;
         DateTime _lastOverlay = DateTime.MinValue, _lastCollm = DateTime.MinValue;
         StripWindow _strip;
 
@@ -124,6 +127,12 @@ namespace YaRot
             Rctl.Range = () => Rot.Range;
             Rctl.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
             Rctl.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
+            Web.StatusJson = () => WebServer.Json(Rot, S.Call != "" ? S.Call : S.Locator, S.Rotor.ParkAz);
+            Web.Point = (az, rot) => { string why = ""; Dispatcher.UIThread.Invoke(() => { why = WebPoint(az, rot); }); return why; };
+            Web.Stop = () => Dispatcher.UIThread.Post(() => { Rot.Stop(); Log("STOP " + L.T("dalla pagina web"), true); });
+            Web.Park = () => Dispatcher.UIThread.Post(() => GoHeading(S.Rotor.ParkAz, null, "park " + L.T("dalla pagina web")));
+            Web.Select = n => Dispatcher.UIThread.Post(() => { Rot.Target = n; S.Save(); BuildUi(); });
+            Web.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
             Udp.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
             Udp.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
             StatusFiles.Command += c => Dispatcher.UIThread.Post(() => OnRemote(c));
@@ -282,7 +291,7 @@ namespace YaRot
                 if (double.IsFinite(Width) && Width > 0) S.WinW = Width; if (double.IsFinite(Height) && Height > 0) S.WinH = Height;
                 S.Save();
                 Udp.Stop();
-                Rctl.Stop();
+                Rctl.Stop(); foreach (var x in RctlExtra) x.Stop(); Web.StopServer();
                 ParkBeforeExit();
                 try { _tray?.Dispose(); } catch { }
                 Rot.Dispose();
@@ -555,9 +564,43 @@ namespace YaRot
         }
 
         /// <summary>Server rotctld: se anche il rotore è un rotctld sulla stessa porta di questo PC, si usa la porta successiva.</summary>
+        string WebPoint(double az, int? rot)
+        {
+            if (!rot.HasValue) return GoTarget(Geo.Norm360(az), null, L.T("pagina web")) ? "" : _alert;
+            int keep = S.RotorTarget; S.RotorTarget = rot.Value;
+            try { return GoTarget(Geo.Norm360(az), null, L.T("pagina web") + " → " + Rot.TargetName) ? "" : _alert; }
+            finally { S.RotorTarget = keep; }
+        }
+
+        /// <summary>0.7.6: pagina web per il controllo dal browser (telefono, tablet, altro PC), con password facoltativa.</summary>
+        void StartWeb()
+        {
+            Web.StopServer();
+            if (!S.Udp.WebEnabled || Screenshots) return;
+            Web.Password = S.Udp.WebPassword ?? "";
+            int port = S.Udp.WebPort + (Instance.N - 1) * 10;
+            Web.Start(port, S.Udp.WebLan);
+            if (Web.Error != "") Alert(Web.Error);
+            else Log(L.F("pagina web su http://{0}:{1}/", S.Udp.WebLan ? LocalIp() : "127.0.0.1", port) + (Web.Password == "" ? "" : " · " + L.T("con password")), false);
+        }
+
+        public static string LocalIp()
+        {
+            try
+            {
+                using var s = new System.Net.Sockets.Socket(System.Net.Sockets.AddressFamily.InterNetwork, System.Net.Sockets.SocketType.Dgram, 0);
+                s.Connect("192.0.2.1", 9);   // nessun pacchetto parte: serve solo a scegliere l'interfaccia
+                return ((System.Net.IPEndPoint)s.LocalEndPoint).Address.ToString();
+            }
+            catch { return "127.0.0.1"; }
+        }
+
         void StartRotctld()
         {
             Rctl.Stop();
+            foreach (var x in RctlExtra) x.Stop();
+            RctlExtra.Clear();
+            StartWeb();
             if (!S.ModUdp || !S.Udp.RotctldEnabled || Screenshots) return;
             int port = S.Udp.RotctldPort + (Instance.N - 1) * 10;
             bool clash = S.Rotor.Type.StartsWith("rotctld") && S.Rotor.TcpPort == port && (S.Rotor.Host == "127.0.0.1" || S.Rotor.Host == "localhost" || S.Rotor.Host == "::1");
@@ -565,6 +608,25 @@ namespace YaRot
             Rctl.Start(port, S.Udp.RotctldLan);
             if (Rctl.Error != "") Alert(Rctl.Error);
             else Log(L.F("rotctld in ascolto sulla porta TCP {0}", port) + (clash ? " " + L.T("(la 4533 la usa il rotore)") : ""), false);
+            // 0.7.6: un rotctld per ogni rotore in più, sulle porte successive: un altro PC (o il Raspberry) li comanda uno per uno
+            if (!S.Udp.RotctldPerRotor) return;
+            var extra = S.ExtraRotors.Where(x => x.Enabled).Take(RotorController.MaxFollowers).ToList();
+            for (int i = 0; i < extra.Count; i++)
+            {
+                int idx = i + 1, p = port + idx;
+                var srv = new RotctldServer();
+                srv.Position = () => idx <= Rot.Followers.Count ? (Rot.Followers[idx - 1].GeoAz, Rot.Followers[idx - 1].El) : (null, null);
+                srv.Range = () => idx <= Rot.Followers.Count ? Rot.Followers[idx - 1].Range : Rot.Range;
+                srv.Command += c => Dispatcher.UIThread.Post(() =>
+                {
+                    if (c.Stop) { Rot.Stop(); return; }
+                    if (c.Az.HasValue) { int keep = S.RotorTarget; S.RotorTarget = idx; try { GoTarget(Geo.Norm360(c.Az.Value), c.El, "rotctld " + p); } finally { S.RotorTarget = keep; } }
+                });
+                srv.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
+                srv.Start(p, S.Udp.RotctldLan);
+                if (srv.Error != "") Log(srv.Error, true);
+                else { RctlExtra.Add(srv); Log(L.F("rotctld di {0} sulla porta TCP {1}", extra[i].Name is { Length: > 0 } nm ? nm : "R" + (idx + 1), p), false); }
+            }
         }
 
         /// <summary>0.7.6: scelta del rotore da comandare (tutti insieme o uno solo); null con un solo rotore.</summary>
@@ -1366,7 +1428,8 @@ namespace YaRot
         async void OnRemote(RemoteCommand c)
         {
             if (c.FreqMHz > 0) { SetFreq(c.FreqMHz, c.Source); if (!c.Az.HasValue && c.Call == "" && c.Grid == "" && !c.Stop && !c.Park) return; }
-            string what = c.Stop ? "STOP" : c.Park ? "park" : c.Az.HasValue ? $"az {c.Az.Value:0}°" + (c.El.HasValue ? $" el {c.El.Value:0}°" : "") : (c.Call + " " + c.Grid).Trim();
+            if (c.Sat != "") { _previSat = c.Sat; _previAos = c.Aos; }
+            string what = c.Stop ? "STOP" : c.Park ? "park" : c.Sat != "" && !c.Az.HasValue ? $"{c.Sat} AOS {(c.Aos == true ? "sì" : c.Aos == false ? "no" : "?")}" : c.Az.HasValue ? $"az {c.Az.Value:0}°" + (c.El.HasValue ? $" el {c.El.Value:0}°" : "") : (c.Call + " " + c.Grid).Trim();
             lblRemote.Text = $"{DateTime.UtcNow:HH:mm:ss} {c.Source}: {what}";
             if (!Locator.TryParse(S.Locator, out var me)) return;
 
@@ -1388,6 +1451,17 @@ namespace YaRot
             if (!S.Udp.AcceptRemote) { lblRemote.Text += " (ignorato: comandi non accettati)"; return; }
             if (c.Stop) { Rot.Stop(); Log("STOP da " + c.Source, true); return; }
             if (c.Park) { GoHeading(S.Rotor.ParkAz, null, "park da " + c.Source); return; }
+            // PreviSat: con il satellite sotto l'orizzonte (AOS 0) non si insegue
+            if (c.Source == "PreviSat" && c.Aos == false) { lblRemote.Text += " · " + L.T("satellite sotto l'orizzonte"); return; }
+            // 0.7.6: con più rotori, N1MM dice quale (per nome) e Win-Test/AirScout il numero (00 = il primo)
+            int? only = c.Rotor != "" ? Rot.FindByName(c.Rotor) : c.RotorNumber > 0 && c.RotorNumber <= Rot.Followers.Count ? c.RotorNumber : null;
+            if (c.Rotor != "" && only == null) Log(L.F("{0}: rotore «{1}» sconosciuto, comando a: {2}", c.Source, c.Rotor, Rot.TargetName), false);
+            if (c.Az.HasValue && only.HasValue)
+            {
+                int keep = S.RotorTarget; S.RotorTarget = only.Value;
+                try { GoTarget(Geo.Norm360(c.Az.Value), c.El, c.Source + " → " + Rot.TargetName); } finally { S.RotorTarget = keep; }
+                return;
+            }
             if (c.Az.HasValue)
             {
                 // flussi continui (AirScout, tracker): si muove solo oltre lo scarto d'inseguimento

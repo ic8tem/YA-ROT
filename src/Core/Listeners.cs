@@ -20,6 +20,9 @@ namespace YaRot
         public bool Stop, Park;
         public string Grid = "", Call = "";
         public double FreqMHz;   // frequenza della radio (dai programmi FT8), 0 = sconosciuta
+        public string Rotor = "";   // 0.7.6: nome del rotore (N1MM <rotor>), vuoto = quello scelto in YA-ROT
+        public int RotorNumber = -1;   // 0.7.6: numero del rotore (Win-Test/AirScout: 0 = il primo)
+        public string Sat = ""; public bool? Aos;   // 0.7.6: PreviSat <PREVISAT><SAT>…</SAT><AOS>0|1</AOS>
     }
 
     public sealed class Listeners : IDisposable
@@ -117,7 +120,14 @@ namespace YaRot
             if (Tag(body, "STOP") != null) cmd.Stop = true;
             if (Tag(body, "PARK") != null) cmd.Park = true;
             var qra = Tag(body, "QRA"); if (!string.IsNullOrEmpty(qra)) cmd.Grid = qra;
-            if (cmd.Az.HasValue || cmd.El.HasValue || cmd.Stop || cmd.Park || cmd.Grid != "") Command?.Invoke(cmd);
+            // PreviSat (inseguimento satelliti): nome del satellite e AOS; con AOS=0 il satellite è sotto l'orizzonte
+            if (s.Contains("<PREVISAT>", StringComparison.OrdinalIgnoreCase))
+            {
+                cmd.Source = "PreviSat";
+                cmd.Sat = Tag(s, "SAT") ?? "";
+                var aos = Tag(s, "AOS"); if (aos != null) cmd.Aos = aos.Trim() == "1";
+            }
+            if (cmd.Az.HasValue || cmd.El.HasValue || cmd.Stop || cmd.Park || cmd.Grid != "" || cmd.Sat != "") Command?.Invoke(cmd);
         }
 
         // ------------------------------------------------------------ N1MM Logger+
@@ -130,6 +140,7 @@ namespace YaRot
             var go = Tag(s, "goazi");
             if (go != null) cmd.Az = Num(go);
             if (Tag(s, "stop") != null) cmd.Stop = true;
+            cmd.Rotor = (Tag(s, "rotor") ?? "").Trim();   // con più rotori N1MM dice quale muovere
             if (cmd.Az.HasValue || cmd.Stop) Command?.Invoke(cmd);
         }
 
@@ -146,7 +157,7 @@ namespace YaRot
             var nums = tail.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries).Select(Num).Where(v => v.HasValue).Select(v => v.Value).ToList();
             // formato " 00 123" oppure " 00 az el": il primo numero è il numero del rotore
             if (nums.Count < 2) return;
-            var cmd = new RemoteCommand { Source = name == "AirScout" ? "AirScout" : name };
+            var cmd = new RemoteCommand { Source = name == "AirScout" ? "AirScout" : name, RotorNumber = (int)nums[0] };
             if (msg == "SETAZIMUTH") cmd.Az = nums[1];
             else if (msg == "SETELEVATION") cmd.El = nums[1];
             else { cmd.Az = nums[1]; if (nums.Count > 2) cmd.El = nums[2]; }
