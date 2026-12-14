@@ -152,7 +152,7 @@ namespace YaRot
                 if (TestRotors)
                 {
                     // --prova-rotori: due rotctld simulati (Hamlib, porte 4540 e 4541): il principale e uno in più
-                    S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; S.AutoConnect = true; S.ModUdp = false;
+                    S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; S.AutoConnect = true; S.ModUdp = false; S.ConfirmBigTurn = false;
                     S.Rotor.Type = "rotctld (Hamlib in rete)"; S.Rotor.Host = "127.0.0.1"; S.Rotor.TcpPort = 4540; S.Rotor.RangeAuto = false; S.Rotor.MinAz = 0; S.Rotor.MaxAz = 360;
                     S.ExtraRotors = new List<ExtraRotor> { new ExtraRotor { Name = "432", R = new RotorSettings { Type = "rotctld (Hamlib in rete)", Host = "127.0.0.1", TcpPort = 4541, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
                         new ExtraRotor { Name = "TCP", R = new RotorSettings { Type = "GS-232B", Network = true, Host = "127.0.0.1", TcpPort = 4542, RangeAuto = false, MinAz = 0, MaxAz = 360 } },
@@ -288,7 +288,7 @@ namespace YaRot
                 // solo con la vecchia vista «solo striscia» la mappa si nasconde; con la fascia a lato chiudere la mappa chiude YA-ROT
                 if (!_quit && _strip != null && _strip.IsVisible && !_strip.Side) { e.Cancel = true; Hide(); return; }
                 // 0.7.6: con la fascia aperta si chiede ogni volta: chiudere YA-ROT o solo la mappa (la fascia resta)
-                if (!_quit && _strip != null && _strip.IsVisible && _strip.Side) { e.Cancel = true; _ = AskClose(); return; }
+                if (!_quit && _strip != null && _strip.IsVisible && _strip.Side && !Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors) { e.Cancel = true; _ = AskClose(); return; }
                 _quit = true;
                 var st = _strip; _strip = null;
                 try { st?.Close(); } catch { }
