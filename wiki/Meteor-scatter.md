@@ -1,5 +1,7 @@
 # Meteor scatter: puntamento sul punto caldo
 
+![Punto caldo meteor scatter e percorso lungo](immagini/31-meteor-scatter.png)
+
 In meteor scatter le riflessioni delle meteore sporadiche non arrivano dal centro del percorso ma da due zone **a lato del punto di mezzo**. Con **Impostazioni › Rotore › Meteor scatter** YA-ROT gira l'antenna sul punto caldo invece che sulla direzione diretta, ogni volta che conosce la distanza del corrispondente:
 
 - locatore preso da **NBMODES, WSJT-X, MSHV, JTDX** (stazione scelta nel programma, file di stato o UDP);

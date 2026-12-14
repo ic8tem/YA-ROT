@@ -31,5 +31,9 @@ Le due configurazioni si regolano in **Impostazioni › Mappe**: raggio, cerchi 
 - **Percorsi a tappe**: in **Impostazioni › Memorie** una riga per percorso, `nome ; azimut/secondi, azimut/secondi, … ; ripeti` (per esempio `Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti`). Il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva. Si avvia con ▶ nella colonna della mappa; ■ o STOP lo ferma.
 
 ## Rosa grande e tema notte
+![Rosa grande](immagini/33-rosa-grande.png)
+
+![Tema notte](immagini/32-tema-notte.png)
+
 - **◎** apre la **rosa grande** a schermo intero: azimut con numeri grandi, direzione comandata, velocità e tempo d'arrivo, STOP; clic sulla rosa per puntare, Esc per uscire.
 - **🌙** passa al **tema notte** (rosso su nero) e, premuto di nuovo, torna al tema di prima.

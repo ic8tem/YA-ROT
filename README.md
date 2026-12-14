@@ -45,6 +45,19 @@ Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno n
 - Messaggi Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) di DL2ALF.
 - Luna, Sole e radiosorgenti: YAEC di IC8TEM.
 
+## Schermate
+
+| | |
+|---|---|
+| ![Più rotori insieme, ognuno con la sua lancetta](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: punto caldo e percorso lungo](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
+| Più rotori: lancette colorate, «Comanda», scostamento 180° | Meteor scatter: punto caldo (MS HOT) e percorso lungo (LP) |
+| ![Tema notte rosso su nero](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Rosa grande a schermo intero](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) |
+| Tema notte al volo (🌙) | Rosa grande a schermo intero (◎) |
+| ![Parametri del controllore Prosistel](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) | ![Pagina web dal telefono](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
+| Parametri del controllore Prosistel | Pagina web dal telefono |
+
+Le immagini sono schermate vere, fatte su Linux a ogni modifica.
+
 ## Guide in PDF
 
 - [Raspberry Pi come server dei rotori](docs/YA-ROT-Raspberry-server.pdf): YA-ROT senza finestre o rotctld di Hamlib, servizio systemd, PC della stazione, telefono, accesso da remoto.

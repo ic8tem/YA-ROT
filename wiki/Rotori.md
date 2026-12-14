@@ -69,9 +69,13 @@ Dal documento Prosistel «USB-RS232 philosophy» (controllore CBOX, firmware 3.2
 - Per l'elevazione l'identificativo ufficiale è **E**; il Combi-Track (come in Hamlib) usa **B**.
 
 ### Parametri del controllore
+![Parametri del controllore Prosistel](immagini/34-parametri-prosistel.png)
+
 **Impostazioni › Rotore › Parametri del controllore…** (o tasto destro sulla fascia › Parametri Prosistel) legge e scrive nella memoria del controllore, come il programma «RotorVxxx» di Prosistel: MODE (nord/sud-stop), limiti assoluti, ritardo d'inversione, rampa PWM, ottimizzazione del percorso, ritardo della manopola, offset di posizione, controllo del senso di rotazione e tempo massimo. Prima di scrivere YA-ROT chiede conferma. Con il dip-switch 1 acceso, MODE, limiti e PWM li decide il dip-switch.
 
 ## Rotori in più: comandi separati e scostamento
+![Più rotori](immagini/30-piu-rotori.png)
+
 Ogni rotore in più ha uno **scostamento**: con «Comanda: Tutti insieme» va alla direzione comune più lo scostamento (180 = antenna rivolta all'indietro). Con «Comanda» nella finestra della mappa, nella fascia e nella pagina web scegli invece **un solo rotore**: così i rotori puntano direzioni diverse. Lo **STOP** ferma sempre tutti. Il nome del rotore principale (di serie R1) si cambia in **Impostazioni › Rotore**.
 
 ## Sicurezza della rotazione

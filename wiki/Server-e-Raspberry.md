@@ -37,6 +37,8 @@ Parametri utili: `--web` accende la pagina web anche se è spenta nelle impostaz
 - **N1MM, Log4OM, Gpredict, SatDump, CQRLOG**: rotore Hamlib «NET rotctl» (modello 2) verso le stesse porte, oppure UDP come con PstRotator.
 
 ## Pagina web
+<img src="immagini/35-pagina-web.png" width="300" alt="Pagina web dal telefono">
+
 **Impostazioni › UDP e FT8 › Pagina web**: dal telefono `http://indirizzo:8073/`. Con le finestre la pagina mostra la mappa azimutale (tocca per puntare: l'angolo dal centro è l'azimut); in modalità server una rosa dei venti. Vai, STOP, Park, scelta del rotore, posizione di tutti i rotori ogni secondo.
 
 ## Da internet
