@@ -501,3 +501,172 @@ Solo la finestra con la mappa	Fenêtre carte seule
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Le bandeau occupe moins de 15 % d'un écran 1366×768 et reste au premier plan ; carte et bandeau se réduisent indépendamment
 Mostra o nasconde la fascia a lato (la mappa resta aperta)	Afficher ou masquer le bandeau latéral (la carte reste ouverte)
 Chiude la fascia (la mappa resta aperta)	Fermer le bandeau (la carte reste ouverte)
+Collm: formato del grafico cambiato ({0}x{1})	Collm : format du graphique modifié ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm : histogramme des altitudes introuvable
+Collm: quota delle scie {0} km (media {1} km)	Collm : altitude des traînées {0} km (moyenne {1} km)
+Collm non raggiungibile: {0}	Collm injoignable : {0}
+tutti	tous
+File: {0}	Fichier : {0}
+Locatore: {0}	Locator : {0}
+Preset ({0}): {1}	Presets ({0}) : {1}
+Scheda relè {0} {1}:{2}	Carte relais {0} {1}:{2}
+Nomi dei relè: {0}	Noms des relais : {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Rien de reconnu : ce n'est peut-être pas un fichier PstRotatorAz
+locatore {0}	locator {0}
+{0} memorie dai preset	{0} mémoires depuis les presets
+Relè {0}	Relais {0}
+scheda relè {0}:{1}	carte relais {0}:{1}
+e {0} nomi	et {0} noms
+Pagina web: porta TCP {0} non disponibile ({1})	Page web : port TCP {0} indisponible ({1})
+libreria Hamlib non trovata	bibliothèque Hamlib introuvable
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	place {0}, de même architecture que YA-ROT, dans le dossier du programme ou indique son dossier
+installa il pacchetto libhamlib4 (o libhamlib-utils)	installe le paquet libhamlib4 (ou libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib : modèle {0} indisponible dans cette bibliothèque
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} ne répond pas (adresse ou port erronés, appareil éteint ou port TCP inactif)
+serve un rotore Prosistel collegato	il faut un rotor Prosistel connecté
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0} : la position ne change plus depuis {1} s après la commande (rotor bloqué, fin de course, codeur ou câble ?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0} : la rotation dure plus de {1} s sans arriver
+fermato per sicurezza	arrêté par sécurité
+rosa grande	grande rose
+Esci (Esc)	Quitter (Échap)
+arrivo tra {0} s	arrivée dans {0} s
+STOP 	STOP 
+di sicurezza	de sécurité
+dalla pagina web	depuis la page web
+Rosa grande a schermo intero (Esc per uscire)	Grande rose en plein écran (Échap pour quitter)
+Tema notte rosso su nero e ritorno al tema di prima	Thème nuit rouge sur noir, et retour au thème précédent
+ultime direzioni puntate	derniers caps pointés
+Cronologia	Historique
+Ferma il percorso	Arrêter le parcours
+Percorsi a tappe	Parcours par étapes
+pagina web	page web
+pagina web su http://{0}:{1}/	page web sur http://{0}:{1}/
+con password	avec mot de passe
+rotctld di {0} sulla porta TCP {1}	rotctld de {0} sur le port TCP {1}
+Tutti insieme	Tous ensemble
+con gli scostamenti	avec les décalages
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Quel rotor reçoit les commandes de pointage ; STOP les arrête toujours tous
+comando a: {0}	commandes à : {0}
+Comanda	Commande
+Chiudo YA-ROT o solo la finestra con la mappa?	Fermer YA-ROT ou seulement la fenêtre carte ?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	En fermant seulement la carte, le bandeau reste ; la carte revient avec le bouton Carte du bandeau.
+Solo la mappa	Seulement la carte
+tema notte	thème nuit
+tema {0}	thème {0}
+percorso fermato	parcours arrêté
+percorso «{0}»: {1}	parcours « {0} » : {1}
+{0}: tappa {1}/{2} → {3}°	{0} : étape {1}/{2} → {3}°
+percorso {0} {1}/{2}	parcours {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0} : étape {1}/{2} à {3}° · encore {4} s
+percorso «{0}» finito	parcours « {0} » terminé
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Pour atteindre {0}°, le rotor tourne de {1}°. Je continue ?
+Sì, gira	Oui, tourner
+No	Non
+rotazione di {0}° annullata	rotation de {0}° annulée
+satellite sotto l'orizzonte	satellite sous l'horizon
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0} : rotor « {1} » inconnu, commandes à : {2}
+Parametri del controllore Prosistel	Paramètres du contrôleur Prosistel
+in secondi	en secondes
+Leggi dal controllore	Lire depuis le contrôleur
+Scrivi nel controllore…	Écrire dans le contrôleur…
+Chiudi	Fermer
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Les paramètres restent dans la mémoire du contrôleur. Avec le dip-switch 1 activé, MODE, LOWLIM, HILIM et ENA_PWM sont fixés par le dip-switch et l'écriture ne les change pas.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Position {0}°, état {1}, dip-switch {2}, facteur d'étalonnage {3}
+in rotazione	en rotation
+fermo	arrêté
+acceso	activé
+spento	désactivé
+valore non valido per {0}	valeur invalide pour {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	limites invalides : LOWLIM doit être inférieur à HILIM, entre 0 et 500
+POS_OFFSET tra −70 e 70	POS_OFFSET entre −70 et 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Écrire les paramètres dans la mémoire du contrôleur Prosistel ? Des limites et une rampe erronées peuvent forcer le rotor et l'antenne.
+Sì, scrivi	Oui, écrire
+scrittura…	écriture…
+parametri scritti	paramètres écrits
+Esporta impostazioni	Exporter les réglages
+Impostazioni esportate in {0}	Réglages exportés dans {0}
+Importa impostazioni	Importer les réglages
+file di impostazioni non valido	fichier de réglages invalide
+Impostazioni importate: YA-ROT si riavvia	Réglages importés : YA-ROT redémarre
+Importazione non riuscita: {0}	Importation échouée : {0}
+Copia da PstRotator	Copier depuis PstRotator
+Preset come memorie ★	Presets comme mémoires ★
+Scheda relè KMTronic e nomi	Carte relais KMTronic et noms
+Altro file…	Autre fichier…
+Copia	Copier
+niente da copiare	rien à copier
+Copiato da PstRotator: {0}	Copié depuis PstRotator : {0}
+Esporta impostazioni…	Exporter les réglages…
+Salva tutte le impostazioni in un file .json	Enregistrer tous les réglages dans un fichier .json
+Importa impostazioni…	Importer les réglages…
+Carica le impostazioni da un file .json esportato da YA-ROT	Charger les réglages d'un fichier .json exporté par YA-ROT
+Copia da PstRotator…	Copier depuis PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Lit PstRotatorAz.ini et copie locator, presets, relais et ports
+Opacità della fascia (%)	Opacité du bandeau (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = plein ; 40…90 = semi-transparent, on voit ce qui est dessous (s'applique à la prochaine ouverture du bandeau)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B : vitesse automatique (lente sous 20°, rapide au-delà)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut ; pour l'élévation E (document officiel CBOX) ou B (Combi-Track, comme dans Hamlib)
+Parametri del controllore…	Paramètres du contrôleur…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Lit et écrit la mémoire du contrôleur : limites, décalage, rampe, délai d'inversion (rotor connecté)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	D'après le document officiel Prosistel : 977 = arrêt doux (rampe PWM), 999 = arrêt immédiat. Si l'arrêt doux n'arrête pas le rotor, YA-ROT envoie aussitôt 999
+scegli dall'elenco della libreria	choisir dans la liste de la bibliothèque
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Utiliser Hamlib 5 (en développement) au lieu de Hamlib 4
+{0} modelli da {1}	{0} modèles depuis {1}
+Hamlib: modello	Hamlib : modèle
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Le même numéro que rotctl -m (1 = factice, pour essai). La liste est lue dans la bibliothèque
+Hamlib: versione	Hamlib : version
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Hamlib 4 par défaut, la version stable (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 seulement si tu le choisis ici
+Hamlib: cartella della libreria	Hamlib : dossier de la bibliothèque
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Vide = dossier du programme ou installation de Hamlib. Sous Windows la DLL doit avoir la même architecture que YA-ROT (32 ou 64 bits)
+Hamlib: parametri in più	Hamlib : paramètres supplémentaires
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Comme rotctl --set-conf : nom=valeur séparés par des virgules (ex. post_write_delay=50)
+Collegamento	Connexion
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Le protocole propre du contrôleur, sur le port série ou via un réseau TCP
+Indirizzo e porta TCP	Adresse et port TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	rotctld de Hamlib, ou l'appareil réseau qui parle le protocole choisi
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Altitude lue chaque heure sur le radar météorique de Collm (SKiYMET, Univ. de Leipzig), comme dans YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	HOT géométrique : point chaud à côté du trajet (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN : le bon point chaud est à environ 150 km de la ligne qui relie les deux stations
+Quota delle scie, punto di riflessione (km)	Altitude des traînées, point de réflexion (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Sert à l'élévation : 90 km typiques ; avec le radar de Collm on prend l'altitude la plus fréquente de la dernière heure
+Il rotore lavora in meteor scatter?	Le rotor travaille-t-il en meteor scatter ?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Avec un correspondant à distance connue, l'antenne va sur le point chaud et non sur le trajet direct : locator venant de NBMODES, WSJT-X, MSHV ou JTDX, clic sur la carte, recherche, mémoires. Les deux stations doivent utiliser le même côté
+Lato del punto caldo	Côté du point chaud
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Automatique : trajets Nord-Sud côté Ouest de 18 h à 06 h heure locale et côté Est de 06 h à 18 h ; trajets Est-Ouest côté Nord de 00 h à 12 h et côté Sud de 12 h à 24 h
+Solo tra (km)	Seulement entre (km)
+rete	réseau
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Réseau TCP (ARCO en LAN, ESP32, ser2net, convertisseur série-Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Décalage par rapport au cap commun (180 = direction opposée)
+scost.	décal.
+Nome del rotore principale	Nom du rotor principal
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Pour le choix « Commande » et pour N1MM (<rotor>nom</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Avec « Commande » dans la fenêtre carte et dans le bandeau, tu choisis de bouger tous les rotors ensemble (chacun avec son décalage) ou un seul : ainsi les rotors pointent dans des directions différentes.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Aussi un rotctld pour chaque rotor supplémentaire (ports suivants : 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Depuis les autres PC : YA-ROT avec le protocole « rotctld (Hamlib in rete) » vers l'adresse de ce PC (ou du Raspberry) et le port du rotor.
+Pagina web per comandare i rotori dal browser	Page web pour commander les rotors depuis le navigateur
+Raggiungibile dagli altri dispositivi della rete	Accessible depuis les autres appareils du réseau
+nessuna	aucun
+Pagina web	Page web
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	Depuis le téléphone : http://{0}:{1}/ — rose cliquable, Aller, STOP, Park, choix du rotor
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Obligatoire si tu ouvres le port sur le routeur pour l'utiliser depuis internet (le navigateur le demande une fois ; nom d'utilisateur libre). Plus sûr encore : un VPN comme WireGuard ou Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	nom ; azimut/secondes, azimut/secondes, … ; répéter
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Une ligne par parcours : le rotor va à chaque cap, attend d'arriver, reste les secondes indiquées puis passe au suivant ; « ; répéter » le relance. Exemple : Tour d'écoute ; 0/60, 90/60, 180/60, 270/60 ; répéter. Il se lance depuis la fenêtre carte ; STOP ou ■ l'arrête.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Demander confirmation pour les rotations de plus de 180° commandées à la main
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Rotor principal : {0} heures de rotation, {1} tours complets ({2}°)
+Sicurezza della rotazione	Sécurité de la rotation
+STOP se la posizione non cambia per (s)	STOP si la position ne change pas pendant (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Après une commande : rotor bloqué, fin de course, codeur ou câble en panne. 0 = désactivé
+STOP se la rotazione dura più di (s)	STOP si la rotation dure plus de (s)
+Il rotore gira ma non arriva mai. 0 = spento	Le rotor tourne mais n'arrive jamais. 0 = désactivé
+Azzera i contatori	Remettre les compteurs à zéro
+contatori azzerati	compteurs remis à zéro
+Porta seriale (USB, RS-232)	Port série (USB, RS-232)
+No, punta sulla direzione diretta	Non, pointer sur le trajet direct
+Sì, HOT geometrico	Oui, HOT géométrique
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Oui, HOT de la table de l'AMS Bulletin n° 203
+Automatico (ora e direzione del percorso)	Automatique (heure et direction du trajet)
+Sempre a destra	Toujours à droite
+Sempre a sinistra	Toujours à gauche
+Parametri Prosistel	Paramètres Prosistel
+Rosa grande	Grande rose
+Tema notte	Thème nuit

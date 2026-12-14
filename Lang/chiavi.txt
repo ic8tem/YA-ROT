@@ -487,3 +487,172 @@ Solo la finestra con la mappa
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo
 Mostra o nasconde la fascia a lato (la mappa resta aperta)
 Chiude la fascia (la mappa resta aperta)
+Collm: formato del grafico cambiato ({0}x{1})
+Collm: istogramma delle quote non trovato
+Collm: quota delle scie {0} km (media {1} km)
+Collm non raggiungibile: {0}
+tutti
+File: {0}
+Locatore: {0}
+Preset ({0}): {1}
+Scheda relè {0} {1}:{2}
+Nomi dei relè: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz
+locatore {0}
+{0} memorie dai preset
+Relè {0}
+scheda relè {0}:{1}
+e {0} nomi
+Pagina web: porta TCP {0} non disponibile ({1})
+libreria Hamlib non trovata
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella
+installa il pacchetto libhamlib4 (o libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)
+serve un rotore Prosistel collegato
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)
+{0}: la rotazione dura da più di {1} s senza arrivare
+fermato per sicurezza
+rosa grande
+Esci (Esc)
+arrivo tra {0} s
+STOP 
+di sicurezza
+dalla pagina web
+Rosa grande a schermo intero (Esc per uscire)
+Tema notte rosso su nero e ritorno al tema di prima
+ultime direzioni puntate
+Cronologia
+Ferma il percorso
+Percorsi a tappe
+pagina web
+pagina web su http://{0}:{1}/
+con password
+rotctld di {0} sulla porta TCP {1}
+Tutti insieme
+con gli scostamenti
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti
+comando a: {0}
+Comanda
+Chiudo YA-ROT o solo la finestra con la mappa?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.
+Solo la mappa
+tema notte
+tema {0}
+percorso fermato
+percorso «{0}»: {1}
+{0}: tappa {1}/{2} → {3}°
+percorso {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s
+percorso «{0}» finito
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?
+Sì, gira
+No
+rotazione di {0}° annullata
+satellite sotto l'orizzonte
+{0}: rotore «{1}» sconosciuto, comando a: {2}
+Parametri del controllore Prosistel
+in secondi
+Leggi dal controllore
+Scrivi nel controllore…
+Chiudi
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}
+in rotazione
+fermo
+acceso
+spento
+valore non valido per {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500
+POS_OFFSET tra −70 e 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.
+Sì, scrivi
+scrittura…
+parametri scritti
+Esporta impostazioni
+Impostazioni esportate in {0}
+Importa impostazioni
+file di impostazioni non valido
+Impostazioni importate: YA-ROT si riavvia
+Importazione non riuscita: {0}
+Copia da PstRotator
+Preset come memorie ★
+Scheda relè KMTronic e nomi
+Altro file…
+Copia
+niente da copiare
+Copiato da PstRotator: {0}
+Esporta impostazioni…
+Salva tutte le impostazioni in un file .json
+Importa impostazioni…
+Carica le impostazioni da un file .json esportato da YA-ROT
+Copia da PstRotator…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte
+Opacità della fascia (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)
+Parametri del controllore…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999
+scegli dall'elenco della libreria
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4
+{0} modelli da {1}
+Hamlib: modello
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria
+Hamlib: versione
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui
+Hamlib: cartella della libreria
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)
+Hamlib: parametri in più
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)
+Collegamento
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP
+Indirizzo e porta TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni
+Quota delle scie, punto di riflessione (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora
+Il rotore lavora in meteor scatter?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato
+Lato del punto caldo
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24
+Solo tra (km)
+rete
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)
+scost.
+Nome del rotore principale
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.
+Pagina web per comandare i rotori dal browser
+Raggiungibile dagli altri dispositivi della rete
+nessuna
+Pagina web
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)
+Sicurezza della rotazione
+STOP se la posizione non cambia per (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento
+STOP se la rotazione dura più di (s)
+Il rotore gira ma non arriva mai. 0 = spento
+Azzera i contatori
+contatori azzerati
+Porta seriale (USB, RS-232)
+No, punta sulla direzione diretta
+Sì, HOT geometrico
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203
+Automatico (ora e direzione del percorso)
+Sempre a destra
+Sempre a sinistra
+Parametri Prosistel
+Rosa grande
+Tema notte
