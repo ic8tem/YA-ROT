@@ -287,6 +287,8 @@ namespace YaRot
             {
                 // solo con la vecchia vista «solo striscia» la mappa si nasconde; con la fascia a lato chiudere la mappa chiude YA-ROT
                 if (!_quit && _strip != null && _strip.IsVisible && !_strip.Side) { e.Cancel = true; Hide(); return; }
+                // 0.7.6: con la fascia aperta si chiede ogni volta: chiudere YA-ROT o solo la mappa (la fascia resta)
+                if (!_quit && _strip != null && _strip.IsVisible && _strip.Side) { e.Cancel = true; _ = AskClose(); return; }
                 _quit = true;
                 var st = _strip; _strip = null;
                 try { st?.Close(); } catch { }
@@ -690,8 +692,25 @@ namespace YaRot
 
         /// <summary>0.7.0: finestra a lato (verticale o orizzontale) aperta insieme alla mappa, che resta la finestra principale.</summary>
         /// <summary>0.7.6: pulsante «Striscia» e tasto M: apre o chiude la fascia a lato; la mappa resta sempre aperta.</summary>
+        async Task AskClose()
+        {
+            var w = new Window { Title = "YA-ROT", Width = 400, SizeToContent = SizeToContent.Height, CanResize = false, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = Pal.B(Pal.Back) };
+            int pick = 0;
+            var sp = new StackPanel { Spacing = 10, Margin = new Thickness(16, 12) };
+            sp.Children.Add(U.Lbl("Chiudo YA-ROT o solo la finestra con la mappa?", 14, true, Pal.Fore));
+            sp.Children.Add(U.Lbl("Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.", 11.5, false, Pal.Muted));
+            var row = U.Row(U.Pill("Chiudi YA-ROT", () => { pick = 1; w.Close(); }, true), U.Pill("Solo la mappa", () => { pick = 2; w.Close(); }), U.Pill("Annulla", () => w.Close()));
+            row.HorizontalAlignment = HorizontalAlignment.Right; sp.Children.Add(row);
+            w.Content = sp;
+            await w.ShowDialog(this);
+            if (pick == 1) Quit();
+            else if (pick == 2) { DiagLog.Write("vista", "mappa chiusa, resta la fascia"); Hide(); }
+        }
+
         public void ToggleSideStrip()
         {
+            // fascia chiusa con la mappa nascosta: non resterebbe nessuna finestra, quindi si chiude YA-ROT
+            if (_strip != null && _strip.IsVisible && !IsVisible) { Quit(); return; }
             if (_strip != null && _strip.IsVisible && _strip.WindowState != WindowState.Minimized)
             {
                 DiagLog.Write("vista", "fascia a lato chiusa, resta la mappa");
