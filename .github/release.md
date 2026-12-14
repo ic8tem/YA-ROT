@@ -1,10 +1,10 @@
-**Novità della 1.0.1** (overlap, dai manuali dei rotori):
+**YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
+
+**Novità della 1.0.1**:
 - **Prosistel in sud-stop («nord passante»)**: l'overlap sta a Sud. Il giro va da Sud a Sud passando per il Nord (180…540°) e l'overlap continua oltre il Sud; YA-ROT legge dal controllore il modo nord-stop/sud-stop e corregge da solo l'impostazione;
 - **Yaesu GS-232**: overlap 90° (450° in tutto, come da manuali: G-450, G-650, G-800, G-1000, G-2800, G-5500) oppure nessuno (360°) per i rotori limitati a un giro, da scegliere in Impostazioni › Rotore. Prima era sempre 450°;
 - l'indicazione OVERLAP compare solo sui rotori che hanno davvero più di un giro;
 - **meteor scatter con MSHV e NBMODES**: nei modi MS (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna segue l'HOT scelto nella nuova tendina «Con MSHV e NBMODES» (HOT A o HOT B), calcolato come in quei programmi (tabella AMS: 13° fino a 1000 km, 11° a 1250, 10° da 1500).
-
-**YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 - **orizzonte dal terreno (Copernicus) per capire le chiusure**, sempre solo come aiuto: decide l'utente. Fascia verde/arancio/rossa sul bordo di mappa, strisce e rosa grande, con fine corsa e zona di overlap; avviso al puntamento con l'altezza dell'orizzonte e la distanza dell'ostacolo; in meteor scatter avviso se l'HOT scelto è coperto dal terreno e l'altro no; pulsante «Proponi settori dal terreno», che diventano settori vietati solo se li salvi.
 
 **YA-ROT 1.0** — la prima versione completa: tutto quello che serviva per comandare uno o più rotori dalla stazione, dalla rete e dal telefono, in 37 lingue. La 1.0 raccoglie le novità preparate per la 0.7.6, mai pubblicata da sola.
