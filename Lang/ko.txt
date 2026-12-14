@@ -485,3 +485,7 @@ Riduci a icona	최소화
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	운영 체제와 함께 YA-ROT 시작 (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	자동 시작을 설정하지 못함: {0}
 Riduci a icona la striscia (la mappa resta aperta)	스트립 최소화 (지도는 열린 상태 유지)
+Altri rotori, mossi insieme al principale	다른 로테이터, 주 로테이터와 함께 회전
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	다른 포트에 최대 3대의 로테이터: 모든 명령이 같은 방향으로 전부에게 가며, 각각 자기 회전 범위와 지도 위 자기 색 바늘을 가집니다.
+corr.	보정
+scollegato	연결 끊김

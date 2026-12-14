@@ -485,3 +485,7 @@ Riduci a icona	چھوٹا کریں
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	آپریٹنگ سسٹم کے ساتھ YA-ROT شروع کریں (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	خودکار آغاز سیٹ نہیں ہوا: {0}
 Riduci a icona la striscia (la mappa resta aperta)	پٹی چھوٹی کریں (نقشہ کھلا رہتا ہے)
+Altri rotori, mossi insieme al principale	دیگر روٹیٹر، مرکزی کے ساتھ حرکت کرتے ہیں
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	دوسری پورٹس پر 3 تک روٹیٹر: ہر کمانڈ سب کو ایک ہی سمت میں جاتی ہے، ہر ایک کی اپنی حد اور نقشے پر اپنی رنگین سوئی۔
+corr.	درستگی
+scollegato	منقطع

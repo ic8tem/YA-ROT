@@ -488,3 +488,7 @@ Riduci a icona	Свернуть
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Запускать YA-ROT вместе с системой (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Автозапуск не настроен: {0}
 Riduci a icona la striscia (la mappa resta aperta)	Свернуть полосу (карта остаётся открытой)
+Altri rotori, mossi insieme al principale	Другие поворотные устройства, вместе с основным
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	До 3 поворотных устройств на других портах: каждая команда идёт всем, в одном направлении, у каждого свой диапазон и своя цветная стрелка на карте.
+corr.	корр.
+scollegato	отключён

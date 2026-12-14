@@ -491,3 +491,7 @@ Riduci a icona	Minimieren
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	YA-ROT mit dem Betriebssystem starten (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Autostart nicht eingerichtet: {0}
 Riduci a icona la striscia (la mappa resta aperta)	Leiste minimieren (die Karte bleibt offen)
+Altri rotori, mossi insieme al principale	Weitere Rotoren, zusammen mit dem Hauptrotor bewegt
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Bis zu 3 Rotoren an anderen Anschlüssen: jeder Befehl geht an alle, in dieselbe Richtung, jeder mit eigenem Drehbereich und eigenem farbigen Zeiger auf der Karte.
+corr.	Korr.
+scollegato	getrennt

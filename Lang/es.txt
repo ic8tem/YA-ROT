@@ -491,3 +491,7 @@ Riduci a icona	Minimizar
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Iniciar YA-ROT con el sistema operativo (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Inicio automático no configurado: {0}
 Riduci a icona la striscia (la mappa resta aperta)	Minimizar la barra (el mapa sigue abierto)
+Altri rotori, mossi insieme al principale	Otros rotores, movidos junto con el principal
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Hasta 3 rotores en otros puertos: cada orden va a todos, hacia la misma dirección, cada uno con su recorrido y su aguja de color en el mapa.
+corr.	corr.
+scollegato	desconectado

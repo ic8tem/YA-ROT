@@ -485,3 +485,7 @@ Riduci a icona	最小化
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	隨作業系統啟動 YA-ROT（Windows、Linux、Mac）
 Avvio automatico non impostato: {0}	未能設定開機啟動：{0}
 Riduci a icona la striscia (la mappa resta aperta)	最小化條狀視窗（地圖保持開啟）
+Altri rotori, mossi insieme al principale	其他旋轉器，與主旋轉器一起轉動
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	其他連接埠上最多 3 個旋轉器：每個命令都送給全部旋轉器，指向同一方向；每個都有自己的轉動範圍和地圖上自己的彩色指針。
+corr.	校正
+scollegato	未連線

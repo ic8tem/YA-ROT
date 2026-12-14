@@ -485,3 +485,7 @@ Riduci a icona	I-minimize
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Simulan ang YA-ROT kasabay ng operating system (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Hindi naitakda ang awtomatikong pagsisimula: {0}
 Riduci a icona la striscia (la mappa resta aperta)	I-minimize ang strip (nananatiling bukas ang mapa)
+Altri rotori, mossi insieme al principale	Iba pang rotator, gumagalaw kasama ng pangunahin
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Hanggang 3 rotator sa ibang port: bawat utos ay napupunta sa lahat, sa parehong direksyon, bawat isa may sariling saklaw at sariling may-kulay na karayom sa mapa.
+corr.	koreks.
+scollegato	hindi konektado

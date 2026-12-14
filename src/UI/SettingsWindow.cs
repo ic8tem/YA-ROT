@@ -389,7 +389,7 @@ namespace YaRot
             }
             _save.Add(() => RotorChanged |= sig() != before);
             return U.Card("Altri rotori, mossi insieme al principale",
-                U.Lbl("Fino a 3 rotori su altre porte: ogni comando (clic sulla mappa, zone, memorie, inseguimento, STOP, Collega) va a tutti, verso la stessa direzione; ognuno rispetta la sua escursione. Sulla mappa ognuno ha la sua lancetta colorata.", 11.5, false, Pal.Muted), rows);
+                U.Lbl("Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.", 11.5, false, Pal.Muted), rows);
         }
 
         // ------------------------------------------------------------ mappe

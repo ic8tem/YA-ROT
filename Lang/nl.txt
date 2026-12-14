@@ -485,3 +485,7 @@ Riduci a icona	Minimaliseren
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	YA-ROT starten met het besturingssysteem (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Automatisch starten niet ingesteld: {0}
 Riduci a icona la striscia (la mappa resta aperta)	Balk minimaliseren (de kaart blijft open)
+Altri rotori, mossi insieme al principale	Andere rotors, samen met de hoofdrotor bewogen
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Tot 3 rotors op andere poorten: elk commando gaat naar allemaal, in dezelfde richting, elk met zijn eigen bereik en eigen gekleurde wijzer op de kaart.
+corr.	corr.
+scollegato	niet verbonden

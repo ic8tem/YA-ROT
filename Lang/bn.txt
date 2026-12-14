@@ -485,3 +485,7 @@ Riduci a icona	ছোট করুন
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	অপারেটিং সিস্টেমের সাথে YA-ROT চালু করুন (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	স্বয়ংক্রিয় চালু সেট হয়নি: {0}
 Riduci a icona la striscia (la mappa resta aperta)	স্ট্রিপ ছোট করুন (মানচিত্র খোলা থাকে)
+Altri rotori, mossi insieme al principale	অন্যান্য রোটেটর, প্রধানটির সাথে ঘোরে
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	অন্য পোর্টে ৩টি পর্যন্ত রোটেটর: প্রতিটি নির্দেশ সবার কাছে একই দিকে যায়, প্রত্যেকের নিজস্ব পরিসর ও মানচিত্রে নিজস্ব রঙিন কাঁটা।
+corr.	সংশোধন
+scollegato	সংযোগ বিচ্ছিন্ন

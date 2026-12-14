@@ -485,3 +485,7 @@ Riduci a icona	ย่อหน้าต่าง
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	เริ่ม YA-ROT พร้อมระบบปฏิบัติการ (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	ตั้งค่าเริ่มอัตโนมัติไม่ได้: {0}
 Riduci a icona la striscia (la mappa resta aperta)	ย่อแถบ (แผนที่ยังเปิดอยู่)
+Altri rotori, mossi insieme al principale	โรเตเตอร์อื่น หมุนไปพร้อมตัวหลัก
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	โรเตเตอร์สูงสุด 3 ตัวบนพอร์ตอื่น: ทุกคำสั่งส่งถึงทุกตัวไปทิศเดียวกัน แต่ละตัวมีช่วงหมุนและเข็มสีของตัวเองบนแผนที่
+corr.	แก้
+scollegato	ไม่ได้เชื่อมต่อ

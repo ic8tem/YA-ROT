@@ -485,3 +485,7 @@ Riduci a icona	Lágmarka
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Ræsa YA-ROT með stýrikerfinu (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Sjálfvirk ræsing ekki stillt: {0}
 Riduci a icona la striscia (la mappa resta aperta)	Lágmarka stikuna (kortið helst opið)
+Altri rotori, mossi insieme al principale	Aðrir snúningsmótorar, færðir með aðalmótornum
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Allt að 3 snúningsmótorar á öðrum tengjum: hver skipun fer til allra, í sömu átt, hver með sitt svið og sína lituðu vísi á kortinu.
+corr.	leiðr.
+scollegato	aftengdur

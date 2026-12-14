@@ -485,3 +485,7 @@ Riduci a icona	تصغير
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	تشغيل YA-ROT مع نظام التشغيل (Windows وLinux وMac)
 Avvio automatico non impostato: {0}	لم يُضبط التشغيل التلقائي: {0}
 Riduci a icona la striscia (la mappa resta aperta)	تصغير الشريط (تبقى الخريطة مفتوحة)
+Altri rotori, mossi insieme al principale	دوّارات أخرى تتحرك مع الدوّار الرئيسي
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	حتى 3 دوّارات على منافذ أخرى: كل أمر يُرسل إليها جميعًا في الاتجاه نفسه، ولكل منها مداه ومؤشره الملوّن على الخريطة.
+corr.	تصحيح
+scollegato	غير متصل

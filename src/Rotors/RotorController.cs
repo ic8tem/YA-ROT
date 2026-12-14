@@ -237,7 +237,7 @@ namespace YaRot
         {
             // i rotori in più girano verso la stessa direzione, ognuno con la sua escursione; un loro errore va nel registro
             foreach (var f in Followers)
-                if (f.Connected) { var why = f.GoTo(geoAz, el); if (why != "") Trace?.Invoke("[" + f.Label + "] " + why); }
+                if (f.Connected) { var fw = f.GoTo(geoAz, el); if (fw != "") Trace?.Invoke("[" + f.Label + "] " + fw); }
             if (!Connected) return L.T("rotore non collegato");
             double? rot = Plan(geoAz, out string why);
             if (rot == null) return why;

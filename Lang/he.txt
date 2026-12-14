@@ -485,3 +485,7 @@ Riduci a icona	מזער
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	הפעל את YA-ROT עם מערכת ההפעלה (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	הפעלה אוטומטית לא הוגדרה: {0}
 Riduci a icona la striscia (la mappa resta aperta)	מזער את הפס (המפה נשארת פתוחה)
+Altri rotori, mossi insieme al principale	רוטורים נוספים, נעים יחד עם הראשי
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	עד 3 רוטורים ביציאות אחרות: כל פקודה נשלחת לכולם, לאותו כיוון, לכל אחד טווח משלו ומחוג צבעוני משלו במפה.
+corr.	תיקון
+scollegato	מנותק

@@ -485,3 +485,7 @@ Riduci a icona	Minimalizovať
 Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Spúšťať YA-ROT so systémom (Windows, Linux, Mac)
 Avvio automatico non impostato: {0}	Automatické spustenie nenastavené: {0}
 Riduci a icona la striscia (la mappa resta aperta)	Minimalizovať lištu (mapa zostane otvorená)
+Altri rotori, mossi insieme al principale	Ďalšie rotátory, otáčané spolu s hlavným
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Až 3 rotátory na iných portoch: každý príkaz ide všetkým, rovnakým smerom, každý s vlastným rozsahom a vlastnou farebnou ručičkou na mape.
+corr.	kor.
+scollegato	odpojené
