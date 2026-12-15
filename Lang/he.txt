@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	רק פס אופקי
 Solo il fascione verticale	רק פס אנכי
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	הפס תופס פחות מ-15% ממסך 1366×768 ונשאר מעל; המפה והפס ממוזערים בנפרד. במצב «רק פס» המפה לא נפתחת בהפעלה: פתח אותה בכפתור מפה שבפס
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	הרוטור כבוי או לא זמין: YA-ROT ממתין ומתחבר לבד ברגע שיענה
+Rotore spento?	הרוטור כבוי?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	ב-Prosistel הבקר בוחר את הסיבוב: הגזרות אוסרות רק את כיוון ההצבעה, לא את המעבר

@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Tikai horizontālā josla
 Solo il fascione verticale	Tikai vertikālā josla
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Josla aizņem mazāk par 15% no 1366×768 ekrāna un paliek virspusē; karte un josla minimizējas atsevišķi. Ar «tikai josla» karte startā neatveras: atver to ar joslas pogu Karte
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotors izslēgts vai nesasniedzams: YA-ROT gaida un savienojas pats, tiklīdz tas atbild
+Rotore spento?	Rotors izslēgts?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Ar Prosistel apgriezienu izvēlas kontrolleris: sektori aizliedz tikai mērķa virzienu, ne šķērsošanu

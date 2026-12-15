@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	僅水平條
 Solo il fascione verticale	僅垂直條
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	條形視窗佔 1366×768 螢幕不到 15%，始終置頂；地圖和條形視窗分別最小化。選「僅條形視窗」時啟動不開地圖，可隨時用條形視窗上的「地圖」按鈕開啟
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	旋轉器關機或無法連接：YA-ROT 會等待，一應答就自動連接
+Rotore spento?	旋轉器關機？
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel 由控制器選擇轉動圈：禁區只禁止指向該方向，不禁止經過

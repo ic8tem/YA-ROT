@@ -706,3 +706,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Nur horizontale Leiste
 Solo il fascione verticale	Nur vertikale Leiste
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Die Leiste belegt weniger als 15 % eines 1366×768-Bildschirms und bleibt im Vordergrund; Karte und Leiste werden einzeln minimiert. Mit «Nur Leiste» öffnet sich die Karte beim Start nicht: öffne sie jederzeit mit der Taste Karte der Leiste
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor aus oder nicht erreichbar: YA-ROT wartet und verbindet sich selbst, sobald er antwortet
+Rotore spento?	Rotor aus?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Beim Prosistel wählt das Steuergerät die Runde: Sektoren sperren nur die Zielrichtung, nicht das Durchfahren

@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Só a faixa horizontal
 Solo il fascione verticale	Só a faixa vertical
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	A faixa ocupa menos de 15 % de um ecrã 1366×768 e fica à frente; mapa e faixa minimizam-se em separado. Com «só a faixa» o mapa não abre no arranque: abre-o quando quiseres com o botão Mapa da faixa
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor desligado ou inacessível: o YA-ROT espera e liga-se sozinho quando responder
+Rotore spento?	Rotor desligado?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Com o Prosistel é o controlador que escolhe a volta: os setores só proíbem a direção a apontar, não a passagem

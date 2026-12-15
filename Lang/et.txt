@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Ainult horisontaalne riba
 Solo il fascione verticale	Ainult vertikaalne riba
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Riba võtab alla 15% 1366×768 ekraanist ja jääb peale; kaart ja riba minimeeritakse eraldi. «Ainult riba» korral kaart käivitamisel ei avane: ava see riba nupuga Kaart
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rootor väljas või kättesaamatu: YA-ROT ootab ja ühendub ise, kui see vastab
+Rotore spento?	Rootor väljas?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosisteli puhul valib ringi kontroller: sektorid keelavad ainult sihtsuuna, mitte läbimise

@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Csak vízszintes sáv
 Solo il fascione verticale	Csak függőleges sáv
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	A sáv egy 1366×768-as képernyő kevesebb mint 15%-át foglalja és felül marad; a térkép és a sáv külön kicsinyíthető. «Csak sáv» esetén a térkép induláskor nem nyílik meg: a sáv Térkép gombjával nyithatod meg
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	A rotor ki van kapcsolva vagy nem érhető el: a YA-ROT vár, és magától csatlakozik, amint válaszol
+Rotore spento?	Rotor kikapcsolva?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	A Prosistelnél a kört a vezérlő választja: a szektorok csak a célirányt tiltják, az áthaladást nem

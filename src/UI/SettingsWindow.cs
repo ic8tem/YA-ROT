@@ -624,7 +624,8 @@ namespace YaRot
             };
             var showSec = U.Check("Mostra i settori sulla mappa", S.ShowSectors);
             sp.Children.Add(U.Card("Settori vietati (l'antenna non ci punta e non ci passa)", secText, showSec,
-                U.Lbl("Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.", 11.5, false, Pal.Muted)));
+                U.Lbl("Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.", 11.5, false, Pal.Muted),
+                U.Lbl("Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio", 11.5, false, Pal.Muted)));
 
             var thr = Text(N(S.HorizonClosedDeg), 60);
             var showHz = U.Check("Mostra sulla mappa dove l'orizzonte è chiuso", S.ShowHorizon);

@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Net horisontale strook
 Solo il fascione verticale	Net vertikale strook
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Die strook neem minder as 15% van 'n 1366×768-skerm in en bly bo; kaart en strook word apart geminimeer. Met «net strook» maak die kaart nie by die begin oop nie: maak dit oop met die strook se Kaart-knoppie
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor af of onbereikbaar: YA-ROT wag en koppel self sodra dit antwoord
+Rotore spento?	Rotor af?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	By die Prosistel kies die beheerder die draai: sektore verbied net die rigting, nie die verbygaan nie

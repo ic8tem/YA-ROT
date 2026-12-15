@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Tik horizontali juosta
 Solo il fascione verticale	Tik vertikali juosta
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Juosta užima mažiau nei 15% 1366×768 ekrano ir lieka viršuje; žemėlapis ir juosta sumažinami atskirai. Su «tik juosta» žemėlapis paleidžiant neatsidaro: atidaryk jį juostos mygtuku Žemėlapis
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotorius išjungtas arba nepasiekiamas: YA-ROT laukia ir prisijungs pats, kai tik atsakys
+Rotore spento?	Rotorius išjungtas?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Su Prosistel apsisukimą renkasi valdiklis: sektoriai draudžia tik tikslinę kryptį, ne pravažiavimą

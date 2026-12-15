@@ -566,6 +566,8 @@ namespace YaRot
         public double? AntennaAz => Rot.GeoAz.HasValue ? Geo.Norm360(Rot.GeoAz.Value + S.Antenna.Offset) : null;
         public double? CommandedAntennaAz => Rot.CommandedRotorAz.HasValue ? Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset + S.Antenna.Offset) : null;
         public string AlertText => lblAlert?.Text ?? "";
+        /// <summary>1.0.2: collegamento acceso ma rotore muto o porta assente.</summary>
+        public bool RotorOffWarning => Rot.Active && (!Rot.Connected || Rot.Silent);
         public string Continent => S.Continent != "" ? S.Continent : Zones.ContinentOf(S.Call, Locator.TryParse(S.Locator, out var me) ? me : null);
 
         // ============================================================ zone
@@ -1195,7 +1197,7 @@ namespace YaRot
             {
                 if (!Rot.Connected) return false;
                 if ((DateTime.UtcNow - _rotMoved).TotalSeconds < 2.5) return true;
-                return Rot.CanRead && Rot.RotorAz.HasValue && Rot.CommandedRotorAz.HasValue && Math.Abs(Rot.RotorAz.Value - Rot.CommandedRotorAz.Value) > 2;
+                return Rot.CanRead && Rot.ToGo is double g && g > 2;
             }
         }
 
@@ -1224,10 +1226,14 @@ namespace YaRot
                 double r = Rot.RotorAz ?? Rot.CommandedRotorAz ?? 0;
                 a = $"In overlap: il rotore è a {r:0}° (oltre il giro di 360°). Al prossimo spostamento lungo scegli la direzione giusta.";
             }
+            // 1.0.2 (IC8TEM 15/12/2026): avviso evidente finché il rotore non risponde (spento, cavo staccato)
+            bool off = RotorOffWarning;
+            if (off) a = (a == "" ? "" : a + "\n") + L.T("Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde");
             if (_alert != "" && (DateTime.UtcNow - _alertTime).TotalSeconds < 20) a = a == "" ? _alert : a + "\n" + _alert;
             lblAlert.Text = a;
             alertBox.IsVisible = a != "";
-            alertBox.Background = Pal.B(Rot.InOverlap && _alert == "" ? Pal.Orange : Pal.Red);
+            alertBox.Background = Pal.B(_alert != "" && (DateTime.UtcNow - _alertTime).TotalSeconds < 20 ? Pal.Red : Rot.InOverlap ? Pal.Orange : off ? Pal.Rgb(230, 190, 0) : Pal.Red);
+            lblAlert.Foreground = Pal.B(off && !Rot.InOverlap && _alert == "" ? Pal.Rgb(30, 30, 30) : Pal.Rgb(255, 255, 255));
         }
 
         public void Note(string s) => Log(s, true);

@@ -4,6 +4,9 @@
 - **Collega / Scollega anche sulla striscia**, colorato: verde collegato, arancio in attesa, blu scollegato. Con il rotore spento YA-ROT non si arrende: riprova ogni 10 s e si collega da solo appena lo accendi; «Scollega» ferma l'attesa;
 - **Prosistel acceso dopo YA-ROT**: appena risponde YA-ROT rilegge i parametri (overlap, sud-stop) e spegne di nuovo la trasmissione continua della posizione; le risposte spezzate vengono scartate senza errore;
 - **settori vietati a Sud con un Prosistel nord passante**: il tragitto partiva da una posizione sbagliata quando quella vera non era ancora nota e risultava passare per il Sud; ora i giri per il Nord non vengono più bloccati;
+- **un comando nuovo mentre il rotore gira**: prima lo STOP, poi (fermo davvero e dopo il ritardo d'inversione) il comando nuovo; se intanto ne arriva un altro vale l'ultimo;
+- **Prosistel: decide sempre il controllore**: YA-ROT manda 0…359, l'overlap è sempre quello letto dal controllore e il tragitto non viene più calcolato da YA-ROT (i settori vietati valgono per la direzione da puntare). Lo STOP dolce 977 ora aspetta la rampa prima di ricorrere al 999;
+- **avviso evidente** (banda gialla) finché il rotore è spento o non raggiungibile.
 - **cinque viste**: fascione orizzontale o verticale con la mappa, solo la mappa, **solo il fascione orizzontale**, **solo il fascione verticale** (la mappa si apre a richiesta con il pulsante Mappa).
 
 **Novità della 1.0.1**:

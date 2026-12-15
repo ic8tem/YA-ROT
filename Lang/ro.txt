@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Doar banda orizontală
 Solo il fascione verticale	Doar banda verticală
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Banda ocupă sub 15% dintr-un ecran 1366×768 și rămâne deasupra; harta și banda se minimizează separat. Cu «doar banda» harta nu se deschide la pornire: o deschizi oricând cu butonul Hartă al benzii
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor oprit sau inaccesibil: YA-ROT așteaptă și se conectează singur când răspunde
+Rotore spento?	Rotor oprit?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	La Prosistel tura o alege controlerul: sectoarele interzic doar direcția țintă, nu trecerea

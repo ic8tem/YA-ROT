@@ -706,3 +706,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Solo la franja horizontal
 Solo il fascione verticale	Solo la franja vertical
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	La franja ocupa menos del 15 % de una pantalla 1366×768 y queda delante; mapa y franja se minimizan por separado. Con «solo la franja» el mapa no se abre al inicio: ábrelo cuando quieras con el botón Mapa de la franja
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor apagado o inalcanzable: YA-ROT lo espera y se conecta solo en cuanto responde
+Rotore spento?	¿Rotor apagado?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Con el Prosistel la vuelta la elige el controlador: los sectores solo prohíben la dirección a apuntar, no el paso

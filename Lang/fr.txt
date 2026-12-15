@@ -706,3 +706,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Bandeau horizontal seul
 Solo il fascione verticale	Bandeau vertical seul
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Le bandeau occupe moins de 15 % d'un écran 1366×768 et reste au premier plan ; carte et bandeau se réduisent séparément. Avec «bandeau seul» la carte ne s'ouvre pas au démarrage : ouvre-la quand tu veux avec le bouton Carte du bandeau
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor éteint ou injoignable : YA-ROT l'attend et se connecte tout seul dès qu'il répond
+Rotore spento?	Rotor éteint ?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Avec le Prosistel c'est le contrôleur qui choisit le tour : les secteurs interdisent seulement la direction visée, pas le passage

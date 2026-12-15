@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Bara horisontell list
 Solo il fascione verticale	Bara vertikal list
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Listen tar mindre än 15 % av en 1366×768-skärm och ligger överst; karta och list minimeras var för sig. Med «bara list» öppnas inte kartan vid start: öppna den när du vill med listens knapp Karta
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotorn avstängd eller onåbar: YA-ROT väntar och ansluter av sig själv när den svarar
+Rotore spento?	Rotorn av?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Med Prosistel väljer styrenheten varvet: sektorer förbjuder bara riktningen att peka mot, inte att passera

@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Yalnızca yatay şerit
 Solo il fascione verticale	Yalnızca dikey şerit
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Şerit 1366×768 ekranın %15'inden azını kaplar ve üstte kalır; harita ve şerit ayrı ayrı küçültülür. «Yalnızca şerit» ile harita açılışta açılmaz: şeridin Harita düğmesiyle istediğinde aç
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor kapalı veya erişilemiyor: YA-ROT bekler ve yanıt verir vermez kendiliğinden bağlanır
+Rotore spento?	Rotor kapalı mı?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel'de turu denetleyici seçer: sektörler yalnızca hedef yönü yasaklar, geçişi değil

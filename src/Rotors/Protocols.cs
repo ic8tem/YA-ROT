@@ -82,6 +82,9 @@ namespace YaRot
         int _waitMs = 1500;
         /// <summary>Ultimo stato letto: true = rotazione in corso (B, Busy), false = fermo (R, Ready).</summary>
         public bool? Busy { get; private set; }
+        /// <summary>1.0.2: ritardo d'inversione del controllore (REV_DELAY), di serie circa 3 s.</summary>
+        int _revMs = 3000;
+        public int ReverseDelayMs => _revMs;
         public string Info { get; private set; } = "";
 
         byte[] Tx(char id, string body, int? waitMs = null)
@@ -110,7 +113,7 @@ namespace YaRot
                 if (p.Length < 2 + 17 || p[1].Trim() != "L") { Info = "Prosistel firmware " + fw; return; }
                 int I(int k) => int.TryParse(p[k + 1].Trim(), out int x) ? x : -1;   // <data k> (1 = posizione)
                 int mode = I(3), lo = I(4), hi = I(5), rev = I(6), pwm = I(7), off = I(14);
-                if (rev > 0) _waitMs = Math.Max(1500, (int)(rev * 1.64) + 800);
+                if (rev > 0) { _waitMs = Math.Max(1500, (int)(rev * 1.64) + 800); _revMs = (int)(rev * 1.64); }
                 int range = hi - lo;
                 if (range > 360 && range <= 500) DetectedOverlap = range - 360;
                 DetectedNorthStop = mode == 0 ? true : mode == 1 ? false : null;
@@ -208,7 +211,10 @@ namespace YaRot
                 bool refused = r.Length >= 3 && r[2].Trim() == "E";
                 if (refused || S.ProsistelStop != 999)
                 {
-                    if (!refused) { Thread.Sleep(400); try { Pos(id); } catch { } }
+                    // 1.0.2: la rampa dello STOP dolce dura più di 0,4 s: prima si mandava sempre anche 999. Ora si aspetta
+                    // fino a 2,5 s che il controllore dica «fermo» (R) e solo se gira ancora si manda l'arresto immediato
+                    if (!refused)
+                        for (int i = 0; i < 10; i++) { Thread.Sleep(250); try { Pos(id); } catch { } if (Busy != true) break; }
                     if (refused || Busy == true) { Trace?.Invoke("STOP dolce non eseguito: arresto immediato G999"); Tx(id, "G999"); }
                 }
             }

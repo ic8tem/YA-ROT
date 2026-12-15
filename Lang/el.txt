@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Μόνο οριζόντια ταινία
 Solo il fascione verticale	Μόνο κάθετη ταινία
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Η ταινία πιάνει λιγότερο από 15% μιας οθόνης 1366×768 και μένει μπροστά· χάρτης και ταινία ελαχιστοποιούνται χωριστά. Με «μόνο ταινία» ο χάρτης δεν ανοίγει στην εκκίνηση: άνοιξέ τον με το κουμπί Χάρτης της ταινίας
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Ρότορας σβηστός ή μη προσβάσιμος: το YA-ROT περιμένει και συνδέεται μόνο του μόλις απαντήσει
+Rotore spento?	Ρότορας σβηστός;
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Με το Prosistel τη στροφή τη διαλέγει ο ελεγκτής: οι τομείς απαγορεύουν μόνο την κατεύθυνση στόχευσης, όχι το πέρασμα

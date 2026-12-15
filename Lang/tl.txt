@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Pahalang na strip lang
 Solo il fascione verticale	Patayong strip lang
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Wala pang 15% ng screen na 1366×768 ang strip at nananatili sa ibabaw; magkahiwalay na nami-minimize ang mapa at strip. Sa «strip lang» hindi bumubukas ang mapa sa simula: buksan ito gamit ang buton na Mapa ng strip
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Patay o hindi maabot ang rotator: maghihintay ang YA-ROT at kusang kokonekta kapag sumagot
+Rotore spento?	Patay ang rotator?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Sa Prosistel ang controller ang pumipili ng ikot: ipinagbabawal lang ng mga sektor ang direksiyong tututukan, hindi ang pagdaan

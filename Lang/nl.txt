@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Alleen horizontale balk
 Solo il fascione verticale	Alleen verticale balk
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	De balk neemt minder dan 15% van een 1366×768-scherm in en blijft vooraan; kaart en balk minimaliseren apart. Met «alleen balk» opent de kaart niet bij de start: open hem wanneer je wilt met de knop Kaart van de balk
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor uit of onbereikbaar: YA-ROT wacht en verbindt vanzelf zodra hij antwoordt
+Rotore spento?	Rotor uit?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Bij de Prosistel kiest de controller de ronde: sectoren verbieden alleen de richting, niet het passeren

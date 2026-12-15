@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Только горизонтальная полоса
 Solo il fascione verticale	Только вертикальная полоса
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Полоса занимает меньше 15% экрана 1366×768 и остаётся поверх; карта и полоса сворачиваются отдельно. В режиме «только полоса» карта при запуске не открывается: откройте её кнопкой Карта на полосе
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	ОПУ выключено или недоступно: YA-ROT ждёт и подключится сам, как только оно ответит
+Rotore spento?	ОПУ выключено?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	У Prosistel оборот выбирает контроллер: секторы запрещают только направление наведения, не проход

@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	가로 스트립만
 Solo il fascione verticale	세로 스트립만
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	스트립은 1366×768 화면의 15% 미만을 차지하며 항상 위에 있습니다. 지도와 스트립은 따로 최소화됩니다. «스트립만»에서는 시작할 때 지도가 열리지 않습니다: 스트립의 지도 버튼으로 언제든 여세요
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	로테이터 꺼짐 또는 연결 불가: YA-ROT가 기다렸다가 응답하면 스스로 연결합니다
+Rotore spento?	로테이터 꺼짐?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel은 컨트롤러가 회전을 고릅니다: 구역은 지향 방향만 금지하고 통과는 막지 않습니다

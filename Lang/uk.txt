@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Лише горизонтальна смуга
 Solo il fascione verticale	Лише вертикальна смуга
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Смуга займає менше 15% екрана 1366×768 і лишається поверх; мапа й смуга згортаються окремо. У режимі «лише смуга» мапа під час запуску не відкривається: відкрийте її кнопкою Мапа на смузі
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	ОПП вимкнене або недоступне: YA-ROT чекає й під'єднається сам, щойно воно відповість
+Rotore spento?	ОПП вимкнене?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	У Prosistel оберт обирає контролер: сектори забороняють лише напрямок наведення, не прохід

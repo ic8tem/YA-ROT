@@ -186,6 +186,9 @@ namespace YaRot
             why = "";
             geoTarget = Geo.Norm360(geoTarget);
             if (BlockedGeo(geoTarget)) { why = L.F("{0:0}° è dentro un settore vietato", geoTarget); return null; }
+            // 1.0.2 (IC8TEM 15/12/2026): con il Prosistel decide sempre il controllore: YA-ROT manda 0…359 e il giro lo sceglie
+            // lui dentro i suoi limiti; YA-ROT non calcola il tragitto (i settori vietati valgono per la direzione da puntare)
+            if (RS.Type.StartsWith("Prosistel")) return Geo.Norm360(geoTarget - RS.AzOffset);
             var (min, max, _, _) = Range;
             double off = RS.AzOffset;
             double baseRot = geoTarget - off;                      // in coordinate del rotore
@@ -306,8 +309,9 @@ namespace YaRot
                 {
                     if (pr.DetectedOverlap is int ov && RS.ProsistelOverlap != ov)
                     {
-                        Trace?.Invoke(RS.ProsistelOverlap == 0 ? $"overlap letto dal controllore: {ov}° (escursione {360 + ov}°)" : $"attenzione: il controllore dice overlap {ov}°, nelle impostazioni c'è {RS.ProsistelOverlap}°");
-                        if (RS.ProsistelOverlap == 0) RS.ProsistelOverlap = ov;
+                        // 1.0.2: decide sempre il controllore (scelta di IC8TEM)
+                        Trace?.Invoke($"overlap letto dal controllore: {ov}° (escursione {360 + ov}°)" + (RS.ProsistelOverlap != 0 ? $", al posto di {RS.ProsistelOverlap}° delle impostazioni" : ""));
+                        RS.ProsistelOverlap = ov;
                     }
                     // sud-stop Prosistel = fine corsa a Sud = «nord passante» in YA-ROT (conta solo con escursione di un giro)
                     // 1.0.1: conta anche con l'overlap (sud-stop = overlap a Sud): vale quello che dice il controllore
@@ -383,8 +387,15 @@ namespace YaRot
         double? _spAz; DateTime _spT;
         /// <summary>0.7.6: velocità misurata (°/s, media mobile) e secondi stimati all'arrivo; null da fermo.</summary>
         public double? Speed { get; private set; }
-        public double? Eta => Speed is > 0.2 && RotorAz.HasValue && CommandedRotorAz.HasValue && Math.Abs(CommandedRotorAz.Value - RotorAz.Value) > 2.5
-            ? Math.Abs(CommandedRotorAz.Value - RotorAz.Value) / Speed.Value : null;
+        /// <summary>
+        /// 1.0.2: gradi che mancano alla direzione comandata. Con il Prosistel si comanda 0…359 e il giro lo sceglie il
+        /// controllore, quindi la distanza si misura sul cerchio; con gli altri rotori sulla scala del rotore.
+        /// </summary>
+        public double? ToGo => RotorAz.HasValue && CommandedRotorAz.HasValue
+            ? (RS.Type.StartsWith("Prosistel") ? Math.Abs(((RotorAz.Value - CommandedRotorAz.Value) % 360 + 540) % 360 - 180) : Math.Abs(CommandedRotorAz.Value - RotorAz.Value))
+            : null;
+
+        public double? Eta => Speed is > 0.2 && ToGo is double g && g > 2.5 ? g / Speed.Value : null;
 
         void Watch()
         {
@@ -402,7 +413,7 @@ namespace YaRot
             }
             _lastCountAz = RotorAz; _lastCount = now;
             if (!_watch || !RotorAz.HasValue || !CommandedRotorAz.HasValue) return;
-            if (Math.Abs(RotorAz.Value - CommandedRotorAz.Value) <= 2.5) { _watch = false; return; }   // arrivato
+            if (ToGo <= 2.5) { _watch = false; return; }   // arrivato
             if (!_progressAz.HasValue || Math.Abs(RotorAz.Value - _progressAz.Value) >= 1) { _progressAz = RotorAz; _lastProgress = now; }
             string why = "";
             if (_s.SafetyStallSec > 0 && (now - _lastProgress).TotalSeconds >= _s.SafetyStallSec)
@@ -442,17 +453,55 @@ namespace YaRot
             if (rot == null) return why;
             var (_, _, minEl, maxEl) = Range;
             double? e = HasElevation && el.HasValue ? Math.Max(minEl, Math.Min(maxEl, el.Value)) : null;
+            // 1.0.2 (IC8TEM 15/12/2026): se il rotore sta ancora girando verso il comando precedente, prima lo STOP, poi
+            // (fermo davvero, dopo il ritardo d'inversione) il comando nuovo; se intanto ne arriva un altro vale l'ultimo
+            bool moving = _watch || (_r is ProsistelRotor bp && bp.Busy == true);
             CommandedRotorAz = rot; CommandedEl = e;
             _watch = CanRead; _moveStart = _lastProgress = DateTime.UtcNow; _progressAz = RotorAz;
-            Enqueue(() => { _r.Set(rot.Value, e); Trace?.Invoke($"comando: az {rot.Value:0.0}° (rotore){(e.HasValue ? $", el {e.Value:0.0}°" : "")}"); });
+            int seq = Interlocked.Increment(ref _cmdSeq);
+            Enqueue(() =>
+            {
+                if (seq != _cmdSeq) return;                         // superato da un comando più recente
+                if (moving && CanRead)
+                {
+                    _r.Stop(); Trace?.Invoke("STOP prima del nuovo comando");
+                    WaitStill(seq);
+                    if (seq != _cmdSeq || !_run) return;
+                    _moveStart = _lastProgress = DateTime.UtcNow; _progressAz = RotorAz;
+                }
+                _r.Set(rot.Value, e); Trace?.Invoke($"comando: az {rot.Value:0.0}° (rotore){(e.HasValue ? $", el {e.Value:0.0}°" : "")}");
+            });
             Changed?.Invoke();
             return "";
+        }
+
+        int _cmdSeq;
+
+        /// <summary>1.0.2: aspetta che il rotore sia fermo (Prosistel: stato R; gli altri: due letture uguali), al massimo 10 s.</summary>
+        void WaitStill(int seq)
+        {
+            var end = DateTime.UtcNow.AddSeconds(10);
+            double? last = null; int same = 0;
+            while (DateTime.UtcNow < end && _run && seq == _cmdSeq)
+            {
+                Thread.Sleep(400);
+                RotorPos? p = null;
+                try { p = _r.Read(); } catch { }
+                if (!p.HasValue) continue;
+                RotorAz = Unwrap(p.Value.Az); El = p.Value.El; LastRead = DateTime.UtcNow; Changed?.Invoke();
+                if (_r is ProsistelRotor pr && pr.Busy.HasValue) { if (pr.Busy == false) break; continue; }
+                same = last.HasValue && Math.Abs(p.Value.Az - last.Value) < 0.6 ? same + 1 : 0;
+                last = p.Value.Az;
+                if (same >= 2) break;
+            }
+            if (_r is ProsistelRotor pw) Thread.Sleep(Math.Min(4000, pw.ReverseDelayMs));   // il controllore rispetta il ritardo d'inversione
         }
 
         public void Stop()
         {
             foreach (var f in Followers) f.Stop();
             CommandedRotorAz = RotorAz ?? CommandedRotorAz;
+            Interlocked.Increment(ref _cmdSeq);                    // annulla un comando in attesa dopo uno STOP
             Enqueue(() => { _r.Stop(); Trace?.Invoke("STOP"); });
         }
 

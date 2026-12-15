@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Jen vodorovný pruh
 Solo il fascione verticale	Jen svislý pruh
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Pruh zabírá méně než 15 % obrazovky 1366×768 a zůstává navrchu; mapa a pruh se minimalizují zvlášť. Při «jen pruh» se mapa po spuštění neotevře: otevři ji kdykoli tlačítkem Mapa na pruhu
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotátor vypnutý nebo nedostupný: YA-ROT čeká a připojí se sám, jakmile odpoví
+Rotore spento?	Rotátor vypnutý?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	U Prosistel volí otáčku řadič: sektory zakazují jen cílový směr, ne průjezd

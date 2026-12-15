@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Len vodorovný pás
 Solo il fascione verticale	Len zvislý pás
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Pás zaberá menej ako 15 % obrazovky 1366×768 a zostáva navrchu; mapa a pás sa minimalizujú zvlášť. Pri «len pás» sa mapa po spustení neotvorí: otvor ju kedykoľvek tlačidlom Mapa na páse
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotátor vypnutý alebo nedostupný: YA-ROT čaká a pripojí sa sám, keď odpovie
+Rotore spento?	Rotátor vypnutý?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Pri Prosistel volí otáčku jednotka: sektory zakazujú len cieľový smer, nie prechod

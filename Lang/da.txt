@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Kun vandret bjælke
 Solo il fascione verticale	Kun lodret bjælke
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Bjælken fylder under 15 % af en 1366×768-skærm og ligger øverst; kort og bjælke minimeres hver for sig. Med «kun bjælke» åbnes kortet ikke ved start: åbn det når du vil med bjælkens Kort-knap
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotoren slukket eller utilgængelig: YA-ROT venter og forbinder selv, når den svarer
+Rotore spento?	Rotor slukket?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Med Prosistel vælger controlleren omgangen: sektorer forbyder kun retningen, ikke passage

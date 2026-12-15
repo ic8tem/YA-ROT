@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	केवल क्षैतिज पट्टी
 Solo il fascione verticale	केवल ऊर्ध्वाधर पट्टी
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	पट्टी 1366×768 स्क्रीन का 15% से कम लेती है और ऊपर रहती है; मानचित्र और पट्टी अलग-अलग छोटे होते हैं। «केवल पट्टी» में आरंभ पर मानचित्र नहीं खुलता: पट्टी के मानचित्र बटन से जब चाहें खोलें
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	रोटेटर बंद या पहुँच से बाहर: YA-ROT प्रतीक्षा करता है और जवाब मिलते ही खुद जुड़ जाता है
+Rotore spento?	रोटेटर बंद?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel में चक्कर कंट्रोलर चुनता है: सेक्टर केवल लक्ष्य दिशा रोकते हैं, गुज़रना नहीं

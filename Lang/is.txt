@@ -705,3 +705,6 @@ In attesa del rotore (spento?): si collega da solo appena risponde. Premi per sm
 Solo il fascione orizzontale	Aðeins lárétt ræma
 Solo il fascione verticale	Aðeins lóðrétt ræma
 La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Ræman tekur minna en 15% af 1366×768 skjá og er efst; kort og ræma lágmarkast hvort fyrir sig. Með «aðeins ræma» opnast kortið ekki við ræsingu: opnaðu það með Kort-hnappi ræmunnar
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Mótor slökktur eða næst ekki: YA-ROT bíður og tengist sjálft um leið og hann svarar
+Rotore spento?	Slökkt á mótor?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Með Prosistel velur stýringin hringinn: svæði banna aðeins stefnuna, ekki að fara framhjá
