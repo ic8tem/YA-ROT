@@ -342,9 +342,10 @@ namespace YaRot
             Continental.RadiusKm = Math.Max(100, Math.Min(20015, Continental.RadiusKm));
             BeamWidth = Math.Max(1, Math.Min(180, BeamWidth));
             ZonesShown ??= new List<string>();
-            // 0.7.6: le viste «solo striscia» diventano «fascia + finestra con la mappa»
-            if (View == "orizzontale" || View == "verticale") { SideStrip = View; View = "mappa"; }
-            View = "mappa"; SideStrip ??= "";
+            // 1.0.2 (IC8TEM 15/12/2026): cinque viste: fascione orizzontale o verticale con la mappa, solo la mappa,
+            // solo il fascione orizzontale, solo il fascione verticale (View = "orizzontale" / "verticale", senza mappa)
+            if (View != "orizzontale" && View != "verticale") View = "mappa";
+            SideStrip ??= "";
             ExtraRotors ??= new List<ExtraRotor>();
             Ms ??= new MsSettings();
             History ??= new List<HistoryItem>(); History.RemoveAll(h => h == null);

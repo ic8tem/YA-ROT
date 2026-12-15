@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	เสนอเซกเตอร์จากภูมิประเทศ
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	ใส่ช่วงที่ภูมิประเทศสูงเกินเกณฑ์ลงในช่องเซกเตอร์ต้องห้าม คุณเป็นผู้เลือกว่าจะเก็บช่วงไหน
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	บนแผนที่และกุหลาบ: แถบเขียวที่ขอบฟ้าเปิด ส้มใกล้เกณฑ์ แดงที่ถูกบัง ขีดแดงที่จุดหยุดและส่วนโค้งสีส้มที่โอเวอร์แลป แบบจำลองเห็นภูมิประเทศ ไม่เห็นอาคารและต้นไม้ใกล้ๆ
+riprovo tra 10 s	ลองใหม่ใน 10 วินาที
+acceso?	เปิดอยู่หรือไม่?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	เชื่อมต่อหรือตัดการเชื่อมต่อโรเตเตอร์ ถ้าโรเตเตอร์ปิดอยู่ YA-ROT จะรอและเชื่อมต่อเองทันทีที่เปิด
+Collega il rotore	เชื่อมต่อโรเตเตอร์
+Rotore collegato: premi per scollegarlo	เชื่อมต่อโรเตเตอร์แล้ว: กดเพื่อตัดการเชื่อมต่อ
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	กำลังรอโรเตเตอร์ (ปิดอยู่?): จะเชื่อมต่อเองเมื่อตอบกลับ กดเพื่อหยุด
+Solo il fascione orizzontale	แถบแนวนอนอย่างเดียว
+Solo il fascione verticale	แถบแนวตั้งอย่างเดียว
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	แถบใช้พื้นที่ไม่ถึง 15% ของจอ 1366×768 และอยู่บนสุด แผนที่และแถบย่อแยกกัน เมื่อเลือก «แถบอย่างเดียว» แผนที่จะไม่เปิดตอนเริ่ม เปิดได้ทุกเมื่อด้วยปุ่มแผนที่บนแถบ

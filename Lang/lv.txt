@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Ieteikt sektorus no reljefa
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Ieliek aizliegto sektoru laukā posmus, kur reljefs pārsniedz slieksni; tu izlem, kurus paturēt
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Kartē un rozēs: zaļa josla, kur horizonts atvērts, oranža pie sliekšņa, sarkana, kur slēgts; sarkana svītra pie atdures un oranžs loks uz pārklāšanās. Modelis redz reljefu, nevis tuvas ēkas un kokus.
+riprovo tra 10 s	atkārtoti pēc 10 s
+acceso?	ieslēgts?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Savienot vai atvienot rotoru. Ja rotors ir izslēgts, YA-ROT gaida un savienojas pats, tiklīdz to ieslēdz
+Collega il rotore	Savienot rotoru
+Rotore collegato: premi per scollegarlo	Rotors savienots: nospied, lai atvienotu
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Gaidu rotoru (izslēgts?): savienosies pats, tiklīdz atbildēs. Nospied, lai pārtrauktu
+Solo il fascione orizzontale	Tikai horizontālā josla
+Solo il fascione verticale	Tikai vertikālā josla
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Josla aizņem mazāk par 15% no 1366×768 ekrāna un paliek virspusē; karte un josla minimizējas atsevišķi. Ar «tikai josla» karte startā neatveras: atver to ar joslas pogu Karte

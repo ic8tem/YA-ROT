@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Πρόταση τομέων από το έδαφος
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Βάζει στο πεδίο των απαγορευμένων τομέων τα τμήματα όπου το έδαφος ξεπερνά το όριο· εσύ αποφασίζεις ποια μένουν
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Στον χάρτη και στα ρόδα: πράσινη ζώνη όπου ο ορίζοντας είναι ανοιχτός, πορτοκαλί κοντά στο όριο, κόκκινη όπου είναι κλειστός· κόκκινη γραμμή στο τέρμα και πορτοκαλί τόξο στην υπερκάλυψη. Το μοντέλο βλέπει το έδαφος, όχι κοντινά κτίρια και δέντρα.
+riprovo tra 10 s	νέα προσπάθεια σε 10 s
+acceso?	αναμμένος;
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Σύνδεση ή αποσύνδεση του ρότορα. Αν ο ρότορας είναι σβηστός, το YA-ROT περιμένει και συνδέεται μόνο του μόλις τον ανάψεις
+Collega il rotore	Σύνδεση ρότορα
+Rotore collegato: premi per scollegarlo	Ρότορας συνδεδεμένος: πάτα για αποσύνδεση
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Αναμονή για τον ρότορα (σβηστός;): συνδέεται μόνος μόλις απαντήσει. Πάτα για διακοπή
+Solo il fascione orizzontale	Μόνο οριζόντια ταινία
+Solo il fascione verticale	Μόνο κάθετη ταινία
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Η ταινία πιάνει λιγότερο από 15% μιας οθόνης 1366×768 και μένει μπροστά· χάρτης και ταινία ελαχιστοποιούνται χωριστά. Με «μόνο ταινία» ο χάρτης δεν ανοίγει στην εκκίνηση: άνοιξέ τον με το κουμπί Χάρτης της ταινίας

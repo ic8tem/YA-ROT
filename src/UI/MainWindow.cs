@@ -179,8 +179,8 @@ namespace YaRot
                 if (S.AutoConnect) Rot.Connect();
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
-                // 0.7.6: tre viste: fascia orizzontale + mappa, fascia verticale + mappa, solo mappa (la mappa è sempre aperta)
-                if (!Screenshots && TestMapSwitch) ShowStrip();
+                // 0.7.6: fascia orizzontale + mappa, fascia verticale + mappa, solo mappa; 1.0.2: di nuovo anche solo il fascione
+                if (!Screenshots && (TestMapSwitch || S.View == "orizzontale" || S.View == "verticale")) ShowStrip();
                 else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
                 if (TestRealClicks)
                 {
@@ -214,6 +214,14 @@ namespace YaRot
                     // 1.0.1: settori proposti dal terreno su un orizzonte finto (chiuso 100…130° e 350…10°)
                     { var hz = new Horizon { El = Enumerable.Range(0, 180).Select(i => { double az = i * Horizon.Step; return az >= 100 && az <= 130 || az >= 350 || az <= 10 ? 3.5 : 0.4; }).ToArray(), Dist = new double[180] };
                       File.AppendAllText(f, "settori dal terreno: " + string.Join(", ", hz.ClosedRuns(1).Select(r => $"{r.From:0}-{r.To:0} ({r.MaxEl:0.0}°)")) + "\n"); }
+                    // 1.0.2: Prosistel nord passante con settore vietato a Sud (170…190°): i giri per il Nord devono passare
+                    foreach (var x in Rot.Followers.Where(x => x.RS.Type == "Prosistel"))
+                    {
+                        var keep = S.Sectors; S.Sectors = new List<Sector> { new Sector { From = 170, To = 190, Note = "prova" } };
+                        var outs = new[] { 48.0, 300, 120, 250, 180 }.Select(t => { var pl = x.Plan(t, out string w); return $"{t:0}°→{(pl.HasValue ? pl.Value.ToString("0") : "no (" + w + ")")}"; });
+                        File.AppendAllText(f, $"nord passante con settore a Sud, da {x.RotorAz?.ToString("0") ?? "?"}: " + string.Join(", ", outs) + "\n");
+                        S.Sectors = keep;
+                    }
                     GoTarget(123, null, "prova");
                     await Task.Delay(9000);
                     File.AppendAllText(f, $"dopo 123°: principale {Rot.GeoAz:0} · {Rot.FollowersText}\n");
@@ -517,9 +525,10 @@ namespace YaRot
 
         // ============================================================ rotore
 
-        void ToggleConnect()
+        public void ToggleConnect()
         {
-            if (Rot.Connected) { Rot.Disconnect(); Log("rotore scollegato", true); }
+            // 1.0.2: «Scollega» ferma anche l'attesa del rotore spento
+            if (Rot.Active) { Rot.Disconnect(); Log("rotore scollegato", true); }
             else { Log("collego " + S.Rotor.Type + "…", true); Rot.Connect(); }
             UpdateRotor();
         }
@@ -537,7 +546,8 @@ namespace YaRot
             string raw = Rot.RotorAz.HasValue && Math.Abs(Geo.Norm360(Rot.RotorAz.Value + S.Rotor.AzOffset) - Rot.RotorAz.Value) > 0.5 ? $" · rotore {Rot.RotorAz.Value:0}°" : "";
             string motion = Rot.Speed.HasValue ? $" · {Rot.Speed.Value:0.0}°/s" + (Rot.Eta.HasValue ? " · " + L.F("arrivo tra {0} s", Rot.Eta.Value.ToString("0")) : "") : "";
             lblTarget.Text = motion.TrimStart(' ', '·') + (motion != "" ? " · " : "") + (S.Antenna.Offset != 0 && az.HasValue ? $"{L.T("rotore")} {az.Value:0.0}° · " : "") + (Rot.CommandedRotorAz.HasValue ? $"{L.T("comandato")} {Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset):0}°" : "") + raw + $" · {L.T("escursione")} {min:0}…{max:0}°" + (Rot.CanRead || !Rot.Connected ? "" : " · " + L.T("senza lettura"));
-            btnConnect.Content = L.T(Rot.Connected ? "Scollega" : "Collega");
+            btnConnect.Content = L.T(Rot.Active ? "Scollega" : "Collega");
+            btnConnect.Background = Pal.B(!Rot.Active ? Pal.Accent : Rot.Connected && !Rot.Silent && Rot.Error == "" ? Pal.Rgb(46, 150, 70) : Pal.Orange);
             lblRotor.Text = Rot.Connected ? $"{Rot.RotorName} · {(S.Rotor.Type.StartsWith("rotctld") || S.Rotor.Network ? S.Rotor.Host + ":" + S.Rotor.TcpPort : S.Rotor.Port)}" + (Rot.Error != "" ? " · " + Rot.Error : "")
                                           : L.T("rotore scollegato") + (Rot.Error != "" ? " · " + Rot.Error : "");
             if (Rot.Followers.Count > 0) lblRotor.Text += " · " + Rot.FollowersText;
@@ -722,7 +732,8 @@ namespace YaRot
             DiagLog.Write("vista", "striscia " + (S.View == "verticale" ? "verticale" : "orizzontale"));
             _lastTitleAz = "";
             if (S.View == "mappa") S.View = "orizzontale";
-            try { _strip?.Close(); } catch { }
+            // 1.0.2: la striscia vecchia si chiude «per cambio», altrimenti la sua chiusura chiuderebbe YA-ROT
+            { var old = _strip; _strip = null; try { old?.CloseForSwitch(); } catch { } }
             _strip = new StripWindow(this);
             _strip.Closed += (_, _) => { if (_strip != null && !_strip.Switching) { _quit = true; Close(); } };
             _strip.Show();
@@ -1945,10 +1956,17 @@ namespace YaRot
             StartRelays();
             BuildUi();
             StartTray();
-            // 0.7.6: la mappa c'è sempre; la fascia a lato secondo la vista scelta
-            ShowMapWindow(true);
-            if (S.SideStrip != "") ShowSideStrip();
-            else if (_strip != null) { var st = _strip; _strip = null; try { st.CloseForSwitch(); } catch { } }
+            // 1.0.2: «solo il fascione» chiude la mappa; altrimenti la mappa c'è sempre e la fascia a lato secondo la vista
+            if (S.View == "orizzontale" || S.View == "verticale")
+            {
+                if (_strip == null || _strip.Side || _strip.IsVertical != (S.View == "verticale")) ShowStrip(); else Hide();
+            }
+            else
+            {
+                ShowMapWindow(true);
+                if (S.SideStrip != "") ShowSideStrip();
+                else if (_strip != null) { var st = _strip; _strip = null; try { st.CloseForSwitch(); } catch { } }
+            }
             Map.Hz = Hz;
             Map.Rebuild();
             if (S.Map.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http);

@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Foreslå sektorer fra terrenget
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Legger strekningene der terrenget overstiger terskelen i feltet for forbudte sektorer; du bestemmer hvilke som blir
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	På kartet og rosene: grønt bånd der horisonten er åpen, oransje nær terskelen, rødt der den er lukket; rød strek ved stoppet og oransje bue på overlappen. Modellen ser terrenget, ikke bygninger og trær i nærheten.
+riprovo tra 10 s	nytt forsøk om 10 s
+acceso?	slått på?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Koble til eller fra rotoren. Er rotoren av, venter YA-ROT og kobler seg til selv så snart du slår den på
+Collega il rotore	Koble til rotoren
+Rotore collegato: premi per scollegarlo	Rotoren tilkoblet: trykk for å koble fra
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Venter på rotoren (av?): kobler seg til selv når den svarer. Trykk for å stoppe
+Solo il fascione orizzontale	Bare horisontal list
+Solo il fascione verticale	Bare vertikal list
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Listen tar under 15 % av en 1366×768-skjerm og ligger øverst; kart og list minimeres hver for seg. Med «bare list» åpnes ikke kartet ved start: åpne det når du vil med listens Kart-knapp

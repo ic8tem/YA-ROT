@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Araziden sektör öner
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Arazinin eşiği aştığı bölümleri yasak sektörler kutusuna koyar; hangilerinin kalacağına sen karar verirsin
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Harita ve güllerde: ufkun açık olduğu yerde yeşil, eşiğe yakın turuncu, kapalı olduğu yerde kırmızı bant; durdurucuda kırmızı çizgi ve bindirmede turuncu yay. Model araziyi görür, yakındaki binaları ve ağaçları görmez.
+riprovo tra 10 s	10 sn sonra yeniden deneniyor
+acceso?	açık mı?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Rotoru bağla veya bağlantıyı kes. Rotor kapalıysa YA-ROT bekler ve açtığın anda kendiliğinden bağlanır
+Collega il rotore	Rotoru bağla
+Rotore collegato: premi per scollegarlo	Rotor bağlı: bağlantıyı kesmek için bas
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Rotor bekleniyor (kapalı mı?): yanıt verince kendiliğinden bağlanır. Durdurmak için bas
+Solo il fascione orizzontale	Yalnızca yatay şerit
+Solo il fascione verticale	Yalnızca dikey şerit
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Şerit 1366×768 ekranın %15'inden azını kaplar ve üstte kalır; harita ve şerit ayrı ayrı küçültülür. «Yalnızca şerit» ile harita açılışta açılmaz: şeridin Harita düğmesiyle istediğinde aç

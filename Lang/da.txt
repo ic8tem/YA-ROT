@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Foreslå sektorer fra terrænet
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Sætter strækningerne, hvor terrænet overstiger tærsklen, i feltet for forbudte sektorer; du bestemmer, hvilke der bliver
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	På kortet og roserne: grønt bånd hvor horisonten er åben, orange nær tærsklen, rødt hvor den er lukket; rød streg ved stoppet og orange bue på overlappet. Modellen ser terrænet, ikke bygninger og træer i nærheden.
+riprovo tra 10 s	nyt forsøg om 10 s
+acceso?	tændt?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Forbind eller afbryd rotoren. Er rotoren slukket, venter YA-ROT og forbinder selv, så snart du tænder den
+Collega il rotore	Forbind rotoren
+Rotore collegato: premi per scollegarlo	Rotor forbundet: tryk for at afbryde
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Venter på rotoren (slukket?): forbinder selv, når den svarer. Tryk for at stoppe
+Solo il fascione orizzontale	Kun vandret bjælke
+Solo il fascione verticale	Kun lodret bjælke
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Bjælken fylder under 15 % af en 1366×768-skærm og ligger øverst; kort og bjælke minimeres hver for sig. Med «kun bjælke» åbnes kortet ikke ved start: åbn det når du vil med bjælkens Kort-knap

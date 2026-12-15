@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	지형에서 구역 제안
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	지형이 기준을 넘는 구간을 금지 구역 칸에 넣습니다. 무엇을 남길지는 사용자가 정합니다
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	지도와 로즈: 지평선이 열린 곳은 초록, 기준 근처는 주황, 막힌 곳은 빨강 띠; 스토퍼에 빨간 선, 오버랩에 주황 호. 모델은 지형만 보며 가까운 건물과 나무는 보지 못합니다.
+riprovo tra 10 s	10초 후 다시 시도
+acceso?	켜져 있나요?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	로테이터를 연결하거나 끊습니다. 로테이터가 꺼져 있으면 YA-ROT가 기다렸다가 켜는 즉시 스스로 연결합니다
+Collega il rotore	로테이터 연결
+Rotore collegato: premi per scollegarlo	로테이터 연결됨: 누르면 연결 해제
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	로테이터 대기 중(꺼짐?): 응답하면 스스로 연결됩니다. 누르면 대기 중지
+Solo il fascione orizzontale	가로 스트립만
+Solo il fascione verticale	세로 스트립만
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	스트립은 1366×768 화면의 15% 미만을 차지하며 항상 위에 있습니다. 지도와 스트립은 따로 최소화됩니다. «스트립만»에서는 시작할 때 지도가 열리지 않습니다: 스트립의 지도 버튼으로 언제든 여세요

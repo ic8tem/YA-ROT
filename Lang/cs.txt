@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Navrhnout sektory z terénu
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Vloží do pole zakázaných sektorů úseky, kde terén překračuje práh; ty rozhodneš, které zůstanou
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Na mapě a růžicích: zelený pás tam, kde je horizont otevřený, oranžový u prahu, červený tam, kde je zavřený; červená čárka u dorazu a oranžový oblouk na přesahu. Model vidí terén, ne blízké budovy a stromy.
+riprovo tra 10 s	nový pokus za 10 s
+acceso?	zapnutý?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Připojit nebo odpojit rotátor. Je-li rotátor vypnutý, YA-ROT čeká a připojí se sám, jakmile ho zapneš
+Collega il rotore	Připojit rotátor
+Rotore collegato: premi per scollegarlo	Rotátor připojen: stiskni pro odpojení
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Čekám na rotátor (vypnutý?): připojí se sám, jakmile odpoví. Stiskni pro zastavení
+Solo il fascione orizzontale	Jen vodorovný pruh
+Solo il fascione verticale	Jen svislý pruh
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Pruh zabírá méně než 15 % obrazovky 1366×768 a zůstává navrchu; mapa a pruh se minimalizují zvlášť. Při «jen pruh» se mapa po spuštění neotevře: otevři ji kdykoli tlačítkem Mapa na pruhu

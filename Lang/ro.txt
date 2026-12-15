@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Propune sectoare din teren
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Pune în caseta sectoarelor interzise tronsoanele unde terenul depășește pragul; tu decizi pe care le păstrezi
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Pe hartă și pe roze: bandă verde unde orizontul e deschis, portocalie lângă prag, roșie unde e închis; liniuță roșie la opritor și arc portocaliu pe suprapunere. Modelul vede terenul, nu clădirile și copacii din apropiere.
+riprovo tra 10 s	reîncerc în 10 s
+acceso?	pornit?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Conectează sau deconectează rotorul. Dacă rotorul e oprit, YA-ROT așteaptă și se conectează singur imediat ce îl pornești
+Collega il rotore	Conectează rotorul
+Rotore collegato: premi per scollegarlo	Rotor conectat: apasă pentru deconectare
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Aștept rotorul (oprit?): se conectează singur când răspunde. Apasă pentru a opri
+Solo il fascione orizzontale	Doar banda orizontală
+Solo il fascione verticale	Doar banda verticală
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Banda ocupă sub 15% dintr-un ecran 1366×768 și rămâne deasupra; harta și banda se minimizează separat. Cu «doar banda» harta nu se deschide la pornire: o deschizi oricând cu butonul Hartă al benzii

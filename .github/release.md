@@ -1,5 +1,11 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.2** (dal registro della stazione di IC8TEM):
+- **Collega / Scollega anche sulla striscia**, colorato: verde collegato, arancio in attesa, blu scollegato. Con il rotore spento YA-ROT non si arrende: riprova ogni 10 s e si collega da solo appena lo accendi; «Scollega» ferma l'attesa;
+- **Prosistel acceso dopo YA-ROT**: appena risponde YA-ROT rilegge i parametri (overlap, sud-stop) e spegne di nuovo la trasmissione continua della posizione; le risposte spezzate vengono scartate senza errore;
+- **settori vietati a Sud con un Prosistel nord passante**: il tragitto partiva da una posizione sbagliata quando quella vera non era ancora nota e risultava passare per il Sud; ora i giri per il Nord non vengono più bloccati;
+- **cinque viste**: fascione orizzontale o verticale con la mappa, solo la mappa, **solo il fascione orizzontale**, **solo il fascione verticale** (la mappa si apre a richiesta con il pulsante Mappa).
+
 **Novità della 1.0.1**:
 - **Prosistel in sud-stop («nord passante»)**: l'overlap sta a Sud. Il giro va da Sud a Sud passando per il Nord (180…540°) e l'overlap continua oltre il Sud; YA-ROT legge dal controllore il modo nord-stop/sud-stop e corregge da solo l'impostazione;
 - **Yaesu GS-232**: overlap 90° (450° in tutto, come da manuali: G-450, G-650, G-800, G-1000, G-2800, G-5500) oppure nessuno (360°) per i rotori limitati a un giro, da scegliere in Impostazioni › Rotore. Prima era sempre 450°;

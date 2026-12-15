@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	根據地形建議扇區
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	把地形高於閾值的區段放入禁區框；保留哪些由你決定
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	地圖和羅盤上：地平線開闊處為綠色帶，接近閾值為橙色，遮擋處為紅色；止點處紅色短線，重疊區橙色弧線。模型只看地形，看不到附近的建築和樹木。
+riprovo tra 10 s	10 秒後重試
+acceso?	已開機？
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	連接或斷開旋轉器。旋轉器關機時 YA-ROT 會等待，一開機就自動連接
+Collega il rotore	連接旋轉器
+Rotore collegato: premi per scollegarlo	旋轉器已連接：按下斷開
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	正在等待旋轉器（關機？）：一應答就自動連接。按下停止等待
+Solo il fascione orizzontale	僅水平條
+Solo il fascione verticale	僅垂直條
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	條形視窗佔 1366×768 螢幕不到 15%，始終置頂；地圖和條形視窗分別最小化。選「僅條形視窗」時啟動不開地圖，可隨時用條形視窗上的「地圖」按鈕開啟

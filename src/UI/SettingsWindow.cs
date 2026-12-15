@@ -202,8 +202,9 @@ namespace YaRot
         Control ViewsTab()
         {
             var sp = new StackPanel { Spacing = 6 };
-            string[] views = { "Fascia orizzontale e finestra con la mappa", "Fascia verticale e finestra con la mappa", "Solo la finestra con la mappa" };
-            var view = U.Combo(views, S.SideStrip == "orizzontale" ? views[0] : S.SideStrip == "verticale" ? views[1] : views[2], 330); view.ItemTemplate = U.TrTemplate;
+            // 1.0.2: anche «solo fascione», senza la finestra con la mappa (si apre a richiesta con il pulsante Mappa)
+            string[] views = { "Fascia orizzontale e finestra con la mappa", "Fascia verticale e finestra con la mappa", "Solo la finestra con la mappa", "Solo il fascione orizzontale", "Solo il fascione verticale" };
+            var view = U.Combo(views, S.View == "orizzontale" ? views[3] : S.View == "verticale" ? views[4] : S.SideStrip == "orizzontale" ? views[0] : S.SideStrip == "verticale" ? views[1] : views[2], 330); view.ItemTemplate = U.TrTemplate;
             var edgeH = U.Combo(new[] { "basso", "alto" }, S.StripEdgeH, 100);
             var edgeV = U.Combo(new[] { "destra", "sinistra" }, S.StripEdgeV, 100);
             var dialKm = Text(S.DialRadiusKm <= 0 ? "0" : N(S.DialRadiusKm), 90);
@@ -213,7 +214,7 @@ namespace YaRot
             _save.Add(() => S.StripOpacity = int.TryParse(stripOp.Text, out int so) ? Math.Clamp(so, 40, 100) : 100);
             var stripH = Text(S.StripHPx.ToString(), 70); var stripW = Text(S.StripWPx.ToString(), 70);
             sp.Children.Add(U.Card("Vista all'avvio",
-                U.Field("Vista", view, "La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo"),
+                U.Field("Vista", view, "La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione"),
                 floatS,
                 U.Field("Opacità della fascia (%)", stripOp, "100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)"),
                 U.Field("Striscia orizzontale sul bordo", edgeH),
@@ -233,7 +234,7 @@ namespace YaRot
             sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel, mTray, mAuto));
             _save.Add(() =>
             {
-                S.View = "mappa";
+                S.View = view.SelectedIndex == 3 ? "orizzontale" : view.SelectedIndex == 4 ? "verticale" : "mappa";
                 S.SideStrip = view.SelectedIndex == 0 ? "orizzontale" : view.SelectedIndex == 1 ? "verticale" : ""; S.StripFloat = floatS.IsChecked == true;
                 S.StripEdgeH = edgeH.SelectedItem as string ?? "basso"; S.StripEdgeV = edgeV.SelectedItem as string ?? "destra";
                 int sh = (int)D(stripH, 108), sw = (int)D(stripW, 0);

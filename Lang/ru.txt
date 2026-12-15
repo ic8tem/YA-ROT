@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Предложить секторы по рельефу
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Вносит в поле запретных секторов участки, где рельеф выше порога; вы решаете, какие оставить
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	На карте и розах: зелёная полоса где горизонт открыт, оранжевая у порога, красная где закрыт; красная черта у упора и оранжевая дуга на перекрытии. Модель видит рельеф, но не близкие здания и деревья.
+riprovo tra 10 s	повтор через 10 с
+acceso?	включён?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Подключить или отключить ОПУ. Если ОПУ выключено, YA-ROT ждёт и подключится сам, как только вы его включите
+Collega il rotore	Подключить ОПУ
+Rotore collegato: premi per scollegarlo	ОПУ подключено: нажмите, чтобы отключить
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Жду ОПУ (выключено?): подключится сам, как только ответит. Нажмите, чтобы прекратить
+Solo il fascione orizzontale	Только горизонтальная полоса
+Solo il fascione verticale	Только вертикальная полоса
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Полоса занимает меньше 15% экрана 1366×768 и остаётся поверх; карта и полоса сворачиваются отдельно. В режиме «только полоса» карта при запуске не открывается: откройте её кнопкой Карта на полосе

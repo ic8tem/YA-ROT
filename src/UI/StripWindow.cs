@@ -65,7 +65,9 @@ namespace YaRot
         }
 
         bool Vertical => S.View == "verticale" || (S.View == "mappa" && M.SideKind == "verticale");
+        public bool IsVertical => Vertical;
         /// <summary>Finestra a lato aperta insieme alla mappa (0.7.0).</summary>
+        Button bConn;
         public bool Side => S.View == "mappa" && M.SideKind != "";
 
         /// <summary>
@@ -394,6 +396,8 @@ namespace YaRot
             KeyDown += (_, e) => M.HandleKey(e, this);
 
             var bMap = U.Pill("Mappa", () => M.ShowMapWindow(true), false, null, "Apre la finestra con la mappa grande");
+            // 1.0.2 (IC8TEM 15/12/2026): Collega / Scollega anche sulla striscia; con il rotore spento YA-ROT aspetta e riprova
+            bConn = U.Pill("Collega", () => { M.ToggleConnect(); OnRefresh(); }, true, null, "Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi");
             var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
             var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
             // 0.7.6: con la mappa aperta la × della fascia chiude solo la fascia; YA-ROT si chiude dalla finestra con la mappa
@@ -431,7 +435,8 @@ namespace YaRot
                 body.Children.Add(U.Row(cbMode, chkTrack)); body.Children.Add(cbObj); body.Children.Add(lblTrack); body.Children.Add(lblRemote);
                 body.Children.Add(lblRotor);
                 cbAnt.Width = StripVW - 18; cbOther.Width = StripVW - 18; cbObj.Width = StripVW - 18; cbMode.Width = StripVW - 100;
-                var foot = U.Row(bMap, bTurn, bSet); foot.Margin = new Thickness(8, 4);
+                bConn.Width = StripVW - 18;
+                var foot = new StackPanel { Spacing = 4, Margin = new Thickness(8, 4), Children = { bConn, U.Row(bMap, bTurn, bSet) } };
                 var dp = new DockPanel();
                 DockPanel.SetDock(head, Avalonia.Controls.Dock.Top); dp.Children.Add(head);
                 DockPanel.SetDock(foot, Avalonia.Controls.Dock.Bottom); dp.Children.Add(foot);
@@ -480,10 +485,10 @@ namespace YaRot
                 }
                 Col(c4, 5);
                 var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
-                bMap.Width = 64; bTurn.Width = 100; bEdge.Width = 30; bClose.Width = 30; bMin.Width = 30;
+                bConn.Width = 90; bMap.Width = 64; bTurn.Width = 90; bEdge.Width = 30; bClose.Width = 30; bMin.Width = 30;
                 bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3); bMin.Padding = new Thickness(0, 3);
-                c5.Children.Add(U.Row(bMap, bMin, bHelp)); c5.Children.Add(U.Row(bTurn, bEdge)); c5.Children.Add(U.Row(bSet, bClose));
-                bSet.Width = 100; bHelp.Width = 30; bHelp.Padding = new Thickness(0, 3);
+                c5.Children.Add(U.Row(bConn, bMap)); c5.Children.Add(U.Row(bTurn, bEdge, bMin)); c5.Children.Add(U.Row(bSet, bHelp, bClose));
+                bSet.Width = 90; bHelp.Width = 30; bHelp.Padding = new Thickness(0, 3);
                 // i pulsanti Mappa, ?, Verticale, bordo, Impostazioni e × restano sempre visibili a destra, fuori dallo scorrimento
                 var right = new Border { Child = c5, Padding = new Thickness(0, 0, 8, 0), Background = Pal.B(Pal.Back) };
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
@@ -546,6 +551,13 @@ namespace YaRot
             var tgt = M.CommandedAntennaAz;
             lblTarget.Text = tgt.HasValue ? $"→ {tgt.Value:0.0}°" + (S.Antenna.Offset != 0 && rot.GeoAz.HasValue ? $" · rotore {rot.GeoAz.Value:0}°" : "") : "";
             var (min, max, _, _) = rot.Range;
+            if (bConn != null)
+            {
+                // 1.0.2: verde = collegato e risponde; arancio = in attesa (rotore spento o controllore muto); neutro = scollegato
+                bConn.Content = L.T(rot.Active ? "Scollega" : "Collega");
+                bConn.Background = Pal.B(!rot.Active ? Pal.Accent : rot.Connected && !rot.Silent && rot.Error == "" ? Pal.Rgb(46, 150, 70) : Pal.Orange);
+                ToolTip.SetTip(bConn, L.T(!rot.Active ? "Collega il rotore" : rot.Connected && !rot.Silent ? "Rotore collegato: premi per scollegarlo" : "In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere"));
+            }
             lblRotor.Text = (rot.Speed.HasValue ? $"{rot.Speed.Value:0.0}°/s" + (rot.Eta.HasValue ? $" · {rot.Eta.Value:0} s" : "") + " · " : "") + (rot.Followers.Count > 0 ? rot.FollowersText + " · " : "") + (rot.Connected ? $"{rot.RotorName} · {min:0}…{max:0}°" + (S.Rotor.Type.StartsWith("Prosistel") && S.Rotor.ProsistelOverlap <= 0 ? " · " + L.T("overlap: impostalo in Rotore") : "") + (rot.Error != "" ? " · " + rot.Error : "") : L.T("rotore scollegato") + (rot.Error != "" ? " · " + rot.Error : ""));
             lblRotor.Foreground = Pal.B(rot.Error != "" ? Pal.Red : rot.Connected ? Pal.Green : Pal.Muted);
             string alert = M.AlertText;

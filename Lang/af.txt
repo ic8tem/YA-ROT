@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Stel sektore uit die terrein voor
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Plaas die stukke waar die terrein die drempel oorskry in die blok vir verbode sektore; jy besluit watter bly
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Op die kaart en rose: groen band waar die horison oop is, oranje naby die drempel, rooi waar dit toe is; rooi streep by die stop en oranje boog op die oorvleueling. Die model sien die terrein, nie geboue en bome naby nie.
+riprovo tra 10 s	probeer weer oor 10 s
+acceso?	aan?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Koppel of ontkoppel die rotor. As die rotor af is, wag YA-ROT en koppel self sodra jy dit aanskakel
+Collega il rotore	Koppel die rotor
+Rotore collegato: premi per scollegarlo	Rotor gekoppel: druk om te ontkoppel
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Wag vir die rotor (af?): koppel self sodra dit antwoord. Druk om op te hou
+Solo il fascione orizzontale	Net horisontale strook
+Solo il fascione verticale	Net vertikale strook
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Die strook neem minder as 15% van 'n 1366×768-skerm in en bly bo; kaart en strook word apart geminimeer. Met «net strook» maak die kaart nie by die begin oop nie: maak dit oop met die strook se Kaart-knoppie

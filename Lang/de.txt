@@ -697,3 +697,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Sektoren aus dem Gelände vorschlagen
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Trägt die Abschnitte, in denen das Gelände die Schwelle übersteigt, ins Feld der Sperrsektoren ein; du entscheidest, welche bleiben
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Auf Karte und Rosen: grünes Band wo der Horizont frei ist, orange nahe der Schwelle, rot wo er verdeckt ist; roter Strich am Anschlag und orangefarbener Bogen auf der Überlappung. Das Modell sieht das Gelände, nicht nahe Gebäude und Bäume.
+riprovo tra 10 s	neuer Versuch in 10 s
+acceso?	eingeschaltet?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Rotor verbinden oder trennen. Ist der Rotor aus, wartet YA-ROT und verbindet sich selbst, sobald du ihn einschaltest
+Collega il rotore	Rotor verbinden
+Rotore collegato: premi per scollegarlo	Rotor verbunden: drücken zum Trennen
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Warte auf den Rotor (aus?): verbindet sich selbst, sobald er antwortet. Drücken zum Abbrechen
+Solo il fascione orizzontale	Nur horizontale Leiste
+Solo il fascione verticale	Nur vertikale Leiste
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Die Leiste belegt weniger als 15 % eines 1366×768-Bildschirms und bleibt im Vordergrund; Karte und Leiste werden einzeln minimiert. Mit «Nur Leiste» öffnet sich die Karte beim Start nicht: öffne sie jederzeit mit der Taste Karte der Leiste

@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Leggja til svæði út frá landslagi
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Setur kaflana þar sem landslag fer yfir þröskuldinn í reit bannaðra svæða; þú ákveður hvað verður eftir
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Á kortinu og rósunum: grænt band þar sem sjóndeildarhringurinn er opinn, appelsínugult nálægt þröskuldi, rautt þar sem hann er lokaður; rautt strik við endastopp og appelsínugulur bogi á skörun. Líkanið sér landslagið, ekki nálægar byggingar og tré.
+riprovo tra 10 s	reyni aftur eftir 10 s
+acceso?	kveikt?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Tengja eða aftengja mótorinn. Ef slökkt er á mótornum bíður YA-ROT og tengist sjálft um leið og þú kveikir
+Collega il rotore	Tengja mótorinn
+Rotore collegato: premi per scollegarlo	Mótor tengdur: ýttu til að aftengja
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Bíð eftir mótornum (slökkt?): tengist sjálfur um leið og hann svarar. Ýttu til að hætta
+Solo il fascione orizzontale	Aðeins lárétt ræma
+Solo il fascione verticale	Aðeins lóðrétt ræma
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Ræman tekur minna en 15% af 1366×768 skjá og er efst; kort og ræma lágmarkast hvort fyrir sig. Með «aðeins ræma» opnast kortið ekki við ræsingu: opnaðu það með Kort-hnappi ræmunnar

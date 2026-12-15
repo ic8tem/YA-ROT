@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Propor setores do terreno
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Põe na caixa dos setores proibidos os troços onde o terreno ultrapassa o limiar; és tu que decides quais manter
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	No mapa e nas rosas: faixa verde onde o horizonte está aberto, laranja perto do limiar, vermelha onde está fechado; traço vermelho no batente e arco laranja na sobreposição. O modelo vê o terreno, não edifícios nem árvores próximos.
+riprovo tra 10 s	nova tentativa em 10 s
+acceso?	ligado?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Liga ou desliga a ligação ao rotor. Se o rotor estiver desligado, o YA-ROT espera e liga-se sozinho logo que o ligares
+Collega il rotore	Ligar ao rotor
+Rotore collegato: premi per scollegarlo	Rotor ligado: carrega para desligar
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	À espera do rotor (desligado?): liga-se sozinho quando responder. Carrega para parar
+Solo il fascione orizzontale	Só a faixa horizontal
+Solo il fascione verticale	Só a faixa vertical
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	A faixa ocupa menos de 15 % de um ecrã 1366×768 e fica à frente; mapa e faixa minimizam-se em separado. Com «só a faixa» o mapa não abre no arranque: abre-o quando quiseres com o botão Mapa da faixa

@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	اقتراح قطاعات من التضاريس
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	يضع في خانة القطاعات المحظورة المقاطع التي تتجاوز فيها التضاريس العتبة؛ أنت تقرر ما يبقى
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	على الخريطة والورود: شريط أخضر حيث الأفق مفتوح، برتقالي قرب العتبة، أحمر حيث هو مغلق؛ خط أحمر عند المصدّ وقوس برتقالي على التداخل. النموذج يرى التضاريس لا المباني والأشجار القريبة.
+riprovo tra 10 s	إعادة المحاولة بعد 10 ث
+acceso?	مُشغّل؟
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	توصيل الدوّار أو فصله. إذا كان الدوّار مطفأً ينتظر YA-ROT ويتصل وحده بمجرد تشغيله
+Collega il rotore	توصيل الدوّار
+Rotore collegato: premi per scollegarlo	الدوّار متصل: اضغط للفصل
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	بانتظار الدوّار (مطفأ؟): يتصل وحده بمجرد أن يرد. اضغط للتوقف
+Solo il fascione orizzontale	الشريط الأفقي فقط
+Solo il fascione verticale	الشريط العمودي فقط
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	يشغل الشريط أقل من 15% من شاشة 1366×768 ويبقى في الأعلى؛ تُصغَّر الخريطة والشريط كلٌّ على حدة. مع «الشريط فقط» لا تُفتح الخريطة عند البدء: افتحها متى شئت بزر الخريطة في الشريط

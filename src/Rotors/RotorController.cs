@@ -13,6 +13,11 @@ namespace YaRot
         readonly BlockingCollection<Action> _q = new BlockingCollection<Action>();
 
         public bool Connected { get; private set; }
+        /// <summary>1.0.2: il collegamento è acceso (anche se il rotore è spento e YA-ROT lo aspetta riprovando).</summary>
+        public bool Active => _run;
+        /// <summary>1.0.2: porta aperta ma il controllore non risponde (spento, cavo staccato).</summary>
+        public bool Silent { get; private set; }
+        bool _needParams;
         public string Error { get; private set; } = "";
         public string RotorName => _r?.Name ?? "";
         /// <summary>Posizione letta in coordinate del rotore (può essere oltre 360 o sotto 0).</summary>
@@ -185,6 +190,11 @@ namespace YaRot
             double off = RS.AzOffset;
             double baseRot = geoTarget - off;                      // in coordinate del rotore
             double cur = RotorAz ?? CommandedRotorAz ?? (RS.ParkAz - off);
+            // 1.0.2 (IC8TEM 15/12/2026): la posizione di partenza va portata dentro l'escursione del rotore. Con un Prosistel
+            // «nord passante» (giro 180…540 più l'overlap a Sud) una posizione ignota valeva 0 (park) e il tragitto da 0 a
+            // 300° risultava passare per il Sud: i settori vietati a Sud bloccavano anche i giri che passano per il Nord
+            while (cur < min - 0.5) cur += 360;
+            while (cur > max + 0.5) cur -= 360;
             var cand = new List<double>();
             for (int k = -2; k <= 2; k++)
             {
@@ -244,13 +254,53 @@ namespace YaRot
 
         void Loop()
         {
+            // 1.0.2 (IC8TEM 15/12/2026): con il rotore spento (o l'adattatore USB alimentato dal controllore staccato) la porta
+            // non si apre: invece di arrendersi, YA-ROT riprova ogni 10 s finché non lo colleghi o premi Scollega
+            int tries = 0;
+            while (_run)
+            {
+                try
+                {
+                    _r = Rotor.Create(RS);
+                    _r.Trace = t => Trace?.Invoke(t);
+                    _r.Open();
+                    break;
+                }
+                catch (Exception ex)
+                {
+                    try { _r?.Dispose(); } catch { }
+                    _r = null; Connected = false;
+                    Error = ex.Message + " · " + L.T("riprovo tra 10 s");
+                    if (tries++ == 0) Trace?.Invoke("rotore non raggiungibile (" + ex.Message + "): riprovo ogni 10 s");
+                    Changed?.Invoke();
+                    for (int i = 0; i < 50 && _run; i++) Thread.Sleep(200);
+                }
+            }
+            if (!_run) { try { _r?.Dispose(); } catch { } _r = null; return; }
             try
             {
-                _r = Rotor.Create(RS);
-                _r.Trace = t => Trace?.Invoke(t);
-                _r.Open();
-                Connected = true; Error = "";
+                Connected = true; Error = ""; Silent = false;
                 Trace?.Invoke("collegato: " + _r.Name);
+                ApplyProsistel();
+                // 1.0.2: controllore Prosistel spento al collegamento: i parametri si leggono appena risponde
+                _needParams = _r is ProsistelRotor pz && pz.DetectedOverlap == null;
+                Changed?.Invoke();
+            }
+            catch (Exception ex)
+            {
+                Error = ex.Message; Connected = false;
+                try { _r?.Dispose(); } catch { }
+                _r = null;
+                Changed?.Invoke();
+                return;
+            }
+            LoopRun();
+        }
+
+        /// <summary>Prosistel: overlap e lato del fine corsa letti dal controllore (comando L), anche quando si riaccende.</summary>
+        void ApplyProsistel()
+        {
+            {
                 // 0.7.6: Prosistel: overlap e lato del fine corsa letti dal controllore (comando L)
                 if (_r is ProsistelRotor pr)
                 {
@@ -267,16 +317,11 @@ namespace YaRot
                         Trace?.Invoke(ns ? "il controllore è in nord-stop (fine corsa a Nord, overlap a Nord): impostato «Sud passante»" : "il controllore è in sud-stop (fine corsa a Sud, overlap a Sud): impostato «Nord passante»");
                     }
                 }
-                Changed?.Invoke();
             }
-            catch (Exception ex)
-            {
-                Error = ex.Message; Connected = false;
-                try { _r?.Dispose(); } catch { }
-                _r = null;
-                Changed?.Invoke();
-                return;
-            }
+        }
+
+        void LoopRun()
+        {
             var next = DateTime.UtcNow;
             int fails = 0;
             while (_run)
@@ -290,12 +335,25 @@ namespace YaRot
                     var p = _r.Read();
                     if (p.HasValue)
                     {
+                        // 1.0.2: il controllore era spento e ora risponde: si rileggono i suoi parametri (overlap, fine corsa)
+                        if (Silent) { Trace?.Invoke("il controllore risponde di nuovo"); Silent = false; }
+                        if (_needParams && _r is ProsistelRotor p2)
+                        {
+                            _needParams = false;
+                            p2.Reload(); ApplyProsistel();
+                            p = _r.Read(); if (!p.HasValue) continue;
+                        }
                         RotorAz = Unwrap(p.Value.Az); El = p.Value.El; LastRead = DateTime.UtcNow; fails = 0;
                         if (Error != "") Error = "";
                         Watch();
                         Changed?.Invoke();
                     }
-                    else if (++fails >= 3) { Error = L.T("il controllore non risponde"); Changed?.Invoke(); }
+                    else if (++fails >= 3)
+                    {
+                        if (!Silent) Trace?.Invoke("il controllore non risponde: è acceso? YA-ROT continua a interrogarlo");
+                        Silent = true; RotorAz = null;
+                        Error = L.T("il controllore non risponde") + " · " + L.T("acceso?"); Changed?.Invoke();
+                    }
                 }
                 catch (Exception ex)
                 {

@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Pasiūlyti sektorius iš reljefo
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Įrašo į draudžiamų sektorių laukelį atkarpas, kur reljefas viršija slenkstį; tu sprendi, kurias palikti
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Žemėlapyje ir rožėse: žalia juosta, kur horizontas atviras, oranžinė prie slenksčio, raudona, kur uždarytas; raudonas brūkšnys ties ribotuvu ir oranžinis lankas ant persidengimo. Modelis mato reljefą, ne artimus pastatus ir medžius.
+riprovo tra 10 s	bandoma iš naujo po 10 s
+acceso?	įjungtas?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Prijungti arba atjungti rotorių. Jei rotorius išjungtas, YA-ROT laukia ir prisijungia pats, kai tik jį įjungsi
+Collega il rotore	Prijungti rotorių
+Rotore collegato: premi per scollegarlo	Rotorius prijungtas: spausk, kad atjungtum
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Laukiu rotoriaus (išjungtas?): prisijungs pats, kai atsakys. Spausk, kad nutrauktum
+Solo il fascione orizzontale	Tik horizontali juosta
+Solo il fascione verticale	Tik vertikali juosta
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Juosta užima mažiau nei 15% 1366×768 ekrano ir lieka viršuje; žemėlapis ir juosta sumažinami atskirai. Su «tik juosta» žemėlapis paleidžiant neatsidaro: atidaryk jį juostos mygtuku Žemėlapis

@@ -97,6 +97,9 @@ namespace YaRot
         /// Al collegamento: versione del firmware e parametri (comandi V e L). Ricava overlap (limiti assoluti), modo
         /// nord/sud-stop e ritardo d'inversione, così i tempi d'attesa non scadono mentre il controllore aspetta.
         /// </summary>
+        /// <summary>1.0.2: rilegge i parametri quando il controllore, spento al collegamento, comincia a rispondere.</summary>
+        public void Reload() { try { Tx(IdAz, "S"); if (HasElevation) Tx(IdEl, "S"); } catch { } ReadParameters(); }
+
         void ReadParameters()
         {
             try
@@ -169,7 +172,13 @@ namespace YaRot
             string s = Encoding.ASCII.GetString(r).Trim('\x02', '\r', '\n', ' ');
             var p = s.Split(',');
             if (p.Length < 3 || p[0].Trim().Length == 0 || char.ToUpperInvariant(p[0].Trim()[0]) != id || p[1].Trim() != "?")
-                throw new IOException("risposta Prosistel non valida: " + SerialLink.Show(r));
+            {
+                // 1.0.2: risposta spezzata (dal registro di IC8TEM: «,?,298,B» con il controllore acceso dopo YA-ROT, che
+                // trasmetteva ancora la posizione da solo): si scarta la lettura, si rimanda S e si riprova al giro dopo
+                Trace?.Invoke("risposta Prosistel incompleta, scartata: " + SerialLink.Show(r));
+                try { L.Discard(); Tx(id, "S"); } catch { }
+                return null;
+            }
             if (p[2].Trim().Equals("E", StringComparison.OrdinalIgnoreCase))
                 throw new IOException("il controllore Prosistel segnala un errore" + (p.Length > 3 ? " (codice " + p[3].Trim() + ")" : ""));
             if (id == IdAz && p.Length > 3) Busy = p[3].Trim() == "B" ? true : p[3].Trim() == "R" ? false : null;

@@ -697,3 +697,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Proponer sectores del terreno
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Pone en la casilla de sectores prohibidos los tramos donde el terreno supera el umbral; tú decides cuáles mantener
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	En el mapa y las rosas: franja verde donde el horizonte está abierto, naranja cerca del umbral, roja donde está cerrado; trazo rojo en el tope y arco naranja en el solapamiento. El modelo ve el terreno, no edificios ni árboles cercanos.
+riprovo tra 10 s	reintento en 10 s
+acceso?	¿encendido?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Conecta o desconecta el rotor. Si el rotor está apagado, YA-ROT espera y se conecta solo en cuanto lo enciendes
+Collega il rotore	Conectar el rotor
+Rotore collegato: premi per scollegarlo	Rotor conectado: pulsa para desconectar
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Esperando al rotor (¿apagado?): se conecta solo en cuanto responde. Pulsa para dejar de esperar
+Solo il fascione orizzontale	Solo la franja horizontal
+Solo il fascione verticale	Solo la franja vertical
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	La franja ocupa menos del 15 % de una pantalla 1366×768 y queda delante; mapa y franja se minimizan por separado. Con «solo la franja» el mapa no se abre al inicio: ábrelo cuando quieras con el botón Mapa de la franja

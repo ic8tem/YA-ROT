@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	ভূখণ্ড থেকে সেক্টর প্রস্তাব
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	যেখানে ভূখণ্ড সীমা ছাড়ায় সেই অংশগুলো নিষিদ্ধ সেক্টরের ঘরে বসায়; কোনগুলো থাকবে আপনি ঠিক করেন
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	মানচিত্র ও গোলাপে: দিগন্ত খোলা হলে সবুজ পট্টি, সীমার কাছে কমলা, বন্ধ হলে লাল; স্টপে লাল দাগ ও ওভারল্যাপে কমলা বৃত্তচাপ। মডেল ভূখণ্ড দেখে, কাছের ভবন ও গাছ নয়।
+riprovo tra 10 s	10 সেকেন্ড পরে আবার চেষ্টা
+acceso?	চালু?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	রোটেটর সংযুক্ত বা বিচ্ছিন্ন করুন। রোটেটর বন্ধ থাকলে YA-ROT অপেক্ষা করে এবং চালু করামাত্র নিজেই সংযুক্ত হয়
+Collega il rotore	রোটেটর সংযুক্ত করুন
+Rotore collegato: premi per scollegarlo	রোটেটর সংযুক্ত: বিচ্ছিন্ন করতে চাপুন
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	রোটেটরের অপেক্ষা (বন্ধ?): সাড়া দিলেই নিজে সংযুক্ত হবে। থামাতে চাপুন
+Solo il fascione orizzontale	শুধু অনুভূমিক পট্টি
+Solo il fascione verticale	শুধু উল্লম্ব পট্টি
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	পট্টি 1366×768 পর্দার 15%-এর কম জায়গা নেয় ও উপরে থাকে; মানচিত্র ও পট্টি আলাদাভাবে ছোট হয়। «শুধু পট্টি»-তে শুরুতে মানচিত্র খোলে না: পট্টির মানচিত্র বোতামে যখন খুশি খুলুন

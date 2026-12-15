@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Usulkan sektor dari medan
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Menaruh bagian yang medannya melewati ambang ke kotak sektor terlarang; Anda yang memutuskan mana yang tetap
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Di peta dan mawar: pita hijau saat cakrawala terbuka, oranye dekat ambang, merah saat tertutup; garis merah di stop dan busur oranye pada overlap. Model melihat medan, bukan bangunan dan pohon di dekatnya.
+riprovo tra 10 s	coba lagi dalam 10 dtk
+acceso?	menyala?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Hubungkan atau putuskan rotator. Jika rotator mati, YA-ROT menunggu dan terhubung sendiri begitu Anda menyalakannya
+Collega il rotore	Hubungkan rotator
+Rotore collegato: premi per scollegarlo	Rotator terhubung: tekan untuk memutus
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Menunggu rotator (mati?): terhubung sendiri begitu menjawab. Tekan untuk berhenti
+Solo il fascione orizzontale	Hanya strip horizontal
+Solo il fascione verticale	Hanya strip vertikal
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Strip memakai kurang dari 15% layar 1366×768 dan tetap di atas; peta dan strip diperkecil sendiri-sendiri. Dengan «hanya strip» peta tidak terbuka saat mulai: buka kapan saja dengan tombol Peta di strip

@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Szektorok javaslata a terepből
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	A tiltott szektorok mezőjébe írja azokat a szakaszokat, ahol a terep a küszöb fölött van; te döntöd el, melyik marad
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	A térképen és a rózsákon: zöld sáv, ahol nyitott a horizont, narancs a küszöb közelében, piros, ahol zárt; piros vonás a végállásnál és narancs ív az átfedésen. A modell a terepet látja, a közeli épületeket és fákat nem.
+riprovo tra 10 s	újrapróbálás 10 s múlva
+acceso?	bekapcsolva?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	A rotor csatlakoztatása vagy leválasztása. Ha a rotor ki van kapcsolva, a YA-ROT vár, és magától csatlakozik, amint bekapcsolod
+Collega il rotore	Rotor csatlakoztatása
+Rotore collegato: premi per scollegarlo	Rotor csatlakoztatva: nyomd meg a leválasztáshoz
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Várakozás a rotorra (kikapcsolva?): magától csatlakozik, amint válaszol. Nyomd meg a leállításhoz
+Solo il fascione orizzontale	Csak vízszintes sáv
+Solo il fascione verticale	Csak függőleges sáv
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	A sáv egy 1366×768-as képernyő kevesebb mint 15%-át foglalja és felül marad; a térkép és a sáv külön kicsinyíthető. «Csak sáv» esetén a térkép induláskor nem nyílik meg: a sáv Térkép gombjával nyithatod meg

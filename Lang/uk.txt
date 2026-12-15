@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Запропонувати сектори за рельєфом
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Вносить у поле заборонених секторів ділянки, де рельєф вищий за поріг; ви вирішуєте, які залишити
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	На мапі та розах: зелена смуга де горизонт відкритий, помаранчева біля порогу, червона де закритий; червона риска біля упору й помаранчева дуга на перекритті. Модель бачить рельєф, а не близькі будівлі й дерева.
+riprovo tra 10 s	повтор за 10 с
+acceso?	увімкнено?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Під'єднати або від'єднати ОПП. Якщо ОПП вимкнене, YA-ROT чекає й під'єднається сам, щойно ви його ввімкнете
+Collega il rotore	Під'єднати ОПП
+Rotore collegato: premi per scollegarlo	ОПП під'єднано: натисніть, щоб від'єднати
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Чекаю на ОПП (вимкнене?): під'єднається сам, щойно відповість. Натисніть, щоб припинити
+Solo il fascione orizzontale	Лише горизонтальна смуга
+Solo il fascione verticale	Лише вертикальна смуга
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Смуга займає менше 15% екрана 1366×768 і лишається поверх; мапа й смуга згортаються окремо. У режимі «лише смуга» мапа під час запуску не відкривається: відкрийте її кнопкою Мапа на смузі

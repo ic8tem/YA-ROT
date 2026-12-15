@@ -680,3 +680,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.
+riprovo tra 10 s
+acceso?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi
+Collega il rotore
+Rotore collegato: premi per scollegarlo
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere
+Solo il fascione orizzontale
+Solo il fascione verticale
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione

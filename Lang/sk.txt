@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Navrhnúť sektory z terénu
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Vloží do poľa zakázaných sektorov úseky, kde terén prekračuje prah; ty rozhodneš, ktoré zostanú
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Na mape a ružiciach: zelený pás tam, kde je horizont otvorený, oranžový pri prahu, červený tam, kde je zatvorený; červená čiarka pri doraze a oranžový oblúk na presahu. Model vidí terén, nie blízke budovy a stromy.
+riprovo tra 10 s	nový pokus o 10 s
+acceso?	zapnutý?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Pripojiť alebo odpojiť rotátor. Ak je rotátor vypnutý, YA-ROT čaká a pripojí sa sám, hneď ako ho zapneš
+Collega il rotore	Pripojiť rotátor
+Rotore collegato: premi per scollegarlo	Rotátor pripojený: stlač na odpojenie
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Čakám na rotátor (vypnutý?): pripojí sa sám, keď odpovie. Stlač na zastavenie
+Solo il fascione orizzontale	Len vodorovný pás
+Solo il fascione verticale	Len zvislý pás
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Pás zaberá menej ako 15 % obrazovky 1366×768 a zostáva navrchu; mapa a pás sa minimalizujú zvlášť. Pri «len pás» sa mapa po spustení neotvorí: otvor ju kedykoľvek tlačidlom Mapa na páse

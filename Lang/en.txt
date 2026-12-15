@@ -697,3 +697,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Propose sectors from terrain
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Puts the stretches where terrain exceeds the threshold into the forbidden sectors box; you decide which to keep
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	On the map and the roses: green band where the horizon is open, orange near the threshold, red where it is closed; red tick at the end stop and orange arc on the overlap. The model sees the terrain, not nearby buildings and trees.
+riprovo tra 10 s	retrying in 10 s
+acceso?	switched on?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Connect or disconnect the rotator. If the rotator is off, YA-ROT waits and connects by itself as soon as you switch it on
+Collega il rotore	Connect the rotator
+Rotore collegato: premi per scollegarlo	Rotator connected: press to disconnect
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Waiting for the rotator (off?): it connects by itself as soon as it answers. Press to stop
+Solo il fascione orizzontale	Horizontal strip only
+Solo il fascione verticale	Vertical strip only
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	The strip takes less than 15% of a 1366×768 screen and stays on top; map and strip minimize independently. With «strip only» the map does not open at start: open it whenever you want with the strip's Map button

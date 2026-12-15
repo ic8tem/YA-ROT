@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Zaproponuj sektory z terenu
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Wpisuje do pola sektorów zakazanych odcinki, gdzie teren przekracza próg; ty decydujesz, które zostają
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Na mapie i różach: zielony pas tam, gdzie horyzont jest otwarty, pomarańczowy blisko progu, czerwony tam, gdzie jest zamknięty; czerwona kreska przy ograniczniku i pomarańczowy łuk na zakładce. Model widzi teren, nie pobliskie budynki i drzewa.
+riprovo tra 10 s	ponowna próba za 10 s
+acceso?	włączony?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Połącz lub rozłącz rotor. Gdy rotor jest wyłączony, YA-ROT czeka i łączy się sam, gdy go włączysz
+Collega il rotore	Połącz rotor
+Rotore collegato: premi per scollegarlo	Rotor połączony: naciśnij, aby rozłączyć
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Czekam na rotor (wyłączony?): połączy się sam, gdy odpowie. Naciśnij, aby przerwać
+Solo il fascione orizzontale	Tylko pasek poziomy
+Solo il fascione verticale	Tylko pasek pionowy
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Pasek zajmuje mniej niż 15% ekranu 1366×768 i jest na wierzchu; mapa i pasek minimalizują się osobno. Przy «tylko pasek» mapa nie otwiera się na starcie: otwórz ją przyciskiem Mapa na pasku

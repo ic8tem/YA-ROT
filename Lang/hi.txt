@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	भू-भाग से सेक्टर सुझाएँ
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	जहाँ भू-भाग सीमा से ऊपर हो वे हिस्से वर्जित सेक्टर के खाने में डालता है; कौन से रहें यह आप तय करते हैं
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	मानचित्र और गुलाबों पर: क्षितिज खुला हो तो हरी पट्टी, सीमा के पास नारंगी, बंद हो तो लाल; स्टॉप पर लाल रेखा और ओवरलैप पर नारंगी चाप। मॉडल भू-भाग देखता है, पास की इमारतें और पेड़ नहीं।
+riprovo tra 10 s	10 सेकंड में फिर कोशिश
+acceso?	चालू है?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	रोटेटर जोड़ें या हटाएँ। रोटेटर बंद हो तो YA-ROT प्रतीक्षा करता है और चालू करते ही खुद जुड़ जाता है
+Collega il rotore	रोटेटर जोड़ें
+Rotore collegato: premi per scollegarlo	रोटेटर जुड़ा है: हटाने के लिए दबाएँ
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	रोटेटर की प्रतीक्षा (बंद?): जवाब मिलते ही खुद जुड़ेगा। रोकने के लिए दबाएँ
+Solo il fascione orizzontale	केवल क्षैतिज पट्टी
+Solo il fascione verticale	केवल ऊर्ध्वाधर पट्टी
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	पट्टी 1366×768 स्क्रीन का 15% से कम लेती है और ऊपर रहती है; मानचित्र और पट्टी अलग-अलग छोटे होते हैं। «केवल पट्टी» में आरंभ पर मानचित्र नहीं खुलता: पट्टी के मानचित्र बटन से जब चाहें खोलें

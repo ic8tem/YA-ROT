@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	הצע גזרות לפי השטח
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	מכניס לתיבת הגזרות האסורות את הקטעים שבהם השטח עובר את הסף; אתה מחליט מה נשאר
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	במפה ובוורדים: פס ירוק היכן שהאופק פתוח, כתום ליד הסף, אדום היכן שהוא סגור; קו אדום בעוצר וקשת כתומה על החפיפה. המודל רואה את השטח, לא בניינים ועצים קרובים.
+riprovo tra 10 s	ניסיון חוזר בעוד 10 ש'
+acceso?	דלוק?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	חבר או נתק את הרוטור. אם הרוטור כבוי, YA-ROT ממתין ומתחבר לבד ברגע שתדליק אותו
+Collega il rotore	חבר את הרוטור
+Rotore collegato: premi per scollegarlo	הרוטור מחובר: לחץ לניתוק
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	ממתין לרוטור (כבוי?): יתחבר לבד ברגע שיענה. לחץ להפסקה
+Solo il fascione orizzontale	רק פס אופקי
+Solo il fascione verticale	רק פס אנכי
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	הפס תופס פחות מ-15% ממסך 1366×768 ונשאר מעל; המפה והפס ממוזערים בנפרד. במצב «רק פס» המפה לא נפתחת בהפעלה: פתח אותה בכפתור מפה שבפס

@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	地形からセクターを提案
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	地形がしきい値を超える区間を禁止セクターの欄に入れます。残すものはあなたが決めます
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	マップとローズ：地平線が開けている所は緑、しきい値付近はオレンジ、ふさがっている所は赤の帯。ストッパーに赤い線、オーバーラップにオレンジの弧。モデルは地形だけを見ており、近くの建物や木は見えません。
+riprovo tra 10 s	10 秒後に再試行
+acceso?	電源は入っていますか？
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	ローテーターを接続または切断します。ローテーターの電源が切れていても YA-ROT は待機し、電源を入れるとすぐ自動で接続します
+Collega il rotore	ローテーターを接続
+Rotore collegato: premi per scollegarlo	ローテーター接続中：押すと切断
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	ローテーター待機中（電源オフ？）：応答があれば自動で接続。押すと待機を止めます
+Solo il fascione orizzontale	水平ストリップのみ
+Solo il fascione verticale	垂直ストリップのみ
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	ストリップは 1366×768 画面の 15% 未満で常に手前に表示。マップとストリップは別々に最小化できます。「ストリップのみ」では起動時にマップを開きません。ストリップの「マップ」ボタンでいつでも開けます

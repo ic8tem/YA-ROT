@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Sectoren uit het terrein voorstellen
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Zet de stukken waar het terrein de drempel overschrijdt in het vak verboden sectoren; jij beslist welke blijven
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Op de kaart en de rozen: groene band waar de horizon open is, oranje bij de drempel, rood waar hij dicht is; rood streepje bij de aanslag en oranje boog op de overlap. Het model ziet het terrein, geen gebouwen en bomen dichtbij.
+riprovo tra 10 s	opnieuw over 10 s
+acceso?	aan?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Rotor verbinden of loskoppelen. Staat de rotor uit, dan wacht YA-ROT en verbindt vanzelf zodra je hem aanzet
+Collega il rotore	Rotor verbinden
+Rotore collegato: premi per scollegarlo	Rotor verbonden: druk om los te koppelen
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Wachten op de rotor (uit?): verbindt vanzelf zodra hij antwoordt. Druk om te stoppen
+Solo il fascione orizzontale	Alleen horizontale balk
+Solo il fascione verticale	Alleen verticale balk
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	De balk neemt minder dan 15% van een 1366×768-scherm in en blijft vooraan; kaart en balk minimaliseren apart. Met «alleen balk» opent de kaart niet bij de start: open hem wanneer je wilt met de knop Kaart van de balk

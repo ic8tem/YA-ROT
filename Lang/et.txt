@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Paku sektoreid maastikust
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Lisab keelatud sektorite lahtrisse lõigud, kus maastik ületab läve; sina otsustad, mis jääb
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Kaardil ja roosidel: roheline riba, kus horisont on avatud, oranž läve lähedal, punane, kus suletud; punane kriips piiriku juures ja oranž kaar ülekattel. Mudel näeb maastikku, mitte lähedasi hooneid ja puid.
+riprovo tra 10 s	uus katse 10 s pärast
+acceso?	sees?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Ühenda rootor või katkesta ühendus. Kui rootor on väljas, ootab YA-ROT ja ühendub ise kohe, kui selle sisse lülitad
+Collega il rotore	Ühenda rootor
+Rotore collegato: premi per scollegarlo	Rootor ühendatud: vajuta ühenduse katkestamiseks
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Ootan rootorit (väljas?): ühendub ise, kui vastab. Vajuta lõpetamiseks
+Solo il fascione orizzontale	Ainult horisontaalne riba
+Solo il fascione verticale	Ainult vertikaalne riba
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Riba võtab alla 15% 1366×768 ekraanist ja jääb peale; kaart ja riba minimeeritakse eraldi. «Ainult riba» korral kaart käivitamisel ei avane: ava see riba nupuga Kaart

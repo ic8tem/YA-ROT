@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	زمین سے سیکٹر تجویز کریں
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	جہاں زمین حد سے اوپر ہو وہ حصے ممنوعہ سیکٹرز کے خانے میں ڈالتا ہے؛ کون سے رہیں یہ آپ طے کرتے ہیں
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	نقشے اور گلابوں پر: جہاں افق کھلا ہو سبز پٹی، حد کے قریب نارنجی، بند ہو تو سرخ؛ اسٹاپ پر سرخ لکیر اور اوورلیپ پر نارنجی قوس۔ ماڈل زمین دیکھتا ہے، قریبی عمارتیں اور درخت نہیں۔
+riprovo tra 10 s	10 سیکنڈ بعد دوبارہ کوشش
+acceso?	آن ہے؟
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	روٹیٹر جوڑیں یا الگ کریں۔ اگر روٹیٹر بند ہو تو YA-ROT انتظار کرتا ہے اور آن ہوتے ہی خود جڑ جاتا ہے
+Collega il rotore	روٹیٹر جوڑیں
+Rotore collegato: premi per scollegarlo	روٹیٹر جڑا ہے: الگ کرنے کے لیے دبائیں
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	روٹیٹر کا انتظار (بند؟): جواب ملتے ہی خود جڑ جائے گا۔ روکنے کے لیے دبائیں
+Solo il fascione orizzontale	صرف افقی پٹی
+Solo il fascione verticale	صرف عمودی پٹی
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	پٹی 1366×768 اسکرین کا 15% سے کم لیتی ہے اور اوپر رہتی ہے؛ نقشہ اور پٹی الگ الگ چھوٹے ہوتے ہیں۔ «صرف پٹی» میں آغاز پر نقشہ نہیں کھلتا: پٹی کے نقشہ بٹن سے جب چاہیں کھولیں

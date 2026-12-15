@@ -696,3 +696,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Magmungkahi ng sektor mula sa lupain
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Inilalagay sa kahon ng mga bawal na sektor ang mga bahaging lampas sa hangganan ang lupain; ikaw ang magpapasya kung alin ang matitira
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Sa mapa at mga rosa: berdeng guhit kung bukas ang abot-tanaw, kahel malapit sa hangganan, pula kung sarado; pulang marka sa stop at kahel na arko sa overlap. Lupain ang nakikita ng modelo, hindi ang malalapit na gusali at puno.
+riprovo tra 10 s	susubukan muli sa 10 s
+acceso?	naka-on?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Ikonekta o idiskonekta ang rotator. Kapag patay ang rotator, maghihintay ang YA-ROT at kusang kokonekta pagbukas mo nito
+Collega il rotore	Ikonekta ang rotator
+Rotore collegato: premi per scollegarlo	Nakakonekta ang rotator: pindutin para idiskonekta
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Hinihintay ang rotator (patay?): kusang kokonekta kapag sumagot. Pindutin para itigil
+Solo il fascione orizzontale	Pahalang na strip lang
+Solo il fascione verticale	Patayong strip lang
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Wala pang 15% ng screen na 1366×768 ang strip at nananatili sa ibabaw; magkahiwalay na nami-minimize ang mapa at strip. Sa «strip lang» hindi bumubukas ang mapa sa simula: buksan ito gamit ang buton na Mapa ng strip

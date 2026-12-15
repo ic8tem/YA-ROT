@@ -697,3 +697,12 @@ Proposti {0} settori nella casella dei settori vietati: controllali, togli quell
 Proponi settori dal terreno	Proposer des secteurs d'après le relief
 Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	Met dans la case des secteurs interdits les tronçons où le relief dépasse le seuil ; tu décides lesquels garder
 Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Sur la carte et les roses : bande verte où l'horizon est dégagé, orange près du seuil, rouge où il est masqué ; trait rouge à la butée et arc orange sur le recouvrement. Le modèle voit le relief, pas les bâtiments ni les arbres proches.
+riprovo tra 10 s	nouvel essai dans 10 s
+acceso?	allumé ?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Connecte ou déconnecte le rotor. Si le rotor est éteint, YA-ROT attend et se connecte tout seul dès que tu l'allumes
+Collega il rotore	Connecter le rotor
+Rotore collegato: premi per scollegarlo	Rotor connecté : appuie pour déconnecter
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	En attente du rotor (éteint ?) : il se connecte tout seul dès qu'il répond. Appuie pour arrêter
+Solo il fascione orizzontale	Bandeau horizontal seul
+Solo il fascione verticale	Bandeau vertical seul
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Le bandeau occupe moins de 15 % d'un écran 1366×768 et reste au premier plan ; carte et bandeau se réduisent séparément. Avec «bandeau seul» la carte ne s'ouvre pas au démarrage : ouvre-la quand tu veux avec le bouton Carte du bandeau
