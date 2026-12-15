@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Patay o hindi maabot ang rotator: maghihintay ang YA-ROT at kusang kokonekta kapag sumagot
 Rotore spento?	Patay ang rotator?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Sa Prosistel ang controller ang pumipili ng ikot: ipinagbabawal lang ng mga sektor ang direksiyong tututukan, hindi ang pagdaan
+Mostra le avanzate	Ipakita ang advanced
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Sa simula, mga pangunahing setting lang ang makikita; ang advanced (zone, mapa, data, log, web page, dagdag na rotator, beacon…) ay may bisa pa rin kahit nakatago
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° ay wala pang 3° mula sa direksiyong naiutos na ({2}°), binalewala

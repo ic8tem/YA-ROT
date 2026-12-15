@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor kapalı veya erişilemiyor: YA-ROT bekler ve yanıt verir vermez kendiliğinden bağlanır
 Rotore spento?	Rotor kapalı mı?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel'de turu denetleyici seçer: sektörler yalnızca hedef yönü yasaklar, geçişi değil
+Mostra le avanzate	Gelişmişleri göster
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Varsayılan olarak yalnızca temel ayarlar görünür; gelişmişler (bölgeler, haritalar, veriler, kayıt, web sayfası, ek rotorlar, işaretçiler…) gizliyken de geçerlidir
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}°, zaten verilen yönden ({2}°) 3°'den az uzakta, yok sayıldı

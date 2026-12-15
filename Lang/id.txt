@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotator mati atau tak terjangkau: YA-ROT menunggu dan terhubung sendiri begitu menjawab
 Rotore spento?	Rotator mati?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Pada Prosistel putaran dipilih pengendali: sektor hanya melarang arah tujuan, bukan melintas
+Mostra le avanzate	Tampilkan lanjutan
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Bawaannya hanya pengaturan dasar yang terlihat; yang lanjutan (zona, peta, data, log, halaman web, rotator tambahan, suar…) tetap berlaku walau tersembunyi
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° kurang dari 3° dari arah yang sudah diperintahkan ({2}°), diabaikan

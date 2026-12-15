@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotors izslēgts vai nesasniedzams: YA-ROT gaida un savienojas pats, tiklīdz tas atbild
 Rotore spento?	Rotors izslēgts?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Ar Prosistel apgriezienu izvēlas kontrolleris: sektori aizliedz tikai mērķa virzienu, ne šķērsošanu
+Mostra le avanzate	Rādīt papildu
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Pēc noklusējuma redzami tikai pamatiestatījumi; papildu (zonas, kartes, dati, žurnāls, tīmekļa lapa, citi rotori, bākas…) darbojas arī paslēpti
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° ir mazāk nekā 3° no jau dotā virziena ({2}°), ignorēts

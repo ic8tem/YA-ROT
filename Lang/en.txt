@@ -709,3 +709,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotator off or unreachable: YA-ROT waits and connects by itself as soon as it answers
 Rotore spento?	Rotator off?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	With Prosistel the controller picks the turn: sectors only forbid the direction to point to, not passing through
+Mostra le avanzate	Show advanced
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	By default only the basic settings are shown; the advanced ones (zones, maps, data, log, web page, extra rotators, beacons…) stay in effect even when hidden
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° is less than 3° from the direction already commanded ({2}°), ignored

@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	ОПУ выключено или недоступно: YA-ROT ждёт и подключится сам, как только оно ответит
 Rotore spento?	ОПУ выключено?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	У Prosistel оборот выбирает контроллер: секторы запрещают только направление наведения, не проход
+Mostra le avanzate	Показать расширенные
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	По умолчанию видны только основные настройки; расширенные (зоны, карты, данные, журнал, веб-страница, другие ОПУ, маяки…) действуют и скрытыми
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° отличается от уже заданного направления ({2}°) меньше чем на 3°, пропущено

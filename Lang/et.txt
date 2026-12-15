@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rootor väljas või kättesaamatu: YA-ROT ootab ja ühendub ise, kui see vastab
 Rotore spento?	Rootor väljas?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosisteli puhul valib ringi kontroller: sektorid keelavad ainult sihtsuuna, mitte läbimise
+Mostra le avanzate	Näita täpsemaid
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Vaikimisi on näha ainult põhiseaded; täpsemad (tsoonid, kaardid, andmed, logi, veebileht, teised rootorid, majakad…) kehtivad ka peidetuna
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° on vähem kui 3° juba antud suunast ({2}°), eiratud

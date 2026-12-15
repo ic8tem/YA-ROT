@@ -1371,8 +1371,17 @@ namespace YaRot
         }
         public event Action HistoryChanged;
 
+        static readonly AsyncLocal<bool> _fromProgram = new AsyncLocal<bool>();
+
         public bool GoTarget(double target, double? el, string why)
         {
+            // 1.0.2 (IC8TEM 15/12/2026): dai programmi FT8 arrivano correzioni di 1…3° a un secondo di distanza; sotto 3° dalla
+            // direzione già comandata si ignorano, così il rotore non fa stop-e-riparti
+            if (_fromProgram.Value && Rot.Connected && CommandedAntennaAz is double prev && Math.Abs(((target - prev) % 360 + 540) % 360 - 180) < 3)
+            {
+                Log(L.F("{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato", why, U.F(Geo.Norm360(target), "0"), U.F(prev, "0")), true);
+                return true;
+            }
             DiagLog.Write("punta", $"{Geo.Norm360(target):0.0}° ({why}) · rotore {(Rot.Connected ? "collegato" : "scollegato")} · finestra mappa {(IsVisible ? "visibile" : "nascosta")} · striscia {(_strip != null ? "aperta" : "chiusa")}");
             RelaySectors(target);
             if (!Rot.Connected && S.ModRelays && S.Relay.SectorsWithoutRotor && S.Relay.Relays.Any(r => r.Sector != ""))
@@ -1649,6 +1658,12 @@ namespace YaRot
         // ============================================================ comandi da altri programmi
 
         async void OnRemote(RemoteCommand c)
+        {
+            _fromProgram.Value = true;   // AsyncLocal: vale solo dentro questo comando, non per i clic dell'utente intanto
+            await OnRemoteCore(c);
+        }
+
+        async Task OnRemoteCore(RemoteCommand c)
         {
             if (c.FreqMHz > 0) { SetFreq(c.FreqMHz, c.Source); if (!c.Az.HasValue && c.Call == "" && c.Grid == "" && !c.Stop && !c.Park) return; }
             if (c.Sat != "") { _previSat = c.Sat; _previAos = c.Aos; }

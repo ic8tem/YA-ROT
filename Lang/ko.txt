@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	로테이터 꺼짐 또는 연결 불가: YA-ROT가 기다렸다가 응답하면 스스로 연결합니다
 Rotore spento?	로테이터 꺼짐?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel은 컨트롤러가 회전을 고릅니다: 구역은 지향 방향만 금지하고 통과는 막지 않습니다
+Mostra le avanzate	고급 설정 보기
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	기본으로 기본 설정만 보입니다. 고급 설정(구역, 지도, 데이터, 기록, 웹 페이지, 추가 로테이터, 비콘…)은 숨겨져도 적용됩니다
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}°는 이미 지시한 방향({2}°)과 3° 미만 차이로 무시했습니다

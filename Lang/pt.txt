@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotor desligado ou inacessível: o YA-ROT espera e liga-se sozinho quando responder
 Rotore spento?	Rotor desligado?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Com o Prosistel é o controlador que escolhe a volta: os setores só proíbem a direção a apontar, não a passagem
+Mostra le avanzate	Mostrar avançadas
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Por omissão só se veem as definições básicas; as avançadas (zonas, mapas, dados, registo, página web, outros rotores, balizas…) continuam ativas mesmo ocultas
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° está a menos de 3° da direção já comandada ({2}°), ignorado

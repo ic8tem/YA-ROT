@@ -135,12 +135,51 @@ namespace YaRot
             var ok = U.Pill("Salva", () => { foreach (var a in _save) a(); Saved = true; Close(); }, true);
             var cancel = U.Pill("Annulla", () => Close());
             InfoLabel = U.Lbl("", 11.5, false, Pal.Muted); InfoLabel.TextWrapping = TextWrapping.Wrap; InfoLabel.MaxWidth = 520; InfoLabel.VerticalAlignment = VerticalAlignment.Center;
-            var bottom = U.Row(InfoLabel, help, ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
+            // 1.0.2 (IC8TEM 15/12/2026): impostazioni di base; le altre dietro «Mostra le avanzate»
+            var adv = U.Check("Mostra le avanzate", S.ShowAdvanced);
+            ToolTip.SetTip(adv, L.T("Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste"));
+            adv.IsCheckedChanged += (_, _) => { S.ShowAdvanced = adv.IsChecked == true; ApplyAdvanced(); };
+            var bottom = U.Row(adv, InfoLabel, help, ok, cancel); bottom.HorizontalAlignment = HorizontalAlignment.Right; bottom.Margin = new Thickness(8);
             var dp = new DockPanel();
             DockPanel.SetDock(bottom, Dock.Bottom); dp.Children.Add(bottom);
             dp.Children.Add(tabs);
             Content = dp;
+            ApplyAdvanced();
             Closing += (_, _) => { try { _hzCts?.Cancel(); } catch { } };
+        }
+
+        static readonly string[] AdvancedTabs = { "Zone", "Mappe", "Dati", "Registro" };
+        static readonly string[] AdvancedCards =
+        {
+            "Città della mia nazione", "Altri rotori, mossi insieme al principale", "Comandi dai programmi (porte UDP)",
+            "Controllo esterno rotctld (TCP)", "Pagina web", "Percorsi a tappe", "Parcheggio automatico",
+            "N1MM Logger+ in tutte e due le direzioni", "Mappa grande e monitor 4K", "Beacon", "CALL3.TXT (nominativo → locatore)", "Satelliti"
+        };
+
+        /// <summary>1.0.2: nasconde o mostra schede e riquadri avanzati (restano attivi anche nascosti).</summary>
+        void ApplyAdvanced()
+        {
+            bool show = S.ShowAdvanced;
+            var advTabs = AdvancedTabs.Select(L.T).ToHashSet();
+            var advCards = AdvancedCards.Select(L.T).ToHashSet();
+            foreach (var t in Tabs.Items.OfType<TabItem>())
+            {
+                if (t.Header is TextBlock h && advTabs.Contains(h.Text)) t.IsVisible = show;
+                Walk(t.Content as Control);
+            }
+            if (Tabs.SelectedItem is TabItem sel && !sel.IsVisible) Tabs.SelectedIndex = 0;
+            void Walk(Control c)
+            {
+                switch (c)
+                {
+                    case null: return;
+                    case Border b when b.Child is StackPanel sp && sp.Children.Count > 0 && sp.Children[0] is TextBlock tb && advCards.Contains(tb.Text):
+                        b.IsVisible = show; return;
+                    case Decorator d: Walk(d.Child); return;
+                    case ContentControl cc: Walk(cc.Content as Control); return;
+                    case Panel p: foreach (var ch in p.Children) Walk(ch); return;
+                }
+            }
         }
 
         static TabItem Tab(string name, Control content) => new TabItem

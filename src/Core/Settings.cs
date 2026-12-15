@@ -237,6 +237,7 @@ namespace YaRot
         public string LastSource = "Cas A";
         public double WinW = 900, WinH = 600;
         public bool AutoConnect = false;
+        public bool ShowAdvanced = false;   // 1.0.2: impostazioni avanzate visibili (di serie solo quelle di base)
         public bool AutoUpdate = true;
         // 0.6.0 (IC8TEM 10/12/2026)
         public int AutoParkMin = 0;                // parcheggio dopo N minuti di fermo (0 = spento)

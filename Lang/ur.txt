@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	روٹیٹر بند یا ناقابلِ رسائی: YA-ROT انتظار کرتا ہے اور جواب ملتے ہی خود جڑ جاتا ہے
 Rotore spento?	روٹیٹر بند؟
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel میں چکر کنٹرولر چنتا ہے: سیکٹر صرف ہدف کی سمت روکتے ہیں، گزرنا نہیں
+Mostra le avanzate	اعلیٰ ترتیبات دکھائیں
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	پہلے سے صرف بنیادی ترتیبات دکھتی ہیں؛ اعلیٰ (زونز، نقشے، ڈیٹا، لاگ، ویب صفحہ، اضافی روٹیٹر، بیکن…) چھپی ہوں تب بھی لاگو رہتی ہیں
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° پہلے سے دی گئی سمت ({2}°) سے 3° سے کم ہے، نظرانداز

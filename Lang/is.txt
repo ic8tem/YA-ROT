@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Mótor slökktur eða næst ekki: YA-ROT bíður og tengist sjálft um leið og hann svarar
 Rotore spento?	Slökkt á mótor?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Með Prosistel velur stýringin hringinn: svæði banna aðeins stefnuna, ekki að fara framhjá
+Mostra le avanzate	Sýna ítarlegt
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Sjálfgefið sjást aðeins grunnstillingar; ítarlegar (svæði, kort, gögn, skrá, vefsíða, fleiri mótorar, vitar…) gilda einnig faldar
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° er innan við 3° frá stefnu sem þegar var skipuð ({2}°), hunsað

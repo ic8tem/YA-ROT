@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	রোটেটর বন্ধ বা নাগালের বাইরে: YA-ROT অপেক্ষা করে ও সাড়া পেলেই নিজে সংযুক্ত হয়
 Rotore spento?	রোটেটর বন্ধ?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel-এ পাক বেছে নেয় নিয়ন্ত্রক: সেক্টর শুধু লক্ষ্য দিক নিষেধ করে, পার হওয়া নয়
+Mostra le avanzate	উন্নত দেখান
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	শুরুতে শুধু মৌলিক সেটিংস দেখা যায়; উন্নতগুলো (জোন, মানচিত্র, ডেটা, লগ, ওয়েব পেজ, অতিরিক্ত রোটেটর, বীকন…) লুকানো থাকলেও কার্যকর থাকে
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° আগে দেওয়া দিক ({2}°) থেকে 3°-এর কম, উপেক্ষিত

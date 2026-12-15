@@ -7,6 +7,8 @@
 - **un comando nuovo mentre il rotore gira**: prima lo STOP, poi (fermo davvero e dopo il ritardo d'inversione) il comando nuovo; se intanto ne arriva un altro vale l'ultimo;
 - **Prosistel: decide sempre il controllore**: YA-ROT manda 0…359, l'overlap è sempre quello letto dal controllore e il tragitto non viene più calcolato da YA-ROT (i settori vietati valgono per la direzione da puntare). Lo STOP dolce 977 ora aspetta la rampa prima di ricorrere al 999;
 - **avviso evidente** (banda gialla) finché il rotore è spento o non raggiungibile.
+- **correzioni piccole ignorate**: dai programmi FT8 un comando a meno di 3° dalla direzione già comandata non fa ripartire il rotore;
+- **impostazioni di base**: di serie si vedono solo quelle essenziali; zone, mappe, dati, registro, pagina web, altri rotori, beacon e le altre avanzate sono dietro «Mostra le avanzate» (restano attive anche nascoste);
 - **cinque viste**: fascione orizzontale o verticale con la mappa, solo la mappa, **solo il fascione orizzontale**, **solo il fascione verticale** (la mappa si apre a richiesta con il pulsante Mappa).
 
 **Novità della 1.0.1**:

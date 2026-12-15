@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	ローテーターの電源オフまたは接続不可：YA-ROT は待機し、応答があれば自動で接続します
 Rotore spento?	ローテーター電源オフ？
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel では周回はコントローラーが選びます：セクターは向ける方向だけを禁止し、通過は禁止しません
+Mostra le avanzate	詳細設定を表示
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	通常は基本設定だけを表示します。詳細設定（ゾーン、マップ、データ、記録、Web ページ、追加ローテーター、ビーコン…）は隠れていても有効です
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}：{1}° は既に指示した方向（{2}°）との差が 3° 未満のため無視しました

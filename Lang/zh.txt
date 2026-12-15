@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	旋转器关机或无法连接：YA-ROT 会等待，一应答就自动连接
 Rotore spento?	旋转器关机？
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Prosistel 由控制器选择转动圈：禁区只禁止指向该方向，不禁止经过
+Mostra le avanzate	显示高级设置
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	默认只显示基本设置；高级设置（区域、地图、数据、日志、网页、其他旋转器、信标…）隐藏时仍然有效
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}：{1}° 与已下达的方向（{2}°）相差不到 3°，已忽略

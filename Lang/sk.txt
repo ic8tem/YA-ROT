@@ -708,3 +708,6 @@ La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; m
 Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotátor vypnutý alebo nedostupný: YA-ROT čaká a pripojí sa sám, keď odpovie
 Rotore spento?	Rotátor vypnutý?
 Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Pri Prosistel volí otáčku jednotka: sektory zakazujú len cieľový smer, nie prechod
+Mostra le avanzate	Zobraziť pokročilé
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Predvolene vidno len základné nastavenia; pokročilé (zóny, mapy, dáta, záznam, webová stránka, ďalšie rotátory, majáky…) platia aj skryté
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° je menej ako 3° od už zadaného smeru ({2}°), ignorované
