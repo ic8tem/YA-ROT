@@ -485,10 +485,10 @@ namespace YaRot
                 }
                 Col(c4, 5);
                 var c5 = new StackPanel { Spacing = 4, Margin = new Thickness(4, 6, 0, 0) };
-                bConn.Width = 90; bMap.Width = 64; bTurn.Width = 90; bEdge.Width = 30; bClose.Width = 30; bMin.Width = 30;
+                bConn.Width = 104; bMap.Width = 64; bTurn.Width = 104; bEdge.Width = 30; bClose.Width = 30; bMin.Width = 30;
                 bEdge.Padding = new Thickness(0, 3); bClose.Padding = new Thickness(0, 3); bMin.Padding = new Thickness(0, 3);
                 c5.Children.Add(U.Row(bConn, bMap)); c5.Children.Add(U.Row(bTurn, bEdge, bMin)); c5.Children.Add(U.Row(bSet, bHelp, bClose));
-                bSet.Width = 90; bHelp.Width = 30; bHelp.Padding = new Thickness(0, 3);
+                bSet.Width = 104; bHelp.Width = 30; bHelp.Padding = new Thickness(0, 3);
                 // i pulsanti Mappa, ?, Verticale, bordo, Impostazioni e × restano sempre visibili a destra, fuori dallo scorrimento
                 var right = new Border { Child = c5, Padding = new Thickness(0, 0, 8, 0), Background = Pal.B(Pal.Back) };
                 g.PointerPressed += (_, e) => { if (e.Source == g && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) BeginMoveDrag(e); };
