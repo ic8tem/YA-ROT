@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	إظهار المتقدمة
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	افتراضيًا تظهر الإعدادات الأساسية فقط؛ المتقدمة (المناطق، الخرائط، البيانات، السجل، صفحة الويب، دوّارات أخرى، المنارات…) تبقى سارية حتى عند إخفائها
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: ‏{1}° على بعد أقل من 3° من الاتجاه المطلوب سابقًا ({2}°)، تم تجاهله
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} عند {1}° في قطاع محظور: أتجه إلى HOT {2} عند {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	البقعة الساخنة عند {0}° في قطاع محظور: أتجه إلى التي في الجهة الأخرى عند {1}°
+lato opposto (settore vietato)	الجهة المقابلة (قطاع محظور)

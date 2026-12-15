@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.3**:
+- **meteor scatter con settori vietati**: se l'HOT scelto (A o B, o il punto caldo calcolato da YA-ROT) cade in un settore vietato e quello dall'altro lato no, YA-ROT lo scrive e gira sull'altro HOT.
+
 **Novità della 1.0.2** (dal registro della stazione di IC8TEM):
 - **Collega / Scollega anche sulla striscia**, colorato: verde collegato, arancio in attesa, blu scollegato. Con il rotore spento YA-ROT non si arrende: riprova ogni 10 s e si collega da solo appena lo accendi; «Scollega» ferma l'attesa;
 - **Prosistel acceso dopo YA-ROT**: appena risponde YA-ROT rilegge i parametri (overlap, sud-stop) e spegne di nuovo la trasmissione continua della posizione; le risposte spezzate vengono scartate senza errore;

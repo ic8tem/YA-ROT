@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	顯示進階設定
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	預設只顯示基本設定；進階設定（區域、地圖、資料、記錄、網頁、其他旋轉器、信標…）隱藏時仍然有效
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}：{1}° 與已下達的方向（{2}°）相差不到 3°，已忽略
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0}（{1}°）在禁區內：改用 HOT {2}（{3}°）
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	{0}° 的熱點在禁區內：改用另一側的熱點（{1}°）
+lato opposto (settore vietato)	另一側（禁區）

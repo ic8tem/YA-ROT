@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Rādīt papildu
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Pēc noklusējuma redzami tikai pamatiestatījumi; papildu (zonas, kartes, dati, žurnāls, tīmekļa lapa, citi rotori, bākas…) darbojas arī paslēpti
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° ir mazāk nekā 3° no jau dotā virziena ({2}°), ignorēts
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} pie {1}° ir aizliegtā sektorā: eju uz HOT {2} pie {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	karstais punkts pie {0}° ir aizliegtā sektorā: eju uz otras puses punktu pie {1}°
+lato opposto (settore vietato)	pretējā puse (aizliegts sektors)

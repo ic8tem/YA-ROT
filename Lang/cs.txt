@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Zobrazit pokročilá
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Ve výchozím stavu jsou vidět jen základní nastavení; pokročilá (zóny, mapy, data, záznam, webová stránka, další rotátory, majáky…) platí i skrytá
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° je méně než 3° od již zadaného směru ({2}°), ignorováno
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} na {1}° je v zakázaném sektoru: jdu na HOT {2} na {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	horké místo na {0}° je v zakázaném sektoru: jdu na to na druhé straně na {1}°
+lato opposto (settore vietato)	opačná strana (zakázaný sektor)

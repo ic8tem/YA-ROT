@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Speciálisak mutatása
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Alapból csak az alapbeállítások látszanak; a speciálisak (zónák, térképek, adatok, napló, weboldal, további rotorok, jeladók…) rejtve is érvényesek
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° kevesebb mint 3°-ra van a már kiadott iránytól ({2}°), figyelmen kívül hagyva
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	A(z) HOT {0} {1}°-on tiltott szektorban van: átállok a HOT {2}-re, {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	a(z) {0}°-os forró pont tiltott szektorban van: a másik oldalira állok, {1}°
+lato opposto (settore vietato)	ellenkező oldal (tiltott szektor)

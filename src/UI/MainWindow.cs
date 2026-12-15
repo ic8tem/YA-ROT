@@ -1337,6 +1337,13 @@ namespace YaRot
                 var h = MsHot.Adjust(S.Ms, az, km, me.Lat, me.Lon, DateTime.UtcNow);
                 if (h.HasValue)
                 {
+                    // 1.0.3: punto caldo in un settore vietato e quello dall'altro lato libero: avviso e si va sull'altro
+                    double d = ((h.Value.Az - az) % 360 + 540) % 360 - 180, mirror = Geo.Norm360(az - d);
+                    if (Rot.BlockedGeo(h.Value.Az) && !Rot.BlockedGeo(mirror))
+                    {
+                        Log(L.F("il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°", U.F(h.Value.Az, "0"), U.F(mirror, "0")), true);
+                        h = (mirror, h.Value.El, h.Value.Note + " · " + L.T("lato opposto (settore vietato)"));
+                    }
                     Map.MsAz = h.Value.Az;
                     string note = MsHorizonNote(az, h.Value.Az, h.Value.El, L.T("il punto caldo scelto"), L.T("quello dall'altro lato"));
                     if (note != "") Log(note.TrimStart(' ', '·'), true);
@@ -1686,14 +1693,24 @@ namespace YaRot
                 // 1.0.1: MSHV e NBMODES nei modi MS: si segue l'HOT A o B scelto, calcolato come in quei programmi
                 if (S.Ms.ProgramHot is "A" or "B" && MsHot.IsHotProgram(c.Source) && MsHot.IsMsMode(c.Mode))
                 {
-                    var h = MsHot.ProgramHot(az, km, S.Ms.ProgramHot);
+                    string side = S.Ms.ProgramHot;
+                    var h = MsHot.ProgramHot(az, km, side);
+                    // 1.0.3 (IC8TEM 16/12/2026): se l'HOT scelto cade in un settore vietato e l'altro no, avviso e si va sull'altro
+                    string alt = side == "A" ? "B" : "A";
+                    var ha = MsHot.ProgramHot(az, km, alt);
+                    if (Rot.BlockedGeo(h.Az) && !Rot.BlockedGeo(ha.Az))
+                    {
+                        string w = L.F("HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°", side, U.F(h.Az, "0"), alt, U.F(ha.Az, "0"));
+                        Log(w, true); lblRemote.Text += " · ⚠ " + w;
+                        side = alt; h = ha;
+                    }
                     Map.MsAz = h.Az;
-                    lblRemote.Text += $" · HOT {S.Ms.ProgramHot} {h.Az:0}°";
-                    string other = S.Ms.ProgramHot == "A" ? "HOT B" : "HOT A";
-                    string note = MsHorizonNote(az, h.Az, MsHot.ProgramHotElevation(km, h.Delta, S.Ms), "HOT " + S.Ms.ProgramHot, other);
+                    lblRemote.Text += $" · HOT {side} {h.Az:0}°";
+                    string other = side == "A" ? "HOT B" : "HOT A";
+                    string note = MsHorizonNote(az, h.Az, MsHot.ProgramHotElevation(km, h.Delta, S.Ms), "HOT " + side, other);
                     if (note != "") { lblRemote.Text += note; Log(note.TrimStart(' ', '·'), true); }
                     if (S.Udp.AcceptRemote && follow && Rot.Connected)
-                        GoTarget(h.Az, null, $"{c.Source} {Map.DxLabel} · HOT {S.Ms.ProgramHot} {h.Az:0}° (δ {h.Delta:0.#}°, {L.T("diretto")} {az:0}°)");
+                        GoTarget(h.Az, null, $"{c.Source} {Map.DxLabel} · HOT {side} {h.Az:0}° (δ {h.Delta:0.#}°, {L.T("diretto")} {az:0}°)");
                     return;
                 }
                 if (S.Udp.AcceptRemote && follow && Rot.Connected) GoStation(az, km, c.Source + " " + Map.DxLabel);

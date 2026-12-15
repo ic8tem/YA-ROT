@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Geavanceerd tonen
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Standaard zie je alleen de basisinstellingen; de geavanceerde (zones, kaarten, gegevens, logboek, webpagina, andere rotors, bakens…) blijven ook verborgen van kracht
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° ligt minder dan 3° van de al gegeven richting ({2}°), genegeerd
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} op {1}° ligt in een verboden sector: ik ga naar HOT {2} op {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	de hot spot op {0}° ligt in een verboden sector: ik ga naar die aan de andere kant op {1}°
+lato opposto (settore vietato)	andere kant (verboden sector)

@@ -712,3 +712,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Afficher les avancés
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Par défaut seuls les réglages de base sont visibles ; les avancés (zones, cartes, données, journal, page web, autres rotors, balises…) restent actifs même masqués
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0} : {1}° est à moins de 3° de la direction déjà commandée ({2}°), ignoré
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} à {1}° est dans un secteur interdit : je passe sur HOT {2} à {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	le point chaud à {0}° est dans un secteur interdit : je passe sur celui de l'autre côté à {1}°
+lato opposto (settore vietato)	côté opposé (secteur interdit)

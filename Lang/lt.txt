@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Rodyti išplėstinius
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Pagal nutylėjimą matomi tik pagrindiniai nustatymai; išplėstiniai (zonos, žemėlapiai, duomenys, žurnalas, tinklalapis, kiti rotoriai, švyturiai…) galioja ir paslėpti
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° yra mažiau nei 3° nuo jau duotos krypties ({2}°), praleista
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ties {1}° yra draudžiamame sektoriuje: einu į HOT {2} ties {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	karštasis taškas ties {0}° yra draudžiamame sektoriuje: einu į kitos pusės tašką ties {1}°
+lato opposto (settore vietato)	priešinga pusė (draudžiamas sektorius)

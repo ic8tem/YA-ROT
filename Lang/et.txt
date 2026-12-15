@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Näita täpsemaid
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Vaikimisi on näha ainult põhiseaded; täpsemad (tsoonid, kaardid, andmed, logi, veebileht, teised rootorid, majakad…) kehtivad ka peidetuna
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° on vähem kui 3° juba antud suunast ({2}°), eiratud
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} suunas {1}° on keelatud sektoris: lähen HOT {2} suunas {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	kuum punkt suunas {0}° on keelatud sektoris: lähen teisele poolele suunas {1}°
+lato opposto (settore vietato)	vastaskülg (keelatud sektor)

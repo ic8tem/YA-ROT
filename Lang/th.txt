@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	แสดงขั้นสูง
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	ค่าเริ่มต้นแสดงเฉพาะการตั้งค่าพื้นฐาน ขั้นสูง (โซน แผนที่ ข้อมูล บันทึก หน้าเว็บ โรเตเตอร์เพิ่ม บีคอน…) ยังมีผลแม้ซ่อนอยู่
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° ห่างจากทิศที่สั่งแล้ว ({2}°) ไม่ถึง 3° ข้าม
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ที่ {1}° อยู่ในเซกเตอร์ต้องห้าม: ไปที่ HOT {2} ที่ {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	จุดร้อนที่ {0}° อยู่ในเซกเตอร์ต้องห้าม: ไปที่จุดอีกด้านที่ {1}°
+lato opposto (settore vietato)	ด้านตรงข้าม (เซกเตอร์ต้องห้าม)

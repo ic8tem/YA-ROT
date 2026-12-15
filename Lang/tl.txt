@@ -711,3 +711,6 @@ Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la di
 Mostra le avanzate	Ipakita ang advanced
 Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Sa simula, mga pangunahing setting lang ang makikita; ang advanced (zone, mapa, data, log, web page, dagdag na rotator, beacon…) ay may bisa pa rin kahit nakatago
 {0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° ay wala pang 3° mula sa direksiyong naiutos na ({2}°), binalewala
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	Nasa bawal na sektor ang HOT {0} sa {1}°: lilipat sa HOT {2} sa {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	nasa bawal na sektor ang hot spot sa {0}°: lilipat sa nasa kabilang panig sa {1}°
+lato opposto (settore vietato)	kabilang panig (bawal na sektor)
