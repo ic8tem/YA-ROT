@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0}({1}°)가 금지 구역에 있습니다: HOT {2}({3}°)로 갑니다
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	{0}°의 핫스폿이 금지 구역에 있습니다: 반대쪽({1}°)으로 갑니다
 lato opposto (settore vietato)	반대쪽(금지 구역)
+segue di nuovo i programmi FT8	다시 FT8 프로그램을 따릅니다
+manuale: i programmi FT8 non girano più l'antenna	수동: FT8 프로그램이 더 이상 안테나를 돌리지 않습니다
+manuale (premi F o «FT8» per seguire)	수동 (따르려면 F 또는 «FT8» 누르기)
+banda {0} non seguita	{0} 밴드는 따르지 않음
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	초록: 안테나가 FT8 프로그램(WSJT-X, JTDX, MSHV, NBMODES)에서 고른 국을 따릅니다. 회색: 수동, 프로그램은 지도만 갱신. F 키
+Solo su queste bande	이 밴드에서만
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	무선기가 체크한 밴드에 있을 때만 안테나가 FT8 프로그램을 따릅니다; 체크 없음 = 모든 밴드. 다른 밴드에서는 지도만 갱신
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 따르기»와 «수동» 빠른 전환: 스트립의 FT8 버튼, 지도 창의 체크 상자 또는 F 키.

@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	A(z) HOT {0} {1}°-on tiltott szektorban van: átállok a HOT {2}-re, {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	a(z) {0}°-os forró pont tiltott szektorban van: a másik oldalira állok, {1}°
 lato opposto (settore vietato)	ellenkező oldal (tiltott szektor)
+segue di nuovo i programmi FT8	újra követi az FT8 programokat
+manuale: i programmi FT8 non girano più l'antenna	kézi: az FT8 programok már nem forgatják az antennát
+manuale (premi F o «FT8» per seguire)	kézi (nyomd meg az F-et vagy az «FT8»-at a követéshez)
+banda {0} non seguita	a(z) {0} sávot nem követi
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Zöld: az antenna követi az FT8 programokban választott állomást (WSJT-X, JTDX, MSHV, NBMODES). Szürke: kézi, a programok csak a térképet frissítik. F billentyű
+Solo su queste bande	Csak ezeken a sávokon
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Az antenna csak akkor követi az FT8 programokat, ha a rádió bejelölt sávon van; semmi bejelölve = minden sáv. Más sávokon a programok csak a térképet frissítik
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Gyors váltás «követi az FT8-at» és «kézi» között: FT8 gomb a sávon, jelölőnégyzet a térképablakban vagy F billentyű.

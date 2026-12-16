@@ -30,6 +30,7 @@ N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8. Con **Invia la po
 | T | taratura |
 | M | mappa / striscia |
 | F1 | aiuto |
+| F | segue FT8 / manuale |
 | Ctrl+, | impostazioni |
 
 Mentre scrivi in un campo valgono solo Esc e F1.

@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} suunas {1}° on keelatud sektoris: lähen HOT {2} suunas {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	kuum punkt suunas {0}° on keelatud sektoris: lähen teisele poolele suunas {1}°
 lato opposto (settore vietato)	vastaskülg (keelatud sektor)
+segue di nuovo i programmi FT8	jälgib taas FT8 programme
+manuale: i programmi FT8 non girano più l'antenna	käsitsi: FT8 programmid enam antenni ei pööra
+manuale (premi F o «FT8» per seguire)	käsitsi (vajuta F või «FT8» jälgimiseks)
+banda {0} non seguita	riba {0} ei jälgita
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Roheline: antenn jälgib FT8 programmides valitud jaama (WSJT-X, JTDX, MSHV, NBMODES). Hall: käsitsi, programmid uuendavad ainult kaarti. Klahv F
+Solo su queste bande	Ainult nendel sagedusaladel
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antenn jälgib FT8 programme ainult siis, kui raadio on märgitud sagedusalal; midagi märkimata = kõik. Teistel aladel uuendavad programmid ainult kaarti
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Kiire vahetus «jälgib FT8» ja «käsitsi» vahel: nupp FT8 ribal, märkeruut kaardiaknas või klahv F.

@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ({1}°) yasak bir sektörde: HOT {2} ({3}°) yönüne gidiyorum
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	{0}°'deki sıcak nokta yasak bir sektörde: diğer taraftakine ({1}°) gidiyorum
 lato opposto (settore vietato)	karşı taraf (yasak sektör)
+segue di nuovo i programmi FT8	FT8 programlarını yeniden izliyor
+manuale: i programmi FT8 non girano più l'antenna	elle: FT8 programları artık anteni döndürmüyor
+manuale (premi F o «FT8» per seguire)	elle (izlemek için F'ye veya «FT8»e bas)
+banda {0} non seguita	{0} bandı izlenmiyor
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Yeşil: anten FT8 programlarında seçilen istasyonu izler (WSJT-X, JTDX, MSHV, NBMODES). Gri: elle, programlar yalnızca haritayı günceller. F tuşu
+Solo su queste bande	Yalnızca bu bantlarda
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Anten FT8 programlarını yalnızca telsiz işaretli bir banttayken izler; hiçbiri işaretli değilse tüm bantlar. Diğer bantlarda programlar yalnızca haritayı günceller
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 izle» ile «elle» arasında hızlı geçiş: şeritteki FT8 düğmesi, harita penceresindeki kutu veya F tuşu.

@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} di {1}° ada di sektor terlarang: pindah ke HOT {2} di {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	titik panas di {0}° ada di sektor terlarang: pindah ke sisi lain di {1}°
 lato opposto (settore vietato)	sisi berlawanan (sektor terlarang)
+segue di nuovo i programmi FT8	mengikuti program FT8 lagi
+manuale: i programmi FT8 non girano più l'antenna	manual: program FT8 tidak lagi memutar antena
+manuale (premi F o «FT8» per seguire)	manual (tekan F atau «FT8» untuk mengikuti)
+banda {0} non seguita	band {0} tidak diikuti
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Hijau: antena mengikuti stasiun yang dipilih di program FT8 (WSJT-X, JTDX, MSHV, NBMODES). Abu-abu: manual, program hanya memperbarui peta. Tombol F
+Solo su queste bande	Hanya di band ini
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena mengikuti program FT8 hanya saat radio di band yang dicentang; tidak ada centang = semua band. Di band lain program hanya memperbarui peta
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Beralih cepat antara «ikuti FT8» dan «manual»: tombol FT8 di strip, kotak di jendela peta, atau tombol F.

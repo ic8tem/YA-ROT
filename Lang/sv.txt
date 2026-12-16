@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} vid {1}° ligger i en förbjuden sektor: går till HOT {2} vid {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	den heta punkten vid {0}° ligger i en förbjuden sektor: går till den på andra sidan vid {1}°
 lato opposto (settore vietato)	motsatt sida (förbjuden sektor)
+segue di nuovo i programmi FT8	följer FT8-programmen igen
+manuale: i programmi FT8 non girano più l'antenna	manuellt: FT8-programmen vrider inte längre antennen
+manuale (premi F o «FT8» per seguire)	manuellt (tryck F eller «FT8» för att följa)
+banda {0} non seguita	bandet {0} följs inte
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Grön: antennen följer stationen som valts i FT8-programmen (WSJT-X, JTDX, MSHV, NBMODES). Grå: manuellt, programmen uppdaterar bara kartan. Tangent F
+Solo su queste bande	Bara på dessa band
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antennen följer FT8-programmen bara när radion är på ett markerat band; inget markerat = alla band. På andra band uppdaterar programmen bara kartan
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Byt snabbt mellan «följer FT8» och «manuellt»: knappen FT8 på listen, rutan i kartfönstret eller tangent F.

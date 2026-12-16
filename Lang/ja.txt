@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0}（{1}°）は禁止セクター内：HOT {2}（{3}°）に切り替えます
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	{0}° のホットスポットは禁止セクター内：反対側（{1}°）に切り替えます
 lato opposto (settore vietato)	反対側（禁止セクター）
+segue di nuovo i programmi FT8	再び FT8 プログラムに追従します
+manuale: i programmi FT8 non girano più l'antenna	手動：FT8 プログラムはアンテナを回しません
+manuale (premi F o «FT8» per seguire)	手動（追従するには F か「FT8」を押す）
+banda {0} non seguita	{0} バンドは追従しません
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	緑：FT8 プログラム（WSJT-X、JTDX、MSHV、NBMODES）で選んだ局にアンテナが追従。灰：手動、プログラムはマップの更新だけ。F キー
+Solo su queste bande	このバンドだけ
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	無線機がチェックしたバンドのときだけアンテナが FT8 プログラムに追従します。チェックなし = 全バンド。他のバンドではマップの更新だけ
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	「FT8 追従」と「手動」をすばやく切り替え：ストリップの FT8 ボタン、マップウィンドウのチェック、または F キー。

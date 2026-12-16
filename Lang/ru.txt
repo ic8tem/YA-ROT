@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} на {1}° в запретном секторе: перехожу на HOT {2} на {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	горячая точка на {0}° в запретном секторе: перехожу на точку с другой стороны на {1}°
 lato opposto (settore vietato)	противоположная сторона (запретный сектор)
+segue di nuovo i programmi FT8	снова следует за программами FT8
+manuale: i programmi FT8 non girano più l'antenna	вручную: программы FT8 больше не поворачивают антенну
+manuale (premi F o «FT8» per seguire)	вручную (нажмите F или «FT8», чтобы следовать)
+banda {0} non seguita	диапазон {0} не отслеживается
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Зелёный: антенна следует за станцией, выбранной в программах FT8 (WSJT-X, JTDX, MSHV, NBMODES). Серый: вручную, программы только обновляют карту. Клавиша F
+Solo su queste bande	Только на этих диапазонах
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Антенна следует за программами FT8 только когда радио на отмеченном диапазоне; ничего не отмечено = все диапазоны. На других диапазонах программы только обновляют карту
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Быстро переключиться между «следует за FT8» и «вручную»: кнопка FT8 на полосе, флажок в окне карты или клавиша F.

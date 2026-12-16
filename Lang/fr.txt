@@ -715,3 +715,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} à {1}° est dans un secteur interdit : je passe sur HOT {2} à {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	le point chaud à {0}° est dans un secteur interdit : je passe sur celui de l'autre côté à {1}°
 lato opposto (settore vietato)	côté opposé (secteur interdit)
+segue di nuovo i programmi FT8	suit de nouveau les programmes FT8
+manuale: i programmi FT8 non girano più l'antenna	manuel : les programmes FT8 ne tournent plus l'antenne
+manuale (premi F o «FT8» per seguire)	manuel (appuie sur F ou «FT8» pour suivre)
+banda {0} non seguita	bande {0} non suivie
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Vert : l'antenne suit la station choisie dans les programmes FT8 (WSJT-X, JTDX, MSHV, NBMODES). Gris : manuel, les programmes ne mettent à jour que la carte. Touche F
+Solo su queste bande	Seulement sur ces bandes
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	L'antenne suit les programmes FT8 seulement quand la radio est sur une bande cochée ; rien de coché = toutes les bandes. Sur les autres bandes les programmes ne mettent à jour que la carte
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Pour passer vite de «suit FT8» à «manuel» : bouton FT8 du bandeau, case dans la fenêtre de la carte ou touche F.

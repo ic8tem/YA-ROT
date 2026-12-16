@@ -452,7 +452,7 @@ namespace YaRot
             lblRemote = U.Lbl("", 11.5, false, Pal.Muted);
             side.Children.Add(U.Card("Da altri programmi",
                 U.Check("Accetta i comandi (UDP, AirScout, FT8)", S.Udp.AcceptRemote, v => S.Udp.AcceptRemote = v),
-                U.Check("Gira verso la stazione scelta nei programmi FT8", S.Udp.FollowStatusFiles, v => { S.Udp.FollowStatusFiles = v; S.Udp.FollowWsjtDx = v; }),
+                chkFollow = U.Check("Gira verso la stazione scelta nei programmi FT8", S.Udp.FollowStatusFiles, v => { if (v != S.Udp.FollowStatusFiles) ToggleFollow(v); }),
                 lblRemote));
 
             // zone di puntamento
@@ -993,6 +993,7 @@ namespace YaRot
                 case Avalonia.Input.Key.B: BeaconWindow.Open(this); break;
                 case Avalonia.Input.Key.T: CalibrationWindow.Open(this); break;
                 case Avalonia.Input.Key.M: ToggleSideStrip(); break;
+                case Avalonia.Input.Key.F: ToggleFollow(); break;   // 1.0.4: segue FT8 / manuale
                 case Avalonia.Input.Key.OemComma when ctrl: OpenSettings(); break;
                 default:
                     if (k >= Avalonia.Input.Key.D1 && k <= Avalonia.Input.Key.D9 || k >= Avalonia.Input.Key.NumPad1 && k <= Avalonia.Input.Key.NumPad9)
@@ -1173,9 +1174,40 @@ namespace YaRot
             SetRelays(withSec.Select(i => (i, InSector(S.Relay.Relays[i - 1].Sector, az))).ToList(), $"settore {az:0}°");
         }
 
+        // 1.0.4: ultima frequenza di ogni programma FT8, per seguire solo le bande scelte
+        readonly Dictionary<string, double> _srcFreq = new Dictionary<string, double>();
+
+        /// <summary>1.0.4: banda di una frequenza, come nelle impostazioni («HF», «50», «144», «432», «1296», «2300»…).</summary>
+        public static string BandOf(double mhz) =>
+            mhz < 30 ? "HF" : mhz < 60 ? "50" : mhz < 100 ? "70" : mhz < 200 ? "144" : mhz < 500 ? "432" : mhz < 1500 ? "1296" : "2300";
+
+        /// <summary>1.0.4: il programma è su una banda da seguire? Frequenza sconosciuta = sì.</summary>
+        bool BandFollowed(string source, out string band)
+        {
+            band = "";
+            var list = S.Udp.FollowBands;
+            if (list == null || list.Count == 0) return true;
+            double f = source != null && _srcFreq.TryGetValue(source, out double sf) ? sf : FreqMHz;
+            if (f <= 0) return true;
+            band = BandOf(f);
+            return list.Contains(band);
+        }
+
+        /// <summary>1.0.4: passa da «segue i programmi FT8» a «manuale» e ritorno (pulsante sulla striscia, nella mappa e tasto F).</summary>
+        public void ToggleFollow(bool? on = null)
+        {
+            bool v = on ?? !S.Udp.FollowStatusFiles;
+            S.Udp.FollowStatusFiles = v; S.Udp.FollowWsjtDx = v;
+            if (chkFollow != null) chkFollow.IsChecked = v;
+            Log(v ? L.T("segue di nuovo i programmi FT8") : L.T("manuale: i programmi FT8 non girano più l'antenna"), true);
+            Refreshed?.Invoke();
+        }
+        CheckBox chkFollow;
+
         void SetFreq(double mhz, string source)
         {
             FreqMHz = mhz;
+            if (!string.IsNullOrEmpty(source)) _srcFreq[source] = mhz;
             string band = ((int)Math.Floor(mhz)).ToString(CultureInfo.InvariantCulture);
             if (mhz >= 1.8 && mhz < 2) band = "1.8";
             if (band == Band) return;
@@ -1690,6 +1722,13 @@ namespace YaRot
                 SetPoint(p, az, km, c.Call, grid);
                 lblRemote.Text += $" → {az:0.0}° {km:0.0} km";
                 bool follow = c.Source == "PstRotator" || S.Udp.FollowStatusFiles;   // QRA da PstRotator-UDP: si gira sempre
+                if (!S.Udp.FollowStatusFiles && c.Source != "PstRotator") lblRemote.Text += " · " + L.T("manuale (premi F o «FT8» per seguire)");
+                // 1.0.4: solo sulle bande scelte
+                if (follow && c.Source != "PstRotator" && !BandFollowed(c.Source, out string bnd))
+                {
+                    follow = false;
+                    lblRemote.Text += " · " + L.F("banda {0} non seguita", bnd == "HF" ? "HF" : bnd + " MHz");
+                }
                 // 1.0.1: MSHV e NBMODES nei modi MS: si segue l'HOT A o B scelto, calcolato come in quei programmi
                 if (S.Ms.ProgramHot is "A" or "B" && MsHot.IsHotProgram(c.Source) && MsHot.IsMsMode(c.Mode))
                 {

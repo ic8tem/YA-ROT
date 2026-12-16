@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} la {1}° e într-un sector interzis: trec pe HOT {2} la {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	punctul fierbinte la {0}° e într-un sector interzis: trec pe cel din partea cealaltă la {1}°
 lato opposto (settore vietato)	partea opusă (sector interzis)
+segue di nuovo i programmi FT8	urmărește din nou programele FT8
+manuale: i programmi FT8 non girano più l'antenna	manual: programele FT8 nu mai rotesc antena
+manuale (premi F o «FT8» per seguire)	manual (apasă F sau «FT8» pentru urmărire)
+banda {0} non seguita	banda {0} nu e urmărită
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Verde: antena urmărește stația aleasă în programele FT8 (WSJT-X, JTDX, MSHV, NBMODES). Gri: manual, programele actualizează doar harta. Tasta F
+Solo su queste bande	Doar pe aceste benzi
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena urmărește programele FT8 doar când radioul e pe o bandă bifată; nimic bifat = toate benzile. Pe alte benzi programele actualizează doar harta
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Comutare rapidă între «urmărește FT8» și «manual»: butonul FT8 de pe bandă, căsuța din fereastra hărții sau tasta F.

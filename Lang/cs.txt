@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} na {1}° je v zakázaném sektoru: jdu na HOT {2} na {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	horké místo na {0}° je v zakázaném sektoru: jdu na to na druhé straně na {1}°
 lato opposto (settore vietato)	opačná strana (zakázaný sektor)
+segue di nuovo i programmi FT8	znovu sleduje programy FT8
+manuale: i programmi FT8 non girano più l'antenna	ručně: programy FT8 už anténou neotáčejí
+manuale (premi F o «FT8» per seguire)	ručně (stiskni F nebo «FT8» pro sledování)
+banda {0} non seguita	pásmo {0} se nesleduje
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Zelená: anténa sleduje stanici zvolenou v programech FT8 (WSJT-X, JTDX, MSHV, NBMODES). Šedá: ručně, programy jen aktualizují mapu. Klávesa F
+Solo su queste bande	Jen na těchto pásmech
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Anténa sleduje programy FT8 jen tehdy, když je rádio na zaškrtnutém pásmu; nic nezaškrtnuto = všechna pásma. Na jiných pásmech programy jen aktualizují mapu
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Rychlé přepnutí «sleduje FT8» / «ručně»: tlačítko FT8 na pruhu, políčko v okně mapy nebo klávesa F.

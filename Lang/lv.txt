@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} pie {1}° ir aizliegtā sektorā: eju uz HOT {2} pie {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	karstais punkts pie {0}° ir aizliegtā sektorā: eju uz otras puses punktu pie {1}°
 lato opposto (settore vietato)	pretējā puse (aizliegts sektors)
+segue di nuovo i programmi FT8	atkal seko FT8 programmām
+manuale: i programmi FT8 non girano più l'antenna	manuāli: FT8 programmas vairs negriež antenu
+manuale (premi F o «FT8» per seguire)	manuāli (nospied F vai «FT8», lai sekotu)
+banda {0} non seguita	diapazonam {0} neseko
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Zaļš: antena seko FT8 programmās izvēlētajai stacijai (WSJT-X, JTDX, MSHV, NBMODES). Pelēks: manuāli, programmas tikai atjauno karti. Taustiņš F
+Solo su queste bande	Tikai šajos diapazonos
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena seko FT8 programmām tikai tad, ja radio ir atzīmētā diapazonā; nekas nav atzīmēts = visi. Citos diapazonos programmas tikai atjauno karti
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Ātra pārslēgšana starp «seko FT8» un «manuāli»: FT8 poga joslā, rūtiņa kartes logā vai taustiņš F.

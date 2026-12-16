@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ב-{1}° נמצא בגזרה אסורה: עובר ל-HOT {2} ב-{3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	הנקודה החמה ב-{0}° נמצאת בגזרה אסורה: עובר לזו שבצד השני ב-{1}°
 lato opposto (settore vietato)	הצד הנגדי (גזרה אסורה)
+segue di nuovo i programmi FT8	עוקב שוב אחרי תוכנות FT8
+manuale: i programmi FT8 non girano più l'antenna	ידני: תוכנות FT8 כבר לא מסובבות את האנטנה
+manuale (premi F o «FT8» per seguire)	ידני (לחץ F או «FT8» כדי לעקוב)
+banda {0} non seguita	התדר {0} אינו במעקב
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	ירוק: האנטנה עוקבת אחרי התחנה שנבחרה בתוכנות FT8 ‏(WSJT-X,‏ JTDX,‏ MSHV,‏ NBMODES). אפור: ידני, התוכנות מעדכנות רק את המפה. מקש F
+Solo su queste bande	רק בתחומים האלה
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	האנטנה עוקבת אחרי תוכנות FT8 רק כשהמכשיר בתחום מסומן; שום סימון = כל התחומים. בתחומים אחרים התוכנות מעדכנות רק את המפה
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	מעבר מהיר בין «עוקב FT8» ל«ידני»: כפתור FT8 בפס, תיבה בחלון המפה או מקש F.

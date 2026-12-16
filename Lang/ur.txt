@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} پر {1}° ممنوعہ سیکٹر میں ہے: HOT {2} پر {3}° کی طرف جا رہا ہوں
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	{0}° پر گرم مقام ممنوعہ سیکٹر میں ہے: دوسری طرف والے پر {1}° جا رہا ہوں
 lato opposto (settore vietato)	مخالف طرف (ممنوعہ سیکٹر)
+segue di nuovo i programmi FT8	دوبارہ FT8 پروگراموں کی پیروی
+manuale: i programmi FT8 non girano più l'antenna	دستی: FT8 پروگرام اب اینٹینا نہیں گھماتے
+manuale (premi F o «FT8» per seguire)	دستی (پیروی کے لیے F یا «FT8» دبائیں)
+banda {0} non seguita	بینڈ {0} کی پیروی نہیں
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	سبز: اینٹینا FT8 پروگراموں (WSJT-X، JTDX، MSHV، NBMODES) میں منتخب اسٹیشن کی پیروی کرتا ہے۔ سرمئی: دستی، پروگرام صرف نقشہ تازہ کرتے ہیں۔ کلید F
+Solo su queste bande	صرف ان بینڈز پر
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	اینٹینا FT8 پروگراموں کی پیروی صرف تب کرتا ہے جب ریڈیو نشان زدہ بینڈ پر ہو؛ کوئی نشان نہیں = سب بینڈ۔ دوسرے بینڈز پر پروگرام صرف نقشہ تازہ کرتے ہیں
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 کی پیروی» اور «دستی» میں جلدی بدلیں: پٹی پر FT8 بٹن، نقشے کی کھڑکی کا خانہ یا کلید F۔

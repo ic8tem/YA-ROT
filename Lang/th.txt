@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ที่ {1}° อยู่ในเซกเตอร์ต้องห้าม: ไปที่ HOT {2} ที่ {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	จุดร้อนที่ {0}° อยู่ในเซกเตอร์ต้องห้าม: ไปที่จุดอีกด้านที่ {1}°
 lato opposto (settore vietato)	ด้านตรงข้าม (เซกเตอร์ต้องห้าม)
+segue di nuovo i programmi FT8	ตามโปรแกรม FT8 อีกครั้ง
+manuale: i programmi FT8 non girano più l'antenna	ด้วยตนเอง: โปรแกรม FT8 ไม่หมุนสายอากาศอีก
+manuale (premi F o «FT8» per seguire)	ด้วยตนเอง (กด F หรือ «FT8» เพื่อตาม)
+banda {0} non seguita	ไม่ตามย่าน {0}
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	เขียว: สายอากาศตามสถานีที่เลือกในโปรแกรม FT8 (WSJT-X, JTDX, MSHV, NBMODES) เทา: ด้วยตนเอง โปรแกรมแค่อัปเดตแผนที่ ปุ่ม F
+Solo su queste bande	เฉพาะย่านเหล่านี้
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	สายอากาศจะตามโปรแกรม FT8 เฉพาะเมื่อวิทยุอยู่ในย่านที่ติ๊กไว้ ไม่ติ๊กเลย = ทุกย่าน ย่านอื่นโปรแกรมแค่อัปเดตแผนที่
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	สลับเร็วระหว่าง «ตาม FT8» และ «ด้วยตนเอง»: ปุ่ม FT8 บนแถบ ช่องในหน้าต่างแผนที่ หรือปุ่ม F

@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0}（{1}°）在禁区内：改用 HOT {2}（{3}°）
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	{0}° 的热点在禁区内：改用另一侧的热点（{1}°）
 lato opposto (settore vietato)	另一侧（禁区）
+segue di nuovo i programmi FT8	再次跟随 FT8 程序
+manuale: i programmi FT8 non girano più l'antenna	手动：FT8 程序不再转动天线
+manuale (premi F o «FT8» per seguire)	手动（按 F 或“FT8”恢复跟随）
+banda {0} non seguita	频段 {0} 不跟随
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	绿色：天线跟随 FT8 程序（WSJT-X、JTDX、MSHV、NBMODES）中选中的电台。灰色：手动，程序只更新地图。按键 F
+Solo su queste bande	仅在这些频段
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	只有电台处于勾选的频段时，天线才跟随 FT8 程序；都不勾选 = 所有频段。在其他频段程序只更新地图
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	在“跟随 FT8”和“手动”间快速切换：条形窗口的 FT8 按钮、地图窗口的复选框或按键 F。

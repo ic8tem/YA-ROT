@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ties {1}° yra draudžiamame sektoriuje: einu į HOT {2} ties {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	karštasis taškas ties {0}° yra draudžiamame sektoriuje: einu į kitos pusės tašką ties {1}°
 lato opposto (settore vietato)	priešinga pusė (draudžiamas sektorius)
+segue di nuovo i programmi FT8	vėl seka FT8 programas
+manuale: i programmi FT8 non girano più l'antenna	rankiniu būdu: FT8 programos nebesuka antenos
+manuale (premi F o «FT8» per seguire)	rankiniu būdu (spausk F arba «FT8», kad sektų)
+banda {0} non seguita	diapazonas {0} nesekamas
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Žalia: antena seka FT8 programose pasirinktą stotį (WSJT-X, JTDX, MSHV, NBMODES). Pilka: rankiniu būdu, programos tik atnaujina žemėlapį. Klavišas F
+Solo su queste bande	Tik šiuose diapazonuose
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena seka FT8 programas tik kai radijas pažymėtame diapazone; nieko nepažymėta = visi. Kituose diapazonuose programos tik atnaujina žemėlapį
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Greitai perjungti «seka FT8» ir «rankiniu būdu»: FT8 mygtukas juostoje, žymimasis langelis žemėlapio lange arba klavišas F.

@@ -772,12 +772,19 @@ namespace YaRot
             var fw = U.Check("Ripeti i pacchetti verso", u.WsjtForward); var fwA = Text(u.WsjtForwardAddress, 130); var fwP = Text(u.WsjtForwardPort.ToString(), 70);
             var sf = U.Check("Leggi i file di stato dei programmi FT8", u.StatusFilesEnabled);
             var follow = U.Check("Gira verso la stazione scelta (doppio clic su una decodifica)", u.FollowStatusFiles);
+            // 1.0.4 (IC8TEM 16/12/2026): seguire i programmi FT8 solo su alcune bande (nessuna spunta = tutte)
+            var bandIds = new[] { "HF", "50", "70", "144", "432", "1296", "2300" };
+            var bandChecks = bandIds.Select(b => U.Check(b == "HF" ? "HF" : b == "2300" ? "2,3 GHz +" : b + " MHz", u.FollowBands.Contains(b))).ToList();
+            var bandsRow = new WrapPanel();
+            foreach (var cb in bandChecks) { cb.Margin = new Thickness(0, 0, 10, 0); bandsRow.Children.Add(cb); }
             var files = new TextBox { AcceptsReturn = true, Height = 70, FontSize = 12, Text = string.Join("\n", u.StatusFiles), Watermark = "percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)" };
             var found = U.Lbl(L.F("Trovati: {0}", string.Join(", ", StatusFileWatcher.DefaultCandidates().Concat(u.StatusFiles).Where(File.Exists).DefaultIfEmpty(L.T("nessuno per ora")))), 11.5, false, Pal.Muted);
             sp.Children.Add(U.Card("Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)",
                 U.Field("UDP: indirizzo e porta", U.Row(ws, wsA, wsP), "Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1"),
                 U.Field("", U.Row(fw, fwA, fwP)),
                 sf, follow,
+                U.Field("Solo su queste bande", bandsRow, "L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa"),
+                U.Lbl("Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.", 11.5, false, Pal.Muted),
                 U.Lbl("I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.", 11.5, false, Pal.Muted),
                 files, found));
 
@@ -792,6 +799,7 @@ namespace YaRot
                 u.WsjtEnabled = ws.IsChecked == true; u.WsjtAddress = (wsA.Text ?? "127.0.0.1").Trim(); u.WsjtPort = P(wsP, 2237);
                 u.WsjtForward = fw.IsChecked == true; u.WsjtForwardAddress = (fwA.Text ?? "127.0.0.1").Trim(); u.WsjtForwardPort = P(fwP, 2238);
                 u.StatusFilesEnabled = sf.IsChecked == true; u.FollowStatusFiles = follow.IsChecked == true; u.FollowWsjtDx = u.FollowStatusFiles;
+                u.FollowBands = bandIds.Where((b, i) => bandChecks[i].IsChecked == true).ToList();
                 u.StatusFiles = (files.Text ?? "").Split('\n').Select(x => x.Trim().Trim('"')).Where(x => x != "")
                     .Select(x => Directory.Exists(x) ? Path.Combine(x, File.Exists(Path.Combine(x, "mshv_status.txt")) ? "mshv_status.txt" : "wsjtx_status.txt") : x).ToList();
             });

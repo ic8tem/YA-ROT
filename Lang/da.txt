@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} ved {1}° er i en forbudt sektor: går til HOT {2} ved {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	det varme punkt ved {0}° er i en forbudt sektor: går til det på den anden side ved {1}°
 lato opposto (settore vietato)	modsat side (forbudt sektor)
+segue di nuovo i programmi FT8	følger FT8-programmerne igen
+manuale: i programmi FT8 non girano più l'antenna	manuel: FT8-programmerne drejer ikke længere antennen
+manuale (premi F o «FT8» per seguire)	manuel (tryk F eller «FT8» for at følge)
+banda {0} non seguita	båndet {0} følges ikke
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Grøn: antennen følger stationen valgt i FT8-programmerne (WSJT-X, JTDX, MSHV, NBMODES). Grå: manuel, programmerne opdaterer kun kortet. Tast F
+Solo su queste bande	Kun på disse bånd
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antennen følger FT8-programmerne kun, når radioen er på et afkrydset bånd; intet afkrydset = alle bånd. På andre bånd opdaterer programmerne kun kortet
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Skift hurtigt mellem «følger FT8» og «manuel»: FT8-knappen på bjælken, feltet i kortvinduet eller tast F.

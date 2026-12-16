@@ -154,6 +154,8 @@ namespace YaRot
         public bool StatusFilesEnabled = true;
         public List<string> StatusFiles = new List<string>();
         public bool FollowStatusFiles = true;   // quando nel programma FT8 si sceglie una stazione, l'antenna gira verso di lei
+        // 1.0.4 (IC8TEM 16/12/2026): bande su cui seguire i programmi FT8 (vuoto = tutte); "HF", "50", "70", "144", "432", "1296", "2300"
+        public List<string> FollowBands = new List<string>();
     }
 
     public sealed class Preset { public string Name = ""; public double Az; }

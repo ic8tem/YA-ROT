@@ -24,6 +24,10 @@ Quando in WSJT-X, JTDX, NBMODES-IC8TEM o MSHV fai doppio clic su una decodifica,
 - Se il locatore manca, lo cerca nel [[CALL3.TXT]].
 - I file di WSJT-X, JTDX e NBMODES si trovano da soli nella cartella temporanea. Per **MSHV** aggiungi nelle impostazioni la cartella del suo `mshv_status.txt`.
 
+**Segue FT8 / manuale.** Per passare al volo da un modo all'altro: pulsante **FT8** sulla striscia (verde ● = l'antenna segue la stazione scelta; grigio ✋ = manuale, i programmi aggiornano solo la mappa), casella nella finestra della mappa o tasto **F**.
+
+**Solo su alcune bande.** In Impostazioni › Programmi FT8 › «Solo su queste bande» spunti le bande in cui l'antenna deve seguire i programmi (HF, 50, 70, 144, 432, 1296 MHz, 2,3 GHz e oltre). YA-ROT legge la frequenza della radio dai programmi; sulle altre bande l'antenna resta ferma e la mappa si aggiorna lo stesso. Nessuna spunta = tutte le bande.
+
 L'ascolto UDP sulla porta 2237 è spento di serie, per non togliere i pacchetti ad altri programmi. Se lo accendi, puoi usare un indirizzo multicast come 224.0.0.1 per condividere la porta.
 
 Con **«Accetta i comandi»** spento, YA-ROT mostra cosa arriva ma non muove l'antenna.

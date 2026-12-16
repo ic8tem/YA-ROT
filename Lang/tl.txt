@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	Nasa bawal na sektor ang HOT {0} sa {1}°: lilipat sa HOT {2} sa {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	nasa bawal na sektor ang hot spot sa {0}°: lilipat sa nasa kabilang panig sa {1}°
 lato opposto (settore vietato)	kabilang panig (bawal na sektor)
+segue di nuovo i programmi FT8	sinusundan muli ang mga programang FT8
+manuale: i programmi FT8 non girano più l'antenna	manwal: hindi na iniikot ng mga programang FT8 ang antena
+manuale (premi F o «FT8» per seguire)	manwal (pindutin ang F o «FT8» para sumunod)
+banda {0} non seguita	hindi sinusundan ang band {0}
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Berde: sinusundan ng antena ang istasyong pinili sa mga programang FT8 (WSJT-X, JTDX, MSHV, NBMODES). Abo: manwal, mapa lang ang ina-update ng mga programa. Key F
+Solo su queste bande	Sa mga band na ito lang
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Sinusundan lang ng antena ang mga programang FT8 kapag nasa may-tsek na band ang radyo; walang tsek = lahat. Sa ibang band mapa lang ang ina-update
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Mabilis na paglipat sa «sumunod sa FT8» at «manwal»: buton na FT8 sa strip, kahon sa window ng mapa, o key F.

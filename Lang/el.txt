@@ -714,3 +714,11 @@ Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati,
 HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	Το HOT {0} στις {1}° είναι σε απαγορευμένο τομέα: πηγαίνω στο HOT {2} στις {3}°
 il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	το θερμό σημείο στις {0}° είναι σε απαγορευμένο τομέα: πηγαίνω σε αυτό της άλλης πλευράς στις {1}°
 lato opposto (settore vietato)	αντίθετη πλευρά (απαγορευμένος τομέας)
+segue di nuovo i programmi FT8	ακολουθεί ξανά τα προγράμματα FT8
+manuale: i programmi FT8 non girano più l'antenna	χειροκίνητα: τα προγράμματα FT8 δεν στρίβουν πια την κεραία
+manuale (premi F o «FT8» per seguire)	χειροκίνητα (πάτα F ή «FT8» για να ακολουθεί)
+banda {0} non seguita	η μπάντα {0} δεν ακολουθείται
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Πράσινο: η κεραία ακολουθεί τον σταθμό που επιλέγεται στα προγράμματα FT8 (WSJT-X, JTDX, MSHV, NBMODES). Γκρι: χειροκίνητα, τα προγράμματα ενημερώνουν μόνο τον χάρτη. Πλήκτρο F
+Solo su queste bande	Μόνο σε αυτές τις μπάντες
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Η κεραία ακολουθεί τα προγράμματα FT8 μόνο όταν ο πομποδέκτης είναι σε τσεκαρισμένη μπάντα· τίποτα τσεκαρισμένο = όλες. Στις άλλες μπάντες τα προγράμματα ενημερώνουν μόνο τον χάρτη
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Γρήγορη εναλλαγή «ακολουθεί FT8» / «χειροκίνητα»: κουμπί FT8 στην ταινία, κουτάκι στο παράθυρο του χάρτη ή πλήκτρο F.

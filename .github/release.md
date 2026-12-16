@@ -1,5 +1,9 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.4** (suggerimenti degli utenti):
+- **da «segue FT8» a «manuale» con un clic**: pulsante «FT8» sulla striscia (verde = l'antenna segue la stazione scelta in WSJT-X, JTDX, MSHV o NBMODES; grigio = manuale, i programmi aggiornano solo la mappa), casella nella finestra della mappa e tasto **F**;
+- **seguire i programmi FT8 solo su alcune bande**: in Impostazioni › Programmi FT8 › «Solo su queste bande» (HF, 50, 70, 144, 432, 1296 MHz, 2,3 GHz e oltre); sulle altre bande l'antenna resta ferma.
+
 **Novità della 1.0.3**:
 - **meteor scatter con settori vietati**: se l'HOT scelto (A o B, o il punto caldo calcolato da YA-ROT) cade in un settore vietato e quello dall'altro lato no, YA-ROT lo scrive e gira sull'altro HOT.
 
