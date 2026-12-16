@@ -24,6 +24,16 @@ namespace YaRot
         // 1.0.1 (IC8TEM 14/12/2026): con MSHV e NBMODES nei modi MS si segue l'HOT di quei programmi: tabella AMS come loro
         // (13° fino a 1000 km, 11° a 1250, 10° da 1500), lato A = azimut − δ o B = azimut + δ; "" = calcolo di YA-ROT
         public string ProgramHot = "A";
+        // 1.0.4 (IC8TEM 16/12/2026, voce 403 di NBMODES): con NBMODES vale la tabella AMS intera (21° a 500 km … 8° a 2500),
+        // e se NBMODES scrive nel file di stato l'azimut HOT (campi 7-9) si usa quello, anche con «Calcolo di YA-ROT»
+    }
+
+    /// <summary>1.0.4: HOT scelto per una stazione arrivata da MSHV o NBMODES, e l'altro HOT (per il settore vietato).</summary>
+    public sealed class HotChoice
+    {
+        public string Side = "A", AltSide = "B";
+        public double Az, Delta, AltAz, AltDelta;
+        public bool FromFile;   // azimut HOT letto dal file di stato di NBMODES
     }
 
     public static class MsHot
@@ -41,11 +51,53 @@ namespace YaRot
         /// δ = 13° fino a 1000 km, da 13° a 11° tra 1000 e 1250 km, da 11° a 10° tra 1250 e 1500 km, 10° oltre.
         /// A = azimut − δ (a sinistra), B = azimut + δ (a destra). Gli angoli sono interi, come in quei programmi.
         /// </summary>
-        public static (double Az, double Delta) ProgramHot(double az, double km, string side)
+        public static (double Az, double Delta) ProgramHot(double az, double km, string side, string source = "")
         {
-            double delta = km <= 1000 ? 13 : km <= 1250 ? 13 + (11 - 13.0) * (km - 1000) / 250 : km <= 1500 ? 11 + (10 - 11.0) * (km - 1250) / 250 : 10;
+            // 1.0.4: NBMODES usa la tabella AMS intera (come la sua etichetta Az); MSHV resta a 13°/11°/10°
+            double delta = IsNbmodes(source) ? AmsDelta(km)
+                : km <= 1000 ? 13 : km <= 1250 ? 13 + (11 - 13.0) * (km - 1000) / 250 : km <= 1500 ? 11 + (10 - 11.0) * (km - 1250) / 250 : 10;
             double a = side == "B" ? az + delta : az - delta;
-            return ((Math.Round(a) % 360 + 360) % 360, delta);
+            return IsNbmodes(source) ? (Round360(a), delta) : ((Math.Round(a) % 360 + 360) % 360, delta);
+        }
+
+        public static bool IsNbmodes(string source) => source != null && source.StartsWith("NBMODES", StringComparison.OrdinalIgnoreCase);
+
+        // 1.0.4: tabella dell'AMS Bulletin n. 203 come in NBMODES (widgets/NbmHotSpot.hpp, amsOffsetDeg) e in lib/azdist.f90
+        // di WSJT-X: scostamento da 500 a 2600 km ogni 100 km, interpolato; 21° sotto 500 km, 8° oltre 2600 km
+        static readonly double[] AmsTable = { 21, 18, 16, 15, 14, 13, 12, 11, 10.7, 10.3, 10, 10, 10, 10, 10, 10, 9, 9, 9, 8, 8, 8 };
+
+        public static double AmsDelta(double km)
+        {
+            if (!(km > 500)) return AmsTable[0];
+            double x = (km - 500) / 100;
+            int i = (int)x;
+            if (i >= AmsTable.Length - 1) return AmsTable[^1];
+            return AmsTable[i] + (x - i) * (AmsTable[i + 1] - AmsTable[i]);
+        }
+
+        /// <summary>Azimut intero 0…359 arrotondato come in NBMODES (lround: 0,5 in su; 359,6 → 0).</summary>
+        public static double Round360(double a) => Math.Round(Geo.Norm360(a), MidpointRounding.AwayFromZero) % 360;
+
+        static double AngleDiff(double a, double b) => Math.Abs(Geo.Norm360(a - b + 180) - 180);
+
+        /// <summary>
+        /// 1.0.4: l'HOT da seguire per una stazione scelta in un programma FT8, o null se si punta sulla direzione diretta.
+        /// Se NBMODES ha scritto l'azimut HOT nel file di stato (campi 7-9: azimut;A|B;lato) si usa quello: l'altro HOT è lo
+        /// speculare rispetto alla direzione diretta. Altrimenti, con «HOT A» o «HOT B» scelto e MSHV/NBMODES in un modo MS,
+        /// si calcola come in quel programma.
+        /// </summary>
+        public static HotChoice Choose(double az, double km, string programHot, string source, string mode, double? hotAz, string hotSide)
+        {
+            if (hotAz.HasValue && hotSide is "A" or "B")
+            {
+                double h = Round360(hotAz.Value), alt = Round360(2 * az - hotAz.Value);
+                return new HotChoice { FromFile = true, Side = hotSide, AltSide = hotSide == "A" ? "B" : "A",
+                                       Az = h, Delta = AngleDiff(hotAz.Value, az), AltAz = alt, AltDelta = AngleDiff(hotAz.Value, az) };
+            }
+            if (!(programHot is "A" or "B") || !IsHotProgram(source) || !IsMsMode(mode)) return null;
+            string other = programHot == "A" ? "B" : "A";
+            var a = ProgramHot(az, km, programHot, source); var b = ProgramHot(az, km, other, source);
+            return new HotChoice { Side = programHot, AltSide = other, Az = a.Az, Delta = a.Delta, AltAz = b.Az, AltDelta = b.Delta };
         }
 
         // AMS Bulletin No. 203: distanza (km), elevazione (°), scostamento d'azimut (°)

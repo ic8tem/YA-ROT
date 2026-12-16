@@ -4,7 +4,8 @@
 //  · Win-Test e AirScout (porte 9871 e 9872: SETAZIMUTH, SETELEVATION, SETAZEL, come in AirScout/WinTest.cs di DL2ALF):
 //    AirScout manda l'azimut anche da solo, quindi l'inseguimento degli aerei funziona pure senza rotore di elevazione
 //  · WSJT-X / JTDX / MSHV / NBMODES in UDP (porta 2237, messaggio Status: DX Call e DX Grid)
-//  · file di stato wsjtx_status.txt / mshv_status.txt (freq;modo;DX call;rapporto;modo;DX grid)
+//  · file di stato wsjtx_status.txt / mshv_status.txt (freq;modo;DX call;rapporto;modo;DX grid); 1.0.4: NBMODES-IC8TEM con l'HOT
+//    acceso in un modo MS aggiunge azimut HOT;A|B;lato (es. 144.36;MSK144;IK0ABC;26;MSK144;JN61;262;A;S)
 using System.Globalization;
 using System.Net;
 using System.Net.Sockets;
@@ -20,6 +21,8 @@ namespace YaRot
         public bool Stop, Park;
         public string Grid = "", Call = "";
         public string Mode = "";   // 1.0.1: modo del programma FT8 (MSK144, FSK441…), per seguire l'HOT di MSHV e NBMODES
+        public double? HotAz; public string HotSide = "";   // 1.0.4: azimut HOT e lettera A/B scritti da NBMODES nel file di stato
+        public bool FromStatusFile;   // 1.0.4: comando letto da un file di stato (non da UDP)
         public double FreqMHz;   // frequenza della radio (dai programmi FT8), 0 = sconosciuta
         public string Rotor = "";   // 0.7.6: nome del rotore (N1MM <rotor>), vuoto = quello scelto in YA-ROT
         public int RotorNumber = -1;   // 0.7.6: numero del rotore (Win-Test/AirScout: 0 = il primo)
@@ -204,9 +207,13 @@ namespace YaRot
     /// </summary>
     public sealed class StatusFileWatcher
     {
-        readonly Dictionary<string, (DateTime t, string dx, string grid, string mode)> _seen = new Dictionary<string, (DateTime, string, string, string)>();
+        readonly Dictionary<string, (DateTime t, string dx, string grid, string mode, string hot)> _seen = new Dictionary<string, (DateTime, string, string, string, string)>();
         readonly Dictionary<string, double> _freq = new Dictionary<string, double>();
         public event Action<RemoteCommand> Command;
+
+        // 1.0.4: programmi (nome della cartella del file, come l'id UDP di WSJT-X) di cui esiste un file di stato letto qui
+        readonly HashSet<string> _present = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        public bool HasFileFor(string source) => !string.IsNullOrEmpty(source) && _present.Contains(source);
 
         public static IEnumerable<string> DefaultCandidates()
         {
@@ -217,13 +224,27 @@ namespace YaRot
             yield return Path.Combine(home, ".local", "share", "WSJT-X", "wsjtx_status.txt");
         }
 
+        /// <summary>
+        /// 1.0.4 (voce 403 di NBMODES): campi in coda alla riga di NBMODES con l'HOT acceso in un modo MS: azimut HOT intero
+        /// 0…359; lettera A o B; lato sul terreno N/E/S/W (facoltativo). Assenti o non validi: nessun HOT, riga come prima.
+        /// </summary>
+        public static (double? Az, string Side) ParseHot(string[] p)
+        {
+            if (p == null || p.Length < 8) return (null, "");
+            if (!int.TryParse(p[6].Trim(), NumberStyles.None, CultureInfo.InvariantCulture, out int az) || az < 0 || az > 359) return (null, "");
+            string side = p[7].Trim().ToUpperInvariant();
+            return side is "A" or "B" ? (az, side) : (null, "");
+        }
+
         public void Poll(IEnumerable<string> files)
         {
+            var present = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (var f in files.Where(x => !string.IsNullOrWhiteSpace(x)).Distinct())
             {
                 try
                 {
                     if (!File.Exists(f)) continue;
+                    present.Add(Path.GetFileName(Path.GetDirectoryName(f)) ?? "");
                     var t = File.GetLastWriteTimeUtc(f);
                     if (_seen.TryGetValue(f, out var old) && old.t == t) continue;
                     string line;
@@ -239,14 +260,18 @@ namespace YaRot
                         { _freq[f] = mhz; Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), FreqMHz = mhz }); }
                     }
                     string mode = p.Length > 1 ? p[1].Trim() : "";
+                    var hot = ParseHot(p);
+                    string hotKey = hot.Az.HasValue ? hot.Az.Value.ToString(CultureInfo.InvariantCulture) + hot.Side : "";
                     bool first = !_seen.ContainsKey(f);
-                    bool changed = !first && (old.dx != dx || old.grid != grid || old.mode != mode);
-                    _seen[f] = (t, dx, grid, mode);
+                    // 1.0.4: anche il cambio del solo HOT (acceso o spento in NBMODES, A↔B, lato automatico che cambia con l'ora)
+                    bool changed = !first && (old.dx != dx || old.grid != grid || old.mode != mode || old.hot != hotKey);
+                    _seen[f] = (t, dx, grid, mode, hotKey);
                     if (changed && dx != "")
-                        Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), Call = dx, Grid = grid, Mode = mode });
+                        Command?.Invoke(new RemoteCommand { Source = Path.GetFileName(f).StartsWith("mshv", StringComparison.OrdinalIgnoreCase) ? "MSHV" : Path.GetFileName(Path.GetDirectoryName(f)), Call = dx, Grid = grid, Mode = mode, HotAz = hot.Az, HotSide = hot.Side, FromStatusFile = true });
                 }
                 catch { }
             }
+            _present.Clear(); _present.UnionWith(present);
         }
     }
 }

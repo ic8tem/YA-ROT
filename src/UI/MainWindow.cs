@@ -1690,14 +1690,20 @@ namespace YaRot
                 SetPoint(p, az, km, c.Call, grid);
                 lblRemote.Text += $" → {az:0.0}° {km:0.0} km";
                 bool follow = c.Source == "PstRotator" || S.Udp.FollowStatusFiles;   // QRA da PstRotator-UDP: si gira sempre
+                // 1.0.4: NBMODES manda lo Status UDP (senza HOT) e subito dopo riscrive il file di stato (con l'HOT): nei modi MS,
+                // se c'è il file della stessa istanza, gira solo il file, così il rotore non parte verso un HOT e poi verso l'altro
+                if (follow && !c.FromStatusFile && MsHot.IsNbmodes(c.Source) && MsHot.IsMsMode(c.Mode) && S.Udp.StatusFilesEnabled && StatusFiles.HasFileFor(c.Source))
+                    follow = false;
                 // 1.0.1: MSHV e NBMODES nei modi MS: si segue l'HOT A o B scelto, calcolato come in quei programmi
-                if (S.Ms.ProgramHot is "A" or "B" && MsHot.IsHotProgram(c.Source) && MsHot.IsMsMode(c.Mode))
+                // 1.0.4: se NBMODES scrive l'azimut HOT nel file di stato si usa quello (MsHot.Choose)
+                var hc = MsHot.Choose(az, km, S.Ms.ProgramHot, c.Source, c.Mode, c.HotAz, c.HotSide);
+                if (hc != null)
                 {
-                    string side = S.Ms.ProgramHot;
-                    var h = MsHot.ProgramHot(az, km, side);
+                    string side = hc.Side;
+                    var h = (Az: hc.Az, Delta: hc.Delta);
                     // 1.0.3 (IC8TEM 16/12/2026): se l'HOT scelto cade in un settore vietato e l'altro no, avviso e si va sull'altro
-                    string alt = side == "A" ? "B" : "A";
-                    var ha = MsHot.ProgramHot(az, km, alt);
+                    string alt = hc.AltSide;
+                    var ha = (Az: hc.AltAz, Delta: hc.AltDelta);
                     if (Rot.BlockedGeo(h.Az) && !Rot.BlockedGeo(ha.Az))
                     {
                         string w = L.F("HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°", side, U.F(h.Az, "0"), alt, U.F(ha.Az, "0"));
@@ -1710,7 +1716,8 @@ namespace YaRot
                     string note = MsHorizonNote(az, h.Az, MsHot.ProgramHotElevation(km, h.Delta, S.Ms), "HOT " + side, other);
                     if (note != "") { lblRemote.Text += note; Log(note.TrimStart(' ', '·'), true); }
                     if (S.Udp.AcceptRemote && follow && Rot.Connected)
-                        GoTarget(h.Az, null, $"{c.Source} {Map.DxLabel} · HOT {side} {h.Az:0}° (δ {h.Delta:0.#}°, {L.T("diretto")} {az:0}°)");
+                        GoTarget(h.Az, hc.FromFile && Rot.HasElevation ? MsHot.ProgramHotElevation(km, h.Delta, S.Ms) : null,   // 1.0.4: con l'HOT di NBMODES anche l'elevazione
+                                 $"{c.Source} {Map.DxLabel} · HOT {side} {h.Az:0}° (δ {h.Delta:0.#}°, {L.T("diretto")} {az:0}°)" + (hc.FromFile ? " · NBMODES" : ""));
                     return;
                 }
                 if (S.Udp.AcceptRemote && follow && Rot.Connected) GoStation(az, km, c.Source + " " + Map.DxLabel);

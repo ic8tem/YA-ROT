@@ -28,6 +28,13 @@ namespace YaRot
                 Console.WriteLine(f.Summary());
                 return true;
             }
+            int hi = Array.IndexOf(args, "--prova-hot");
+            if (hi >= 0 && hi + 1 < args.Length)
+            {
+                // 1.0.4: prova dell'HOT di NBMODES nel file di stato, senza rotore: --prova-hot <mio-locatore>
+                ProvaHot.Run(args[hi + 1], Console.Out);
+                return true;
+            }
             if (Has(args, "--prova-avvio-auto"))
             {
                 // prova della CI: scrive la voce di avvio automatico, la mostra e la toglie
