@@ -681,7 +681,7 @@ HOT A (azimut − δ)	HOT A（方位 − δ）
 HOT B (azimut + δ)	HOT B（方位 + δ）
 Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT の計算（上の設定）
 Con MSHV e NBMODES	MSHV と NBMODES では
-Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	メテオスキャッターのモード (MSK144, FSK441, JTMS, JT6M, ISCAT) では、MSHV や NBMODES と同じ計算で選んだ HOT にアンテナを向けます：AMS 表、1000 km まで 13°、1250 km で 11°、1500 km から 10°。A = 直接経路の左、B = 右。上でメテオスキャッターをオフにしていても有効
+Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto (A = a sinistra del percorso diretto, B = a destra), calcolato come nel programma: con MSHV tabella AMS 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; con NBMODES tabella AMS intera (21° a 500 km … 8° a 2500 km). Se NBMODES scrive nel file di stato il suo azimut HOT (Strumenti › HOT A/B del meteor scatter per il rotore), vale sempre quello. Vale anche con il meteor scatter spento qui sopra	メテオスキャッターのモード (MSK144, FSK441, JTMS, JT6M, ISCAT) では、選んだ HOT にアンテナを向けます (A = 直接経路の左、B = 右)。計算はそのプログラムと同じ：MSHV では AMS 表で 1000 km まで 13°、1250 km で 11°、1500 km から 10°、NBMODES では AMS 表全体 (500 km で 21° … 2500 km で 8°)。NBMODES が状態ファイルに自分の HOT 方位を書いている場合 (Tools › Meteor scatter HOT A/B for the rotator)、常にそれが優先されます。上でメテオスキャッターをオフにしていても有効
 diretto	直接
 orizzonte {0}° a {1}° (ostacolo a {2} km)	地平線 {0}°（方位 {1}°、障害物まで {2} km）
 attenzione	注意

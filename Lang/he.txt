@@ -681,7 +681,7 @@ HOT A (azimut − δ)	HOT A (אזימוט − δ)
 HOT B (azimut + δ)	HOT B (אזימוט + δ)
 Calcolo di YA-ROT (impostazioni qui sopra)	חישוב של YA-ROT (ההגדרות למעלה)
 Con MSHV e NBMODES	עם MSHV ו-NBMODES
-Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	באופני meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) האנטנה מכוונת ל-HOT שנבחר, מחושב כמו ב-MSHV וב-NBMODES: טבלת AMS,‏ 13° עד 1000 ק"מ, 11° ב-1250 ק"מ, 10° מ-1500 ק"מ; A = משמאל לנתיב הישיר, B = מימין. פועל גם כש-meteor scatter כבוי למעלה
+Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto (A = a sinistra del percorso diretto, B = a destra), calcolato come nel programma: con MSHV tabella AMS 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; con NBMODES tabella AMS intera (21° a 500 km … 8° a 2500 km). Se NBMODES scrive nel file di stato il suo azimut HOT (Strumenti › HOT A/B del meteor scatter per il rotore), vale sempre quello. Vale anche con il meteor scatter spento qui sopra	במצבי meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) האנטנה פונה אל נקודת ה-HOT שנבחרה (A = משמאל לנתיב הישיר, B = מימין), מחושבת כמו בתוכנה: עם MSHV טבלת AMS ‏13° עד 1000 ק"מ, 11° ב-1250 ק"מ, 10° מ-1500 ק"מ; עם NBMODES טבלת AMS המלאה (21° ב-500 ק"מ … 8° ב-2500 ק"מ). אם NBMODES כותב את אזימוט ה-HOT שלו בקובץ המצב (Tools › Meteor scatter HOT A/B for the rotator), תמיד הוא קובע. פועל גם כש-meteor scatter כבוי למעלה
 diretto	ישיר
 orizzonte {0}° a {1}° (ostacolo a {2} km)	אופק {0}° ב-{1}° (מכשול במרחק {2} ק"מ)
 attenzione	שים לב

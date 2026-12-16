@@ -681,7 +681,7 @@ HOT A (azimut − δ)	HOT A（方位 − δ）
 HOT B (azimut + δ)	HOT B（方位 + δ）
 Calcolo di YA-ROT (impostazioni qui sopra)	YA-ROT 計算（上方設定）
 Con MSHV e NBMODES	配合 MSHV 和 NBMODES
-Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	在流星散射模式 (MSK144, FSK441, JTMS, JT6M, ISCAT) 下，天線指向所選 HOT，計算方式與 MSHV 和 NBMODES 相同：AMS 表，1000 km 以內 13°，1250 km 為 11°，1500 km 起 10°；A = 直接路徑左側，B = 右側。上方流星散射關閉時也有效
+Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto (A = a sinistra del percorso diretto, B = a destra), calcolato come nel programma: con MSHV tabella AMS 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; con NBMODES tabella AMS intera (21° a 500 km … 8° a 2500 km). Se NBMODES scrive nel file di stato il suo azimut HOT (Strumenti › HOT A/B del meteor scatter per il rotore), vale sempre quello. Vale anche con il meteor scatter spento qui sopra	在流星餘跡模式（MSK144、FSK441、JTMS、JT6M、ISCAT）下，天線轉向所選的 HOT（A = 直接路徑左側，B = 右側），依該程式的方法計算：MSHV 用 AMS 表 1000 km 以內 13°、1250 km 處 11°、1500 km 起 10°；NBMODES 用完整的 AMS 表（500 km 處 21° … 2500 km 處 8°）。如果 NBMODES 在狀態檔中寫入它的 HOT 方位角（Tools › Meteor scatter HOT A/B for the rotator），則一律以它為準。上面關閉流星餘跡時同樣有效
 diretto	直接
 orizzonte {0}° a {1}° (ostacolo a {2} km)	地平線 {0}°，方向 {1}°（障礙物在 {2} km）
 attenzione	注意

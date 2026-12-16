@@ -541,7 +541,7 @@ namespace YaRot
             return U.Card("Meteor scatter",
                 U.Field("Il rotore lavora in meteor scatter?", mode, "Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato"),
                 U.Field("Lato del punto caldo", side, "Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24"),
-                U.Field("Con MSHV e NBMODES", pHot, "Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra"),
+                U.Field("Con MSHV e NBMODES", pHot, "Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto (A = a sinistra del percorso diretto, B = a destra), calcolato come nel programma: con MSHV tabella AMS 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; con NBMODES tabella AMS intera (21° a 500 km … 8° a 2500 km). Se NBMODES scrive nel file di stato il suo azimut HOT (Strumenti › HOT A/B del meteor scatter per il rotore), vale sempre quello. Vale anche con il meteor scatter spento qui sopra"),
                 kmRow, hRow, hLbl,
                 U.Field("Solo tra (km)", U.Row(min, U.Lbl("e", 12), max)));
         }
