@@ -742,3 +742,5 @@ Quali città	Que cidades
 HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: uma capital para cada país do mundo. VHF: as cidades mais importantes à volta da estação
 Quante come pillole	Quantas como botões
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	As mais importantes tornam-se botões, as outras vão para a lista «Outras cidades…»
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	Mostrar o arco laranja da sobreposição (mapa e mostradores)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	O setor a que o rotor pode chegar por dois caminhos, a partir do fim de curso (traço vermelho). O traço do fim de curso fica sempre

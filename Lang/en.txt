@@ -743,3 +743,5 @@ Quali città	Which cities
 HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: one capital for every country in the world. VHF: the most important cities around the station
 Quante come pillole	How many as pills
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	The most important become pills, the others go in the «Other cities…» list
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	Show the orange overlap arc (map and dials)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	The sector the rotator can reach by two ways, from the end stop (red tick) onwards. The end-stop tick is always shown

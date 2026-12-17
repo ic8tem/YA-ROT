@@ -221,6 +221,7 @@ namespace YaRot
         public string CitiesMode = "";                // 1.0.5: "nazione", "hf" (capitali del mondo), "vhf" (città entro CitiesKm); "" = da chiedere
         public int CitiesKm = 1500;                   // 1.0.5: raggio del criterio VHF (1000, 1500, 2000, 2500)
         public string CitiesCountry = "";             // vuoto = dalla posizione del locatore   // vuoto = zone di serie (le più popolose del proprio continente e le DX)
+        public bool ShowOverlapArc = true;         // 1.0.5: arco arancio della zona di overlap su mappa e quadranti (a scelta)
         public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
         public double HorizonClosedDeg = 1.0;      // oltre questa elevazione l'orizzonte si considera chiuso
         public List<Sector> Sectors = new List<Sector>();

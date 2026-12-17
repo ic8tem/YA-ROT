@@ -742,3 +742,5 @@ Quali città	Какие города
 HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	КВ: по одной столице для каждой страны мира. УКВ: самые важные города вокруг станции
 Quante come pillole	Сколько кнопками
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Самые важные становятся кнопками, остальные попадают в список «Другие города…»
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	Показывать оранжевую дугу перекрытия (карта и шкалы)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	Сектор, куда ОПУ может прийти двумя путями, от концевого упора (красная черта) и дальше. Черта упора показывается всегда

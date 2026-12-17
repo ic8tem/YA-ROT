@@ -1,7 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
 **Novità della 1.0.5**:
-- **città di tutto il mondo**: capitali di ogni nazione (**criterio HF**) oppure le città importanti entro **1000, 1500, 2000 o 2500 km** dalla stazione (**criterio VHF**), oppure come prima solo quelle della propria nazione. Al primo uso YA-ROT chiede quale criterio usare; si cambia in Impostazioni › Zone › Città. Le più importanti diventano pillole (in ordine di azimut), le altre sono nella tendina «Altre città…».
+- **città di tutto il mondo**: capitali di ogni nazione (**criterio HF**) oppure le città importanti entro **1000, 1500, 2000 o 2500 km** dalla stazione (**criterio VHF**), oppure come prima solo quelle della propria nazione. Al primo uso YA-ROT chiede quale criterio usare; si cambia in Impostazioni › Zone › Città. Le più importanti diventano pillole (in ordine di azimut), le altre sono nella tendina «Altre città…»;
+- **arco dell'overlap a scelta**: l'arco arancio su mappa e quadranti si può nascondere (Impostazioni, riquadro dei settori vietati); il trattino rosso del fine corsa resta.
 
 **Novità della 1.0.4** (suggerimenti degli utenti):
 - **da «segue FT8» a «manuale» con un clic**: pulsante «FT8» sulla striscia (verde = l'antenna segue la stazione scelta in WSJT-X, JTDX, MSHV o NBMODES; grigio = manuale, i programmi aggiornano solo la mappa), casella nella finestra della mappa e tasto **F**;

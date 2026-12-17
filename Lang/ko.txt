@@ -742,3 +742,5 @@ Quali città	어떤 도시
 HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: 세계 모든 나라마다 수도 하나. VHF: 스테이션 주변의 주요 도시
 Quante come pillole	버튼 개수
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	가장 중요한 도시는 버튼이 되고, 나머지는 «다른 도시…» 목록에 들어갑니다
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	오버랩 주황색 호 표시 (지도와 다이얼)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	로테이터가 두 경로로 갈 수 있는 구간으로, 끝 정지점(빨간 눈금)부터입니다. 끝 정지점 눈금은 항상 표시됩니다

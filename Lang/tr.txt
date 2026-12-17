@@ -742,3 +742,5 @@ Quali città	Hangi şehirler
 HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: dünyadaki her ülke için bir başkent. VHF: istasyon çevresindeki en önemli şehirler
 Quante come pillole	Kaçı düğme olsun
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	En önemlileri düğme olur, diğerleri «Diğer şehirler…» listesine gider
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	Turuncu bindirme yayını göster (harita ve kadranlar)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	Rotorun iki yoldan ulaşabildiği sektör, son duraktan (kırmızı çizgi) itibaren. Son durak çizgisi her zaman görünür

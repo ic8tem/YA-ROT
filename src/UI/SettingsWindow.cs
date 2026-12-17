@@ -676,7 +676,9 @@ namespace YaRot
                 Watermark = "una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo"
             };
             var showSec = U.Check("Mostra i settori sulla mappa", S.ShowSectors);
-            sp.Children.Add(U.Card("Settori vietati (l'antenna non ci punta e non ci passa)", secText, showSec,
+            var showOv = U.Check("Mostra l'arco arancio dell'overlap (mappa e quadranti)", S.ShowOverlapArc);
+            ToolTip.SetTip(showOv, L.T("Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre"));
+            sp.Children.Add(U.Card("Settori vietati (l'antenna non ci punta e non ci passa)", secText, showSec, showOv,
                 U.Lbl("Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.", 11.5, false, Pal.Muted),
                 U.Lbl("Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio", 11.5, false, Pal.Muted)));
 
@@ -734,7 +736,7 @@ namespace YaRot
                     if (p.Length == 2 && U.Num(p[0]).HasValue && U.Num(p[1]).HasValue)
                         list.Add(new Sector { From = Geo.Norm360(U.Num(p[0]).Value), To = Geo.Norm360(U.Num(p[1]).Value), Note = note });
                 }
-                S.Sectors = list; S.ShowSectors = showSec.IsChecked == true;
+                S.Sectors = list; S.ShowSectors = showSec.IsChecked == true; S.ShowOverlapArc = showOv.IsChecked == true;
                 S.HorizonClosedDeg = D(thr, 1); S.ShowHorizon = showHz.IsChecked == true;
             });
             return sp;

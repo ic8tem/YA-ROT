@@ -585,7 +585,7 @@ namespace YaRot
             if (M.RotorOffWarning && !rot.InOverlap) lblOverlap.Text = L.T("Rotore spento?");
             ToolTip.SetTip(overlap, alert);
             dial.Heading = rot.GeoAz ?? (MainWindow.Screenshots ? 40 : null); dial.TargetAz = tgt ?? (MainWindow.Screenshots ? 302 : null); dial.Overlap = rot.InOverlap;
-            dial.Hz = M.Hz; (var stopAz, dial.OverlapSpan) = rot.StopAndOverlap; dial.StopAz = rot.Connected || MainWindow.Screenshots ? stopAz : null;
+            dial.Hz = M.Hz; (var stopAz, dial.OverlapSpan) = rot.StopAndOverlap; if (!S.ShowOverlapArc) dial.OverlapSpan = 0; dial.StopAz = rot.Connected || MainWindow.Screenshots ? stopAz : null;
             dial.InvalidateVisual();
             _filling = true;
             try

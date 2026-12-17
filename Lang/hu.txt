@@ -742,3 +742,5 @@ Quali città	Mely városok
 HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	RH: a világ minden országához egy főváros. URH: a legfontosabb városok az állomás körül
 Quante come pillole	Hány legyen gomb
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	A legfontosabbak gombok lesznek, a többi a «További városok…» listába kerül
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	A narancs átfedési ív megjelenítése (térkép és skálák)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	Az a szektor, ahová a rotor két úton is eljuthat, a végállástól (piros vonás) kezdve. A végállás vonása mindig látszik

@@ -556,7 +556,7 @@ namespace YaRot
             Map.TargetAz = CommandedAntennaAz;
             Map.Extra = Rot.Followers.Select(f => (f.Label, f.GeoAz, f.Color)).ToList();
             Map.Overlap = Rot.InOverlap;
-            { var (stopAz, ovSpan) = Rot.StopAndOverlap; Map.StopAz = Rot.Connected || Screenshots ? stopAz : null; Map.OverlapSpan = ovSpan; }
+            { var (stopAz, ovSpan) = Rot.StopAndOverlap; Map.StopAz = Rot.Connected || Screenshots ? stopAz : null; Map.OverlapSpan = S.ShowOverlapArc ? ovSpan : 0; }
             UpdateAlert();
             Map.Refresh();
             Refreshed?.Invoke();
