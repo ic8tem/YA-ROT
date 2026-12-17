@@ -13,7 +13,8 @@ namespace YaRot
             if (!Locator.TryParse(myGrid, out var me)) { o.WriteLine("locatore non valido: " + myGrid); return; }
             string dir = Path.Combine(Path.GetTempPath(), "ya-rot-prova-hot-" + Environment.ProcessId, "NBMODES-IC8TEM");
             Directory.CreateDirectory(dir);
-            string f = Path.Combine(dir, "wsjtx_status.txt");
+            string f = Path.Combine(dir, StatusFileWatcher.NbmodesFile);   // l'HOT c'e' solo qui (verifica 451 R5-5 di NBMODES)
+            string fw = Path.Combine(dir, "wsjtx_status.txt");               // accanto, sempre di sei campi come WSJT-X
             var w = new StatusFileWatcher();
             var t = DateTime.UtcNow.AddMinutes(-10);
             string step = "";
@@ -32,9 +33,10 @@ namespace YaRot
             {
                 step = name;
                 File.WriteAllText(f, line + "\r\n");
-                t = t.AddSeconds(5); File.SetLastWriteTimeUtc(f, t);   // ogni scrittura con un'ora diversa, come nel programma
+                File.WriteAllText(fw, string.Join(";", line.Split(';').Take(6)) + "\r\n");
+                t = t.AddSeconds(5); File.SetLastWriteTimeUtc(f, t); File.SetLastWriteTimeUtc(fw, t);   // ogni scrittura con un'ora diversa
                 o.WriteLine(name + ": " + line);
-                w.Poll(new[] { f });
+                w.Poll(new[] { fw, f });   // tutti e due, come il programma: wsjtx_status.txt si salta perche' c'e' nbmodes_status.txt
             }
             Write("1 prima lettura (nessun comando)", "144.36;MSK144;IK0ABC;26;MSK144;JN61");
             Write("2 HOT acceso in NBMODES", "144.36;MSK144;IK0ABC;26;MSK144;JN61;262;A;S");
@@ -47,6 +49,7 @@ namespace YaRot
             Write("9 campi HOT non validi (testo)", "144.36;MSK144;IK0ABC;26;MSK144;JN61;abc;A;S");
             Write("10 HOT senza il lato (8 campi)", "144.36;MSK144;IK0ABC;26;MSK144;JN61;10;A");
             Write("11 HOT vicino al nord (mirror)", "50.28;MSK144;G4ABC;26;MSK144;IO91;3;B;N");
+            o.WriteLine($"wsjtx_status.txt saltato accanto a nbmodes_status.txt: {StatusFileWatcher.ShadowedByNbmodes(fw)}; nbmodes_status.txt saltato: {StatusFileWatcher.ShadowedByNbmodes(f)}");
             // lettore vecchio (1.0.3): campi 2 e 5
             var old = "144.36;MSK144;IK0ABC;26;MSK144;JN61;262;A;S".Split(';');
             o.WriteLine($"lettore 1.0.3 sulla riga di 9 campi: DX {old[2]} locatore {old[5]}");

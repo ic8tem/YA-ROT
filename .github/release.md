@@ -1,7 +1,7 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
 **Novità della 1.0.4**:
-- **meteor scatter con NBMODES**: se in NBMODES è accesa «Strumenti › HOT A/B del meteor scatter per il rotore», NBMODES scrive nel file di stato l'azimut HOT che ha scelto e YA-ROT gira l'antenna proprio lì (nel registro compare «NBMODES»); anche il solo cambio di HOT (A↔B, lato automatico) gira l'antenna. Se l'HOT cade in un settore vietato si va sull'altro;
+- **meteor scatter con NBMODES**: se in NBMODES è accesa «Strumenti › HOT A/B del meteor scatter per il rotore», NBMODES scrive nel suo file di stato `nbmodes_status.txt` l'azimut HOT che ha scelto e YA-ROT gira l'antenna proprio lì (nel registro compare «NBMODES»); anche il solo cambio di HOT (A↔B, lato automatico) gira l'antenna. Se l'HOT cade in un settore vietato si va sull'altro;
 - **tabella AMS intera per NBMODES**: senza l'azimut nel file, con NBMODES l'HOT si calcola con la tabella AMS 203 intera, come in NBMODES (21° a 500 km … 8° a 2500 km); con MSHV restano 13°/11°/10° come mostra MSHV;
 - **niente doppia partenza**: nei modi MS lo stato UDP di NBMODES non muove il rotore se c'è il suo file di stato, che arriva subito dopo con l'HOT;
 - con l'HOT di NBMODES anche l'elevazione, per i rotori che la hanno.

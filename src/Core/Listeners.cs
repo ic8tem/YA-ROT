@@ -5,7 +5,9 @@
 //    AirScout manda l'azimut anche da solo, quindi l'inseguimento degli aerei funziona pure senza rotore di elevazione
 //  · WSJT-X / JTDX / MSHV / NBMODES in UDP (porta 2237, messaggio Status: DX Call e DX Grid)
 //  · file di stato wsjtx_status.txt / mshv_status.txt (freq;modo;DX call;rapporto;modo;DX grid); 1.0.4: NBMODES-IC8TEM con l'HOT
-//    acceso in un modo MS aggiunge azimut HOT;A|B;lato (es. 144.36;MSK144;IK0ABC;26;MSK144;JN61;262;A;S)
+//    acceso in un modo MS aggiunge azimut HOT;A|B;lato (es. 144.36;MSK144;IK0ABC;26;MSK144;JN61;262;A;S), solo nel suo
+//    nbmodes_status.txt: wsjtx_status.txt resta di sei campi come WSJT-X. Se in una cartella ci sono tutti e due si legge
+//    nbmodes_status.txt
 using System.Globalization;
 using System.Net;
 using System.Net.Sockets;
@@ -204,6 +206,8 @@ namespace YaRot
     /// <summary>
     /// Legge i file di stato dei programmi FT8 (wsjtx_status.txt di WSJT-X, JTDX e NBMODES-IC8TEM, mshv_status.txt di MSHV):
     /// una riga "frequenza;modo;DX call;rapporto;modo;DX grid" che si aggiorna quando si sceglie una stazione.
+    /// 1.0.4: NBMODES-IC8TEM scrive accanto nbmodes_status.txt, uguale ma con l'HOT in coda (solo li', verifica 451 R5-5 di
+    /// NBMODES): se nella stessa cartella c'e' nbmodes_status.txt, wsjtx_status.txt non si legge.
     /// </summary>
     public sealed class StatusFileWatcher
     {
@@ -215,11 +219,24 @@ namespace YaRot
         readonly HashSet<string> _present = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public bool HasFileFor(string source) => !string.IsNullOrEmpty(source) && _present.Contains(source);
 
+        public const string NbmodesFile = "nbmodes_status.txt";
+
+        /// <summary>1.0.4: wsjtx_status.txt con accanto nbmodes_status.txt (NBMODES-IC8TEM): si legge solo quest'ultimo, con l'HOT.</summary>
+        public static bool ShadowedByNbmodes(string f)
+        {
+            if (!string.Equals(Path.GetFileName(f), "wsjtx_status.txt", StringComparison.OrdinalIgnoreCase)) return false;
+            string dir = Path.GetDirectoryName(f);
+            return !string.IsNullOrEmpty(dir) && File.Exists(Path.Combine(dir, NbmodesFile));
+        }
+
         public static IEnumerable<string> DefaultCandidates()
         {
             string tmp = Path.GetTempPath();
             foreach (var d in new[] { "WSJT-X", "JTDX", "NBMODES-IC8TEM", "NBMODES", "wsjtx", "jtdx" })
+            {
+                if (d.StartsWith("NBMODES", StringComparison.OrdinalIgnoreCase)) yield return Path.Combine(tmp, d, NbmodesFile);
                 yield return Path.Combine(tmp, d, "wsjtx_status.txt");
+            }
             string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
             yield return Path.Combine(home, ".local", "share", "WSJT-X", "wsjtx_status.txt");
         }
@@ -245,6 +262,7 @@ namespace YaRot
                 {
                     if (!File.Exists(f)) continue;
                     present.Add(Path.GetFileName(Path.GetDirectoryName(f)) ?? "");
+                    if (ShadowedByNbmodes(f)) continue;   // 1.0.4: stesso programma, la riga con l'HOT e' in nbmodes_status.txt
                     var t = File.GetLastWriteTimeUtc(f);
                     if (_seen.TryGetValue(f, out var old) && old.t == t) continue;
                     string line;
