@@ -151,7 +151,7 @@ namespace YaRot
         static readonly string[] AdvancedTabs = { "Zone", "Mappe", "Dati", "Registro" };
         static readonly string[] AdvancedCards =
         {
-            "Città della mia nazione", "Altri rotori, mossi insieme al principale", "Comandi dai programmi (porte UDP)",
+            "Città", "Altri rotori, mossi insieme al principale", "Comandi dai programmi (porte UDP)",
             "Controllo esterno rotctld (TCP)", "Pagina web", "Percorsi a tappe", "Parcheggio automatico",
             "N1MM Logger+ in tutte e due le direzioni", "Mappa grande e monitor 4K", "Beacon", "CALL3.TXT (nominativo → locatore)", "Satelliti"
         };
@@ -349,22 +349,36 @@ namespace YaRot
             // le spunte mostrano l'elenco in uso: tutte con l'elenco completo, quelle scelte con «le mie», altrimenti quelle di serie
             var shown = S.ZoneSet == "completo" ? Zones.All.Select(Zones.Key).ToList()
                       : S.ZoneSet == "mio" && S.ZonesShown.Count > 0 ? S.ZonesShown : Zones.Defaults(S.Continent != "" ? S.Continent : auto);
-            // città della propria nazione (Natural Earth, scaricate una volta)
-            var cShow = U.Check("Mostra le città della mia nazione come pillole", S.CitiesShow);
+            // città (Natural Earth, scaricate una volta); 1.0.5: criterio HF (capitali) o VHF (entro un raggio)
+            var cShow = U.Check("Mostra le città come pillole", S.CitiesShow);
             var cCount = U.Box(S.CitiesCount.ToString(CultureInfo.InvariantCulture), 60, "12");
+            string[] modes = { "Solo la mia nazione", "Capitali del mondo (criterio HF)", "Città importanti vicine (criterio VHF)" };
+            var cMode = U.Combo(modes, Cities.Mode(S) switch { "hf" => modes[1], "vhf" => modes[2], _ => modes[0] }, 330);
+            cMode.ItemTemplate = U.TrTemplate;
+            int mode0 = cMode.SelectedIndex;   // finché non si sceglie, la finestra principale continua a chiederlo
+            var kms = Cities.KmChoices.Select(k => k.ToString(CultureInfo.InvariantCulture) + " km").ToList();
+            var cKm = U.Combo(kms, Cities.Km(S).ToString(CultureInfo.InvariantCulture) + " km", 120);
             var countries = new List<string> { L.T("Automatica (dal locatore)") };
             countries.AddRange(Cities.Countries());
             var cCountry = U.Combo(countries, S.CitiesCountry != "" && countries.Contains(S.CitiesCountry) ? S.CitiesCountry : countries[0], 300);
             string autoCountry = Locator.TryParse(S.Locator, out var meC) ? Cities.CountryNear(meC) : "";
-            sp.Children.Add(U.Card("Città della mia nazione", cShow,
-                U.Field("Quante (le più popolose)", cCount),
-                U.Field("Nazione", cCountry),
+            var fKm = U.Field("Raggio (VHF)", cKm, "Le città più importanti entro questa distanza dalla stazione; le capitali per prime");
+            var fCountry = U.Field("Nazione", cCountry);
+            void ModeVis() { fKm.IsVisible = cMode.SelectedIndex == 2; fCountry.IsVisible = cMode.SelectedIndex == 0; }
+            cMode.SelectionChanged += (_, _) => ModeVis();
+            ModeVis();
+            sp.Children.Add(U.Card("Città", cShow,
+                U.Field("Quali città", cMode, "HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione"),
+                fKm, fCountry,
+                U.Field("Quante come pillole", cCount, "Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»"),
                 U.Lbl(Cities.All.Count == 0 ? (Cities.Status != "" ? Cities.Status : L.T("L'elenco delle città (Natural Earth) si scarica al primo uso.")) :
                     L.F("Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.", autoCountry), 11.5, false, Pal.Muted)));
             _save.Add(() =>
             {
                 S.CitiesShow = cShow.IsChecked == true;
-                if (int.TryParse(cCount.Text, out int n)) S.CitiesCount = Math.Clamp(n, 1, 60);
+                if (int.TryParse(cCount.Text, out int n)) S.CitiesCount = Math.Clamp(n, 1, 100);
+                if (S.CitiesMode != "" || cMode.SelectedIndex != mode0) S.CitiesMode = cMode.SelectedIndex switch { 1 => "hf", 2 => "vhf", _ => "nazione" };
+                S.CitiesKm = Cities.KmChoices[Math.Clamp(cKm.SelectedIndex, 0, Cities.KmChoices.Length - 1)];
                 S.CitiesCountry = cCountry.SelectedIndex <= 0 ? "" : cCountry.SelectedItem as string ?? "";
             });
             var initial = new HashSet<string>(shown);

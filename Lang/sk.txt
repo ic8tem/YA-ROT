@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Len na týchto pásmach
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Anténa sleduje programy FT8 len vtedy, keď je rádio na zaškrtnutom pásme; nič nezaškrtnuté = všetky pásma. Na iných pásmach programy len aktualizujú mapu
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Rýchle prepnutie «sleduje FT8» / «ručne»: tlačidlo FT8 na páse, políčko v okne mapy alebo kláves F.
+Capitali del mondo (HF)	Hlavné mestá sveta (KV)
+Città entro {0} km (VHF)	Mestá do {0} km (VKV)
+Capitale	Hlavné mesto
+Altre città…	Ďalšie mestá…
+città: {0}	mestá: {0}
+Città vicine entro {0} km (VHF)	Blízke mestá do {0} km (VKV)
+Una capitale per ogni nazione	Jedno hlavné mesto za každú krajinu
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Najdôležitejšie mestá okolo stanice; polomer (1000…2500 km) sa volí v Nastavenia › Zóny
+Solo la mia nazione	Len moja krajina
+Le città più popolose della propria nazione	Najľudnatejšie mestá vlastnej krajiny
+Quali città vuoi vedere?	Ktoré mestá chceš vidieť?
+Mostra le città come pillole	Zobraziť mestá ako tlačidlá
+Capitali del mondo (criterio HF)	Hlavné mestá sveta (kritérium KV)
+Città importanti vicine (criterio VHF)	Dôležité blízke mestá (kritérium VKV)
+Raggio (VHF)	Polomer (VKV)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Najdôležitejšie mestá do tejto vzdialenosti od stanice; hlavné mestá najprv
+Quali città	Ktoré mestá
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	KV: jedno hlavné mesto pre každú krajinu sveta. VKV: najdôležitejšie mestá okolo stanice
+Quante come pillole	Koľko ako tlačidlá
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Najdôležitejšie sa stanú tlačidlami, ostatné idú do zoznamu «Ďalšie mestá…»

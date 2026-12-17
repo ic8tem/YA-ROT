@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Yalnızca bu bantlarda
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Anten FT8 programlarını yalnızca telsiz işaretli bir banttayken izler; hiçbiri işaretli değilse tüm bantlar. Diğer bantlarda programlar yalnızca haritayı günceller
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 izle» ile «elle» arasında hızlı geçiş: şeritteki FT8 düğmesi, harita penceresindeki kutu veya F tuşu.
+Capitali del mondo (HF)	Dünya başkentleri (HF)
+Città entro {0} km (VHF)	{0} km içindeki şehirler (VHF)
+Capitale	Başkent
+Altre città…	Diğer şehirler…
+città: {0}	şehirler: {0}
+Città vicine entro {0} km (VHF)	{0} km içindeki yakın şehirler (VHF)
+Una capitale per ogni nazione	Her ülke için bir başkent
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	İstasyon çevresindeki en önemli şehirler; yarıçap (1000…2500 km) Ayarlar › Bölgeler'den seçilir
+Solo la mia nazione	Yalnızca ülkem
+Le città più popolose della propria nazione	Kendi ülkenin en kalabalık şehirleri
+Quali città vuoi vedere?	Hangi şehirleri görmek istiyorsun?
+Mostra le città come pillole	Şehirleri düğme olarak göster
+Capitali del mondo (criterio HF)	Dünya başkentleri (HF ölçütü)
+Città importanti vicine (criterio VHF)	Önemli yakın şehirler (VHF ölçütü)
+Raggio (VHF)	Yarıçap (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	İstasyona bu uzaklıktaki en önemli şehirler; önce başkentler
+Quali città	Hangi şehirler
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: dünyadaki her ülke için bir başkent. VHF: istasyon çevresindeki en önemli şehirler
+Quante come pillole	Kaçı düğme olsun
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	En önemlileri düğme olur, diğerleri «Diğer şehirler…» listesine gider

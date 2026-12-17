@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Μόνο σε αυτές τις μπάντες
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Η κεραία ακολουθεί τα προγράμματα FT8 μόνο όταν ο πομποδέκτης είναι σε τσεκαρισμένη μπάντα· τίποτα τσεκαρισμένο = όλες. Στις άλλες μπάντες τα προγράμματα ενημερώνουν μόνο τον χάρτη
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Γρήγορη εναλλαγή «ακολουθεί FT8» / «χειροκίνητα»: κουμπί FT8 στην ταινία, κουτάκι στο παράθυρο του χάρτη ή πλήκτρο F.
+Capitali del mondo (HF)	Πρωτεύουσες του κόσμου (HF)
+Città entro {0} km (VHF)	Πόλεις εντός {0} km (VHF)
+Capitale	Πρωτεύουσα
+Altre città…	Άλλες πόλεις…
+città: {0}	πόλεις: {0}
+Città vicine entro {0} km (VHF)	Κοντινές πόλεις εντός {0} km (VHF)
+Una capitale per ogni nazione	Μία πρωτεύουσα ανά χώρα
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Οι σημαντικότερες πόλεις γύρω από τον σταθμό· η ακτίνα (1000…2500 km) επιλέγεται στις Ρυθμίσεις › Ζώνες
+Solo la mia nazione	Μόνο η χώρα μου
+Le città più popolose della propria nazione	Οι πολυπληθέστερες πόλεις της χώρας σου
+Quali città vuoi vedere?	Ποιες πόλεις θέλεις να βλέπεις;
+Mostra le città come pillole	Εμφάνιση πόλεων ως κουμπιά
+Capitali del mondo (criterio HF)	Πρωτεύουσες του κόσμου (κριτήριο HF)
+Città importanti vicine (criterio VHF)	Σημαντικές κοντινές πόλεις (κριτήριο VHF)
+Raggio (VHF)	Ακτίνα (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Οι σημαντικότερες πόλεις εντός αυτής της απόστασης από τον σταθμό· πρώτα οι πρωτεύουσες
+Quali città	Ποιες πόλεις
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: μία πρωτεύουσα για κάθε χώρα του κόσμου. VHF: οι σημαντικότερες πόλεις γύρω από τον σταθμό
+Quante come pillole	Πόσες ως κουμπιά
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Οι σημαντικότερες γίνονται κουμπιά, οι άλλες πάνε στη λίστα «Άλλες πόλεις…»

@@ -218,6 +218,8 @@ namespace YaRot
         public bool StripFloat = false;               // 0.7.0: la finestra a lato si sposta liberamente, stessa misura, senza aggancio ai bordi
         public bool CitiesShow = true;                // 0.7.0: città della propria nazione come pillole (Natural Earth)
         public int CitiesCount = 12;
+        public string CitiesMode = "";                // 1.0.5: "nazione", "hf" (capitali del mondo), "vhf" (città entro CitiesKm); "" = da chiedere
+        public int CitiesKm = 1500;                   // 1.0.5: raggio del criterio VHF (1000, 1500, 2000, 2500)
         public string CitiesCountry = "";             // vuoto = dalla posizione del locatore   // vuoto = zone di serie (le più popolose del proprio continente e le DX)
         public bool ShowHorizon = true;            // mostra dove l'orizzonte è chiuso (solo informativo)
         public double HorizonClosedDeg = 1.0;      // oltre questa elevazione l'orizzonte si considera chiuso

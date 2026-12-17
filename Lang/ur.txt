@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	صرف ان بینڈز پر
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	اینٹینا FT8 پروگراموں کی پیروی صرف تب کرتا ہے جب ریڈیو نشان زدہ بینڈ پر ہو؛ کوئی نشان نہیں = سب بینڈ۔ دوسرے بینڈز پر پروگرام صرف نقشہ تازہ کرتے ہیں
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 کی پیروی» اور «دستی» میں جلدی بدلیں: پٹی پر FT8 بٹن، نقشے کی کھڑکی کا خانہ یا کلید F۔
+Capitali del mondo (HF)	دنیا کے دارالحکومت (HF)
+Città entro {0} km (VHF)	{0} کلومیٹر کے اندر شہر (VHF)
+Capitale	دارالحکومت
+Altre città…	دوسرے شہر…
+città: {0}	شہر: {0}
+Città vicine entro {0} km (VHF)	{0} کلومیٹر کے اندر قریبی شہر (VHF)
+Una capitale per ogni nazione	ہر ملک کا ایک دارالحکومت
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	اسٹیشن کے اردگرد اہم ترین شہر؛ رداس (1000…2500 کلومیٹر) ترتیبات › زونز میں منتخب ہوتا ہے
+Solo la mia nazione	صرف میرا ملک
+Le città più popolose della propria nazione	اپنے ملک کے سب سے زیادہ آبادی والے شہر
+Quali città vuoi vedere?	آپ کون سے شہر دیکھنا چاہتے ہیں؟
+Mostra le città come pillole	شہروں کو بٹن کے طور پر دکھائیں
+Capitali del mondo (criterio HF)	دنیا کے دارالحکومت (HF معیار)
+Città importanti vicine (criterio VHF)	اہم قریبی شہر (VHF معیار)
+Raggio (VHF)	رداس (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	اسٹیشن سے اس فاصلے کے اندر اہم ترین شہر؛ پہلے دارالحکومت
+Quali città	کون سے شہر
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: دنیا کے ہر ملک کا ایک دارالحکومت۔ VHF: اسٹیشن کے اردگرد اہم ترین شہر
+Quante come pillole	کتنے بٹن کے طور پر
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	اہم ترین بٹن بن جاتے ہیں، باقی «دوسرے شہر…» فہرست میں جاتے ہیں

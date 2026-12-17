@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	このバンドだけ
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	無線機がチェックしたバンドのときだけアンテナが FT8 プログラムに追従します。チェックなし = 全バンド。他のバンドではマップの更新だけ
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	「FT8 追従」と「手動」をすばやく切り替え：ストリップの FT8 ボタン、マップウィンドウのチェック、または F キー。
+Capitali del mondo (HF)	世界の首都 (HF)
+Città entro {0} km (VHF)	{0} km 以内の都市 (VHF)
+Capitale	首都
+Altre città…	その他の都市…
+città: {0}	都市：{0}
+Città vicine entro {0} km (VHF)	{0} km 以内の近くの都市 (VHF)
+Una capitale per ogni nazione	各国にひとつの首都
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	局の周りの主要都市。半径 (1000…2500 km) は「設定 › ゾーン」で選びます
+Solo la mia nazione	自国のみ
+Le città più popolose della propria nazione	自国で人口の多い都市
+Quali città vuoi vedere?	どの都市を表示しますか？
+Mostra le città come pillole	都市をボタンで表示
+Capitali del mondo (criterio HF)	世界の首都 (HF 基準)
+Città importanti vicine (criterio VHF)	近くの主要都市 (VHF 基準)
+Raggio (VHF)	半径 (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	局からこの距離以内の主要都市。首都を優先
+Quali città	表示する都市
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF：世界の各国にひとつの首都。VHF：局の周りの主要都市
+Quante come pillole	ボタンの数
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	主要な都市はボタンに、残りは「その他の都市…」リストに入ります

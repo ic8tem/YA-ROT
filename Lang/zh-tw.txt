@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	僅在這些頻段
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	只有電台處於勾選的頻段時，天線才跟隨 FT8 程式；都不勾選 = 所有頻段。在其他頻段程式只更新地圖
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	在「跟隨 FT8」和「手動」間快速切換：條形視窗的 FT8 按鈕、地圖視窗的核取方塊或按鍵 F。
+Capitali del mondo (HF)	世界各國首都（短波）
+Città entro {0} km (VHF)	{0} 公里內的城市（超短波）
+Capitale	首都
+Altre città…	其他城市…
+città: {0}	城市：{0}
+Città vicine entro {0} km (VHF)	{0} 公里內的鄰近城市（超短波）
+Una capitale per ogni nazione	每個國家一個首都
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	電台周圍最重要的城市；半徑（1000…2500 公里）在「設定 › 區域」中選擇
+Solo la mia nazione	僅我的國家
+Le città più popolose della propria nazione	本國人口最多的城市
+Quali città vuoi vedere?	要顯示哪些城市？
+Mostra le città come pillole	以按鈕顯示城市
+Capitali del mondo (criterio HF)	世界各國首都（短波標準）
+Città importanti vicine (criterio VHF)	鄰近的重要城市（超短波標準）
+Raggio (VHF)	半徑（超短波）
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	距電台此距離內最重要的城市；首都優先
+Quali città	哪些城市
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	短波：世界每個國家一個首都。超短波：電台周圍最重要的城市
+Quante come pillole	按鈕數量
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	最重要的顯示為按鈕，其餘放入「其他城市…」清單

@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Tylko na tych pasmach
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena podąża za programami FT8 tylko, gdy radio jest na zaznaczonym paśmie; nic nie zaznaczone = wszystkie pasma. Na innych pasmach programy tylko aktualizują mapę
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Szybkie przełączanie «podąża za FT8» / «ręcznie»: przycisk FT8 na pasku, pole w oknie mapy lub klawisz F.
+Capitali del mondo (HF)	Stolice świata (KF)
+Città entro {0} km (VHF)	Miasta w promieniu {0} km (UKF)
+Capitale	Stolica
+Altre città…	Inne miasta…
+città: {0}	miasta: {0}
+Città vicine entro {0} km (VHF)	Bliskie miasta w promieniu {0} km (UKF)
+Una capitale per ogni nazione	Jedna stolica na kraj
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Najważniejsze miasta wokół stacji; promień (1000…2500 km) wybierasz w Ustawienia › Strefy
+Solo la mia nazione	Tylko mój kraj
+Le città più popolose della propria nazione	Najludniejsze miasta własnego kraju
+Quali città vuoi vedere?	Które miasta chcesz widzieć?
+Mostra le città come pillole	Pokazuj miasta jako przyciski
+Capitali del mondo (criterio HF)	Stolice świata (kryterium KF)
+Città importanti vicine (criterio VHF)	Ważne bliskie miasta (kryterium UKF)
+Raggio (VHF)	Promień (UKF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Najważniejsze miasta w tej odległości od stacji; najpierw stolice
+Quali città	Które miasta
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	KF: jedna stolica dla każdego kraju świata. UKF: najważniejsze miasta wokół stacji
+Quante come pillole	Ile jako przyciski
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Najważniejsze stają się przyciskami, pozostałe trafiają na listę «Inne miasta…»

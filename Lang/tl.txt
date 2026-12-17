@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Sa mga band na ito lang
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Sinusundan lang ng antena ang mga programang FT8 kapag nasa may-tsek na band ang radyo; walang tsek = lahat. Sa ibang band mapa lang ang ina-update
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Mabilis na paglipat sa «sumunod sa FT8» at «manwal»: buton na FT8 sa strip, kahon sa window ng mapa, o key F.
+Capitali del mondo (HF)	Mga kabisera ng mundo (HF)
+Città entro {0} km (VHF)	Mga lungsod sa loob ng {0} km (VHF)
+Capitale	Kabisera
+Altre città…	Iba pang lungsod…
+città: {0}	mga lungsod: {0}
+Città vicine entro {0} km (VHF)	Kalapit na lungsod sa loob ng {0} km (VHF)
+Una capitale per ogni nazione	Isang kabisera bawat bansa
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Ang pinakamahalagang lungsod sa paligid ng istasyon; ang radius (1000…2500 km) ay pinipili sa Settings › Mga zone
+Solo la mia nazione	Bansa ko lang
+Le città più popolose della propria nazione	Ang pinakamataong lungsod ng sariling bansa
+Quali città vuoi vedere?	Aling mga lungsod ang gusto mong makita?
+Mostra le città come pillole	Ipakita ang mga lungsod bilang buton
+Capitali del mondo (criterio HF)	Mga kabisera ng mundo (pamantayang HF)
+Città importanti vicine (criterio VHF)	Mahahalagang kalapit na lungsod (pamantayang VHF)
+Raggio (VHF)	Radius (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Ang pinakamahalagang lungsod sa layong ito mula sa istasyon; mga kabisera muna
+Quali città	Aling mga lungsod
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: isang kabisera para sa bawat bansa sa mundo. VHF: ang pinakamahalagang lungsod sa paligid ng istasyon
+Quante come pillole	Ilan bilang buton
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Nagiging buton ang pinakamahalaga, ang iba ay napupunta sa listahang «Iba pang lungsod…»

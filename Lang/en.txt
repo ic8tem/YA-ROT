@@ -723,3 +723,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Only on these bands
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	The antenna follows the FT8 programs only when the radio is on a ticked band; nothing ticked = all bands. On other bands the programs only update the map
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	To switch quickly between «follow FT8» and «manual»: FT8 button on the strip, box in the map window or key F.
+Capitali del mondo (HF)	World capitals (HF)
+Città entro {0} km (VHF)	Cities within {0} km (VHF)
+Capitale	Capital
+Altre città…	Other cities…
+città: {0}	cities: {0}
+Città vicine entro {0} km (VHF)	Nearby cities within {0} km (VHF)
+Una capitale per ogni nazione	One capital for each country
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	The most important cities around the station; the radius (1000…2500 km) is chosen in Settings › Zones
+Solo la mia nazione	My country only
+Le città più popolose della propria nazione	The most populous cities of your country
+Quali città vuoi vedere?	Which cities do you want to see?
+Mostra le città come pillole	Show cities as pills
+Capitali del mondo (criterio HF)	World capitals (HF criterion)
+Città importanti vicine (criterio VHF)	Important nearby cities (VHF criterion)
+Raggio (VHF)	Radius (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	The most important cities within this distance of the station; capitals first
+Quali città	Which cities
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: one capital for every country in the world. VHF: the most important cities around the station
+Quante come pillole	How many as pills
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	The most important become pills, the others go in the «Other cities…» list

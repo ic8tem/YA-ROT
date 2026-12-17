@@ -723,3 +723,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Nur auf diesen Bändern
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Die Antenne folgt den FT8-Programmen nur, wenn das Funkgerät auf einem angehakten Band ist; nichts angehakt = alle Bänder. Auf anderen Bändern aktualisieren die Programme nur die Karte
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Schnell zwischen «folgt FT8» und «manuell» wechseln: Taste FT8 in der Leiste, Kästchen im Kartenfenster oder Taste F.
+Capitali del mondo (HF)	Hauptstädte der Welt (KW)
+Città entro {0} km (VHF)	Städte im Umkreis von {0} km (UKW)
+Capitale	Hauptstadt
+Altre città…	Weitere Städte…
+città: {0}	Städte: {0}
+Città vicine entro {0} km (VHF)	Nahe Städte im Umkreis von {0} km (UKW)
+Una capitale per ogni nazione	Eine Hauptstadt pro Land
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Die wichtigsten Städte rund um die Station; den Radius (1000…2500 km) wählst du in Einstellungen › Zonen
+Solo la mia nazione	Nur mein Land
+Le città più popolose della propria nazione	Die bevölkerungsreichsten Städte des eigenen Landes
+Quali città vuoi vedere?	Welche Städte möchtest du sehen?
+Mostra le città come pillole	Städte als Knöpfe zeigen
+Capitali del mondo (criterio HF)	Hauptstädte der Welt (KW-Kriterium)
+Città importanti vicine (criterio VHF)	Wichtige nahe Städte (UKW-Kriterium)
+Raggio (VHF)	Radius (UKW)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Die wichtigsten Städte innerhalb dieser Entfernung von der Station; Hauptstädte zuerst
+Quali città	Welche Städte
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	KW: eine Hauptstadt für jedes Land der Welt. UKW: die wichtigsten Städte rund um die Station
+Quante come pillole	Wie viele als Knöpfe
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Die wichtigsten werden Knöpfe, die übrigen kommen in die Liste «Weitere Städte…»

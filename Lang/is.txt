@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Aðeins á þessum böndum
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Loftnetið fylgir FT8-forritunum aðeins þegar stöðin er á merktu bandi; ekkert merkt = öll bönd. Á öðrum böndum uppfæra forritin aðeins kortið
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Skipta hratt milli «fylgir FT8» og «handvirkt»: FT8-hnappur á ræmunni, reitur í kortaglugganum eða lykill F.
+Capitali del mondo (HF)	Höfuðborgir heimsins (HF)
+Città entro {0} km (VHF)	Borgir innan {0} km (VHF)
+Capitale	Höfuðborg
+Altre città…	Aðrar borgir…
+città: {0}	borgir: {0}
+Città vicine entro {0} km (VHF)	Nálægar borgir innan {0} km (VHF)
+Una capitale per ogni nazione	Ein höfuðborg fyrir hvert land
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Mikilvægustu borgirnar kringum stöðina; radíusinn (1000…2500 km) er valinn í Stillingar › Svæði
+Solo la mia nazione	Aðeins mitt land
+Le città più popolose della propria nazione	Fjölmennustu borgir eigin lands
+Quali città vuoi vedere?	Hvaða borgir viltu sjá?
+Mostra le città come pillole	Sýna borgir sem hnappa
+Capitali del mondo (criterio HF)	Höfuðborgir heimsins (HF-viðmið)
+Città importanti vicine (criterio VHF)	Mikilvægar nálægar borgir (VHF-viðmið)
+Raggio (VHF)	Radíus (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Mikilvægustu borgirnar innan þessarar fjarlægðar frá stöðinni; höfuðborgir fyrst
+Quali città	Hvaða borgir
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: ein höfuðborg fyrir hvert land heims. VHF: mikilvægustu borgirnar kringum stöðina
+Quante come pillole	Hversu margar sem hnappar
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Þær mikilvægustu verða hnappar, hinar fara í listann «Aðrar borgir…»

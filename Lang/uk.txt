@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Лише на цих діапазонах
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Антена стежить за програмами FT8 лише коли радіо на позначеному діапазоні; нічого не позначено = усі діапазони. На інших діапазонах програми лише оновлюють мапу
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Швидко перемкнутися між «стежить за FT8» і «вручну»: кнопка FT8 на смузі, прапорець у вікні мапи або клавіша F.
+Capitali del mondo (HF)	Столиці світу (КХ)
+Città entro {0} km (VHF)	Міста в межах {0} км (УКХ)
+Capitale	Столиця
+Altre città…	Інші міста…
+città: {0}	міста: {0}
+Città vicine entro {0} km (VHF)	Ближні міста в межах {0} км (УКХ)
+Una capitale per ogni nazione	По одній столиці на країну
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Найважливіші міста навколо станції; радіус (1000…2500 км) вибирається в Налаштування › Зони
+Solo la mia nazione	Лише моя країна
+Le città più popolose della propria nazione	Найбільші міста своєї країни
+Quali città vuoi vedere?	Які міста показувати?
+Mostra le città come pillole	Показувати міста кнопками
+Capitali del mondo (criterio HF)	Столиці світу (критерій КХ)
+Città importanti vicine (criterio VHF)	Важливі ближні міста (критерій УКХ)
+Raggio (VHF)	Радіус (УКХ)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Найважливіші міста в межах цієї відстані від станції; спершу столиці
+Quali città	Які міста
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	КХ: одна столиця для кожної країни світу. УКХ: найважливіші міста навколо станції
+Quante come pillole	Скільки кнопками
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Найважливіші стають кнопками, решта йде до списку «Інші міста…»

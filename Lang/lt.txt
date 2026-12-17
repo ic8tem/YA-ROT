@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Tik šiuose diapazonuose
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena seka FT8 programas tik kai radijas pažymėtame diapazone; nieko nepažymėta = visi. Kituose diapazonuose programos tik atnaujina žemėlapį
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Greitai perjungti «seka FT8» ir «rankiniu būdu»: FT8 mygtukas juostoje, žymimasis langelis žemėlapio lange arba klavišas F.
+Capitali del mondo (HF)	Pasaulio sostinės (HF)
+Città entro {0} km (VHF)	Miestai {0} km spinduliu (VHF)
+Capitale	Sostinė
+Altre città…	Kiti miestai…
+città: {0}	miestai: {0}
+Città vicine entro {0} km (VHF)	Artimi miestai {0} km spinduliu (VHF)
+Una capitale per ogni nazione	Po vieną sostinę kiekvienai šaliai
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Svarbiausi miestai aplink stotį; spindulys (1000…2500 km) renkamas skiltyje Nustatymai › Zonos
+Solo la mia nazione	Tik mano šalis
+Le città più popolose della propria nazione	Didžiausi savos šalies miestai
+Quali città vuoi vedere?	Kuriuos miestus nori matyti?
+Mostra le città come pillole	Rodyti miestus mygtukais
+Capitali del mondo (criterio HF)	Pasaulio sostinės (HF kriterijus)
+Città importanti vicine (criterio VHF)	Svarbūs artimi miestai (VHF kriterijus)
+Raggio (VHF)	Spindulys (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Svarbiausi miestai šiuo atstumu nuo stoties; pirmiausia sostinės
+Quali città	Kurie miestai
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: po vieną sostinę kiekvienai pasaulio šaliai. VHF: svarbiausi miestai aplink stotį
+Quante come pillole	Kiek mygtukais
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Svarbiausi tampa mygtukais, kiti patenka į sąrašą «Kiti miestai…»

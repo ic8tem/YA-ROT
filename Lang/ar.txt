@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	فقط على هذه النطاقات
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	يتابع الهوائي برامج FT8 فقط عندما يكون الجهاز على نطاق محدد؛ عدم تحديد شيء = كل النطاقات. على النطاقات الأخرى تحدّث البرامج الخريطة فقط
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	للتبديل السريع بين «يتابع FT8» و«يدوي»: زر FT8 في الشريط أو المربع في نافذة الخريطة أو المفتاح F.
+Capitali del mondo (HF)	عواصم العالم (HF)
+Città entro {0} km (VHF)	مدن ضمن {0} كم (VHF)
+Capitale	عاصمة
+Altre città…	مدن أخرى…
+città: {0}	المدن: {0}
+Città vicine entro {0} km (VHF)	مدن قريبة ضمن {0} كم (VHF)
+Una capitale per ogni nazione	عاصمة واحدة لكل بلد
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	أهم المدن حول المحطة؛ يُختار نصف القطر (1000…2500 كم) في الإعدادات › المناطق
+Solo la mia nazione	بلدي فقط
+Le città più popolose della propria nazione	أكبر مدن بلدك سكانًا
+Quali città vuoi vedere?	ما المدن التي تريد رؤيتها؟
+Mostra le città come pillole	عرض المدن كأزرار
+Capitali del mondo (criterio HF)	عواصم العالم (معيار HF)
+Città importanti vicine (criterio VHF)	مدن قريبة مهمة (معيار VHF)
+Raggio (VHF)	نصف القطر (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	أهم المدن ضمن هذه المسافة من المحطة؛ العواصم أولًا
+Quali città	أي المدن
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: عاصمة واحدة لكل بلد في العالم. VHF: أهم المدن حول المحطة
+Quante come pillole	كم منها كأزرار
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	تصبح الأهم أزرارًا، وتذهب البقية إلى قائمة «مدن أخرى…»

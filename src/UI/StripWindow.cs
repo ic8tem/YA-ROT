@@ -345,7 +345,7 @@ namespace YaRot
                 foreach (var c in Cities.ForStation(S, me))
                 {
                     var cc = c;
-                    wp.Children.Add(Small($"{c.Name} {Geo.Azimuth(me, c.Pos):0}°", () => M.GoCity(cc), false, $"{c.Name} · {Geo.DistKm(me, c.Pos):0} km"));
+                    wp.Children.Add(Small($"{c.Name} {Geo.Azimuth(me, c.Pos):0}°", () => M.GoCity(cc), false, c.Name + " · " + Cities.Tip(c, me)));
                 }
                 if (wp.Children.Count == 0) wp.Children.Add(U.Lbl(Cities.Status != "" ? Cities.Status : "Nessuna città: attivale in Impostazioni › Zone", 11, false, Pal.Muted));
             }
@@ -358,7 +358,11 @@ namespace YaRot
                 wp.Children.Add(b);
             }
             var others = Zones.Others(cont, S.ZonesShown);
-            cbOther = new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode && !cityMode, MinHeight = 23 };
+            // 1.0.5: con le città, la tendina offre le altre città del criterio scelto
+            var otherCities = cityMode ? Cities.Others(S, me) : new List<CityPick>();
+            cbOther = cityMode
+                ? new ComboBox { ItemsSource = otherCities, PlaceholderText = L.T("Altre città…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = otherCities.Count > 0, MinHeight = 23 }
+                : new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode, MinHeight = 23 };
             // interruttore Zone / Beacon e apertura della finestra dei beacon
             panelSwitch = U.Row(
                 Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode && !cityMode),
@@ -367,7 +371,11 @@ namespace YaRot
                 Small2("…", () => BeaconWindow.Open(M), false),
                 Small2("★+", M.AddMemory, false));
             panelSwitch.Spacing = 3;
-            cbOther.SelectionChanged += (_, _) => { if (cbOther.SelectedItem is Zone z) { M.GoZone(z); cbOther.SelectedItem = null; } };
+            cbOther.SelectionChanged += (_, _) =>
+            {
+                if (cbOther.SelectedItem is Zone z) { M.GoZone(z); cbOther.SelectedItem = null; }
+                else if (cbOther.SelectedItem is CityPick x) { M.GoCity(x.City); cbOther.SelectedItem = null; }
+            };
 
             // inseguimento
             cbMode = new ComboBox { ItemsSource = M.TrackModes, SelectedItem = M.TrackMode, FontSize = 12, MinHeight = 24, Width = 110, ItemTemplate = U.TrTemplate };

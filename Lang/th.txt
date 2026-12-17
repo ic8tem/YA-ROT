@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	เฉพาะย่านเหล่านี้
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	สายอากาศจะตามโปรแกรม FT8 เฉพาะเมื่อวิทยุอยู่ในย่านที่ติ๊กไว้ ไม่ติ๊กเลย = ทุกย่าน ย่านอื่นโปรแกรมแค่อัปเดตแผนที่
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	สลับเร็วระหว่าง «ตาม FT8» และ «ด้วยตนเอง»: ปุ่ม FT8 บนแถบ ช่องในหน้าต่างแผนที่ หรือปุ่ม F
+Capitali del mondo (HF)	เมืองหลวงทั่วโลก (HF)
+Città entro {0} km (VHF)	เมืองในระยะ {0} กม. (VHF)
+Capitale	เมืองหลวง
+Altre città…	เมืองอื่น…
+città: {0}	เมือง: {0}
+Città vicine entro {0} km (VHF)	เมืองใกล้เคียงในระยะ {0} กม. (VHF)
+Una capitale per ogni nazione	หนึ่งเมืองหลวงต่อประเทศ
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	เมืองสำคัญที่สุดรอบสถานี เลือกรัศมี (1000…2500 กม.) ได้ที่ การตั้งค่า › โซน
+Solo la mia nazione	เฉพาะประเทศของฉัน
+Le città più popolose della propria nazione	เมืองที่มีประชากรมากที่สุดของประเทศตนเอง
+Quali città vuoi vedere?	ต้องการดูเมืองใด?
+Mostra le città come pillole	แสดงเมืองเป็นปุ่ม
+Capitali del mondo (criterio HF)	เมืองหลวงทั่วโลก (เกณฑ์ HF)
+Città importanti vicine (criterio VHF)	เมืองสำคัญใกล้เคียง (เกณฑ์ VHF)
+Raggio (VHF)	รัศมี (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	เมืองสำคัญที่สุดภายในระยะนี้จากสถานี เมืองหลวงก่อน
+Quali città	เมืองใด
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: หนึ่งเมืองหลวงสำหรับทุกประเทศในโลก VHF: เมืองสำคัญที่สุดรอบสถานี
+Quante come pillole	จำนวนที่เป็นปุ่ม
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	เมืองสำคัญที่สุดเป็นปุ่ม ที่เหลือไปอยู่ในรายการ «เมืองอื่น…»

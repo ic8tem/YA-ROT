@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Kun på disse bånd
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antennen følger FT8-programmerne kun, når radioen er på et afkrydset bånd; intet afkrydset = alle bånd. På andre bånd opdaterer programmerne kun kortet
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Skift hurtigt mellem «følger FT8» og «manuel»: FT8-knappen på bjælken, feltet i kortvinduet eller tast F.
+Capitali del mondo (HF)	Verdens hovedstæder (HF)
+Città entro {0} km (VHF)	Byer inden for {0} km (VHF)
+Capitale	Hovedstad
+Altre città…	Andre byer…
+città: {0}	byer: {0}
+Città vicine entro {0} km (VHF)	Nære byer inden for {0} km (VHF)
+Una capitale per ogni nazione	Én hovedstad pr. land
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	De vigtigste byer omkring stationen; radius (1000…2500 km) vælges i Indstillinger › Zoner
+Solo la mia nazione	Kun mit land
+Le città più popolose della propria nazione	Eget lands mest folkerige byer
+Quali città vuoi vedere?	Hvilke byer vil du se?
+Mostra le città come pillole	Vis byer som knapper
+Capitali del mondo (criterio HF)	Verdens hovedstæder (HF-kriterium)
+Città importanti vicine (criterio VHF)	Vigtige nære byer (VHF-kriterium)
+Raggio (VHF)	Radius (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	De vigtigste byer inden for denne afstand fra stationen; hovedstæder først
+Quali città	Hvilke byer
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: én hovedstad for hvert land i verden. VHF: de vigtigste byer omkring stationen
+Quante come pillole	Hvor mange som knapper
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	De vigtigste bliver knapper, resten kommer i listen «Andre byer…»

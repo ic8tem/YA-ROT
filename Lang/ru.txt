@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Только на этих диапазонах
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Антенна следует за программами FT8 только когда радио на отмеченном диапазоне; ничего не отмечено = все диапазоны. На других диапазонах программы только обновляют карту
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Быстро переключиться между «следует за FT8» и «вручную»: кнопка FT8 на полосе, флажок в окне карты или клавиша F.
+Capitali del mondo (HF)	Столицы мира (КВ)
+Città entro {0} km (VHF)	Города в пределах {0} км (УКВ)
+Capitale	Столица
+Altre città…	Другие города…
+città: {0}	города: {0}
+Città vicine entro {0} km (VHF)	Ближние города в пределах {0} км (УКВ)
+Una capitale per ogni nazione	По одной столице на страну
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Самые важные города вокруг станции; радиус (1000…2500 км) выбирается в Настройки › Зоны
+Solo la mia nazione	Только моя страна
+Le città più popolose della propria nazione	Самые населённые города своей страны
+Quali città vuoi vedere?	Какие города показывать?
+Mostra le città come pillole	Показывать города кнопками
+Capitali del mondo (criterio HF)	Столицы мира (критерий КВ)
+Città importanti vicine (criterio VHF)	Важные ближние города (критерий УКВ)
+Raggio (VHF)	Радиус (УКВ)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Самые важные города в пределах этого расстояния от станции; сначала столицы
+Quali città	Какие города
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	КВ: по одной столице для каждой страны мира. УКВ: самые важные города вокруг станции
+Quante come pillole	Сколько кнопками
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Самые важные становятся кнопками, остальные попадают в список «Другие города…»

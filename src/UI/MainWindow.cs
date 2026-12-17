@@ -600,18 +600,43 @@ namespace YaRot
                 b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                 mem.Children.Add(b);
             }
-            // città della propria nazione (0.7.0)
+            // città (0.7.0; 1.0.5: della nazione, capitali del mondo per l'HF o città vicine per il VHF)
             var cityWrap = new WrapPanel();
             string country = "";
+            Control cityAsk = null, cityMore = null;
             if (S.CitiesShow && Locator.TryParse(S.Locator, out var meC))
             {
-                country = Cities.CountryFor(S, meC);
+                country = Cities.Title(S, meC);
                 foreach (var c in Cities.ForStation(S, meC))
                 {
                     var cc = c;
-                    var b = U.AimPill(c.Name, () => GoCity(cc), false, null, $"{Geo.Azimuth(meC, c.Pos):0}° · {Geo.DistKm(meC, c.Pos):0} km");
+                    var b = U.AimPill(c.Name, () => GoCity(cc), false, null, Cities.Tip(c, meC));
                     b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                     cityWrap.Children.Add(b);
+                }
+                var more = Cities.Others(S, meC);
+                if (more.Count > 0)
+                {
+                    var cb = new ComboBox { ItemsSource = more, PlaceholderText = L.T("Altre città…"), Width = 300, FontSize = 12.5, MaxDropDownHeight = 420 };
+                    cb.SelectionChanged += (_, _) => { if (cb.SelectedItem is CityPick x) { GoCity(x.City); cb.SelectedItem = null; } };
+                    cityMore = cb;
+                }
+                // prima volta: si chiede quali città mostrare (si cambia poi in Impostazioni › Zone)
+                if (S.CitiesMode == "" && Cities.All.Count > 0)
+                {
+                    void Pick(string m) { S.CitiesMode = m; S.Save(); Log(L.F("città: {0}", Cities.Title(S, meC)), false); BuildUi(); _strip?.Rebuild(); }
+                    var row = new WrapPanel();
+                    foreach (var (t, m, tip) in new[] {
+                        ("Capitali del mondo (HF)", "hf", "Una capitale per ogni nazione"),
+                        (L.F("Città vicine entro {0} km (VHF)", Cities.Km(S)), "vhf", "Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone"),
+                        ("Solo la mia nazione", "nazione", "Le città più popolose della propria nazione") })
+                    {
+                        var mm = m;
+                        var b = U.Pill(t, () => Pick(mm), false, null, tip);
+                        b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
+                        row.Children.Add(b);
+                    }
+                    cityAsk = new StackPanel { Spacing = 3, Children = { U.Lbl("Quali città vuoi vedere?", 11.5, true, Pal.Accent), row } };
                 }
             }
             bool cities = cityWrap.Children.Count > 0;
@@ -629,7 +654,7 @@ namespace YaRot
                 U.Row(U.Pill("Beacon…", () => BeaconWindow.Open(this), false, null, "Beacon 50 MHz … 47 GHz (B)"), U.Pill("Taratura…", () => CalibrationWindow.Open(this), false, null, "Taratura guidata del rotore (T)")),
                 U.Lbl(name, 11.5, true, Pal.Muted), Wrap(Zones.Home(cont, S.ZonesShown)),
                 U.Lbl("DX", 11.5, true, Pal.Muted), Wrap(Zones.Dx(cont, S.ZonesShown)), cbOther,
-                cities ? U.Lbl(country, 11.5, true, Pal.Muted) : null, cities ? cityWrap : null);
+                cityAsk, cities ? U.Lbl(country, 11.5, true, Pal.Muted) : null, cities ? cityWrap : null, cities ? cityMore : null);
         }
 
         /// <summary>Server rotctld: se anche il rotore è un rotctld sulla stessa porta di questo PC, si usa la porta successiva.</summary>

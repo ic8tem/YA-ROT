@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Net op hierdie bande
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Die antenna volg die FT8-programme net as die radio op 'n gemerkte band is; niks gemerk = alle bande. Op ander bande werk die programme net die kaart by
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Wissel vinnig tussen «volg FT8» en «handmatig»: FT8-knoppie op die strook, blokkie in die kaartvenster of sleutel F.
+Capitali del mondo (HF)	Wêreld se hoofstede (HF)
+Città entro {0} km (VHF)	Stede binne {0} km (VHF)
+Capitale	Hoofstad
+Altre città…	Ander stede…
+città: {0}	stede: {0}
+Città vicine entro {0} km (VHF)	Nabye stede binne {0} km (VHF)
+Una capitale per ogni nazione	Een hoofstad per land
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Die belangrikste stede rondom die stasie; die radius (1000…2500 km) word gekies in Instellings › Sones
+Solo la mia nazione	Net my land
+Le città più popolose della propria nazione	Die grootste stede van jou eie land
+Quali città vuoi vedere?	Watter stede wil jy sien?
+Mostra le città come pillole	Wys stede as knoppies
+Capitali del mondo (criterio HF)	Wêreld se hoofstede (HF-maatstaf)
+Città importanti vicine (criterio VHF)	Belangrike nabye stede (VHF-maatstaf)
+Raggio (VHF)	Radius (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Die belangrikste stede binne hierdie afstand van die stasie; hoofstede eerste
+Quali città	Watter stede
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: een hoofstad vir elke land ter wêreld. VHF: die belangrikste stede rondom die stasie
+Quante come pillole	Hoeveel as knoppies
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Die belangrikste word knoppies, die res gaan in die lys «Ander stede…»

@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Ainult nendel sagedusaladel
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antenn jälgib FT8 programme ainult siis, kui raadio on märgitud sagedusalal; midagi märkimata = kõik. Teistel aladel uuendavad programmid ainult kaarti
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Kiire vahetus «jälgib FT8» ja «käsitsi» vahel: nupp FT8 ribal, märkeruut kaardiaknas või klahv F.
+Capitali del mondo (HF)	Maailma pealinnad (HF)
+Città entro {0} km (VHF)	Linnad {0} km raadiuses (VHF)
+Capitale	Pealinn
+Altre città…	Muud linnad…
+città: {0}	linnad: {0}
+Città vicine entro {0} km (VHF)	Lähedased linnad {0} km raadiuses (VHF)
+Una capitale per ogni nazione	Üks pealinn riigi kohta
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Tähtsaimad linnad jaama ümber; raadius (1000…2500 km) valitakse menüüs Seaded › Tsoonid
+Solo la mia nazione	Ainult minu riik
+Le città più popolose della propria nazione	Oma riigi rahvarohkeimad linnad
+Quali città vuoi vedere?	Milliseid linnu soovid näha?
+Mostra le città come pillole	Näita linnu nuppudena
+Capitali del mondo (criterio HF)	Maailma pealinnad (HF-kriteerium)
+Città importanti vicine (criterio VHF)	Tähtsad lähedased linnad (VHF-kriteerium)
+Raggio (VHF)	Raadius (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Tähtsaimad linnad selle kauguse piires jaamast; pealinnad eespool
+Quali città	Millised linnad
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: üks pealinn iga maailma riigi kohta. VHF: tähtsaimad linnad jaama ümber
+Quante come pillole	Mitu nuppudena
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Tähtsaimad saavad nuppudeks, ülejäänud lähevad loendisse «Muud linnad…»

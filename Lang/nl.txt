@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Alleen op deze banden
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	De antenne volgt de FT8-programma's alleen als de radio op een aangevinkte band staat; niets aangevinkt = alle banden. Op andere banden werken de programma's alleen de kaart bij
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Snel wisselen tussen «volgt FT8» en «handmatig»: knop FT8 op de balk, vakje in het kaartvenster of toets F.
+Capitali del mondo (HF)	Hoofdsteden van de wereld (HF)
+Città entro {0} km (VHF)	Steden binnen {0} km (VHF)
+Capitale	Hoofdstad
+Altre città…	Andere steden…
+città: {0}	steden: {0}
+Città vicine entro {0} km (VHF)	Steden dichtbij binnen {0} km (VHF)
+Una capitale per ogni nazione	Eén hoofdstad per land
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	De belangrijkste steden rond het station; de straal (1000…2500 km) kies je in Instellingen › Zones
+Solo la mia nazione	Alleen mijn land
+Le città più popolose della propria nazione	De grootste steden van je eigen land
+Quali città vuoi vedere?	Welke steden wil je zien?
+Mostra le città come pillole	Steden als knoppen tonen
+Capitali del mondo (criterio HF)	Hoofdsteden van de wereld (HF-criterium)
+Città importanti vicine (criterio VHF)	Belangrijke steden dichtbij (VHF-criterium)
+Raggio (VHF)	Straal (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	De belangrijkste steden binnen deze afstand van het station; hoofdsteden eerst
+Quali città	Welke steden
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: één hoofdstad voor elk land ter wereld. VHF: de belangrijkste steden rond het station
+Quante come pillole	Hoeveel als knoppen
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	De belangrijkste worden knoppen, de rest komt in de lijst «Andere steden…»

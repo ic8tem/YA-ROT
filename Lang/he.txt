@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	רק בתחומים האלה
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	האנטנה עוקבת אחרי תוכנות FT8 רק כשהמכשיר בתחום מסומן; שום סימון = כל התחומים. בתחומים אחרים התוכנות מעדכנות רק את המפה
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	מעבר מהיר בין «עוקב FT8» ל«ידני»: כפתור FT8 בפס, תיבה בחלון המפה או מקש F.
+Capitali del mondo (HF)	בירות העולם (HF)
+Città entro {0} km (VHF)	ערים בטווח {0} ק"מ (VHF)
+Capitale	בירה
+Altre città…	ערים נוספות…
+città: {0}	ערים: {0}
+Città vicine entro {0} km (VHF)	ערים קרובות בטווח {0} ק"מ (VHF)
+Una capitale per ogni nazione	בירה אחת לכל מדינה
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	הערים החשובות ביותר סביב התחנה; את הרדיוס (1000…2500 ק"מ) בוחרים בהגדרות › אזורים
+Solo la mia nazione	רק המדינה שלי
+Le città più popolose della propria nazione	הערים המאוכלסות ביותר במדינה שלך
+Quali città vuoi vedere?	אילו ערים תרצה לראות?
+Mostra le città come pillole	הצג ערים ככפתורים
+Capitali del mondo (criterio HF)	בירות העולם (קריטריון HF)
+Città importanti vicine (criterio VHF)	ערים קרובות חשובות (קריטריון VHF)
+Raggio (VHF)	רדיוס (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	הערים החשובות ביותר בטווח הזה מהתחנה; הבירות קודם
+Quali città	אילו ערים
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: בירה אחת לכל מדינה בעולם. VHF: הערים החשובות ביותר סביב התחנה
+Quante come pillole	כמה ככפתורים
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	החשובות ביותר הופכות לכפתורים, השאר עוברות לרשימה «ערים נוספות…»

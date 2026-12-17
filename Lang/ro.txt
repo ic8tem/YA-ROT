@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Doar pe aceste benzi
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena urmărește programele FT8 doar când radioul e pe o bandă bifată; nimic bifat = toate benzile. Pe alte benzi programele actualizează doar harta
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Comutare rapidă între «urmărește FT8» și «manual»: butonul FT8 de pe bandă, căsuța din fereastra hărții sau tasta F.
+Capitali del mondo (HF)	Capitalele lumii (US)
+Città entro {0} km (VHF)	Orașe pe o rază de {0} km (UUS)
+Capitale	Capitală
+Altre città…	Alte orașe…
+città: {0}	orașe: {0}
+Città vicine entro {0} km (VHF)	Orașe apropiate pe o rază de {0} km (UUS)
+Una capitale per ogni nazione	O capitală pentru fiecare țară
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Cele mai importante orașe din jurul stației; raza (1000…2500 km) se alege în Setări › Zone
+Solo la mia nazione	Doar țara mea
+Le città più popolose della propria nazione	Cele mai populate orașe ale propriei țări
+Quali città vuoi vedere?	Ce orașe vrei să vezi?
+Mostra le città come pillole	Arată orașele ca butoane
+Capitali del mondo (criterio HF)	Capitalele lumii (criteriu US)
+Città importanti vicine (criterio VHF)	Orașe importante apropiate (criteriu UUS)
+Raggio (VHF)	Rază (UUS)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Cele mai importante orașe în această distanță de stație; întâi capitalele
+Quali città	Ce orașe
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	US: o capitală pentru fiecare țară din lume. UUS: cele mai importante orașe din jurul stației
+Quante come pillole	Câte ca butoane
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Cele mai importante devin butoane, celelalte merg în lista «Alte orașe…»

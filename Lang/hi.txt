@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	केवल इन बैंडों पर
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	एंटीना FT8 प्रोग्रामों का अनुसरण तभी करता है जब रेडियो चिह्नित बैंड पर हो; कुछ भी चिह्नित नहीं = सभी बैंड। अन्य बैंडों पर प्रोग्राम केवल मानचित्र अपडेट करते हैं
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 अनुसरण» और «मैनुअल» के बीच जल्दी बदलें: पट्टी पर FT8 बटन, मानचित्र विंडो का बॉक्स या कुंजी F।
+Capitali del mondo (HF)	विश्व की राजधानियाँ (HF)
+Città entro {0} km (VHF)	{0} किमी के भीतर शहर (VHF)
+Capitale	राजधानी
+Altre città…	अन्य शहर…
+città: {0}	शहर: {0}
+Città vicine entro {0} km (VHF)	{0} किमी के भीतर निकट शहर (VHF)
+Una capitale per ogni nazione	हर देश की एक राजधानी
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	स्टेशन के आसपास सबसे महत्वपूर्ण शहर; त्रिज्या (1000…2500 किमी) सेटिंग्स › ज़ोन में चुनें
+Solo la mia nazione	केवल मेरा देश
+Le città più popolose della propria nazione	अपने देश के सबसे अधिक आबादी वाले शहर
+Quali città vuoi vedere?	आप कौन से शहर देखना चाहते हैं?
+Mostra le città come pillole	शहरों को बटन के रूप में दिखाएँ
+Capitali del mondo (criterio HF)	विश्व की राजधानियाँ (HF मानदंड)
+Città importanti vicine (criterio VHF)	महत्वपूर्ण निकट शहर (VHF मानदंड)
+Raggio (VHF)	त्रिज्या (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	स्टेशन से इस दूरी के भीतर सबसे महत्वपूर्ण शहर; पहले राजधानियाँ
+Quali città	कौन से शहर
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: दुनिया के हर देश की एक राजधानी। VHF: स्टेशन के आसपास सबसे महत्वपूर्ण शहर
+Quante come pillole	कितने बटन के रूप में
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	सबसे महत्वपूर्ण बटन बनते हैं, बाकी «अन्य शहर…» सूची में जाते हैं

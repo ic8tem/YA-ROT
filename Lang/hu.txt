@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Csak ezeken a sávokon
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Az antenna csak akkor követi az FT8 programokat, ha a rádió bejelölt sávon van; semmi bejelölve = minden sáv. Más sávokon a programok csak a térképet frissítik
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Gyors váltás «követi az FT8-at» és «kézi» között: FT8 gomb a sávon, jelölőnégyzet a térképablakban vagy F billentyű.
+Capitali del mondo (HF)	A világ fővárosai (RH)
+Città entro {0} km (VHF)	Városok {0} km-en belül (URH)
+Capitale	Főváros
+Altre città…	További városok…
+città: {0}	városok: {0}
+Città vicine entro {0} km (VHF)	Közeli városok {0} km-en belül (URH)
+Una capitale per ogni nazione	Országonként egy főváros
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	A legfontosabb városok az állomás körül; a sugár (1000…2500 km) a Beállítások › Zónák alatt választható
+Solo la mia nazione	Csak a saját országom
+Le città più popolose della propria nazione	A saját ország legnépesebb városai
+Quali città vuoi vedere?	Mely városokat szeretnéd látni?
+Mostra le città come pillole	Városok megjelenítése gombként
+Capitali del mondo (criterio HF)	A világ fővárosai (RH-kritérium)
+Città importanti vicine (criterio VHF)	Fontos közeli városok (URH-kritérium)
+Raggio (VHF)	Sugár (URH)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	A legfontosabb városok ezen a távolságon belül az állomástól; elöl a fővárosok
+Quali città	Mely városok
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	RH: a világ minden országához egy főváros. URH: a legfontosabb városok az állomás körül
+Quante come pillole	Hány legyen gomb
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	A legfontosabbak gombok lesznek, a többi a «További városok…» listába kerül

@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Só nestas bandas
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	A antena segue os programas FT8 só quando o rádio está numa banda marcada; nenhuma marcada = todas. Nas outras bandas os programas só atualizam o mapa
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Para passar rápido de «segue FT8» a «manual»: botão FT8 da faixa, caixa na janela do mapa ou tecla F.
+Capitali del mondo (HF)	Capitais do mundo (HF)
+Città entro {0} km (VHF)	Cidades a menos de {0} km (VHF)
+Capitale	Capital
+Altre città…	Outras cidades…
+città: {0}	cidades: {0}
+Città vicine entro {0} km (VHF)	Cidades próximas a menos de {0} km (VHF)
+Una capitale per ogni nazione	Uma capital por país
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	As cidades mais importantes à volta da estação; o raio (1000…2500 km) escolhe-se em Definições › Zonas
+Solo la mia nazione	Só o meu país
+Le città più popolose della propria nazione	As cidades mais populosas do teu país
+Quali città vuoi vedere?	Que cidades queres ver?
+Mostra le città come pillole	Mostrar as cidades como botões
+Capitali del mondo (criterio HF)	Capitais do mundo (critério HF)
+Città importanti vicine (criterio VHF)	Cidades importantes próximas (critério VHF)
+Raggio (VHF)	Raio (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	As cidades mais importantes dentro desta distância da estação; primeiro as capitais
+Quali città	Que cidades
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: uma capital para cada país do mundo. VHF: as cidades mais importantes à volta da estação
+Quante come pillole	Quantas como botões
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	As mais importantes tornam-se botões, as outras vão para a lista «Outras cidades…»

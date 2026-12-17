@@ -125,6 +125,11 @@ jobs:
           echo "--- PstRotatorAz.ini"; ./pub/YA-ROT/YA-ROT --prova-pst tools/prove/PstRotatorAz-prova.ini || true
           # avvio automatico (0.7.6): voce .desktop scritta e tolta
           ./pub/YA-ROT/YA-ROT --prova-avvio-auto || true
+          # città (1.0.5): capitali del mondo (HF) e città vicine entro 1000…2500 km (VHF), da JN70CN e da JO62 (Berlino)
+          echo "=== $(date +%T) prova città"
+          curl -sL -o /tmp/ne-citta.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson || true
+          ./pub/YA-ROT/YA-ROT --prova-citta /tmp/ne-citta.geojson JN70CN || true
+          ./pub/YA-ROT/YA-ROT --prova-citta /tmp/ne-citta.geojson JO62QM || true
           echo "=== $(date +%T) prova riga di comando"
           # parametri da riga di comando (0.7.3)
           ./pub/YA-ROT/YA-ROT --version; ./pub/YA-ROT/YA-ROT --help; ./pub/YA-ROT/YA-ROT --view-cfg

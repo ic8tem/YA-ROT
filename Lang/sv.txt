@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Bara på dessa band
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antennen följer FT8-programmen bara när radion är på ett markerat band; inget markerat = alla band. På andra band uppdaterar programmen bara kartan
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Byt snabbt mellan «följer FT8» och «manuellt»: knappen FT8 på listen, rutan i kartfönstret eller tangent F.
+Capitali del mondo (HF)	Världens huvudstäder (HF)
+Città entro {0} km (VHF)	Städer inom {0} km (VHF)
+Capitale	Huvudstad
+Altre città…	Andra städer…
+città: {0}	städer: {0}
+Città vicine entro {0} km (VHF)	Närliggande städer inom {0} km (VHF)
+Una capitale per ogni nazione	En huvudstad per land
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	De viktigaste städerna runt stationen; radien (1000…2500 km) väljs i Inställningar › Zoner
+Solo la mia nazione	Bara mitt land
+Le città più popolose della propria nazione	Det egna landets folkrikaste städer
+Quali città vuoi vedere?	Vilka städer vill du se?
+Mostra le città come pillole	Visa städer som knappar
+Capitali del mondo (criterio HF)	Världens huvudstäder (HF-kriterium)
+Città importanti vicine (criterio VHF)	Viktiga närliggande städer (VHF-kriterium)
+Raggio (VHF)	Radie (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	De viktigaste städerna inom detta avstånd från stationen; huvudstäder först
+Quali città	Vilka städer
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: en huvudstad för varje land i världen. VHF: de viktigaste städerna runt stationen
+Quante come pillole	Hur många som knappar
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	De viktigaste blir knappar, resten hamnar i listan «Andra städer…»

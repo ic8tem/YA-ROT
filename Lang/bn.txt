@@ -722,3 +722,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	শুধু এই ব্যান্ডগুলোতে
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	রেডিও চিহ্নিত ব্যান্ডে থাকলেই অ্যান্টেনা FT8 প্রোগ্রাম অনুসরণ করে; কিছু চিহ্নিত না = সব ব্যান্ড। অন্য ব্যান্ডে প্রোগ্রাম শুধু মানচিত্র হালনাগাদ করে
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	«FT8 অনুসরণ» ও «ম্যানুয়াল»-এর মধ্যে দ্রুত বদল: পট্টির FT8 বোতাম, মানচিত্র উইন্ডোর বাক্স বা কী F।
+Capitali del mondo (HF)	বিশ্বের রাজধানী (HF)
+Città entro {0} km (VHF)	{0} কিমির মধ্যে শহর (VHF)
+Capitale	রাজধানী
+Altre città…	অন্যান্য শহর…
+città: {0}	শহর: {0}
+Città vicine entro {0} km (VHF)	{0} কিমির মধ্যে কাছের শহর (VHF)
+Una capitale per ogni nazione	প্রতিটি দেশের একটি রাজধানী
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	স্টেশনের চারপাশের সবচেয়ে গুরুত্বপূর্ণ শহর; ব্যাসার্ধ (1000…2500 কিমি) সেটিংস › জোন-এ বেছে নিন
+Solo la mia nazione	শুধু আমার দেশ
+Le città più popolose della propria nazione	নিজের দেশের সবচেয়ে জনবহুল শহর
+Quali città vuoi vedere?	কোন শহরগুলো দেখতে চান?
+Mostra le città come pillole	শহরগুলো বোতাম হিসেবে দেখান
+Capitali del mondo (criterio HF)	বিশ্বের রাজধানী (HF মানদণ্ড)
+Città importanti vicine (criterio VHF)	গুরুত্বপূর্ণ কাছের শহর (VHF মানদণ্ড)
+Raggio (VHF)	ব্যাসার্ধ (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	স্টেশন থেকে এই দূরত্বের মধ্যে সবচেয়ে গুরুত্বপূর্ণ শহর; আগে রাজধানী
+Quali città	কোন শহর
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: বিশ্বের প্রতিটি দেশের একটি রাজধানী। VHF: স্টেশনের চারপাশের সবচেয়ে গুরুত্বপূর্ণ শহর
+Quante come pillole	কতগুলো বোতাম হিসেবে
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	সবচেয়ে গুরুত্বপূর্ণগুলো বোতাম হয়, বাকিগুলো «অন্যান্য শহর…» তালিকায় যায়

@@ -723,3 +723,23 @@ Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV,
 Solo su queste bande	Seulement sur ces bandes
 L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	L'antenne suit les programmes FT8 seulement quand la radio est sur une bande cochée ; rien de coché = toutes les bandes. Sur les autres bandes les programmes ne mettent à jour que la carte
 Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Pour passer vite de «suit FT8» à «manuel» : bouton FT8 du bandeau, case dans la fenêtre de la carte ou touche F.
+Capitali del mondo (HF)	Capitales du monde (HF)
+Città entro {0} km (VHF)	Villes à moins de {0} km (VHF)
+Capitale	Capitale
+Altre città…	Autres villes…
+città: {0}	villes : {0}
+Città vicine entro {0} km (VHF)	Villes proches à moins de {0} km (VHF)
+Una capitale per ogni nazione	Une capitale par pays
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Les villes les plus importantes autour de la station ; le rayon (1000…2500 km) se choisit dans Réglages › Zones
+Solo la mia nazione	Mon pays seulement
+Le città più popolose della propria nazione	Les villes les plus peuplées de ton pays
+Quali città vuoi vedere?	Quelles villes veux-tu voir ?
+Mostra le città come pillole	Afficher les villes en pastilles
+Capitali del mondo (criterio HF)	Capitales du monde (critère HF)
+Città importanti vicine (criterio VHF)	Villes importantes proches (critère VHF)
+Raggio (VHF)	Rayon (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Les villes les plus importantes à cette distance de la station ; les capitales d'abord
+Quali città	Quelles villes
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF : une capitale pour chaque pays du monde. VHF : les villes les plus importantes autour de la station
+Quante come pillole	Combien en pastilles
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Les plus importantes deviennent des pastilles, les autres vont dans la liste «Autres villes…»

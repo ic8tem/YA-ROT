@@ -28,6 +28,23 @@ namespace YaRot
                 Console.WriteLine(f.Summary());
                 return true;
             }
+            int ci = Array.IndexOf(args, "--prova-citta");
+            if (ci >= 0 && ci + 1 < args.Length)
+            {
+                // prova della CI (1.0.5): capitali (HF) e città entro 1000…2500 km (VHF) da un file Natural Earth
+                Cities.All = Cities.Parse(File.ReadAllBytes(args[ci + 1]));
+                var st = new AppSettings { CitiesShow = true, CitiesCount = 12 };
+                Locator.TryParse(ci + 2 < args.Length ? args[ci + 2] : "JN70CN", out var me);
+                Console.WriteLine($"località {Cities.All.Count}, capitali segnate {Cities.All.Count(c => c.Capital)}, nazioni {Cities.Countries().Count}, capitali scelte {Cities.Capitals().Count}");
+                foreach (var m in new[] { "nazione", "hf", "vhf" })
+                    foreach (int km in m == "vhf" ? Cities.KmChoices : new[] { 0 })
+                    {
+                        st.CitiesMode = m; if (km > 0) st.CitiesKm = km;
+                        Console.WriteLine($"{Cities.Title(st, me)}: {Cities.Pool(st, me).Count} in tutto; pillole: " +
+                            string.Join(", ", Cities.ForStation(st, me).Select(c => $"{c.Name} {Geo.Azimuth(me, c.Pos):0}° {Geo.DistKm(me, c.Pos):0} km")));
+                    }
+                return true;
+            }
             if (Has(args, "--prova-avvio-auto"))
             {
                 // prova della CI: scrive la voce di avvio automatico, la mostra e la toglie

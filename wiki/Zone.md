@@ -29,6 +29,14 @@ Agli altri continenti si propongono come DX: UA3A, DL, I0, G, K2, K6, PY2, LU·A
 
 Sei pulsanti a scelta, sempre in cima (mappa e strisce). Un pulsante vuoto («1 +») si riempie con un clic: memorizza il punto scelto sulla mappa o nella ricerca, altrimenti l'azimut attuale dell'antenna. Pieno, un clic punta. Tasto destro: «Salva qui il punto attuale» o «Svuota il pulsante». Da tastiera Ctrl+1…6.
 
-## Città della mia nazione
+## Città
 
-Le città più popolose della propria nazione diventano pillole (in fondo al riquadro delle zone; nelle strisce con il pulsante «Città»). L'elenco viene da Natural Earth e si scarica una volta in Dati/; la nazione si ricava dal locatore o si sceglie in Impostazioni › Zone, dove si decide anche quante città mostrare. Le città a meno di 25 km dalla stazione non compaiono.
+Le città diventano pillole di puntamento (in fondo al riquadro delle zone; nelle strisce con il pulsante «Città»). L'elenco viene da Natural Earth (tutte le nazioni del mondo, con posizione e popolazione) e si scarica una volta in Dati/. Al primo uso YA-ROT chiede quali città mostrare; si cambia poi in Impostazioni › Zone › Città (con «Mostra le avanzate»):
+
+| Criterio | Cosa mostra |
+|---|---|
+| **Capitali del mondo (HF)** | una capitale per ogni nazione |
+| **Città importanti vicine (VHF)** | le città entro 1000, 1500, 2000 o 2500 km dalla stazione: prima le capitali, poi le più popolose |
+| **Solo la mia nazione** | le città più popolose della propria nazione (dal locatore o scelta a mano) |
+
+Le più importanti (quante, si decide nelle impostazioni, fino a 100) diventano pillole, in ordine di azimut con i criteri HF e VHF, così si leggono come un giro d'orizzonte; tutte le altre sono nella tendina «Altre città…» con azimut e distanza. Il suggerimento di ogni pillola dice nazione, azimut e distanza. Le città a meno di 25 km dalla stazione non compaiono.
