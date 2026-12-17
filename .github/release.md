@@ -2,6 +2,8 @@
 
 **Novità della 1.0.5**:
 - **città di tutto il mondo**: capitali di ogni nazione (**criterio HF**) oppure le città importanti entro **1000, 1500, 2000 o 2500 km** dalla stazione (**criterio VHF**), oppure come prima solo quelle della propria nazione. Al primo uso YA-ROT chiede quale criterio usare; si cambia in Impostazioni › Zone › Città. Le più importanti diventano pillole (in ordine di azimut), le altre sono nella tendina «Altre città…»;
+- con le capitali il pulsante porta **prefisso e città** («JA Tokyo»); le città in un **settore vietato** o dove il **terreno chiude l'orizzonte** sono in grigio: il clic avvisa e non gira;
+- **la mano vince per 60 s**: dopo un comando dato a mano (mappa, frecce, pulsanti), i comandi di WSJT-X, JTDX, MSHV, NBMODES, N1MM e degli altri programmi vengono ignorati per un minuto (lo STOP passa sempre);
 - **arco dell'overlap a scelta**: l'arco arancio su mappa e quadranti si può nascondere (Impostazioni, riquadro dei settori vietati); il trattino rosso del fine corsa resta.
 
 **Novità della 1.0.4** (suggerimenti degli utenti):

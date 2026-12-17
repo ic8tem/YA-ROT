@@ -610,8 +610,10 @@ namespace YaRot
                 foreach (var c in Cities.ForStation(S, meC))
                 {
                     var cc = c;
-                    var b = U.AimPill(c.Name, () => GoCity(cc), false, null, Cities.Tip(c, meC));
+                    string why = CityBlocked(c, meC);
+                    var b = U.AimPill(Cities.Label(S, c), () => GoCity(cc), false, null, Cities.Tip(c, meC) + (why != "" ? " · ⚠ " + why : ""));
                     b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
+                    if (why != "") b.Opacity = 0.4;
                     cityWrap.Children.Add(b);
                 }
                 var more = Cities.Others(S, meC);
@@ -714,7 +716,7 @@ namespace YaRot
                 srv.Command += c => Dispatcher.UIThread.Post(() =>
                 {
                     if (c.Stop) { Rot.Stop(); return; }
-                    if (c.Az.HasValue) { int keep = S.RotorTarget; S.RotorTarget = idx; try { GoTarget(Geo.Norm360(c.Az.Value), c.El, "rotctld " + p); } finally { S.RotorTarget = keep; } }
+                    if (c.Az.HasValue) { int keep = S.RotorTarget; S.RotorTarget = idx; try { Auto(() => GoTarget(Geo.Norm360(c.Az.Value), c.El, "rotctld " + p)); } finally { S.RotorTarget = keep; } }
                 });
                 srv.Log += t => Dispatcher.UIThread.Post(() => Log(t, false));
                 srv.Start(p, S.Udp.RotctldLan);
@@ -736,10 +738,22 @@ namespace YaRot
             return U.Row(U.Lbl("Comanda", 12), cb);
         }
 
+        /// <summary>1.0.5: perché non si punta una città (settore vietato o orizzonte chiuso dal terreno); "" = si può.</summary>
+        public string CityBlocked(City c, LatLon me)
+        {
+            double az = Geo.Azimuth(me, c.Pos);
+            if (Rot.BlockedGeo(az)) return L.T("in un settore vietato");
+            if (S.ModHorizon && Hz.Valid && Hz.At(az) >= S.HorizonClosedDeg)
+                return L.F("orizzonte {0}° a {1}° (ostacolo a {2} km)", U.F(Hz.At(az), "0.0"), U.F(az, "0"), U.F(Hz.DistAt(az), "0"));
+            return "";
+        }
+
         public void GoCity(City c)
         {
             if (!Locator.TryParse(S.Locator, out var me)) return;
             double az = Geo.Azimuth(me, c.Pos), km = Geo.DistKm(me, c.Pos);
+            // città in grigio: il clic avvisa e non punta
+            if (CityBlocked(c, me) is { Length: > 0 } why) { Alert(L.F("Non punto {0}: {1}", c.Name, why)); return; }
             if (lblSearch != null) SetPoint(c.Pos, az, km, "", c.Name);
             AskNext = true; GoStation(az, km, c.Name);
         }
@@ -1079,7 +1093,7 @@ namespace YaRot
             {
                 _autoParked = true;
                 if (!az.HasValue || Math.Abs(Geo.Norm360(az.Value - S.Rotor.ParkAz + 180) - 180) > 2)
-                    if (GoHeading(S.Rotor.ParkAz, null, L.F("parcheggio dopo {0} minuti di fermo", S.AutoParkMin))) _lastMove = now;
+                    if (Auto(() => GoHeading(S.Rotor.ParkAz, null, L.F("parcheggio dopo {0} minuti di fermo", S.AutoParkMin)))) _lastMove = now;
             }
             // posizione verso N1MM Logger+ (formato del server di rotori di N1MM, porta 13010 di serie)
             if (S.N1mmSend && az.HasValue && (now - _lastN1mm).TotalSeconds >= 1)
@@ -1334,7 +1348,7 @@ namespace YaRot
                     {
                         var (az, sec) = r.Steps[i];
                         RouteStatus(L.F("{0}: tappa {1}/{2} → {3}°", r.Name, i + 1, r.Steps.Count, U.F(az, "0")));
-                        if (!GoTarget(az, null, L.F("percorso {0} {1}/{2}", r.Name, i + 1, r.Steps.Count))) { StopRoute(); return; }
+                        if (!Auto(() => GoTarget(az, null, L.F("percorso {0} {1}/{2}", r.Name, i + 1, r.Steps.Count)))) { StopRoute(); return; }
                         // si aspetta l'arrivo (al massimo il tempo di sicurezza), poi la sosta
                         var t0 = DateTime.UtcNow;
                         while (!cts.IsCancellationRequested && Rot.GeoAz.HasValue && Math.Abs(((Rot.GeoAz.Value - az + 540) % 360) - 180) > 3
@@ -1437,8 +1451,27 @@ namespace YaRot
 
         static readonly AsyncLocal<bool> _fromProgram = new AsyncLocal<bool>();
 
+        // 1.0.5 (IC8TEM 17/12/2026): dopo un comando a mano i programmi (WSJT-X, MSHV, N1MM…) aspettano 60 s
+        public const int HandHoldSec = 60;
+        DateTime _manualAt = DateTime.MinValue;
+        bool _auto;   // comandi automatici (inseguimento, percorsi, parcheggio, rotctld): né a mano né da programma
+
+        bool Auto(Func<bool> f) { bool keep = _auto; _auto = true; try { return f(); } finally { _auto = keep; } }
+
+        /// <summary>true = comando di un programma da ignorare perché da meno di 60 s l'antenna è stata girata a mano.</summary>
+        bool HeldByHand(string why)
+        {
+            if (!_fromProgram.Value) return false;
+            double s = (DateTime.UtcNow - _manualAt).TotalSeconds;
+            if (s >= HandHoldSec) return false;
+            string w = L.F("{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)", why, U.F(s, "0"), U.F(HandHoldSec - s, "0"));
+            Log(w, false); lblRemote.Text += " · ✋ " + w;
+            return true;
+        }
+
         public bool GoTarget(double target, double? el, string why)
         {
+            if (HeldByHand(why)) return true;
             // 1.0.2 (IC8TEM 15/12/2026): dai programmi FT8 arrivano correzioni di 1…3° a un secondo di distanza; sotto 3° dalla
             // direzione già comandata si ignorano, così il rotore non fa stop-e-riparti
             if (_fromProgram.Value && Rot.Connected && CommandedAntennaAz is double prev && Math.Abs(((target - prev) % 360 + 540) % 360 - 180) < 3)
@@ -1490,6 +1523,8 @@ namespace YaRot
 
         public bool GoHeading(double az, double? el, string why)
         {
+            if (HeldByHand(why)) return true;
+            if (!_fromProgram.Value && !_auto) _manualAt = DateTime.UtcNow;
             az = Geo.Norm360(az);
             bool ask = AskNext; AskNext = false;
             bool connected = Rot.Target > 0 && Rot.Target <= Rot.Followers.Count ? Rot.Followers[Rot.Target - 1].Connected : Rot.Connected;
@@ -1712,7 +1747,7 @@ namespace YaRot
                     if (dAz >= S.Rotor.TrackStepAz || dEl >= S.Rotor.TrackStepEl)
                     {
                         _lastTrackCmd = now;
-                        GoTarget(pos.Az, Math.Max(0, pos.El), "inseguo " + name);
+                        Auto(() => GoTarget(pos.Az, Math.Max(0, pos.El), "inseguo " + name));
                     }
                 }
             }

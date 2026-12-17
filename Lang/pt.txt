@@ -744,3 +744,6 @@ Quante come pillole	Quantas como botões
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	As mais importantes tornam-se botões, as outras vão para a lista «Outras cidades…»
 Mostra l'arco arancio dell'overlap (mappa e quadranti)	Mostrar o arco laranja da sobreposição (mapa e mostradores)
 Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	O setor a que o rotor pode chegar por dois caminhos, a partir do fim de curso (traço vermelho). O traço do fim de curso fica sempre
+in un settore vietato	num setor proibido
+Non punto {0}: {1}	Não aponto para {0}: {1}
+{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignorado, comando manual há {1} s (os programas retomam em {2} s)

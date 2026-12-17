@@ -48,3 +48,7 @@ Un rotctld per ogni rotore (4533, 4534, 4535, 4536), UDP compatibile PstRotator 
 
 ## Copia da PstRotator
 **Impostazioni › Stazione › Copia da PstRotator…** cerca `PstRotatorAz.ini` (cartella del programma, VirtualStore, AppData; su Linux anche Wine) e mostra cosa ha trovato: locatore, i 12 pulsanti preset (diventano memorie ★), la scheda relè KMTronic con indirizzo e nomi. Si copia solo quello che spunti.
+
+## La mano vince per 60 s
+
+Dopo un comando dato a mano (clic sulla mappa, frecce, pulsanti, memorie, città) i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM, Win-Test, AirScout…) vengono ignorati per 60 s; il registro scrive quanti secondi mancano. Lo STOP da un programma passa sempre. Inseguimenti, percorsi a tappe, parcheggio automatico e rotctld non contano come comandi a mano.

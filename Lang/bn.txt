@@ -744,3 +744,6 @@ Quante come pillole	কতগুলো বোতাম হিসেবে
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	সবচেয়ে গুরুত্বপূর্ণগুলো বোতাম হয়, বাকিগুলো «অন্যান্য শহর…» তালিকায় যায়
 Mostra l'arco arancio dell'overlap (mappa e quadranti)	ওভারল্যাপের কমলা চাপ দেখান (মানচিত্র ও ডায়াল)
 Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	যে সেক্টরে রোটেটর দুই পথে পৌঁছাতে পারে, শেষ সীমা (লাল দাগ) থেকে শুরু করে। শেষ সীমার দাগ সবসময় দেখা যায়
+in un settore vietato	নিষিদ্ধ সেক্টরে
+Non punto {0}: {1}	{0}-এর দিকে ঘোরাচ্ছি না: {1}
+{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: উপেক্ষিত, {1} সে. আগে হাতে নির্দেশ (প্রোগ্রাম {2} সে. পরে আবার)

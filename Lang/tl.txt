@@ -744,3 +744,6 @@ Quante come pillole	Ilan bilang buton
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Nagiging buton ang pinakamahalaga, ang iba ay napupunta sa listahang «Iba pang lungsod…»
 Mostra l'arco arancio dell'overlap (mappa e quadranti)	Ipakita ang kahel na arko ng overlap (mapa at dial)
 Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	Ang sektor na maaabot ng rotator sa dalawang daan, mula sa dulong hinto (pulang guhit) pataas. Laging nakikita ang guhit ng dulong hinto
+in un settore vietato	nasa ipinagbabawal na sektor
+Non punto {0}: {1}	Hindi itututok sa {0}: {1}
+{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: binalewala, manwal na utos {1} s ang nakaraan (babalik ang mga programa sa {2} s)

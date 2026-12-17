@@ -744,3 +744,6 @@ Quante come pillole	ボタンの数
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	主要な都市はボタンに、残りは「その他の都市…」リストに入ります
 Mostra l'arco arancio dell'overlap (mappa e quadranti)	オーバーラップのオレンジ色の弧を表示 (マップとダイヤル)
 Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	ローテーターが2通りの経路で届く範囲で、エンドストップ (赤い線) から先です。エンドストップの線は常に表示されます
+in un settore vietato	禁止範囲内
+Non punto {0}: {1}	{0} には向けません：{1}
+{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}：無視しました。{1} 秒前に手動操作 (プログラムは {2} 秒後に再開)

@@ -744,3 +744,6 @@ Quante come pillole	按钮数量
 Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	最重要的显示为按钮，其余放入“其他城市…”列表
 Mostra l'arco arancio dell'overlap (mappa e quadranti)	显示橙色重叠弧（地图和刻度盘）
 Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	旋转器可经两条路径到达的扇区，从限位点（红色刻线）开始。限位刻线始终显示
+in un settore vietato	位于禁止扇区
+Non punto {0}: {1}	不指向 {0}：{1}
+{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}：已忽略，{1} 秒前有手动命令（程序 {2} 秒后恢复）

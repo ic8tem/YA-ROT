@@ -10,7 +10,7 @@ namespace YaRot
 {
     public sealed class City
     {
-        public string Name = "", Country = "";
+        public string Name = "", Country = "", Iso = "";
         public double Lat, Lon, Pop;
         public bool Capital;          // 1.0.5: capitale della nazione (adm0cap di Natural Earth)
         public LatLon Pos => new LatLon(Lat, Lon);
@@ -94,6 +94,7 @@ namespace YaRot
                     && g.TryGetProperty("coordinates", out var co) && co.ValueKind == JsonValueKind.Array && co.GetArrayLength() >= 2)
                 { c.Lon = co[0].GetDouble(); c.Lat = co[1].GetDouble(); }
                 if (double.IsNaN(c.Pop)) c.Pop = 0;
+                c.Iso = Str(p, "iso_a2").Trim().ToUpperInvariant();
                 double cap = Num(p, "adm0cap");
                 c.Capital = (!double.IsNaN(cap) && cap >= 1) || Str(p, "featurecla").StartsWith("Admin-0 capital", StringComparison.OrdinalIgnoreCase);
                 if (c.Name == "" || c.Country == "" || double.IsNaN(c.Lat) || double.IsNaN(c.Lon)) continue;
@@ -172,8 +173,22 @@ namespace YaRot
 
         /// <summary>Le altre città del criterio, per la tendina «Altre città…» (in ordine alfabetico).</summary>
         public static List<CityPick> Others(AppSettings s, LatLon me) =>
-            Pool(s, me).Skip(Count(s)).Select(c => new CityPick(c, me))
+            Pool(s, me).Skip(Count(s)).Select(c => new CityPick(c, me, Label(s, c)))
                 .OrderBy(x => x.Text, StringComparer.CurrentCulture).ToList();
+
+        /// <summary>1.0.5: prefisso radioamatoriale principale dal codice ISO della nazione (Natural Earth iso_a2).</summary>
+        static readonly Dictionary<string, string> IsoPrefix = new Dictionary<string, string> { ["AD"] = "C3", ["AE"] = "A6", ["AF"] = "YA", ["AG"] = "V2", ["AI"] = "VP2E", ["AL"] = "ZA", ["AM"] = "EK", ["AO"] = "D2", ["AR"] = "LU", ["AS"] = "KH8", ["AT"] = "OE", ["AU"] = "VK", ["AW"] = "P4", ["AX"] = "OH0", ["AZ"] = "4J", ["BA"] = "E7", ["BB"] = "8P", ["BD"] = "S2", ["BE"] = "ON", ["BF"] = "XT", ["BG"] = "LZ", ["BH"] = "A9", ["BI"] = "9U", ["BJ"] = "TY", ["BL"] = "FJ", ["BM"] = "VP9", ["BN"] = "V8", ["BO"] = "CP", ["BQ"] = "PJ4", ["BR"] = "PY", ["BS"] = "C6", ["BT"] = "A5", ["BW"] = "A2", ["BY"] = "EW", ["BZ"] = "V3", ["CA"] = "VE", ["CD"] = "9Q", ["CF"] = "TL", ["CG"] = "TN", ["CH"] = "HB", ["CI"] = "TU", ["CK"] = "E5", ["CL"] = "CE", ["CM"] = "TJ", ["CN"] = "BY", ["CO"] = "HK", ["CR"] = "TI", ["CU"] = "CO", ["CV"] = "D4", ["CW"] = "PJ2", ["CY"] = "5B", ["CZ"] = "OK", ["DE"] = "DL", ["DJ"] = "J2", ["DK"] = "OZ", ["DM"] = "J7", ["DO"] = "HI", ["DZ"] = "7X", ["EC"] = "HC", ["EE"] = "ES", ["EG"] = "SU", ["EH"] = "S0", ["ER"] = "E3", ["ES"] = "EA", ["ET"] = "ET", ["FI"] = "OH", ["FJ"] = "3D2", ["FK"] = "VP8", ["FM"] = "V6", ["FO"] = "OY", ["FR"] = "F", ["GA"] = "TR", ["GB"] = "G", ["GD"] = "J3", ["GE"] = "4L", ["GF"] = "FY", ["GG"] = "GU", ["GH"] = "9G", ["GI"] = "ZB2", ["GL"] = "OX", ["GM"] = "C5", ["GN"] = "3X", ["GP"] = "FG", ["GQ"] = "3C", ["GR"] = "SV", ["GT"] = "TG", ["GU"] = "KH2", ["GW"] = "J5", ["GY"] = "8R", ["HK"] = "VR2", ["HN"] = "HR", ["HR"] = "9A", ["HT"] = "HH", ["HU"] = "HA", ["ID"] = "YB", ["IE"] = "EI", ["IL"] = "4X", ["IM"] = "GD", ["IN"] = "VU", ["IQ"] = "YI", ["IR"] = "EP", ["IS"] = "TF", ["IT"] = "I", ["JE"] = "GJ", ["JM"] = "6Y", ["JO"] = "JY", ["JP"] = "JA", ["KE"] = "5Z", ["KG"] = "EX", ["KH"] = "XU", ["KI"] = "T3", ["KM"] = "D6", ["KN"] = "V4", ["KP"] = "P5", ["KR"] = "HL", ["KW"] = "9K", ["KY"] = "ZF", ["KZ"] = "UN", ["LA"] = "XW", ["LB"] = "OD", ["LC"] = "J6", ["LI"] = "HB0", ["LK"] = "4S", ["LR"] = "EL", ["LS"] = "7P", ["LT"] = "LY", ["LU"] = "LX", ["LV"] = "YL", ["LY"] = "5A", ["MA"] = "CN", ["MC"] = "3A", ["MD"] = "ER", ["ME"] = "4O", ["MF"] = "FS", ["MG"] = "5R", ["MH"] = "V7", ["MK"] = "Z3", ["ML"] = "TZ", ["MM"] = "XZ", ["MN"] = "JT", ["MO"] = "XX9", ["MP"] = "KH0", ["MQ"] = "FM", ["MR"] = "5T", ["MS"] = "VP2M", ["MT"] = "9H", ["MU"] = "3B8", ["MV"] = "8Q", ["MW"] = "7Q", ["MX"] = "XE", ["MY"] = "9M", ["MZ"] = "C9", ["NA"] = "V5", ["NC"] = "FK", ["NE"] = "5U", ["NF"] = "VK9N", ["NG"] = "5N", ["NI"] = "YN", ["NL"] = "PA", ["NO"] = "LA", ["NP"] = "9N", ["NR"] = "C2", ["NU"] = "E6", ["NZ"] = "ZL", ["OM"] = "A4", ["PA"] = "HP", ["PE"] = "OA", ["PF"] = "FO", ["PG"] = "P2", ["PH"] = "DU", ["PK"] = "AP", ["PL"] = "SP", ["PM"] = "FP", ["PN"] = "VP6", ["PR"] = "KP4", ["PS"] = "E4", ["PT"] = "CT", ["PW"] = "T8", ["PY"] = "ZP", ["QA"] = "A7", ["RE"] = "FR", ["RO"] = "YO", ["RS"] = "YU", ["RU"] = "UA", ["RW"] = "9X", ["SA"] = "HZ", ["SB"] = "H4", ["SC"] = "S7", ["SD"] = "ST", ["SE"] = "SM", ["SG"] = "9V", ["SH"] = "ZD7", ["SI"] = "S5", ["SJ"] = "JW", ["SK"] = "OM", ["SL"] = "9L", ["SM"] = "T7", ["SN"] = "6W", ["SO"] = "6O", ["SR"] = "PZ", ["SS"] = "Z8", ["ST"] = "S9", ["SV"] = "YS", ["SX"] = "PJ7", ["SY"] = "YK", ["SZ"] = "3DA", ["TC"] = "VP5", ["TD"] = "TT", ["TG"] = "5V", ["TH"] = "HS", ["TJ"] = "EY", ["TL"] = "4W", ["TM"] = "EZ", ["TN"] = "3V", ["TO"] = "A3", ["TR"] = "TA", ["TT"] = "9Y", ["TV"] = "T2", ["TW"] = "BV", ["TZ"] = "5H", ["UA"] = "UR", ["UG"] = "5X", ["US"] = "K", ["UY"] = "CX", ["UZ"] = "UK", ["VA"] = "HV", ["VC"] = "J8", ["VE"] = "YV", ["VG"] = "VP2V", ["VI"] = "KP2", ["VN"] = "XV", ["VU"] = "YJ", ["WF"] = "FW", ["WS"] = "5W", ["XK"] = "Z6", ["YE"] = "7O", ["YT"] = "FH", ["ZA"] = "ZS", ["ZM"] = "9J", ["ZW"] = "Z2" };
+
+        /// <summary>Prefisso della nazione della città: dal codice ISO, altrimenti dalla zona di puntamento più vicina (entro 150 km).</summary>
+        public static string Prefix(City c)
+        {
+            if (IsoPrefix.TryGetValue(c.Iso, out var p)) return p;
+            var z = Zones.All.Select(x => (x, km: Geo.DistKm(x.Pos, c.Pos))).OrderBy(x => x.km).FirstOrDefault();
+            return z.x != null && z.km <= 150 ? z.x.Prefix : "";
+        }
+
+        /// <summary>Etichetta del pulsante: con il criterio HF prefisso + città («JA Tokyo»), altrimenti la città.</summary>
+        public static string Label(AppSettings s, City c) => Mode(s) == "hf" && Prefix(c) is { Length: > 0 } p ? p + " " + c.Name : c.Name;
 
         /// <summary>Descrizione per i suggerimenti: nazione (se diversa dal nome), azimut e distanza.</summary>
         public static string Tip(City c, LatLon me) =>
@@ -184,7 +199,7 @@ namespace YaRot
     public sealed class CityPick
     {
         public City City; public string Text;
-        public CityPick(City c, LatLon me) { City = c; Text = $"{c.Name} ({c.Country}) {Geo.Azimuth(me, c.Pos):0}° · {Geo.DistKm(me, c.Pos):0} km"; }
+        public CityPick(City c, LatLon me, string label) { City = c; Text = $"{label} ({c.Country}) {Geo.Azimuth(me, c.Pos):0}° · {Geo.DistKm(me, c.Pos):0} km"; }
         public override string ToString() => Text;
     }
 }

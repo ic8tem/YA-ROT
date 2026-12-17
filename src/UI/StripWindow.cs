@@ -345,7 +345,10 @@ namespace YaRot
                 foreach (var c in Cities.ForStation(S, me))
                 {
                     var cc = c;
-                    wp.Children.Add(Small($"{c.Name} {Geo.Azimuth(me, c.Pos):0}°", () => M.GoCity(cc), false, c.Name + " · " + Cities.Tip(c, me)));
+                    string why = M.CityBlocked(c, me);
+                    var cb = Small($"{Cities.Label(S, c)} {Geo.Azimuth(me, c.Pos):0}°", () => M.GoCity(cc), false, c.Name + " · " + Cities.Tip(c, me) + (why != "" ? " · ⚠ " + why : ""));
+                    if (why != "") cb.Opacity = 0.4;
+                    wp.Children.Add(cb);
                 }
                 if (wp.Children.Count == 0) wp.Children.Add(U.Lbl(Cities.Status != "" ? Cities.Status : "Nessuna città: attivale in Impostazioni › Zone", 11, false, Pal.Muted));
             }
