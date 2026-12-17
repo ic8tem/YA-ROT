@@ -51,4 +51,4 @@ Un rotctld per ogni rotore (4533, 4534, 4535, 4536), UDP compatibile PstRotator 
 
 ## La mano vince per 60 s
 
-Dopo un comando dato a mano (clic sulla mappa, frecce, pulsanti, memorie, città) i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM, Win-Test, AirScout…) vengono ignorati per 60 s; il registro scrive quanti secondi mancano. Lo STOP da un programma passa sempre. Inseguimenti, percorsi a tappe, parcheggio automatico e rotctld non contano come comandi a mano.
+Dopo un comando dato a mano (clic sulla mappa, frecce, pulsanti, memorie, città) i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM, Win-Test, AirScout…) vengono ignorati per 60 s; il registro scrive quanti secondi mancano. Lo STOP da un programma passa sempre. Inseguimenti, percorsi a tappe, parcheggio automatico e rotctld non contano come comandi a mano. Durante il minuto il pulsante FT8 della striscia mostra i secondi che mancano. Finito il minuto, se nel frattempo un programma aveva chiesto una stazione, YA-ROT non gira da solo ma la propone: «Vai su …?» nel riquadro «Da altri programmi» e «FT8 ↻» sulla striscia (tasto destro: no). Un nuovo comando a mano scarta la proposta.

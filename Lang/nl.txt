@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	in een verboden sector
 Non punto {0}: {1}	Ik richt niet op {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: genegeerd, handmatige opdracht {1} s geleden (programma's weer over {2} s)
+Vai su {0}?	Naar {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	De laatste opdracht van een programma terwijl je met de hand draaide
+comando in attesa confermato: {0}	wachtende opdracht bevestigd: {0}
+Tasto destro: no	Rechtsklik: nee
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Verbinding met de rotor terug: hij draaide naar {0}°. Ik hervat de opdracht niet: de antenne blijft waar hij is ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	De rotor draait naar {0}°. Stoppen of laten afmaken?
+Il rotore sta girando. Lo fermo o lo lascio finire?	De rotor draait. Stoppen of laten afmaken?
+Ferma e chiudi	Stoppen en sluiten
+Lascia finire e chiudi	Laten afmaken en sluiten
+STOP alla chiusura	STOP bij afsluiten
+chiusura: il controllore finisce il giro da solo	afsluiten: de besturing maakt de draai zelf af

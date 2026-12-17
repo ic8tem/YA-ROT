@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	i en forbudt sektor
 Non punto {0}: {1}	Retter ikke mod {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignoreret, manuel kommando for {1} s siden (programmerne fortsætter om {2} s)
+Vai su {0}?	Gå til {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Den seneste kommando fra et program, mens du drejede i hånden
+comando in attesa confermato: {0}	ventende kommando bekræftet: {0}
+Tasto destro: no	Højreklik: nej
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Forbindelsen til rotoren tilbage: den drejede mod {0}°. Jeg genoptager ikke kommandoen: antennen bliver, hvor den er ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotoren drejer mod {0}°. Stoppe eller lade den gøre færdig?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotoren drejer. Stoppe eller lade den gøre færdig?
+Ferma e chiudi	Stop og luk
+Lascia finire e chiudi	Lad den gøre færdig og luk
+STOP alla chiusura	STOP ved lukning
+chiusura: il controllore finisce il giro da solo	lukning: styreboksen gør drejningen færdig selv

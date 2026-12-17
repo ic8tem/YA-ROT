@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	في قطاع محظور
 Non punto {0}: {1}	لن أوجّه إلى {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: تم التجاهل، أمر يدوي قبل {1} ث (تستأنف البرامج بعد {2} ث)
+Vai su {0}?	التوجيه إلى {0}؟
+L'ultimo comando arrivato da un programma mentre giravi a mano	آخر أمر من برنامج بينما كنت تدير يدويًا
+comando in attesa confermato: {0}	تأكيد الأمر المنتظر: {0}
+Tasto destro: no	النقر الأيمن: لا
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	عاد الاتصال بالدوّار: كان يدور نحو {0}°. لن أستأنف الأمر: يبقى الهوائي مكانه ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	الدوّار يدور نحو {0}°. أوقفه أم أدعه يُكمل؟
+Il rotore sta girando. Lo fermo o lo lascio finire?	الدوّار يدور. أوقفه أم أدعه يُكمل؟
+Ferma e chiudi	إيقاف وإغلاق
+Lascia finire e chiudi	دعه يُكمل وأغلق
+STOP alla chiusura	STOP عند الإغلاق
+chiusura: il controllore finisce il giro da solo	الإغلاق: يُكمل المتحكم الدوران وحده

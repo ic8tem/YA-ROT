@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	într-un sector interzis
 Non punto {0}: {1}	Nu întorc spre {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignorat, comandă manuală acum {1} s (programele reiau peste {2} s)
+Vai su {0}?	Merg pe {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Ultima comandă a unui program cât timp roteai manual
+comando in attesa confermato: {0}	comandă în așteptare confirmată: {0}
+Tasto destro: no	Clic dreapta: nu
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Legătura cu rotorul a revenit: se rotea spre {0}°. Nu reiau comanda: antena rămâne unde este ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotorul se rotește spre {0}°. Îl opresc sau îl las să termine?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotorul se rotește. Îl opresc sau îl las să termine?
+Ferma e chiudi	Oprește și închide
+Lascia finire e chiudi	Lasă să termine și închide
+STOP alla chiusura	STOP la închidere
+chiusura: il controllore finisce il giro da solo	închidere: controlerul termină rotația singur

@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	keelatud sektoris
 Non punto {0}: {1}	Ei suuna {0} poole: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: eiratud, käsitsi käsk {1} s tagasi (programmid jätkavad {2} s pärast)
+Vai su {0}?	Pöörata {0} poole?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Programmi viimane käsk ajal, mil pöörasid käsitsi
+comando in attesa confermato: {0}	ootel käsk kinnitatud: {0}
+Tasto destro: no	Paremklõps: ei
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Ühendus rootoriga taastus: see pöördus {0}° poole. Ma ei jätka käsku: antenn jääb paigale ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rootor pöörab {0}° poole. Peatan või lasen lõpetada?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rootor pöörab. Peatan või lasen lõpetada?
+Ferma e chiudi	Peata ja sulge
+Lascia finire e chiudi	Lase lõpetada ja sulge
+STOP alla chiusura	STOP sulgemisel
+chiusura: il controllore finisce il giro da solo	sulgemine: kontroller lõpetab pöörde ise

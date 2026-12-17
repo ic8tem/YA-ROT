@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	בגזרה אסורה
 Non punto {0}: {1}	לא מכוון אל {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: התעלמות, פקודה ידנית לפני {1} ש' (התוכנות ממשיכות בעוד {2} ש')
+Vai su {0}?	לכוון אל {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	הפקודה האחרונה מתוכנה בזמן שסובבת ידנית
+comando in attesa confermato: {0}	פקודה ממתינה אושרה: {0}
+Tasto destro: no	לחיצה ימנית: לא
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	החיבור לרוטור חזר: הוא הסתובב אל {0}°. איני ממשיך את הפקודה: האנטנה נשארת במקומה ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	הרוטור מסתובב אל {0}°. לעצור או לתת לו לסיים?
+Il rotore sta girando. Lo fermo o lo lascio finire?	הרוטור מסתובב. לעצור או לתת לו לסיים?
+Ferma e chiudi	עצור וסגור
+Lascia finire e chiudi	תן לסיים וסגור
+STOP alla chiusura	STOP בסגירה
+chiusura: il controllore finisce il giro da solo	סגירה: הבקר מסיים את הסיבוב לבד

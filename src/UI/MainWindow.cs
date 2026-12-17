@@ -61,6 +61,7 @@ namespace YaRot
         }
         public RelayBoard Relays;
         DateTime _lastRelayPoll = DateTime.MinValue, _rotMoved = DateTime.MinValue;
+        bool _linkLost, _lostMoving, _closeAsked; double? _lostTarget;
         double? _lastRotAz;
         public string Band = "";
         public double FreqMHz;
@@ -320,6 +321,9 @@ namespace YaRot
                 if (!_quit && _strip != null && _strip.IsVisible && !_strip.Side) { e.Cancel = true; Hide(); return; }
                 // 0.7.6: con la fascia aperta si chiede ogni volta: chiudere YA-ROT o solo la mappa (la fascia resta)
                 if (!_quit && _strip != null && _strip.IsVisible && _strip.Side && !Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors) { e.Cancel = true; _ = AskClose(); return; }
+                // 1.0.5 (scelta di IC8TEM): chiudendo con il rotore che gira si chiede se fermarlo o lasciarlo finire
+                if (!_closeAsked && !S.ParkOnExit && RotorMoving && !Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors)
+                { e.Cancel = true; _ = AskCloseMoving(); return; }
                 _quit = true;
                 var st = _strip; _strip = null;
                 try { st?.Close(); } catch { }
@@ -450,7 +454,12 @@ namespace YaRot
 
             // comandi da altri programmi
             lblRemote = U.Lbl("", 11.5, false, Pal.Muted);
-            side.Children.Add(U.Card("Da altri programmi",
+            // 1.0.5: finiti i 60 s di mano, l'ultimo comando ignorato di un programma si propone qui
+            btnPending = U.Pill("", RunPending, true, null, "L'ultimo comando arrivato da un programma mentre giravi a mano");
+            btnPendingNo = U.Pill("No", ClearPending);
+            pendingRow = new WrapPanel { IsVisible = false, Children = { btnPending, btnPendingNo } };
+            btnPending.Margin = new Thickness(0, 0, 4, 4);
+            side.Children.Add(U.Card("Da altri programmi", pendingRow,
                 U.Check("Accetta i comandi (UDP, AirScout, FT8)", S.Udp.AcceptRemote, v => S.Udp.AcceptRemote = v),
                 chkFollow = U.Check("Gira verso la stazione scelta nei programmi FT8", S.Udp.FollowStatusFiles, v => { if (v != S.Udp.FollowStatusFiles) ToggleFollow(v); }),
                 lblRemote));
@@ -864,6 +873,23 @@ namespace YaRot
         }
 
         public void Quit() { _quit = true; Close(); }
+
+        async Task AskCloseMoving()
+        {
+            var w = new Window { Title = "YA-ROT", Width = 440, SizeToContent = SizeToContent.Height, CanResize = false, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = Pal.B(Pal.Back) };
+            int pick = 0;
+            var sp = new StackPanel { Spacing = 10, Margin = new Thickness(16, 12) };
+            var tgt = CommandedAntennaAz;
+            sp.Children.Add(U.Lbl(tgt.HasValue ? L.F("Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?", U.F(tgt.Value, "0")) : L.T("Il rotore sta girando. Lo fermo o lo lascio finire?"), 14, true, Pal.Fore));
+            var row = U.Row(U.Pill("Ferma e chiudi", () => { pick = 1; w.Close(); }, true), U.Pill("Lascia finire e chiudi", () => { pick = 2; w.Close(); }), U.Pill("Annulla", () => w.Close()));
+            row.HorizontalAlignment = HorizontalAlignment.Right; sp.Children.Add(row);
+            w.Content = sp;
+            await w.ShowDialog(IsVisible ? this : (Window)_strip ?? this);
+            if (pick == 0) return;
+            if (pick == 1) { try { Rot.Stop(); Log(L.T("STOP alla chiusura"), true); Thread.Sleep(300); } catch { } }
+            else Log(L.T("chiusura: il controllore finisce il giro da solo"), true);
+            _closeAsked = true; Quit();
+        }
 
         // ============================================================ icona nell'area di notifica (Windows, Linux, macOS)
 
@@ -1281,6 +1307,21 @@ namespace YaRot
                 if (_lastRotAz.HasValue && Math.Abs(Rot.RotorAz.Value - _lastRotAz.Value) > 0.4) _rotMoved = now;
                 _lastRotAz = Rot.RotorAz;
             }
+            // 1.0.5 (scelta di IC8TEM): collegamento perso mentre il rotore girava → al ritorno YA-ROT non riprende il comando,
+            // ferma il rotore dov'è e avvisa
+            bool lost = Rot.Active && (!Rot.Connected || Rot.Silent);
+            if (lost && !_linkLost) { _linkLost = true; _lostMoving = (now - _rotMoved).TotalSeconds < 6; _lostTarget = CommandedAntennaAz; }
+            else if (!lost && _linkLost && Rot.Connected && !Rot.Silent)
+            {
+                _linkLost = false;
+                if (_lostMoving)
+                {
+                    try { Rot.Stop(); } catch { }
+                    Alert(L.F("Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)",
+                        _lostTarget.HasValue ? U.F(_lostTarget.Value, "0") : "?", Rot.GeoAz.HasValue ? U.F(Rot.GeoAz.Value, "0") : "?"));
+                }
+            }
+            UpdatePending();
             if (Relays == null) return;
             if ((now - _lastRelayPoll).TotalMilliseconds >= Math.Max(500, S.Relay.PollMs)) { _lastRelayPoll = now; _ = Task.Run(Relays.PollAsync); }
             bool mv = RotorMoving;
@@ -1458,20 +1499,51 @@ namespace YaRot
 
         bool Auto(Func<bool> f) { bool keep = _auto; _auto = true; try { return f(); } finally { _auto = keep; } }
 
-        /// <summary>true = comando di un programma da ignorare perché da meno di 60 s l'antenna è stata girata a mano.</summary>
-        bool HeldByHand(string why)
+        /// <summary>true = comando di un programma da ignorare perché da meno di 60 s l'antenna è stata girata a mano.
+        /// L'ultimo comando ignorato resta in attesa: finiti i 60 s si propone con un pulsante (scelta di IC8TEM).</summary>
+        bool HeldByHand(string why, double az, Func<bool> replay)
         {
             if (!_fromProgram.Value) return false;
             double s = (DateTime.UtcNow - _manualAt).TotalSeconds;
             if (s >= HandHoldSec) return false;
             string w = L.F("{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)", why, U.F(s, "0"), U.F(HandHoldSec - s, "0"));
             Log(w, false); lblRemote.Text += " · ✋ " + w;
+            _pendingGo = replay; PendingText = $"{why} → {Geo.Norm360(az):0}°";
             return true;
+        }
+
+        Func<bool> _pendingGo;
+        /// <summary>Comando di un programma ignorato durante i 60 s di mano ("" = nessuno).</summary>
+        public string PendingText { get; private set; } = "";
+        /// <summary>Secondi che mancano alla fine dei 60 s di mano (0 = i programmi comandano di nuovo).</summary>
+        public int HandHoldLeft => Math.Max(0, (int)Math.Ceiling(HandHoldSec - (DateTime.UtcNow - _manualAt).TotalSeconds));
+        /// <summary>Il comando in attesa si propone solo a 60 s finiti.</summary>
+        public bool PendingReady => _pendingGo != null && HandHoldLeft == 0;
+
+        public void RunPending()
+        {
+            var go = _pendingGo; string t = PendingText;
+            ClearPending();
+            if (go == null) return;
+            Log(L.F("comando in attesa confermato: {0}", t), true);
+            AskNext = true; go();
+        }
+
+        public void ClearPending() { _pendingGo = null; PendingText = ""; UpdatePending(); _strip?.OnRefresh(); }
+
+        Button btnPending, btnPendingNo;
+        WrapPanel pendingRow;
+        void UpdatePending()
+        {
+            if (pendingRow == null) return;
+            bool show = PendingReady;
+            pendingRow.IsVisible = show;
+            if (show) btnPending.Content = L.F("Vai su {0}?", PendingText);
         }
 
         public bool GoTarget(double target, double? el, string why)
         {
-            if (HeldByHand(why)) return true;
+            if (HeldByHand(why, target, () => GoTarget(target, el, why))) return true;
             // 1.0.2 (IC8TEM 15/12/2026): dai programmi FT8 arrivano correzioni di 1…3° a un secondo di distanza; sotto 3° dalla
             // direzione già comandata si ignorano, così il rotore non fa stop-e-riparti
             if (_fromProgram.Value && Rot.Connected && CommandedAntennaAz is double prev && Math.Abs(((target - prev) % 360 + 540) % 360 - 180) < 3)
@@ -1523,8 +1595,12 @@ namespace YaRot
 
         public bool GoHeading(double az, double? el, string why)
         {
-            if (HeldByHand(why)) return true;
-            if (!_fromProgram.Value && !_auto) _manualAt = DateTime.UtcNow;
+            if (HeldByHand(why, az, () => GoHeading(az, el, why))) return true;
+            if (!_fromProgram.Value && !_auto)
+            {
+                _manualAt = DateTime.UtcNow;
+                if (_pendingGo != null) { _pendingGo = null; PendingText = ""; }   // un nuovo comando a mano scarta quello in attesa
+            }
             az = Geo.Norm360(az);
             bool ask = AskNext; AskNext = false;
             bool connected = Rot.Target > 0 && Rot.Target <= Rot.Followers.Count ? Rot.Followers[Rot.Target - 1].Connected : Rot.Connected;

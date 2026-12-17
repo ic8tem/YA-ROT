@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	নিষিদ্ধ সেক্টরে
 Non punto {0}: {1}	{0}-এর দিকে ঘোরাচ্ছি না: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: উপেক্ষিত, {1} সে. আগে হাতে নির্দেশ (প্রোগ্রাম {2} সে. পরে আবার)
+Vai su {0}?	{0}-এর দিকে যাবেন?
+L'ultimo comando arrivato da un programma mentre giravi a mano	আপনি হাতে ঘোরানোর সময় প্রোগ্রামের শেষ নির্দেশ
+comando in attesa confermato: {0}	অপেক্ষমাণ নির্দেশ নিশ্চিত: {0}
+Tasto destro: no	ডান ক্লিক: না
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	রোটেটরের সংযোগ ফিরেছে: এটি {0}°-এর দিকে ঘুরছিল। নির্দেশ আবার চালাচ্ছি না: অ্যান্টেনা যেখানে আছে সেখানেই থাকবে ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	রোটেটর {0}°-এর দিকে ঘুরছে। থামাব না শেষ করতে দেব?
+Il rotore sta girando. Lo fermo o lo lascio finire?	রোটেটর ঘুরছে। থামাব না শেষ করতে দেব?
+Ferma e chiudi	থামান ও বন্ধ করুন
+Lascia finire e chiudi	শেষ করতে দিন ও বন্ধ করুন
+STOP alla chiusura	বন্ধের সময় STOP
+chiusura: il controllore finisce il giro da solo	বন্ধ: নিয়ন্ত্রক নিজেই ঘোরানো শেষ করে

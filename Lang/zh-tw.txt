@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	位於禁止扇區
 Non punto {0}: {1}	不指向 {0}：{1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}：已忽略，{1} 秒前有手動命令（程式 {2} 秒後恢復）
+Vai su {0}?	轉到 {0}？
+L'ultimo comando arrivato da un programma mentre giravi a mano	你手動轉動時程式發來的最後一條命令
+comando in attesa confermato: {0}	已確認等待中的命令：{0}
+Tasto destro: no	右鍵：否
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	與旋轉器的連線已恢復：它之前正轉向 {0}°。不恢復該命令：天線停在原處（{1}°）
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	旋轉器正轉向 {0}°。停止還是讓它轉完？
+Il rotore sta girando. Lo fermo o lo lascio finire?	旋轉器正在轉動。停止還是讓它轉完？
+Ferma e chiudi	停止並關閉
+Lascia finire e chiudi	讓它轉完並關閉
+STOP alla chiusura	關閉時 STOP
+chiusura: il controllore finisce il giro da solo	關閉：控制器自行完成轉動

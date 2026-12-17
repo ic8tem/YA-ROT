@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	ممنوعہ سیکٹر میں
 Non punto {0}: {1}	{0} کی طرف نہیں موڑتا: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: نظرانداز، {1} سیکنڈ پہلے دستی حکم (پروگرام {2} سیکنڈ بعد دوبارہ)
+Vai su {0}?	{0} کی طرف جائیں؟
+L'ultimo comando arrivato da un programma mentre giravi a mano	پروگرام کا آخری حکم جب آپ ہاتھ سے گھما رہے تھے
+comando in attesa confermato: {0}	منتظر حکم کی تصدیق: {0}
+Tasto destro: no	دایاں کلک: نہیں
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	روٹیٹر سے رابطہ بحال: یہ {0}° کی طرف گھوم رہا تھا۔ حکم دوبارہ نہیں چلاتا: اینٹینا وہیں رہتا ہے ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	روٹیٹر {0}° کی طرف گھوم رہا ہے۔ روکوں یا مکمل کرنے دوں؟
+Il rotore sta girando. Lo fermo o lo lascio finire?	روٹیٹر گھوم رہا ہے۔ روکوں یا مکمل کرنے دوں؟
+Ferma e chiudi	روکیں اور بند کریں
+Lascia finire e chiudi	مکمل کرنے دیں اور بند کریں
+STOP alla chiusura	بند کرتے وقت STOP
+chiusura: il controllore finisce il giro da solo	بند کرنا: کنٹرولر خود چکر مکمل کرتا ہے

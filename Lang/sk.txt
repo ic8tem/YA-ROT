@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	v zakázanom výseku
 Non punto {0}: {1}	Nenatáčam na {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignorované, ručný príkaz pred {1} s (programy znova o {2} s)
+Vai su {0}?	Natočiť na {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Posledný príkaz programu, kým si točil ručne
+comando in attesa confermato: {0}	čakajúci príkaz potvrdený: {0}
+Tasto destro: no	Pravé tlačidlo: nie
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Spojenie s rotátorom obnovené: točil sa na {0}°. Príkaz neobnovujem: anténa zostáva, kde je ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotátor sa točí na {0}°. Zastaviť, alebo nechať dokončiť?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotátor sa točí. Zastaviť, alebo nechať dokončiť?
+Ferma e chiudi	Zastaviť a zavrieť
+Lascia finire e chiudi	Nechať dokončiť a zavrieť
+STOP alla chiusura	STOP pri zatvorení
+chiusura: il controllore finisce il giro da solo	zatvorenie: riadiaca jednotka dokončí otáčanie sama

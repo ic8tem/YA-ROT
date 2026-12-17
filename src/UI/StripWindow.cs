@@ -409,7 +409,10 @@ namespace YaRot
             var bMap = U.Pill("Mappa", () => M.ShowMapWindow(true), false, null, "Apre la finestra con la mappa grande");
             // 1.0.2 (IC8TEM 15/12/2026): Collega / Scollega anche sulla striscia; con il rotore spento YA-ROT aspetta e riprova
             // 1.0.4 (IC8TEM 16/12/2026): un clic per passare da «segue i programmi FT8» a «manuale» (anche tasto F)
-            bFollow = U.Pill("FT8", () => { M.ToggleFollow(); OnRefresh(); }, false, null, "Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F");
+            bFollow = U.Pill("FT8", () => { if (M.PendingReady) M.RunPending(); else M.ToggleFollow(); OnRefresh(); }, false, null, "Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F");
+            var noPend = new MenuItem { Header = L.T("No") };
+            noPend.Click += (_, _) => { M.ClearPending(); OnRefresh(); };
+            bFollow.ContextMenu = new ContextMenu { ItemsSource = new[] { noPend } };
             bConn = U.Pill("Collega", () => { M.ToggleConnect(); OnRefresh(); }, true, null, "Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi");
             var bTurn = U.Pill(Vertical ? "Orizz." : "Verticale", () => Switch(Vertical ? "orizzontale" : "verticale"), false, null, "Striscia orizzontale o verticale");
             var bSet = U.Pill(Vertical ? "Imp." : "Impostazioni", M.OpenSettings);
@@ -555,7 +558,7 @@ namespace YaRot
         // ------------------------------------------------------------ aggiornamento
 
         public void UpdateNow() => OnRefresh();
-        void OnRefresh()
+        public void OnRefresh()
         {
             if (!Dispatcher.UIThread.CheckAccess()) { Dispatcher.UIThread.Post(OnRefresh); return; }
             if (lblAz == null) return;
@@ -568,8 +571,13 @@ namespace YaRot
             if (bFollow != null)
             {
                 bool f = S.Udp.FollowStatusFiles;
-                bFollow.Content = f ? "FT8 ●" : "FT8 ✋";
-                bFollow.Background = Pal.B(f ? Pal.Rgb(46, 150, 70) : Pal.Rgb(110, 110, 110));
+                // 1.0.5: durante i 60 s di mano il conto alla rovescia; dopo, se un programma aveva chiesto una stazione, «FT8 ↻» la propone
+                int left = M.HandHoldLeft;
+                bool pend = M.PendingReady;
+                bFollow.Content = pend ? "FT8 ↻" : f && left > 0 ? $"FT8 {left}s" : f ? "FT8 ●" : "FT8 ✋";
+                bFollow.Background = Pal.B(pend ? Pal.Accent : f ? Pal.Rgb(46, 150, 70) : Pal.Rgb(110, 110, 110));
+                ToolTip.SetTip(bFollow, pend ? L.F("Vai su {0}?", M.PendingText) + " · " + L.T("Tasto destro: no")
+                    : L.T("Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F"));
                 bFollow.Foreground = Pal.B(Pal.Rgb(255, 255, 255));
             }
             if (bConn != null)

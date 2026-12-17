@@ -748,3 +748,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	in a forbidden sector
 Non punto {0}: {1}	Not pointing at {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignored, manual command {1} s ago (programs resume in {2} s)
+Vai su {0}?	Go to {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	The last command a program sent while you were turning by hand
+comando in attesa confermato: {0}	pending command confirmed: {0}
+Tasto destro: no	Right click: no
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Rotator link back: it was turning towards {0}°. I'm not resuming the command: the antenna stays where it is ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	The rotator is turning towards {0}°. Stop it or let it finish?
+Il rotore sta girando. Lo fermo o lo lascio finire?	The rotator is turning. Stop it or let it finish?
+Ferma e chiudi	Stop and close
+Lascia finire e chiudi	Let it finish and close
+STOP alla chiusura	STOP on closing
+chiusura: il controllore finisce il giro da solo	closing: the controller finishes the turn by itself

@@ -748,3 +748,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	dans un secteur interdit
 Non punto {0}: {1}	Je ne pointe pas {0} : {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0} : ignoré, commande manuelle il y a {1} s (les programmes reprennent dans {2} s)
+Vai su {0}?	Aller sur {0} ?
+L'ultimo comando arrivato da un programma mentre giravi a mano	La dernière commande d'un programme pendant que tu tournais à la main
+comando in attesa confermato: {0}	commande en attente confirmée : {0}
+Tasto destro: no	Clic droit : non
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Liaison avec le rotor rétablie : il tournait vers {0}°. Je ne reprends pas la commande : l'antenne reste où elle est ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Le rotor tourne vers {0}°. Je l'arrête ou je le laisse finir ?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Le rotor tourne. Je l'arrête ou je le laisse finir ?
+Ferma e chiudi	Arrêter et fermer
+Lascia finire e chiudi	Laisser finir et fermer
+STOP alla chiusura	STOP à la fermeture
+chiusura: il controllore finisce il giro da solo	fermeture : le contrôleur termine la rotation tout seul

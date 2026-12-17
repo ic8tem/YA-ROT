@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	num setor proibido
 Non punto {0}: {1}	Não aponto para {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignorado, comando manual há {1} s (os programas retomam em {2} s)
+Vai su {0}?	Ir para {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	O último comando de um programa enquanto rodavas à mão
+comando in attesa confermato: {0}	comando em espera confirmado: {0}
+Tasto destro: no	Clique direito: não
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Ligação ao rotor reposta: rodava para {0}°. Não retomo o comando: a antena fica onde está ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	O rotor está a rodar para {0}°. Paro-o ou deixo-o terminar?
+Il rotore sta girando. Lo fermo o lo lascio finire?	O rotor está a rodar. Paro-o ou deixo-o terminar?
+Ferma e chiudi	Parar e fechar
+Lascia finire e chiudi	Deixar terminar e fechar
+STOP alla chiusura	STOP ao fechar
+chiusura: il controllore finisce il giro da solo	fecho: o controlador termina a rotação sozinho

@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	nasa ipinagbabawal na sektor
 Non punto {0}: {1}	Hindi itututok sa {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: binalewala, manwal na utos {1} s ang nakaraan (babalik ang mga programa sa {2} s)
+Vai su {0}?	Pumunta sa {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Ang huling utos ng isang programa habang manwal kang nagpapaikot
+comando in attesa confermato: {0}	nakumpirma ang naghihintay na utos: {0}
+Tasto destro: no	Right click: hindi
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Bumalik ang koneksyon sa rotator: umiikot ito papunta sa {0}°. Hindi ko itutuloy ang utos: mananatili ang antena kung nasaan ito ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Umiikot ang rotator papunta sa {0}°. Ihinto o hayaang matapos?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Umiikot ang rotator. Ihinto o hayaang matapos?
+Ferma e chiudi	Ihinto at isara
+Lascia finire e chiudi	Hayaang matapos at isara
+STOP alla chiusura	STOP sa pagsara
+chiusura: il controllore finisce il giro da solo	pagsara: ang controller ang tatapos ng ikot

@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	禁止範囲内
 Non punto {0}: {1}	{0} には向けません：{1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}：無視しました。{1} 秒前に手動操作 (プログラムは {2} 秒後に再開)
+Vai su {0}?	{0} へ向けますか？
+L'ultimo comando arrivato da un programma mentre giravi a mano	手動で回している間にプログラムから届いた最後のコマンド
+comando in attesa confermato: {0}	保留中のコマンドを確定：{0}
+Tasto destro: no	右クリック：いいえ
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	ローテーターとの接続が回復：{0}° へ回転中でした。コマンドは再開しません。アンテナはそのまま ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	ローテーターは {0}° へ回転中です。止めますか、最後まで回しますか？
+Il rotore sta girando. Lo fermo o lo lascio finire?	ローテーターは回転中です。止めますか、最後まで回しますか？
+Ferma e chiudi	止めて閉じる
+Lascia finire e chiudi	最後まで回して閉じる
+STOP alla chiusura	終了時に STOP
+chiusura: il controllore finisce il giro da solo	終了：コントローラーが自分で回転を終えます

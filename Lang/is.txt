@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	í bönnuðum geira
 Non punto {0}: {1}	Beini ekki að {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: hunsað, handvirk skipun fyrir {1} s (forritin halda áfram eftir {2} s)
+Vai su {0}?	Fara á {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Síðasta skipun forrits meðan þú snerir með höndunum
+comando in attesa confermato: {0}	bíðandi skipun staðfest: {0}
+Tasto destro: no	Hægrismellur: nei
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Tenging við mótorinn komin aftur: hann sneri að {0}°. Ég held skipuninni ekki áfram: loftnetið er kyrrt ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Mótorinn snýst að {0}°. Stöðva eða leyfa að klára?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Mótorinn snýst. Stöðva eða leyfa að klára?
+Ferma e chiudi	Stöðva og loka
+Lascia finire e chiudi	Leyfa að klára og loka
+STOP alla chiusura	STOP við lokun
+chiusura: il controllore finisce il giro da solo	lokun: stýringin klárar snúninginn sjálf

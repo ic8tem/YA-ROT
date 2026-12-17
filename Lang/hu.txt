@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	tiltott szektorban
 Non punto {0}: {1}	Nem fordulok {0} felé: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: figyelmen kívül, kézi parancs {1} s-a (a programok {2} s múlva folytatják)
+Vai su {0}?	Fordulás erre: {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Egy program utolsó parancsa, miközben kézzel forgattál
+comando in attesa confermato: {0}	várakozó parancs jóváhagyva: {0}
+Tasto destro: no	Jobb gomb: nem
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	A rotor kapcsolata helyreállt: {0}° felé forgott. Nem folytatom a parancsot: az antenna ott marad, ahol van ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	A rotor {0}° felé forog. Megállítsam vagy hagyjam befejezni?
+Il rotore sta girando. Lo fermo o lo lascio finire?	A rotor forog. Megállítsam vagy hagyjam befejezni?
+Ferma e chiudi	Megállít és bezár
+Lascia finire e chiudi	Befejezni hagy és bezár
+STOP alla chiusura	STOP bezáráskor
+chiusura: il controllore finisce il giro da solo	bezárás: a vezérlő magától befejezi a forgást

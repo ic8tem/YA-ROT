@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	aizliegtā sektorā
 Non punto {0}: {1}	Nepagriežu uz {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: ignorēts, manuāla komanda pirms {1} s (programmas atsāks pēc {2} s)
+Vai su {0}?	Pagriezt uz {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Programmas pēdējā komanda, kamēr grozīji ar roku
+comando in attesa confermato: {0}	gaidošā komanda apstiprināta: {0}
+Tasto destro: no	Labais klikšķis: nē
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Savienojums ar rotoru atjaunots: tas griezās uz {0}°. Komandu neatsāku: antena paliek, kur ir ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotors griežas uz {0}°. Apturēt vai ļaut pabeigt?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotors griežas. Apturēt vai ļaut pabeigt?
+Ferma e chiudi	Apturēt un aizvērt
+Lascia finire e chiudi	Ļaut pabeigt un aizvērt
+STOP alla chiusura	STOP aizverot
+chiusura: il controllore finisce il giro da solo	aizvēršana: kontrolieris pats pabeigs pagriezienu

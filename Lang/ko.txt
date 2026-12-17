@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	금지 구간 안
 Non punto {0}: {1}	{0}(으)로 돌리지 않음: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: 무시됨, {1}초 전 수동 명령 (프로그램은 {2}초 후 재개)
+Vai su {0}?	{0}(으)로 돌릴까요?
+L'ultimo comando arrivato da un programma mentre giravi a mano	수동으로 돌리는 동안 프로그램이 보낸 마지막 명령
+comando in attesa confermato: {0}	대기 중 명령 확인: {0}
+Tasto destro: no	오른쪽 클릭: 아니요
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	로테이터 연결 복구: {0}°로 돌던 중이었습니다. 명령을 다시 하지 않습니다: 안테나는 그대로 ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	로테이터가 {0}°로 돌고 있습니다. 멈출까요, 끝까지 둘까요?
+Il rotore sta girando. Lo fermo o lo lascio finire?	로테이터가 돌고 있습니다. 멈출까요, 끝까지 둘까요?
+Ferma e chiudi	멈추고 닫기
+Lascia finire e chiudi	끝까지 두고 닫기
+STOP alla chiusura	닫을 때 STOP
+chiusura: il controllore finisce il giro da solo	닫기: 컨트롤러가 스스로 회전을 마칩니다

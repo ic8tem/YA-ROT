@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	у забороненому секторі
 Non punto {0}: {1}	Не повертаю на {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: пропущено, ручна команда {1} с тому (програми продовжать за {2} с)
+Vai su {0}?	Повернути на {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Остання команда програми, поки ви обертали вручну
+comando in attesa confermato: {0}	команду в очікуванні підтверджено: {0}
+Tasto destro: no	Правий клік: ні
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Зв'язок з ОПП відновлено: воно поверталося на {0}°. Команду не відновлюю: антена лишається на місці ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	ОПП повертається на {0}°. Зупинити чи дати закінчити?
+Il rotore sta girando. Lo fermo o lo lascio finire?	ОПП повертається. Зупинити чи дати закінчити?
+Ferma e chiudi	Зупинити й закрити
+Lascia finire e chiudi	Дати закінчити й закрити
+STOP alla chiusura	STOP під час закриття
+chiusura: il controllore finisce il giro da solo	закриття: контролер сам завершить поворот

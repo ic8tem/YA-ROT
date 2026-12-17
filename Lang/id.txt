@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	di sektor terlarang
 Non punto {0}: {1}	Tidak mengarah ke {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: diabaikan, perintah manual {1} dtk lalu (program lanjut dalam {2} dtk)
+Vai su {0}?	Arahkan ke {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Perintah terakhir dari program saat Anda memutar manual
+comando in attesa confermato: {0}	perintah tertunda dikonfirmasi: {0}
+Tasto destro: no	Klik kanan: tidak
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Koneksi rotator kembali: tadi berputar ke {0}°. Perintah tidak dilanjutkan: antena tetap di tempatnya ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotator berputar ke {0}°. Hentikan atau biarkan selesai?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotator sedang berputar. Hentikan atau biarkan selesai?
+Ferma e chiudi	Hentikan dan tutup
+Lascia finire e chiudi	Biarkan selesai dan tutup
+STOP alla chiusura	STOP saat menutup
+chiusura: il controllore finisce il giro da solo	menutup: kontroler menyelesaikan putaran sendiri

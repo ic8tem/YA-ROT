@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	draudžiamame sektoriuje
 Non punto {0}: {1}	Nesukinu į {0}: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: nepaisoma, rankinė komanda prieš {1} s (programos tęs po {2} s)
+Vai su {0}?	Pasukti į {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Paskutinė programos komanda, kol sukai rankiniu būdu
+comando in attesa confermato: {0}	laukianti komanda patvirtinta: {0}
+Tasto destro: no	Dešinysis spustelėjimas: ne
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Ryšys su rotoriumi grįžo: jis suko į {0}°. Komandos netęsiu: antena lieka ten, kur yra ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotorius suka į {0}°. Sustabdyti ar leisti baigti?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotorius suka. Sustabdyti ar leisti baigti?
+Ferma e chiudi	Sustabdyti ir uždaryti
+Lascia finire e chiudi	Leisti baigti ir uždaryti
+STOP alla chiusura	STOP uždarant
+chiusura: il controllore finisce il giro da solo	uždarymas: valdiklis pats baigs posūkį

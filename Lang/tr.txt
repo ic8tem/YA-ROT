@@ -747,3 +747,14 @@ Il settore in cui il rotore può arrivare per due strade, dal fine corsa (tratti
 in un settore vietato	yasak bir sektörde
 Non punto {0}: {1}	{0} yönüne çevirmiyorum: {1}
 {0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: yok sayıldı, {1} sn önce elle komut (programlar {2} sn sonra devam eder)
+Vai su {0}?	{0} yönüne gidilsin mi?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Sen elle çevirirken bir programdan gelen son komut
+comando in attesa confermato: {0}	bekleyen komut onaylandı: {0}
+Tasto destro: no	Sağ tık: hayır
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Rotor bağlantısı geri geldi: {0}° yönüne dönüyordu. Komuta devam etmiyorum: anten olduğu yerde kalıyor ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotor {0}° yönüne dönüyor. Durdurayım mı, bitirsin mi?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotor dönüyor. Durdurayım mı, bitirsin mi?
+Ferma e chiudi	Durdur ve kapat
+Lascia finire e chiudi	Bitirsin ve kapat
+STOP alla chiusura	Kapanışta STOP
+chiusura: il controllore finisce il giro da solo	kapanış: kontrol ünitesi dönüşü kendisi bitirir
