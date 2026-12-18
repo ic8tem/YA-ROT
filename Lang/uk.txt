@@ -760,3 +760,9 @@ STOP alla chiusura	STOP під час закриття
 chiusura: il controllore finisce il giro da solo	закриття: контролер сам завершить поворот
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Файл налаштувань був пошкоджений: відновлено резервну копію від {0}. Пошкоджений файл — {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Файл налаштувань був пошкоджений, а резервної копії немає: починаю зі стандартних налаштувань. Пошкоджений файл — {0}
+avviate le altre istanze configurate: {0}	запущено інші налаштовані екземпляри: {0}
+Rotore indipendente in un'altra finestra	Незалежне ОПП в іншому вікні
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Відкриває інший екземпляр YA-ROT зі своїми налаштуваннями (YA-ROT-2.json…) для ОПП, що повертається саме по собі. Після налаштування перший екземпляр сам запускає його під час кожного старту
+Non riesco ad aprire un'altra istanza	Не вдається відкрити інший екземпляр
+Istanze configurate che partono con questa: {0}	Налаштовані екземпляри, що запускаються разом із цим: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Повторний запуск уже відкритого YA-ROT не створює копію: відкрите вікно виходить наперед.

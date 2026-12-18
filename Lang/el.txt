@@ -760,3 +760,9 @@ STOP alla chiusura	STOP στο κλείσιμο
 chiusura: il controllore finisce il giro da solo	κλείσιμο: ο ελεγκτής τελειώνει μόνος την περιστροφή
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Το αρχείο ρυθμίσεων είχε καταστραφεί: επανέφερα το αντίγραφο ασφαλείας της {0}. Το κατεστραμμένο αρχείο είναι στο {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Το αρχείο ρυθμίσεων είχε καταστραφεί και λείπει το αντίγραφο ασφαλείας: ξεκινώ από τις προεπιλεγμένες ρυθμίσεις. Το κατεστραμμένο αρχείο είναι στο {0}
+avviate le altre istanze configurate: {0}	ξεκίνησαν οι άλλες ρυθμισμένες εκδόσεις: {0}
+Rotore indipendente in un'altra finestra	Ανεξάρτητος ρότορας σε άλλο παράθυρο
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Ανοίγει άλλη έκδοση του YA-ROT με δικές της ρυθμίσεις (YA-ROT-2.json…), για ρότορα που κινείται μόνος του. Μόλις ρυθμιστεί, η πρώτη έκδοση την ξεκινά μόνη της σε κάθε εκκίνηση
+Non riesco ad aprire un'altra istanza	Δεν μπορώ να ανοίξω άλλη έκδοση
+Istanze configurate che partono con questa: {0}	Ρυθμισμένες εκδόσεις που ξεκινούν μαζί με αυτήν: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Αν ανοίξεις το YA-ROT ενώ είναι ήδη ανοιχτό, δεν δημιουργείται αντίγραφο: το ανοιχτό παράθυρο έρχεται μπροστά.

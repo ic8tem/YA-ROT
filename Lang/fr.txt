@@ -761,3 +761,9 @@ STOP alla chiusura	STOP à la fermeture
 chiusura: il controllore finisce il giro da solo	fermeture : le contrôleur termine la rotation tout seul
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Le fichier des réglages était abîmé : j'ai repris la copie de sécurité du {0}. Le fichier abîmé est dans {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Le fichier des réglages était abîmé et il n'y a pas de copie de sécurité : je repars des réglages par défaut. Le fichier abîmé est dans {0}
+avviate le altre istanze configurate: {0}	autres instances configurées lancées : {0}
+Rotore indipendente in un'altra finestra	Rotor indépendant dans une autre fenêtre
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Ouvre une autre instance de YA-ROT avec ses propres réglages (YA-ROT-2.json…), pour un rotor qui bouge tout seul. Une fois configurée, la première instance la lance d'elle-même à chaque démarrage
+Non riesco ad aprire un'altra istanza	Impossible d'ouvrir une autre instance
+Istanze configurate che partono con questa: {0}	Instances configurées qui démarrent avec celle-ci : {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Rouvrir YA-ROT déjà ouvert ne crée pas de copie : la fenêtre ouverte revient devant.

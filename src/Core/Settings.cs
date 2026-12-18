@@ -318,6 +318,9 @@ namespace YaRot
         public static string LoadNote = "";
         public static object[] LoadNoteArgs = Array.Empty<object>();
 
+        /// <summary>Legge le impostazioni di un'altra istanza senza toccarle (null se mancano o sono rovinate).</summary>
+        public static AppSettings Peek(string path) { try { return TryRead(path); } catch { return null; } }
+
         static AppSettings TryRead(string path)
         {
             if (!File.Exists(path)) return null;

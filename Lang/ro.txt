@@ -760,3 +760,9 @@ STOP alla chiusura	STOP la închidere
 chiusura: il controllore finisce il giro da solo	închidere: controlerul termină rotația singur
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Fișierul de setări era deteriorat: am reluat copia de siguranță din {0}. Fișierul deteriorat este în {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Fișierul de setări era deteriorat și lipsește copia de siguranță: pornesc de la setările implicite. Fișierul deteriorat este în {0}
+avviate le altre istanze configurate: {0}	pornite celelalte instanțe configurate: {0}
+Rotore indipendente in un'altra finestra	Rotor independent în altă fereastră
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Deschide altă instanță YA-ROT cu setările ei (YA-ROT-2.json…), pentru un rotor care se mișcă singur. Odată configurată, prima instanță o pornește singură la fiecare lansare
+Non riesco ad aprire un'altra istanza	Nu pot deschide altă instanță
+Istanze configurate che partono con questa: {0}	Instanțe configurate care pornesc cu aceasta: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Redeschiderea YA-ROT când e deja deschis nu creează o copie: fereastra deschisă vine în față.

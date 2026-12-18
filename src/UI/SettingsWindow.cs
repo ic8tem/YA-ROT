@@ -616,7 +616,13 @@ namespace YaRot
             return U.Card("Altri rotori, mossi insieme al principale",
                 U.Field("Nome del rotore principale", mainName, "Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)"),
                 U.Lbl("Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.", 11.5, false, Pal.Muted),
-                U.Lbl("Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.", 11.5, false, Pal.Muted), rows);
+                U.Lbl("Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.", 11.5, false, Pal.Muted), rows,
+                // 1.0.6: un rotore del tutto indipendente (sue impostazioni, sua finestra) = un'altra istanza
+                U.Row(U.Pill("Rotore indipendente in un'altra finestra", () => { if (!Instance.StartNew()) Info(L.T("Non riesco ad aprire un'altra istanza")); }, false, null,
+                    "Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio")),
+                U.Lbl(Instance.N == 1 && Instance.Configured(S.Rotor) is { Count: > 0 } oth
+                    ? L.F("Istanze configurate che partono con questa: {0}", string.Join(", ", oth.Select(n => "[" + n + "]")))
+                    : L.T("Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta."), 11.5, false, Pal.Muted));
         }
 
         // ------------------------------------------------------------ mappe

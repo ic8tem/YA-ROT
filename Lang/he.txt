@@ -760,3 +760,9 @@ STOP alla chiusura	STOP בסגירה
 chiusura: il controllore finisce il giro da solo	סגירה: הבקר מסיים את הסיבוב לבד
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	קובץ ההגדרות היה פגום: שחזרתי את עותק הגיבוי מ-{0}. הקובץ הפגום נמצא ב-{1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	קובץ ההגדרות היה פגום ואין עותק גיבוי: מתחיל מהגדרות ברירת המחדל. הקובץ הפגום נמצא ב-{0}
+avviate le altre istanze configurate: {0}	הופעלו המופעים המוגדרים האחרים: {0}
+Rotore indipendente in un'altra finestra	רוטור עצמאי בחלון אחר
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	פותח מופע נוסף של YA-ROT עם הגדרות משלו (YA-ROT-2.json…) לרוטור שזז בעצמו. לאחר שהוגדר, המופע הראשון מפעיל אותו לבד בכל הפעלה
+Non riesco ad aprire un'altra istanza	לא ניתן לפתוח מופע נוסף
+Istanze configurate che partono con questa: {0}	מופעים מוגדרים שמופעלים יחד עם זה: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	פתיחת YA-ROT כשהוא כבר פתוח לא יוצרת עותק: החלון הפתוח עולה לחזית.

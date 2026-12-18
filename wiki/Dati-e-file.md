@@ -26,7 +26,8 @@ Tutto sta nella cartella **Dati** accanto al programma, **mai in AppData**. Su M
 ## Più istanze sullo stesso PC
 Puoi aprire YA-ROT più volte, per esempio una per il rotore dei 2 m e una per quello delle HF.
 - Ogni istanza ha le sue impostazioni: `YA-ROT.json` per la prima, `YA-ROT-2.json`, `YA-ROT-3.json`… per le altre, e il suo `registro-2.txt`.
-- Senza parametri si prende il primo numero libero. Per fissarlo crea un collegamento con `--istanza 2` (per esempio `YA-ROT.exe --istanza 2`). Su Mac: `open -n YA-ROT.app --args --istanza 2`.
+- **Si avvia una sola istanza** (dalla 1.0.6): riaprendo YA-ROT mentre è già aperto non nasce una copia, torna davanti la finestra aperta. Un rotore indipendente si aggiunge con **Impostazioni › Rotore › Altri rotori › «Rotore indipendente in un'altra finestra»** (o con `--nuova-istanza`), che apre l'istanza col primo numero libero. Per aprire un'istanza precisa: `--istanza 2` (per esempio `YA-ROT.exe --istanza 2` in un collegamento sul desktop).
+- **La prima istanza avvia le altre**: all'avvio cerca le istanze configurate, cioè `YA-ROT-2.json`, `YA-ROT-3.json`… con un rotore diverso da quello della prima (altro tipo, porta o indirizzo), e le fa partire se non sono già aperte. Le copie con lo stesso rotore della prima non partono.
 - Una nuova istanza parte dalle impostazioni della prima, con le porte UDP spostate di 10 (12010, 12050, 9881, 9882), l'ascolto WSJT-X e la scheda relè spenti e senza collegarsi da sola al rotore: scegli in **Impostazioni › Rotore** il suo protocollo e la sua porta.
 - Il numero compare nel titolo, per esempio **YA-ROT [2]**, e le strisce delle altre istanze si affiancano invece di sovrapporsi.
 

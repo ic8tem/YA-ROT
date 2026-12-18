@@ -760,3 +760,9 @@ STOP alla chiusura	關閉時 STOP
 chiusura: il controllore finisce il giro da solo	關閉：控制器自行完成轉動
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	設定檔已損壞：已還原 {0} 的備份副本。損壞的檔案位於 {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	設定檔已損壞且沒有備份副本：從預設設定開始。損壞的檔案位於 {0}
+avviate le altre istanze configurate: {0}	已啟動其他已設定的執行個體：{0}
+Rotore indipendente in un'altra finestra	在另一個視窗中的獨立旋轉器
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	開啟另一個使用自己設定（YA-ROT-2.json…）的 YA-ROT 執行個體，用於獨立轉動的旋轉器。設定好後，第一個執行個體每次啟動時會自動啟動它
+Non riesco ad aprire un'altra istanza	無法開啟另一個執行個體
+Istanze configurate che partono con questa: {0}	隨本執行個體啟動的已設定執行個體：{0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	在 YA-ROT 已開啟時再次開啟不會產生副本：已開啟的視窗會切到前面。

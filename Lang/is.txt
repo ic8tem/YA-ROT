@@ -760,3 +760,9 @@ STOP alla chiusura	STOP við lokun
 chiusura: il controllore finisce il giro da solo	lokun: stýringin klárar snúninginn sjálf
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Stillingaskráin var skemmd: ég sótti öryggisafritið frá {0}. Skemmda skráin er í {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Stillingaskráin var skemmd og öryggisafrit vantar: ég byrja á sjálfgefnum stillingum. Skemmda skráin er í {0}
+avviate le altre istanze configurate: {0}	önnur uppsett tilvik ræst: {0}
+Rotore indipendente in un'altra finestra	Sjálfstæður mótor í öðrum glugga
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Opnar annað YA-ROT-tilvik með eigin stillingum (YA-ROT-2.json…) fyrir mótor sem snýst sjálfstætt. Þegar það er uppsett ræsir fyrsta tilvikið það sjálft við hverja ræsingu
+Non riesco ad aprire un'altra istanza	Get ekki opnað annað tilvik
+Istanze configurate che partono con questa: {0}	Uppsett tilvik sem ræsast með þessu: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Ef YA-ROT er opnað meðan það er þegar opið verður ekkert afrit: opni glugginn kemur fram.

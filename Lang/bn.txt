@@ -760,3 +760,9 @@ STOP alla chiusura	বন্ধের সময় STOP
 chiusura: il controllore finisce il giro da solo	বন্ধ: নিয়ন্ত্রক নিজেই ঘোরানো শেষ করে
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	সেটিংস ফাইল নষ্ট ছিল: {0}-এর ব্যাকআপ কপি ফিরিয়ে এনেছি। নষ্ট ফাইলটি {1}-এ আছে
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	সেটিংস ফাইল নষ্ট ছিল এবং ব্যাকআপ কপি নেই: ডিফল্ট সেটিংস থেকে শুরু করছি। নষ্ট ফাইলটি {0}-এ আছে
+avviate le altre istanze configurate: {0}	অন্যান্য কনফিগার করা ইনস্ট্যান্স চালু হয়েছে: {0}
+Rotore indipendente in un'altra finestra	অন্য উইন্ডোতে স্বাধীন রোটেটর
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	নিজস্ব সেটিংস (YA-ROT-2.json…) সহ YA-ROT-এর আরেকটি ইনস্ট্যান্স খোলে, যে রোটেটর আলাদাভাবে ঘোরে তার জন্য। কনফিগার হলে প্রথম ইনস্ট্যান্স প্রতিবার চালুর সময় নিজেই এটি চালু করে
+Non riesco ad aprire un'altra istanza	আরেকটি ইনস্ট্যান্স খুলতে পারছি না
+Istanze configurate che partono con questa: {0}	এটির সাথে চালু হওয়া কনফিগার করা ইনস্ট্যান্স: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT খোলা অবস্থায় আবার খুললে কপি তৈরি হয় না: খোলা উইন্ডো সামনে আসে।

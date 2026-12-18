@@ -744,3 +744,9 @@ STOP alla chiusura
 chiusura: il controllore finisce il giro da solo
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}
+avviate le altre istanze configurate: {0}
+Rotore indipendente in un'altra finestra
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio
+Non riesco ad aprire un'altra istanza
+Istanze configurate che partono con questa: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.

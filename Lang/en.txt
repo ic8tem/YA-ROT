@@ -761,3 +761,9 @@ STOP alla chiusura	STOP on closing
 chiusura: il controllore finisce il giro da solo	closing: the controller finishes the turn by itself
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	The settings file was damaged: I restored the backup copy from {0}. The damaged file is in {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	The settings file was damaged and there is no backup copy: starting from the default settings. The damaged file is in {0}
+avviate le altre istanze configurate: {0}	other configured instances started: {0}
+Rotore indipendente in un'altra finestra	Independent rotator in another window
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Opens another YA-ROT instance with its own settings (YA-ROT-2.json…), for a rotator that moves on its own. Once configured, the first instance starts it automatically at every launch
+Non riesco ad aprire un'altra istanza	Cannot open another instance
+Istanze configurate che partono con questa: {0}	Configured instances starting with this one: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Opening YA-ROT while it is already open does not create a copy: the open window comes to the front.

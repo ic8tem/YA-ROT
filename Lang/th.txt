@@ -760,3 +760,9 @@ STOP alla chiusura	STOP เมื่อปิด
 chiusura: il controllore finisce il giro da solo	ปิด: ตัวควบคุมหมุนจนเสร็จเอง
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	ไฟล์การตั้งค่าเสียหาย: กู้คืนสำเนาสำรองของ {0} แล้ว ไฟล์ที่เสียหายอยู่ที่ {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	ไฟล์การตั้งค่าเสียหายและไม่มีสำเนาสำรอง: เริ่มจากการตั้งค่าเริ่มต้น ไฟล์ที่เสียหายอยู่ที่ {0}
+avviate le altre istanze configurate: {0}	เริ่มอินสแตนซ์อื่นที่ตั้งค่าไว้แล้ว: {0}
+Rotore indipendente in un'altra finestra	โรเตเตอร์อิสระในหน้าต่างอื่น
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	เปิดอินสแตนซ์ YA-ROT อีกตัวพร้อมการตั้งค่าของตัวเอง (YA-ROT-2.json…) สำหรับโรเตเตอร์ที่หมุนแยกเอง เมื่อตั้งค่าแล้ว อินสแตนซ์แรกจะเริ่มให้เองทุกครั้งที่เปิด
+Non riesco ad aprire un'altra istanza	เปิดอินสแตนซ์อื่นไม่ได้
+Istanze configurate che partono con questa: {0}	อินสแตนซ์ที่ตั้งค่าไว้ซึ่งเริ่มพร้อมตัวนี้: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	การเปิด YA-ROT ขณะที่เปิดอยู่แล้วจะไม่สร้างสำเนา หน้าต่างที่เปิดอยู่จะขึ้นมาด้านหน้า

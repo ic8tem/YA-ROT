@@ -179,6 +179,14 @@ namespace YaRot
                 // 0.7.6: il percorso del programma può cambiare (aggiornamento, AppImage spostato): si riscrive la voce di avvio automatico
                 if (S.AutoStartOs && !Screenshots && !TestMapSwitch && !TestRealClicks) Autostart.Set(true);
                 if (S.AutoConnect) Rot.Connect();
+                // 1.0.6 (IC8TEM 18/12/2026): la prima istanza fa partire le altre istanze configurate (rotori indipendenti)
+                if (!Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors)
+                    _ = Task.Run(async () =>
+                    {
+                        await Task.Delay(1500);
+                        var st = Instance.StartOthers(S.Rotor);
+                        if (st.Count > 0) Dispatcher.UIThread.Post(() => Log(L.F("avviate le altre istanze configurate: {0}", string.Join(", ", st.Select(n => "[" + n + "]"))), true));
+                    });
                 StartRelays();
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
                 // 0.7.6: fascia orizzontale + mappa, fascia verticale + mappa, solo mappa; 1.0.2: di nuovo anche solo il fascione
@@ -823,6 +831,15 @@ namespace YaRot
         }
 
         public void ShowSideStrip() => ShowSideStrip(S.SideStrip);
+
+        /// <summary>Riporta davanti la finestra in uso (striscia o mappa), anche se ridotta a icona o nella barra delle notifiche.</summary>
+        void BringToFront()
+        {
+            DiagLog.Write("vista", "riaperto mentre era già aperto: si porta davanti");
+            if (_strip != null) { if (!_strip.IsVisible) _strip.Show(); _strip.WindowState = WindowState.Normal; _strip.Activate(); _strip.Topmost = !_strip.Topmost; _strip.Topmost = !_strip.Topmost; return; }
+            ShowMapWindow(true);
+            Topmost = true; Topmost = false;
+        }
         string _tempSide = "";
         public string SideKind => _tempSide != "" ? _tempSide : S.SideStrip;
         /// <summary>Cambio orizzontale/verticale dalla fascia: si salva solo se la fascia fa parte della vista scelta.</summary>
@@ -1921,6 +1938,13 @@ namespace YaRot
 
         void Tick()
         {
+            // 1.0.6: riaprendo YA-ROT già aperto, la nuova copia non parte e chiede a questa di farsi vedere
+            try
+            {
+                string sig = Instance.ShowSignal(Instance.N);
+                if (File.Exists(sig)) { File.Delete(sig); BringToFront(); }
+            }
+            catch { }
             var now = DateTime.UtcNow;
             if (!Locator.TryParse(S.Locator, out var me)) { lblStatus.Text = L.T("Imposta il tuo locatore in Impostazioni › Stazione"); return; }
             var sun = Sky.SunAt(now, me);

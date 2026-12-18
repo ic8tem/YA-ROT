@@ -760,3 +760,9 @@ STOP alla chiusura	終了時に STOP
 chiusura: il controllore finisce il giro da solo	終了：コントローラーが自分で回転を終えます
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	設定ファイルが壊れていました：{0} のバックアップを復元しました。壊れたファイルは {1} です
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	設定ファイルが壊れていて、バックアップもありません：既定の設定で始めます。壊れたファイルは {0} です
+avviate le altre istanze configurate: {0}	設定済みの他のインスタンスを起動しました：{0}
+Rotore indipendente in un'altra finestra	別ウィンドウの独立したローテーター
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	独自の設定 (YA-ROT-2.json…) を持つ YA-ROT の別インスタンスを開きます。別に動くローテーター用です。設定後は、最初のインスタンスが起動のたびに自動で起動します
+Non riesco ad aprire un'altra istanza	別のインスタンスを開けません
+Istanze configurate che partono con questa: {0}	このインスタンスと一緒に起動する設定済みインスタンス：{0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT が開いているときにもう一度開いてもコピーはできず、開いているウィンドウが前面に出ます。

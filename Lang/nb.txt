@@ -760,3 +760,9 @@ STOP alla chiusura	STOP ved lukking
 chiusura: il controllore finisce il giro da solo	lukking: styreboksen fullfører dreiingen selv
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Innstillingsfilen var skadet: jeg hentet sikkerhetskopien fra {0}. Den skadede filen ligger i {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Innstillingsfilen var skadet og sikkerhetskopien mangler: jeg starter fra standardinnstillingene. Den skadede filen ligger i {0}
+avviate le altre istanze configurate: {0}	andre oppsatte instanser startet: {0}
+Rotore indipendente in un'altra finestra	Uavhengig rotor i et annet vindu
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Åpner en annen YA-ROT-instans med egne innstillinger (YA-ROT-2.json…) for en rotor som dreier for seg selv. Når den er satt opp, starter den første instansen den selv ved hver oppstart
+Non riesco ad aprire un'altra istanza	Kan ikke åpne en annen instans
+Istanze configurate che partono con questa: {0}	Oppsatte instanser som starter med denne: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Åpner du YA-ROT mens det allerede er åpent, lages ingen kopi: det åpne vinduet kommer frem.

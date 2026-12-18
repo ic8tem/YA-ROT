@@ -761,3 +761,9 @@ STOP alla chiusura	STOP al cerrar
 chiusura: il controllore finisce il giro da solo	cierre: el controlador termina el giro solo
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	El archivo de ajustes estaba dañado: he recuperado la copia de seguridad del {0}. El archivo dañado está en {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	El archivo de ajustes estaba dañado y no hay copia de seguridad: vuelvo a los ajustes de fábrica. El archivo dañado está en {0}
+avviate le altre istanze configurate: {0}	iniciadas las otras instancias configuradas: {0}
+Rotore indipendente in un'altra finestra	Rotor independiente en otra ventana
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Abre otra instancia de YA-ROT con sus propios ajustes (YA-ROT-2.json…), para un rotor que se mueve por su cuenta. Una vez configurada, la primera instancia la inicia sola en cada arranque
+Non riesco ad aprire un'altra istanza	No puedo abrir otra instancia
+Istanze configurate che partono con questa: {0}	Instancias configuradas que arrancan con esta: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Abrir YA-ROT cuando ya está abierto no crea una copia: la ventana abierta pasa al frente.

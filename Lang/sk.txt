@@ -760,3 +760,9 @@ STOP alla chiusura	STOP pri zatvorení
 chiusura: il controllore finisce il giro da solo	zatvorenie: riadiaca jednotka dokončí otáčanie sama
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Súbor nastavení bol poškodený: obnovil som záložnú kópiu z {0}. Poškodený súbor je v {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Súbor nastavení bol poškodený a záložná kópia chýba: začínam s predvoleným nastavením. Poškodený súbor je v {0}
+avviate le altre istanze configurate: {0}	spustené ďalšie nastavené inštancie: {0}
+Rotore indipendente in un'altra finestra	Nezávislý rotátor v inom okne
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Otvorí ďalšiu inštanciu YA-ROT s vlastným nastavením (YA-ROT-2.json…) pre rotátor, ktorý sa točí sám. Po nastavení ju prvá inštancia spustí sama pri každom štarte
+Non riesco ad aprire un'altra istanza	Nedarí sa otvoriť ďalšiu inštanciu
+Istanze configurate che partono con questa: {0}	Nastavené inštancie spúšťané s touto: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Opätovné otvorenie bežiaceho YA-ROT nevytvorí kópiu: otvorené okno sa presunie dopredu.

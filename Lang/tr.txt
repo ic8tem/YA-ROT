@@ -760,3 +760,9 @@ STOP alla chiusura	Kapanışta STOP
 chiusura: il controllore finisce il giro da solo	kapanış: kontrol ünitesi dönüşü kendisi bitirir
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Ayar dosyası bozulmuştu: {0} tarihli yedek kopyayı geri yükledim. Bozuk dosya: {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Ayar dosyası bozulmuştu ve yedek kopya yok: varsayılan ayarlarla başlıyorum. Bozuk dosya: {0}
+avviate le altre istanze configurate: {0}	yapılandırılmış diğer örnekler başlatıldı: {0}
+Rotore indipendente in un'altra finestra	Başka pencerede bağımsız rotor
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Kendi başına dönen bir rotor için kendi ayarlarıyla (YA-ROT-2.json…) başka bir YA-ROT örneği açar. Yapılandırıldıktan sonra ilk örnek onu her açılışta kendisi başlatır
+Non riesco ad aprire un'altra istanza	Başka bir örnek açılamıyor
+Istanze configurate che partono con questa: {0}	Bununla birlikte başlayan yapılandırılmış örnekler: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT zaten açıkken yeniden açmak kopya oluşturmaz: açık pencere öne gelir.

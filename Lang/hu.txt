@@ -760,3 +760,9 @@ STOP alla chiusura	STOP bezáráskor
 chiusura: il controllore finisce il giro da solo	bezárás: a vezérlő magától befejezi a forgást
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	A beállítások fájlja megsérült: visszaállítottam a {0} biztonsági másolatot. A sérült fájl: {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	A beállítások fájlja megsérült és nincs biztonsági másolat: az alapbeállításokkal indulok. A sérült fájl: {0}
+avviate le altre istanze configurate: {0}	elindítva a többi beállított példány: {0}
+Rotore indipendente in un'altra finestra	Független rotor egy másik ablakban
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Megnyit egy másik YA-ROT példányt saját beállításokkal (YA-ROT-2.json…) egy önállóan mozgó rotorhoz. Beállítás után az első példány minden indításkor magától elindítja
+Non riesco ad aprire un'altra istanza	Nem tudok másik példányt megnyitni
+Istanze configurate che partono con questa: {0}	Ezzel együtt induló beállított példányok: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	A már futó YA-ROT újranyitása nem hoz létre másolatot: a nyitott ablak kerül előre.

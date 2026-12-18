@@ -760,3 +760,9 @@ STOP alla chiusura	بند کرتے وقت STOP
 chiusura: il controllore finisce il giro da solo	بند کرنا: کنٹرولر خود چکر مکمل کرتا ہے
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	ترتیبات کی فائل خراب تھی: میں نے {0} کی حفاظتی نقل بحال کی۔ خراب فائل {1} میں ہے
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	ترتیبات کی فائل خراب تھی اور حفاظتی نقل موجود نہیں: پہلے سے طے شدہ ترتیبات سے شروع کر رہا ہوں۔ خراب فائل {0} میں ہے
+avviate le altre istanze configurate: {0}	دیگر ترتیب شدہ نسخے شروع کیے گئے: {0}
+Rotore indipendente in un'altra finestra	دوسری ونڈو میں آزاد روٹیٹر
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	اپنی ترتیبات (YA-ROT-2.json…) کے ساتھ YA-ROT کا ایک اور نسخہ کھولتا ہے، ایسے روٹیٹر کے لیے جو الگ سے گھومتا ہے۔ ترتیب کے بعد پہلا نسخہ اسے ہر آغاز پر خود شروع کرتا ہے
+Non riesco ad aprire un'altra istanza	دوسرا نسخہ نہیں کھول سکا
+Istanze configurate che partono con questa: {0}	اس کے ساتھ شروع ہونے والے ترتیب شدہ نسخے: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT کھلا ہونے پر دوبارہ کھولنے سے نقل نہیں بنتی: کھلی ونڈو سامنے آ جاتی ہے۔

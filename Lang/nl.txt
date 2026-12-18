@@ -760,3 +760,9 @@ STOP alla chiusura	STOP bij afsluiten
 chiusura: il controllore finisce il giro da solo	afsluiten: de besturing maakt de draai zelf af
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Het instellingenbestand was beschadigd: ik heb de reservekopie van {0} teruggezet. Het beschadigde bestand staat in {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Het instellingenbestand was beschadigd en er is geen reservekopie: ik begin met de standaardinstellingen. Het beschadigde bestand staat in {0}
+avviate le altre istanze configurate: {0}	andere ingestelde instanties gestart: {0}
+Rotore indipendente in un'altra finestra	Onafhankelijke rotor in een ander venster
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Opent een andere YA-ROT-instantie met eigen instellingen (YA-ROT-2.json…), voor een rotor die zelfstandig draait. Eenmaal ingesteld start de eerste instantie hem bij elke start zelf
+Non riesco ad aprire un'altra istanza	Ik kan geen andere instantie openen
+Istanze configurate che partono con questa: {0}	Ingestelde instanties die met deze starten: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT openen terwijl het al open is maakt geen kopie: het open venster komt naar voren.

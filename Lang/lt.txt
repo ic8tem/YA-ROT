@@ -760,3 +760,9 @@ STOP alla chiusura	STOP uždarant
 chiusura: il controllore finisce il giro da solo	uždarymas: valdiklis pats baigs posūkį
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Nustatymų failas buvo sugadintas: atkūriau atsarginę kopiją iš {0}. Sugadintas failas yra {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Nustatymų failas buvo sugadintas, o atsarginės kopijos nėra: pradedu nuo numatytųjų nustatymų. Sugadintas failas yra {0}
+avviate le altre istanze configurate: {0}	paleisti kiti sukonfigūruoti egzemplioriai: {0}
+Rotore indipendente in un'altra finestra	Nepriklausomas rotorius kitame lange
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Atidaro kitą YA-ROT egzempliorių su savais nustatymais (YA-ROT-2.json…) rotoriui, kuris sukasi savarankiškai. Sukonfigūruotą pirmasis egzempliorius paleidžia pats kiekvieno paleidimo metu
+Non riesco ad aprire un'altra istanza	Nepavyksta atidaryti kito egzemplioriaus
+Istanze configurate che partono con questa: {0}	Sukonfigūruoti egzemplioriai, paleidžiami kartu su šiuo: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Atidarius jau veikiantį YA-ROT kopija nesukuriama: atidarytas langas iškeliamas į priekį.

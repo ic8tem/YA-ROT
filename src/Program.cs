@@ -18,6 +18,7 @@ namespace YaRot
             MainWindow.TestRealClicks = args.Contains("--prova-clic");
             MainWindow.TestRotors = args.Contains("--prova-rotori");
             Instance.Init(args, MainWindow.Screenshots || MainWindow.TestMapSwitch);             // più istanze sullo stesso PC
+            if (Instance.AlreadyRunning) return;   // 1.0.6: già aperta, le si è chiesto di farsi vedere
             if (Headless.Wanted(args)) { Environment.ExitCode = Headless.Run(args); return; }   // 0.7.6: server senza finestre (Raspberry)
             BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
         }

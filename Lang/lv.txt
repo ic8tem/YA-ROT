@@ -760,3 +760,9 @@ STOP alla chiusura	STOP aizverot
 chiusura: il controllore finisce il giro da solo	aizvēršana: kontrolieris pats pabeigs pagriezienu
 Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Iestatījumu fails bija bojāts: atjaunoju rezerves kopiju no {0}. Bojātais fails ir {1}
 Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Iestatījumu fails bija bojāts un rezerves kopijas nav: sāku ar noklusējuma iestatījumiem. Bojātais fails ir {0}
+avviate le altre istanze configurate: {0}	palaistas pārējās iestatītās instances: {0}
+Rotore indipendente in un'altra finestra	Neatkarīgs rotors citā logā
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Atver citu YA-ROT instanci ar saviem iestatījumiem (YA-ROT-2.json…) rotoram, kas griežas patstāvīgi. Kad tā iestatīta, pirmā instance to palaiž pati katrā startā
+Non riesco ad aprire un'altra istanza	Nevaru atvērt citu instanci
+Istanze configurate che partono con questa: {0}	Iestatītās instances, kas startē kopā ar šo: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Atverot jau atvērtu YA-ROT, kopija neveidojas: atvērtais logs nāk priekšā.
