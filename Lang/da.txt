@@ -758,3 +758,5 @@ Ferma e chiudi	Stop og luk
 Lascia finire e chiudi	Lad den gøre færdig og luk
 STOP alla chiusura	STOP ved lukning
 chiusura: il controllore finisce il giro da solo	lukning: styreboksen gør drejningen færdig selv
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Indstillingsfilen var beskadiget: jeg har hentet sikkerhedskopien fra {0}. Den beskadigede fil ligger i {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Indstillingsfilen var beskadiget, og sikkerhedskopien mangler: jeg starter fra standardindstillingerne. Den beskadigede fil ligger i {0}

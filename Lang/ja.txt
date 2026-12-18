@@ -758,3 +758,5 @@ Ferma e chiudi	止めて閉じる
 Lascia finire e chiudi	最後まで回して閉じる
 STOP alla chiusura	終了時に STOP
 chiusura: il controllore finisce il giro da solo	終了：コントローラーが自分で回転を終えます
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	設定ファイルが壊れていました：{0} のバックアップを復元しました。壊れたファイルは {1} です
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	設定ファイルが壊れていて、バックアップもありません：既定の設定で始めます。壊れたファイルは {0} です

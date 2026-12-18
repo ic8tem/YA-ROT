@@ -759,3 +759,5 @@ Ferma e chiudi	Stop and close
 Lascia finire e chiudi	Let it finish and close
 STOP alla chiusura	STOP on closing
 chiusura: il controllore finisce il giro da solo	closing: the controller finishes the turn by itself
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	The settings file was damaged: I restored the backup copy from {0}. The damaged file is in {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	The settings file was damaged and there is no backup copy: starting from the default settings. The damaged file is in {0}

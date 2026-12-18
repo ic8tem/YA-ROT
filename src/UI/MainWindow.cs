@@ -142,6 +142,7 @@ namespace YaRot
             Data.Changed += () => Dispatcher.UIThread.Post(() => Map?.Rebuild());
             Sats.Changed += () => Dispatcher.UIThread.Post(FillObjects);
             AppSettings.SaveError += m => Dispatcher.UIThread.Post(() => Alert(m));
+            if (AppSettings.LoadNote != "") { string ln = L.F(AppSettings.LoadNote, AppSettings.LoadNoteArgs); Dispatcher.UIThread.Post(() => { Log(ln, true); Alert(ln); }); }
             Refreshed += UpdateRelayButtons;
 
             Opened += async (_, _) =>

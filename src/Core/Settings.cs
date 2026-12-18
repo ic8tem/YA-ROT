@@ -311,17 +311,49 @@ namespace YaRot
         static readonly JsonSerializerOptions Opt = new JsonSerializerOptions { IncludeFields = true, WriteIndented = true, NumberHandling = System.Text.Json.Serialization.JsonNumberHandling.AllowNamedFloatingPointLiterals };
         public static string FilePath => Path.Combine(DataDir, "YA-ROT" + Instance.Suffix + ".json");
 
+        /// <summary>1.0.6 (IC8TEM 18/12/2026): copia di sicurezza dell'ultimo file buono, accanto alle impostazioni.</summary>
+        public static string BackupPath => FilePath + ".bak";
+        /// <summary>Avviso da mostrare all'avvio se il file era rovinato ("" = tutto bene): chiave e valori,
+        /// tradotti dopo, quando la lingua (che sta nelle impostazioni) è caricata.</summary>
+        public static string LoadNote = "";
+        public static object[] LoadNoteArgs = Array.Empty<object>();
+
+        static AppSettings TryRead(string path)
+        {
+            if (!File.Exists(path)) return null;
+            string txt = File.ReadAllText(path);
+            if (string.IsNullOrWhiteSpace(txt)) throw new InvalidDataException("file vuoto");
+            return JsonSerializer.Deserialize<AppSettings>(txt, Opt) ?? throw new InvalidDataException("file non valido");
+        }
+
         public static AppSettings Load()
         {
             try
             {
-                if (File.Exists(FilePath))
-                {
-                    var s = JsonSerializer.Deserialize<AppSettings>(File.ReadAllText(FilePath), Opt);
-                    if (s != null) { s.Fix(); return s; }
-                }
+                var s = TryRead(FilePath);
+                if (s != null) { s.Fix(); return s; }
             }
-            catch (Exception ex) { ErrorLog.Write("lettura impostazioni", ex); }
+            catch (Exception ex)
+            {
+                // file rovinato (crash o mancanza di corrente durante il salvataggio): si tiene da parte e si riparte dalla copia
+                ErrorLog.Write("lettura impostazioni", ex);
+                string bad = FilePath + ".rovinato-" + DateTime.Now.ToString("yyyyMMdd-HHmmss");
+                try { File.Copy(FilePath, bad, true); } catch { }
+                try
+                {
+                    var b = TryRead(BackupPath);
+                    if (b != null)
+                    {
+                        b.Fix();
+                        LoadNote = "Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}";
+                        LoadNoteArgs = new object[] { File.GetLastWriteTime(BackupPath).ToString("dd/MM/yyyy HH:mm"), Path.GetFileName(bad) };
+                        return b;
+                    }
+                }
+                catch (Exception ex2) { ErrorLog.Write("lettura copia delle impostazioni", ex2); }
+                LoadNote = "Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}";
+                LoadNoteArgs = new object[] { Path.GetFileName(bad) };
+            }
             if (Instance.N > 1)
             {
                 // nuova istanza: si parte dalla prima, con porte UDP diverse e senza rotore collegato in automatico
@@ -383,7 +415,13 @@ namespace YaRot
             {
                 string tmp = FilePath + ".tmp";
                 File.WriteAllText(tmp, JsonSerializer.Serialize(this, Opt));
-                File.Copy(tmp, FilePath, true); File.Delete(tmp);
+                // 1.0.6: prima di sostituirlo, l'ultimo file buono diventa la copia di sicurezza; poi la sostituzione in un colpo
+                if (File.Exists(FilePath))
+                {
+                    try { if (TryRead(FilePath) != null) File.Copy(FilePath, BackupPath, true); } catch { }
+                    File.Replace(tmp, FilePath, null, true);
+                }
+                else File.Move(tmp, FilePath);
             }
             catch (Exception ex) { ErrorLog.Write("salvataggio impostazioni", ex); SaveError?.Invoke(L.F("Impostazioni non salvate in {0}: {1}", FilePath, ex.Message)); }
         }

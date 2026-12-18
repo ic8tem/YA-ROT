@@ -758,3 +758,5 @@ Ferma e chiudi	Stoppen en sluiten
 Lascia finire e chiudi	Laten afmaken en sluiten
 STOP alla chiusura	STOP bij afsluiten
 chiusura: il controllore finisce il giro da solo	afsluiten: de besturing maakt de draai zelf af
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Het instellingenbestand was beschadigd: ik heb de reservekopie van {0} teruggezet. Het beschadigde bestand staat in {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Het instellingenbestand was beschadigd en er is geen reservekopie: ik begin met de standaardinstellingen. Het beschadigde bestand staat in {0}

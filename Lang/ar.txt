@@ -758,3 +758,5 @@ Ferma e chiudi	إيقاف وإغلاق
 Lascia finire e chiudi	دعه يُكمل وأغلق
 STOP alla chiusura	STOP عند الإغلاق
 chiusura: il controllore finisce il giro da solo	الإغلاق: يُكمل المتحكم الدوران وحده
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	كان ملف الإعدادات تالفًا: استعدت النسخة الاحتياطية بتاريخ {0}. الملف التالف في {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	كان ملف الإعدادات تالفًا ولا توجد نسخة احتياطية: أبدأ من الإعدادات الافتراضية. الملف التالف في {0}

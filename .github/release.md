@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.6**:
+- **copia di sicurezza delle impostazioni**: a ogni salvataggio l'ultimo file buono resta come YA-ROT.json.bak; se il file si rovina (crash o mancanza di corrente durante il salvataggio) YA-ROT riparte dalla copia e avvisa, tenendo da parte il file rovinato.
+
 **Novità della 1.0.5**:
 - **città di tutto il mondo**: capitali di ogni nazione (**criterio HF**) oppure le città importanti entro **1000, 1500, 2000 o 2500 km** dalla stazione (**criterio VHF**), oppure come prima solo quelle della propria nazione. Al primo uso YA-ROT chiede quale criterio usare; si cambia in Impostazioni › Zone › Città. Le più importanti diventano pillole (in ordine di azimut), le altre sono nella tendina «Altre città…»;
 - con le capitali il pulsante porta **prefisso e città** («JA Tokyo»); le città in un **settore vietato** o dove il **terreno chiude l'orizzonte** sono in grigio: il clic avvisa e non gira;

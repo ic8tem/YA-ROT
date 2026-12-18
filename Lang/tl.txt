@@ -758,3 +758,5 @@ Ferma e chiudi	Ihinto at isara
 Lascia finire e chiudi	Hayaang matapos at isara
 STOP alla chiusura	STOP sa pagsara
 chiusura: il controllore finisce il giro da solo	pagsara: ang controller ang tatapos ng ikot
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Sira ang file ng settings: ibinalik ko ang backup na kopya mula {0}. Ang sirang file ay nasa {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Sira ang file ng settings at walang backup na kopya: magsisimula sa default na settings. Ang sirang file ay nasa {0}

@@ -759,3 +759,5 @@ Ferma e chiudi	Anhalten und schließen
 Lascia finire e chiudi	Fertig drehen lassen und schließen
 STOP alla chiusura	STOP beim Schließen
 chiusura: il controllore finisce il giro da solo	Schließen: das Steuergerät beendet die Drehung selbst
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Die Einstellungsdatei war beschädigt: Ich habe die Sicherungskopie vom {0} übernommen. Die beschädigte Datei liegt in {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Die Einstellungsdatei war beschädigt und es gibt keine Sicherungskopie: Ich beginne mit den Standardeinstellungen. Die beschädigte Datei liegt in {0}

@@ -758,3 +758,5 @@ Ferma e chiudi	עצור וסגור
 Lascia finire e chiudi	תן לסיים וסגור
 STOP alla chiusura	STOP בסגירה
 chiusura: il controllore finisce il giro da solo	סגירה: הבקר מסיים את הסיבוב לבד
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	קובץ ההגדרות היה פגום: שחזרתי את עותק הגיבוי מ-{0}. הקובץ הפגום נמצא ב-{1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	קובץ ההגדרות היה פגום ואין עותק גיבוי: מתחיל מהגדרות ברירת המחדל. הקובץ הפגום נמצא ב-{0}

@@ -758,3 +758,5 @@ Ferma e chiudi	Stöðva og loka
 Lascia finire e chiudi	Leyfa að klára og loka
 STOP alla chiusura	STOP við lokun
 chiusura: il controllore finisce il giro da solo	lokun: stýringin klárar snúninginn sjálf
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Stillingaskráin var skemmd: ég sótti öryggisafritið frá {0}. Skemmda skráin er í {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Stillingaskráin var skemmd og öryggisafrit vantar: ég byrja á sjálfgefnum stillingum. Skemmda skráin er í {0}

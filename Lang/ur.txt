@@ -758,3 +758,5 @@ Ferma e chiudi	روکیں اور بند کریں
 Lascia finire e chiudi	مکمل کرنے دیں اور بند کریں
 STOP alla chiusura	بند کرتے وقت STOP
 chiusura: il controllore finisce il giro da solo	بند کرنا: کنٹرولر خود چکر مکمل کرتا ہے
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	ترتیبات کی فائل خراب تھی: میں نے {0} کی حفاظتی نقل بحال کی۔ خراب فائل {1} میں ہے
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	ترتیبات کی فائل خراب تھی اور حفاظتی نقل موجود نہیں: پہلے سے طے شدہ ترتیبات سے شروع کر رہا ہوں۔ خراب فائل {0} میں ہے

@@ -5,6 +5,7 @@ Tutto sta nella cartella **Dati** accanto al programma, **mai in AppData**. Su M
 | File | Contenuto |
 |---|---|
 | `YA-ROT.json` | impostazioni |
+| `YA-ROT.json.bak` | copia di sicurezza dell'ultimo file buono delle impostazioni (dalla 1.0.6) |
 | `CALL3.TXT` | nominativi e locatori |
 | `ne_50m_*.geojson`, `ne_10m_*.geojson` | coste, terre e confini (Natural Earth) |
 | `satelliti.tle`, `satnogs_transmitters.json` | elementi kepleriani e frequenze dei satelliti |
@@ -28,3 +29,7 @@ Puoi aprire YA-ROT più volte, per esempio una per il rotore dei 2 m e una per q
 - Senza parametri si prende il primo numero libero. Per fissarlo crea un collegamento con `--istanza 2` (per esempio `YA-ROT.exe --istanza 2`). Su Mac: `open -n YA-ROT.app --args --istanza 2`.
 - Una nuova istanza parte dalle impostazioni della prima, con le porte UDP spostate di 10 (12010, 12050, 9881, 9882), l'ascolto WSJT-X e la scheda relè spenti e senza collegarsi da sola al rotore: scegli in **Impostazioni › Rotore** il suo protocollo e la sua porta.
 - Il numero compare nel titolo, per esempio **YA-ROT [2]**, e le strisce delle altre istanze si affiancano invece di sovrapporsi.
+
+## Se il file delle impostazioni si rovina
+
+Dalla 1.0.6, a ogni salvataggio l'ultimo file buono diventa `YA-ROT.json.bak` e il nuovo prende il suo posto in un colpo solo. Se all'avvio `YA-ROT.json` è rovinato (crash o mancanza di corrente mentre si salvava), YA-ROT lo mette da parte come `YA-ROT.json.rovinato-<data>`, riparte dalla copia di sicurezza e lo dice con un avviso. Solo se manca anche la copia riparte dalle impostazioni di serie.

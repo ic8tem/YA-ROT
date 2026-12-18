@@ -758,3 +758,5 @@ Ferma e chiudi	Зупинити й закрити
 Lascia finire e chiudi	Дати закінчити й закрити
 STOP alla chiusura	STOP під час закриття
 chiusura: il controllore finisce il giro da solo	закриття: контролер сам завершить поворот
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Файл налаштувань був пошкоджений: відновлено резервну копію від {0}. Пошкоджений файл — {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Файл налаштувань був пошкоджений, а резервної копії немає: починаю зі стандартних налаштувань. Пошкоджений файл — {0}

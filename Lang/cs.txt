@@ -758,3 +758,5 @@ Ferma e chiudi	Zastavit a zavřít
 Lascia finire e chiudi	Nechat dokončit a zavřít
 STOP alla chiusura	STOP při zavření
 chiusura: il controllore finisce il giro da solo	zavření: řídicí jednotka dokončí otáčení sama
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Soubor nastavení byl poškozený: obnovil jsem záložní kopii z {0}. Poškozený soubor je v {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Soubor nastavení byl poškozený a záložní kopie chybí: začínám s výchozím nastavením. Poškozený soubor je v {0}

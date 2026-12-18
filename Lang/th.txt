@@ -758,3 +758,5 @@ Ferma e chiudi	หยุดและปิด
 Lascia finire e chiudi	ให้หมุนจนเสร็จแล้วปิด
 STOP alla chiusura	STOP เมื่อปิด
 chiusura: il controllore finisce il giro da solo	ปิด: ตัวควบคุมหมุนจนเสร็จเอง
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	ไฟล์การตั้งค่าเสียหาย: กู้คืนสำเนาสำรองของ {0} แล้ว ไฟล์ที่เสียหายอยู่ที่ {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	ไฟล์การตั้งค่าเสียหายและไม่มีสำเนาสำรอง: เริ่มจากการตั้งค่าเริ่มต้น ไฟล์ที่เสียหายอยู่ที่ {0}

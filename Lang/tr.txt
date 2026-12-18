@@ -758,3 +758,5 @@ Ferma e chiudi	Durdur ve kapat
 Lascia finire e chiudi	Bitirsin ve kapat
 STOP alla chiusura	Kapanışta STOP
 chiusura: il controllore finisce il giro da solo	kapanış: kontrol ünitesi dönüşü kendisi bitirir
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Ayar dosyası bozulmuştu: {0} tarihli yedek kopyayı geri yükledim. Bozuk dosya: {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Ayar dosyası bozulmuştu ve yedek kopya yok: varsayılan ayarlarla başlıyorum. Bozuk dosya: {0}

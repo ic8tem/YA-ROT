@@ -759,3 +759,5 @@ Ferma e chiudi	Arrêter et fermer
 Lascia finire e chiudi	Laisser finir et fermer
 STOP alla chiusura	STOP à la fermeture
 chiusura: il controllore finisce il giro da solo	fermeture : le contrôleur termine la rotation tout seul
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Le fichier des réglages était abîmé : j'ai repris la copie de sécurité du {0}. Le fichier abîmé est dans {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Le fichier des réglages était abîmé et il n'y a pas de copie de sécurité : je repars des réglages par défaut. Le fichier abîmé est dans {0}

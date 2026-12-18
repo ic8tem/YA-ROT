@@ -758,3 +758,5 @@ Ferma e chiudi	Στοπ και κλείσιμο
 Lascia finire e chiudi	Άφησέ τον να τελειώσει και κλείσε
 STOP alla chiusura	STOP στο κλείσιμο
 chiusura: il controllore finisce il giro da solo	κλείσιμο: ο ελεγκτής τελειώνει μόνος την περιστροφή
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Το αρχείο ρυθμίσεων είχε καταστραφεί: επανέφερα το αντίγραφο ασφαλείας της {0}. Το κατεστραμμένο αρχείο είναι στο {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Το αρχείο ρυθμίσεων είχε καταστραφεί και λείπει το αντίγραφο ασφαλείας: ξεκινώ από τις προεπιλεγμένες ρυθμίσεις. Το κατεστραμμένο αρχείο είναι στο {0}

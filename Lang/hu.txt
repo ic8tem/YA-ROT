@@ -758,3 +758,5 @@ Ferma e chiudi	Megállít és bezár
 Lascia finire e chiudi	Befejezni hagy és bezár
 STOP alla chiusura	STOP bezáráskor
 chiusura: il controllore finisce il giro da solo	bezárás: a vezérlő magától befejezi a forgást
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	A beállítások fájlja megsérült: visszaállítottam a {0} biztonsági másolatot. A sérült fájl: {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	A beállítások fájlja megsérült és nincs biztonsági másolat: az alapbeállításokkal indulok. A sérült fájl: {0}

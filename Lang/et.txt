@@ -758,3 +758,5 @@ Ferma e chiudi	Peata ja sulge
 Lascia finire e chiudi	Lase lõpetada ja sulge
 STOP alla chiusura	STOP sulgemisel
 chiusura: il controllore finisce il giro da solo	sulgemine: kontroller lõpetab pöörde ise
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Seadete fail oli rikutud: taastasin varukoopia ajast {0}. Rikutud fail on {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Seadete fail oli rikutud ja varukoopia puudub: alustan vaikeseadetest. Rikutud fail on {0}

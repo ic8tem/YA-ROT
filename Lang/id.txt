@@ -758,3 +758,5 @@ Ferma e chiudi	Hentikan dan tutup
 Lascia finire e chiudi	Biarkan selesai dan tutup
 STOP alla chiusura	STOP saat menutup
 chiusura: il controllore finisce il giro da solo	menutup: kontroler menyelesaikan putaran sendiri
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Berkas pengaturan rusak: saya memulihkan salinan cadangan dari {0}. Berkas yang rusak ada di {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Berkas pengaturan rusak dan salinan cadangan tidak ada: mulai dari pengaturan bawaan. Berkas yang rusak ada di {0}
