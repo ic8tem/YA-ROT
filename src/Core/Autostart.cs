@@ -2,7 +2,9 @@
 // Windows: valore in HKCU\Software\Microsoft\Windows\CurrentVersion\Run (solo per l'utente, niente permessi di amministratore)
 // Linux:   ~/.config/autostart/ya-rot.desktop (standard XDG: KDE, GNOME, XFCE, LXQt, Cinnamon, MATE…)
 // macOS:   ~/Library/LaunchAgents/com.ic8tem.ya-rot.plist
-// Ogni istanza ha la sua voce (ya-rot-2, ya-rot-3…) con il parametro --istanza N.
+// Fino alla 1.0.6 ogni istanza scriveva la sua voce (ya-rot-2, ya-rot-3…): all'avvio del sistema si aprivano
+// tutte le copie. Dalla 1.0.7 (IC8TEM 21/12/2026) la voce è solo della prima istanza, che poi avvia le altre
+// configurate; le voci vecchie delle altre si cancellano.
 using System.Diagnostics;
 
 namespace YaRot
@@ -26,9 +28,37 @@ namespace YaRot
 
         static string[] Args => Instance.N == 1 ? Array.Empty<string>() : new[] { "--istanza", Instance.N.ToString() };
 
-        static string LinuxFile => Path.Combine(Environment.GetEnvironmentVariable("XDG_CONFIG_HOME") is { Length: > 0 } x ? x
-            : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".config"), "autostart", Id + ".desktop");
-        static string MacFile => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Library", "LaunchAgents", "com.ic8tem." + Id + ".plist");
+        static string LinuxFile => LinuxFileOf(Id);
+        static string MacFile => MacFileOf(Id);
+        static string LinuxFileOf(string id) => Path.Combine(Environment.GetEnvironmentVariable("XDG_CONFIG_HOME") is { Length: > 0 } x ? x
+            : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".config"), "autostart", id + ".desktop");
+        static string MacFileOf(string id) => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Library", "LaunchAgents", "com.ic8tem." + id + ".plist");
+
+        /// <summary>1.0.7: cancella le voci di avvio automatico delle istanze 2…99 (le scrivevano le versioni fino alla 1.0.6).
+        /// Restituisce quante ne ha tolte.</summary>
+        public static int RemoveOthers()
+        {
+            int removed = 0;
+            try
+            {
+                if (OperatingSystem.IsWindows())
+                {
+                    using var k = Microsoft.Win32.Registry.CurrentUser.OpenSubKey(RunKey, true);
+                    if (k != null)
+                        foreach (var v in k.GetValueNames())
+                            if (System.Text.RegularExpressions.Regex.IsMatch(v, @"^YA-ROT-\d{1,2}$")) { k.DeleteValue(v, false); removed++; }
+                }
+                else
+                    for (int n = 2; n <= 99; n++)
+                    {
+                        string f = OperatingSystem.IsMacOS() ? MacFileOf("ya-rot-" + n) : LinuxFileOf("ya-rot-" + n);
+                        if (File.Exists(f)) { File.Delete(f); removed++; }
+                    }
+                if (removed > 0) DiagLog.Write("avvio automatico", "tolte " + removed + " voci delle altre istanze");
+            }
+            catch (Exception ex) { ErrorLog.Write("avvio automatico delle altre istanze", ex); }
+            return removed;
+        }
 
         public static bool IsEnabled()
         {

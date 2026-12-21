@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	আরেকটি ইনস্ট্যান্স খুলতে পারছি না
 Istanze configurate che partono con questa: {0}	এটির সাথে চালু হওয়া কনফিগার করা ইনস্ট্যান্স: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT খোলা অবস্থায় আবার খুললে কপি তৈরি হয় না: খোলা উইন্ডো সামনে আসে।
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	অন্য ইনস্ট্যান্সের {0}টি স্বয়ংক্রিয় চালু এন্ট্রি সরানো হয়েছে: এখন শুধু প্রথমটি চালু হয়, যা অন্য কনফিগার করা ইনস্ট্যান্স চালু করে
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	সিস্টেমের সাথে শুধু প্রথম ইনস্ট্যান্স চালু হয়, তারপর সেটি অন্য কনফিগার করা ইনস্ট্যান্স চালু করে: প্রথমটির সেটিংসে বেছে নিন

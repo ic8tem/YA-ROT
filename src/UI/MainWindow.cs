@@ -177,7 +177,17 @@ namespace YaRot
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
                 StartRotctld();
                 // 0.7.6: il percorso del programma può cambiare (aggiornamento, AppImage spostato): si riscrive la voce di avvio automatico
-                if (S.AutoStartOs && !Screenshots && !TestMapSwitch && !TestRealClicks) Autostart.Set(true);
+                // 1.0.7: l'avvio automatico è solo della prima istanza (poi avvia lei le altre configurate)
+                if (!Screenshots && !TestMapSwitch && !TestRealClicks)
+                {
+                    if (Instance.N == 1)
+                    {
+                        if (S.AutoStartOs) Autostart.Set(true);
+                        int gone = Autostart.RemoveOthers();
+                        if (gone > 0) Log(L.F("tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate", gone), true);
+                    }
+                    else if (Autostart.IsEnabled()) Autostart.Set(false);
+                }
                 if (S.AutoConnect) Rot.Connect();
                 // 1.0.6 (IC8TEM 18/12/2026): la prima istanza fa partire le altre istanze configurate (rotori indipendenti)
                 if (!Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors)

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Hindi makapagbukas ng isa pang instance
 Istanze configurate che partono con questa: {0}	Mga naka-configure na instance na sabay nagsisimula dito: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Ang pagbukas ng YA-ROT habang bukas na ay hindi gagawa ng kopya: lalabas sa harap ang bukas na window.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	inalis ang {0} autostart entry ng ibang instance: ngayon ang una lang ang nagsisimula, at siya ang nagsisimula sa iba pang naka-configure
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Kasabay ng system, ang unang instance lang ang nagsisimula, saka nito sinisimulan ang iba pang naka-configure: piliin ito sa settings ng una

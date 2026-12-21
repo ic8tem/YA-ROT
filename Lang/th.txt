@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	เปิดอินสแตนซ์อื่นไม่ได้
 Istanze configurate che partono con questa: {0}	อินสแตนซ์ที่ตั้งค่าไว้ซึ่งเริ่มพร้อมตัวนี้: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	การเปิด YA-ROT ขณะที่เปิดอยู่แล้วจะไม่สร้างสำเนา หน้าต่างที่เปิดอยู่จะขึ้นมาด้านหน้า
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	ลบรายการเริ่มอัตโนมัติของอินสแตนซ์อื่น {0} รายการแล้ว ตอนนี้เริ่มเฉพาะตัวแรก ซึ่งจะเริ่มอินสแตนซ์อื่นที่ตั้งค่าไว้
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	พร้อมระบบจะเริ่มเฉพาะอินสแตนซ์แรก จากนั้นจะเริ่มอินสแตนซ์อื่นที่ตั้งค่าไว้ เลือกได้ในการตั้งค่าของตัวแรก

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Tidak dapat membuka instans lain
 Istanze configurate che partono con questa: {0}	Instans terkonfigurasi yang berjalan bersama yang ini: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Membuka YA-ROT saat sudah terbuka tidak membuat salinan: jendela yang terbuka muncul ke depan.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	{0} entri mulai otomatis instans lain dihapus: sekarang hanya yang pertama berjalan, dan ia menjalankan instans lain yang dikonfigurasi
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Bersama sistem hanya instans pertama yang berjalan, lalu ia menjalankan instans lain yang dikonfigurasi: dipilih di pengaturan instans pertama

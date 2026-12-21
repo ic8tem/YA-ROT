@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	لا أستطيع فتح نسخة أخرى
 Istanze configurate che partono con questa: {0}	النسخ المهيأة التي تبدأ مع هذه: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	فتح YA-ROT وهو مفتوح بالفعل لا يُنشئ نسخة: تأتي النافذة المفتوحة إلى الأمام.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	أُزيلت {0} مدخلات تشغيل تلقائي للنسخ الأخرى: الآن تبدأ الأولى فقط، وهي تشغّل النسخ المهيأة الأخرى
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	مع النظام تبدأ النسخة الأولى فقط، ثم تشغّل النسخ المهيأة الأخرى: يُختار ذلك في إعدادات الأولى

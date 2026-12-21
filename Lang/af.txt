@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Kan nie 'n ander instansie oopmaak nie
 Istanze configurate che partono con questa: {0}	Opgestelde instansies wat saam met hierdie begin: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	As jy YA-ROT oopmaak terwyl dit reeds oop is, kom daar geen kopie nie: die oop venster kom na vore.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	{0} outobegin-inskrywings van die ander instansies verwyder: nou begin net die eerste, wat die ander opgestelde begin
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Met die stelsel begin net die eerste instansie, wat dan die ander opgestelde begin: kies dit in die eerste se instellings

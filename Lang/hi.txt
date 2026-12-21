@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	दूसरा इंस्टेंस नहीं खोल सका
 Istanze configurate che partono con questa: {0}	इसके साथ शुरू होने वाले कॉन्फ़िगर किए इंस्टेंस: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT पहले से खुला हो तो दोबारा खोलने पर कॉपी नहीं बनती: खुली विंडो सामने आ जाती है।
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	अन्य इंस्टेंस की {0} स्वतः-आरंभ प्रविष्टियाँ हटाईं: अब केवल पहला शुरू होता है, जो अन्य कॉन्फ़िगर किए इंस्टेंस शुरू करता है
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	सिस्टम के साथ केवल पहला इंस्टेंस शुरू होता है, फिर वह अन्य कॉन्फ़िगर किए इंस्टेंस शुरू करता है: यह पहले की सेटिंग्स में चुनें

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Не удаётся открыть другой экземпляр
 Istanze configurate che partono con questa: {0}	Настроенные экземпляры, запускаемые вместе с этим: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Повторный запуск уже открытого YA-ROT не создаёт копию: открытое окно выходит на передний план.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	удалено {0} записей автозапуска других экземпляров: теперь запускается только первый, а он запускает остальные настроенные
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	С системой запускается только первый экземпляр, затем он запускает остальные настроенные: выбирается в настройках первого

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Get ekki opnað annað tilvik
 Istanze configurate che partono con questa: {0}	Uppsett tilvik sem ræsast með þessu: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Ef YA-ROT er opnað meðan það er þegar opið verður ekkert afrit: opni glugginn kemur fram.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	fjarlægði {0} sjálfræsingarfærslur hinna tilvikanna: nú ræsist aðeins það fyrsta, sem ræsir hin uppsettu
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Aðeins fyrsta tilvikið ræsist með kerfinu og ræsir síðan hin uppsettu: valið í stillingum þess fyrsta

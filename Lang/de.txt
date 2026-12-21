@@ -767,3 +767,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Ich kann keine weitere Instanz öffnen
 Istanze configurate che partono con questa: {0}	Eingerichtete Instanzen, die mit dieser starten: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Wird YA-ROT geöffnet, während es schon läuft, entsteht keine Kopie: das offene Fenster kommt nach vorne.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	{0} Autostart-Einträge der anderen Instanzen entfernt: jetzt startet nur die erste, die die anderen eingerichteten startet
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Mit dem System startet nur die erste Instanz, die dann die anderen eingerichteten startet: einstellen in den Einstellungen der ersten

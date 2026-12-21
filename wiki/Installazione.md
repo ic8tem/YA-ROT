@@ -49,4 +49,4 @@ Dalla 1.0, in **Impostazioni › Viste e moduli** c'è «Avvia YA-ROT con il sis
 - **Linux**: file `~/.config/autostart/ya-rot.desktop` (KDE, GNOME, XFCE, LXQt, Cinnamon, MATE), anche con l'AppImage;
 - **Mac**: `~/Library/LaunchAgents/com.ic8tem.ya-rot.plist`.
 
-Ogni istanza ha la sua voce (`ya-rot-2`, `ya-rot-3`…). Togliendo la spunta la voce si cancella.
+Dalla 1.0.7 la voce è solo della prima istanza: all'avvio del sistema parte la prima, che poi avvia le altre istanze configurate (con un rotore proprio). Le voci `ya-rot-2`, `ya-rot-3`… scritte dalle versioni precedenti si cancellano da sole. Togliendo la spunta la voce si cancella.

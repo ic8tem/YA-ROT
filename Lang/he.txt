@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	לא ניתן לפתוח מופע נוסף
 Istanze configurate che partono con questa: {0}	מופעים מוגדרים שמופעלים יחד עם זה: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	פתיחת YA-ROT כשהוא כבר פתוח לא יוצרת עותק: החלון הפתוח עולה לחזית.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	הוסרו {0} רשומות הפעלה אוטומטית של המופעים האחרים: עכשיו מופעל רק הראשון, והוא מפעיל את שאר המוגדרים
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	עם המערכת מופעל רק המופע הראשון, ואז הוא מפעיל את שאר המוגדרים: בוחרים זאת בהגדרות של הראשון

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	다른 인스턴스를 열 수 없습니다
 Istanze configurate che partono con questa: {0}	이 인스턴스와 함께 시작되는 설정된 인스턴스: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT가 이미 열려 있을 때 다시 열면 복사본이 생기지 않고 열린 창이 앞으로 옵니다.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	다른 인스턴스의 자동 시작 항목 {0}개를 삭제했습니다: 이제 첫 인스턴스만 시작하고, 그것이 설정된 다른 인스턴스를 시작합니다
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	시스템과 함께 첫 인스턴스만 시작하고, 그것이 설정된 다른 인스턴스를 시작합니다: 첫 인스턴스의 설정에서 고릅니다

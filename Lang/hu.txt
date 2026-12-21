@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Nem tudok másik példányt megnyitni
 Istanze configurate che partono con questa: {0}	Ezzel együtt induló beállított példányok: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	A már futó YA-ROT újranyitása nem hoz létre másolatot: a nyitott ablak kerül előre.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	{0} automatikus indítási bejegyzés törölve a többi példánynál: most csak az első indul, és az indítja a többi beállítottat
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	A rendszerrel csak az első példány indul, majd az indítja a többi beállítottat: az első beállításaiban választható

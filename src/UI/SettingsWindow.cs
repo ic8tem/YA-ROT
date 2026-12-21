@@ -269,6 +269,12 @@ namespace YaRot
             var mTray = U.Check("Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)", S.ModTray);
             var mRel = U.Check("Scheda relè (KMTronic, Modbus)", S.ModRelays);
             var mAuto = U.Check("Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)", S.AutoStartOs || Autostart.IsEnabled());
+            if (Instance.N > 1)
+            {
+                // 1.0.7: parte con il sistema solo la prima istanza, che poi avvia le altre configurate
+                mAuto.IsChecked = false; mAuto.IsEnabled = false;
+                ToolTip.SetTip(mAuto, L.T("Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima"));
+            }
             var alpha = Text(S.OverlayAlpha.ToString(), 60);
             sp.Children.Add(U.Card("Moduli (quello che spegni non si vede e non scarica niente)", mSat, mSky, mProp, U.Field("Opacità della propagazione (%)", alpha), mUdp, mHz, mRel, mTray, mAuto));
             _save.Add(() =>
@@ -282,7 +288,7 @@ namespace YaRot
                 S.ModSatellites = mSat.IsChecked == true; S.ModSky = mSky.IsChecked == true; S.ModProp = mProp.IsChecked == true;
                 S.ModUdp = mUdp.IsChecked == true; S.ModHorizon = mHz.IsChecked == true; S.ModRelays = mRel.IsChecked == true; S.ModTray = mTray.IsChecked == true;
                 bool auto = mAuto.IsChecked == true;
-                if (auto != Autostart.IsEnabled() || auto != S.AutoStartOs)
+                if (Instance.N == 1 && (auto != Autostart.IsEnabled() || auto != S.AutoStartOs))
                 {
                     var err = Autostart.Set(auto);
                     if (err == "") S.AutoStartOs = auto;

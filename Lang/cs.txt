@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Nedaří se otevřít další instanci
 Istanze configurate che partono con questa: {0}	Nastavené instance spouštěné s touto: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Opětovné otevření běžícího YA-ROT nevytvoří kopii: otevřené okno se přesune dopředu.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	odstraněno {0} položek automatického spuštění ostatních instancí: nyní startuje jen první, která spustí ostatní nastavené
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Se systémem startuje jen první instance, která pak spustí ostatní nastavené: volí se v nastavení první

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	دوسرا نسخہ نہیں کھول سکا
 Istanze configurate che partono con questa: {0}	اس کے ساتھ شروع ہونے والے ترتیب شدہ نسخے: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT کھلا ہونے پر دوبارہ کھولنے سے نقل نہیں بنتی: کھلی ونڈو سامنے آ جاتی ہے۔
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	دیگر نسخوں کے خودکار آغاز کے {0} اندراجات ہٹا دیے: اب صرف پہلا شروع ہوتا ہے، جو دیگر ترتیب شدہ نسخے شروع کرتا ہے
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	سسٹم کے ساتھ صرف پہلا نسخہ شروع ہوتا ہے، پھر وہ دیگر ترتیب شدہ نسخے شروع کرتا ہے: یہ پہلے کی ترتیبات میں منتخب ہوتا ہے

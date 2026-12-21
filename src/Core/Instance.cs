@@ -60,8 +60,38 @@ namespace YaRot
                 N = 1; AskToShow(1); return;
             }
             if (wanted == 0) wanted = 1;   // senza parametro: sempre la prima, mai una copia
+            // 1.0.7 (IC8TEM 21/12/2026: «continua ad aprirsi in 5 o 6 istanze»): un'istanza N>1 che è solo una copia
+            // della prima (stesso rotore) non si apre: si mostra la prima, avviandola se serve
+            if (wanted > 1 && IsCopyOfFirst(wanted))
+            {
+                N = wanted; AlreadyRunning = true;
+                if (IsRunning(1)) AskToShow(1);
+                else
+                    try
+                    {
+                        string exe = Environment.ProcessPath;
+                        if (!string.IsNullOrEmpty(exe)) System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(exe) { UseShellExecute = false, WorkingDirectory = AppContext.BaseDirectory });
+                    }
+                    catch (Exception ex) { ErrorLog.Write("avvio della prima istanza", ex); }
+                return;
+            }
             N = wanted;
             if (!TryLock(wanted)) AskToShow(wanted);
+        }
+
+        static string RotorKey(RotorSettings r) => r.Network || r.Type.StartsWith("rotctld") ? $"{r.Type}|{r.Host}|{r.TcpPort}" : $"{r.Type}|{r.Port}";
+
+        /// <summary>true se l'istanza n ha lo stesso rotore della prima (o non ha impostazioni sue): è una copia, non un rotore in più.</summary>
+        static bool IsCopyOfFirst(int n)
+        {
+            try
+            {
+                var mine = AppSettings.Peek(Path.Combine(AppSettings.DataDir, $"YA-ROT-{n}.json"));
+                var first = AppSettings.Peek(Path.Combine(AppSettings.DataDir, "YA-ROT.json"));
+                if (mine?.Rotor == null || first?.Rotor == null) return mine == null && first != null;
+                return RotorKey(mine.Rotor) == RotorKey(first.Rotor);
+            }
+            catch { return false; }
         }
 
         /// <summary>Le altre istanze configurate: un file YA-ROT-N.json con un rotore suo (porta o indirizzo diversi
@@ -77,8 +107,7 @@ namespace YaRot
                     if (!m.Success || !int.TryParse(m.Groups[1].Value, out int n) || n < 2) continue;
                     var s = AppSettings.Peek(f);
                     if (s?.Rotor == null) continue;
-                    string Key(RotorSettings r) => r.Network || r.Type.StartsWith("rotctld") ? $"{r.Type}|{r.Host}|{r.TcpPort}" : $"{r.Type}|{r.Port}";
-                    if (Key(s.Rotor) == Key(first)) continue;
+                    if (RotorKey(s.Rotor) == RotorKey(first)) continue;
                     list.Add(n);
                 }
             }

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Kan inte öppna en annan instans
 Istanze configurate che partono con questa: {0}	Inställda instanser som startar med denna: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Öppnar du YA-ROT när det redan är öppet blir det ingen kopia: det öppna fönstret kommer fram.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	tog bort {0} autostartposter för de andra instanserna: nu startar bara den första, som startar de andra inställda
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Med systemet startar bara den första instansen, som sedan startar de andra inställda: välj det i den förstas inställningar

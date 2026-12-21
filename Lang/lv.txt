@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Nevaru atvērt citu instanci
 Istanze configurate che partono con questa: {0}	Iestatītās instances, kas startē kopā ar šo: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Atverot jau atvērtu YA-ROT, kopija neveidojas: atvērtais logs nāk priekšā.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	noņemti {0} pārējo instanču automātiskās palaišanas ieraksti: tagad startē tikai pirmā, kas palaiž pārējās iestatītās
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Ar sistēmu startē tikai pirmā instance, kas pēc tam palaiž pārējās iestatītās: izvēlas pirmās iestatījumos

@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Δεν μπορώ να ανοίξω άλλη έκδοση
 Istanze configurate che partono con questa: {0}	Ρυθμισμένες εκδόσεις που ξεκινούν μαζί με αυτήν: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Αν ανοίξεις το YA-ROT ενώ είναι ήδη ανοιχτό, δεν δημιουργείται αντίγραφο: το ανοιχτό παράθυρο έρχεται μπροστά.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	αφαιρέθηκαν {0} καταχωρίσεις αυτόματης εκκίνησης των άλλων εκδόσεων: τώρα ξεκινά μόνο η πρώτη, που ξεκινά τις άλλες ρυθμισμένες
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Με το σύστημα ξεκινά μόνο η πρώτη έκδοση, που μετά ξεκινά τις άλλες ρυθμισμένες: επιλέγεται στις ρυθμίσεις της πρώτης

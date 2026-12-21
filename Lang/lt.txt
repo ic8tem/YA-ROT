@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Nepavyksta atidaryti kito egzemplioriaus
 Istanze configurate che partono con questa: {0}	Sukonfigūruoti egzemplioriai, paleidžiami kartu su šiuo: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Atidarius jau veikiantį YA-ROT kopija nesukuriama: atidarytas langas iškeliamas į priekį.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	pašalinta {0} kitų egzempliorių automatinio paleidimo įrašų: dabar paleidžiamas tik pirmasis, kuris paleidžia kitus sukonfigūruotus
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Su sistema paleidžiamas tik pirmasis egzempliorius, kuris paskui paleidžia kitus sukonfigūruotus: pasirenkama pirmojo nustatymuose

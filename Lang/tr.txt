@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Başka bir örnek açılamıyor
 Istanze configurate che partono con questa: {0}	Bununla birlikte başlayan yapılandırılmış örnekler: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT zaten açıkken yeniden açmak kopya oluşturmaz: açık pencere öne gelir.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	diğer örneklerin {0} otomatik başlatma kaydı kaldırıldı: artık yalnızca ilki başlar ve yapılandırılmış diğerlerini o başlatır
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Sistemle yalnızca ilk örnek başlar, ardından yapılandırılmış diğerlerini başlatır: ilk örneğin ayarlarından seçilir

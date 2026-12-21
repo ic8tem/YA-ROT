@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.7**:
+- **niente più 5 o 6 YA-ROT all'avvio del PC**: fino alla 1.0.6 ogni istanza scriveva la sua voce di avvio automatico, e le copie si aprivano tutte insieme. Ora con il sistema parte solo la prima istanza (che poi avvia le altre configurate) e le voci vecchie delle altre si cancellano da sole; un'istanza che è solo una copia della prima (stesso rotore) non si apre più e al suo posto si mostra la prima.
+
 **Novità della 1.0.6**:
 - **una sola istanza**: riaprendo YA-ROT mentre è già aperto non nasce più una copia, torna davanti la finestra aperta; la prima istanza, all'avvio, fa partire da sola le altre istanze configurate (rotori indipendenti con impostazioni proprie). Un rotore indipendente si aggiunge da Impostazioni › Altri rotori › «Rotore indipendente in un'altra finestra»;
 - **copia di sicurezza delle impostazioni**: a ogni salvataggio l'ultimo file buono resta come YA-ROT.json.bak; se il file si rovina (crash o mancanza di corrente durante il salvataggio) YA-ROT riparte dalla copia e avvisa, tenendo da parte il file rovinato.

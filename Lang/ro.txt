@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	Nu pot deschide altă instanță
 Istanze configurate che partono con questa: {0}	Instanțe configurate care pornesc cu aceasta: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Redeschiderea YA-ROT când e deja deschis nu creează o copie: fereastra deschisă vine în față.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	eliminate {0} intrări de pornire automată ale celorlalte instanțe: acum pornește doar prima, care le pornește pe celelalte configurate
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Cu sistemul pornește doar prima instanță, care apoi le pornește pe celelalte configurate: se alege în setările primei

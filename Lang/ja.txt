@@ -766,3 +766,5 @@ Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per 
 Non riesco ad aprire un'altra istanza	別のインスタンスを開けません
 Istanze configurate che partono con questa: {0}	このインスタンスと一緒に起動する設定済みインスタンス：{0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT が開いているときにもう一度開いてもコピーはできず、開いているウィンドウが前面に出ます。
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	他のインスタンスの自動起動項目を {0} 件削除しました。今後は最初のインスタンスだけが起動し、設定済みの他のインスタンスを起動します
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	システムと一緒に起動するのは最初のインスタンスだけで、それが設定済みの他のインスタンスを起動します。最初のインスタンスの設定で選びます
