@@ -1,0 +1,769 @@
+# YA-ROT — sl — traduzione dell'interfaccia: <frase italiana><TAB><traduzione>; \n = a capo.
+Aiuto	Pomoč
+Cerca	Išči
+Esporta PDF	Izvozi PDF
+manuale	ročno
+Manuale d'uso	Uporabniški priročnik
+Indice	Kazalo
+controllo rotore e mappa azimutale	upravljanje rotatorja in azimutni zemljevid
+Continentale	Celinski
+Mondiale	Svetovni
+Collega	Poveži
+Striscia	Trak
+Impostazioni	Nastavitve
+Vai	Pojdi
+Park	Park
+Antenna	Antena
+Antenne sul rotore	Antene na rotatorju
+Punta con	Usmeri z
+Lobo	Snop
+mostra	prikaži
+Cerca una stazione	Poišči postajo
+Ruota	Zavrti
+Lungo	Dolga
+Salva	Shrani
+Insegui con il rotore	Sledi z rotatorjem
+Inseguimento	Sledenje
+Da altri programmi	Iz drugih programov
+Accetta i comandi (UDP, AirScout, FT8)	Sprejmi ukaze (UDP, AirScout, FT8)
+Gira verso la stazione scelta nei programmi FT8	Obrni proti postaji, izbrani v programih FT8
+Relè	Releji
+Propagazione	Razširjanje valov
+Ovale aurorale NOAA (OVATION)	Avroralni oval NOAA (OVATION)
+Sole e Luna	Sonce in Luna
+linea grigia	siva črta
+Sole/Luna	Sonce/Luna
+Zone di puntamento	Območja usmerjanja
+Passa alla striscia compatta	Preklopi na strnjeni trak
+Aiuto (F1)	Pomoč (F1)
+az°	az°
+el°	el°
+park	park
+nominativo o locatore	klicni znak ali lokator
+percorso lungo	dolga pot
+Percorso lungo: azimut opposto	Dolga pot: nasprotni azimut
+Salva nominativo e locatore nel CALL3.TXT (voci a mano)	Shrani klicni znak in lokator v CALL3.TXT (ročni vnosi)
+Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)	Znova prenesi Keplerjeve elemente (CelesTrak) in frekvence (SatNOGS)
+impostazioni	nastavitve
+Stazione	Postaja
+Viste e moduli	Pogledi in moduli
+Antenne	Antene
+Zone	Območja
+Rotore	Rotator
+Mappe	Zemljevidi
+Limiti e orizzonte	Omejitve in obzorje
+UDP e FT8	UDP in FT8
+Dati	Podatki
+Registro	Dnevnik
+Annulla	Prekliči
+Collega il rotore all'avvio	Poveži rotator ob zagonu
+Nominativo	Klicni znak
+Antenna s.l.m. a mano (m)	Antena n. m., ročno (m)
+Frequenza di lavoro (MHz)	Delovna frekvenca (MHz)
+Tema	Tema
+Lingua	Jezik
+Scrivi la distanza in km nell'orologio	Izpiši razdaljo v km v uri
+Vista all'avvio	Pogled ob zagonu
+Vista	Pogled
+Striscia orizzontale sul bordo	Vodoravni trak ob robu
+Striscia verticale sul bordo	Navpični trak ob robu
+Orologio: raggio della mappa (km)	Ura: polmer zemljevida (km)
+Satelliti (TLE CelesTrak, frequenze SatNOGS)	Sateliti (TLE CelesTrak, frekvence SatNOGS)
+Luna, Sole e radiosorgenti	Luna, Sonce in radijski viri
+Propagazione: MUF/foF2 di KC2G e ovale aurorale NOAA	Razširjanje valov: MUF/foF2 KC2G in avroralni oval NOAA
+Comandi UDP e programmi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)	Ukazi UDP in programi FT8 (PstRotator, N1MM, Win-Test, AirScout, WSJT-X…)
+Orizzonte dal terreno	Obzorje iz terena
+Scheda relè (KMTronic, Modbus)	Relejna plošča (KMTronic, Modbus)
+Moduli (quello che spegni non si vede e non scarica niente)	Moduli (kar izklopiš, se ne prikaže in ničesar ne prenaša)
+Opacità della propagazione (%)	Prekrivnost razširjanja valov (%)
+Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.	Do 4 antene na istem rotatorju. Odmik je kot, za katerega je antena zasukana glede na smer rotatorja (0…359°): dipol, nameščen 120° od yagijeve antene, ima odmik 120. »Usmeri z« izbere anteno, ki se usmerja.
+bidir.	dvosm.
+offset°	odmik°
+lobo°	snop°
+Elenco	Seznam
+Il mio continente	Moja celina
+Il rotore ha anche l'elevazione	Rotator ima tudi elevacijo
+Prosistel: ID azimut / elev.	Prosistel: ID azimuta / elev.
+Prosistel: moltiplicatore	Prosistel: množitelj
+Prosistel: valore di STOP	Prosistel: vrednost STOP
+rotctld: indirizzo e porta	rotctld: naslov in vrata
+Porta seriale	Serijska vrata
+Aggiorna	Posodobi
+Velocità	Hitrost
+Protocollo	Protokol
+Lettura posizione (ms)	Branje položaja (ms)
+Correzione azimut (°)	Popravek azimuta (°)
+Posizione di parcheggio (°)	Parkirni položaj (°)
+Scarto per inseguire az / el (°)	Odstopanje za sledenje az / el (°)
+Due configurazioni generali della mappa azimutale, scelte con i pulsanti in alto. Con la rotellina del mouse si cambia il raggio di quella continentale.	Dve splošni nastavitvi azimutnega zemljevida, ki ju izbereš z gumboma zgoraj. S kolescem miške spremeniš polmer celinskega zemljevida.
+Scritte dei locatori	Napisi lokatorjev
+Confini di stato	Državne meje
+Dettaglio alto (Natural Earth 1:10M, circa 25 MB da scaricare una volta)	Visoka podrobnost (Natural Earth 1:10M, približno 25 MB, prenos enkrat)
+Meridiani e paralleli ogni 10°	Poldnevniki in vzporedniki na 10°
+Raggio (km)	Polmer (km)
+Cerchi di distanza ogni (km)	Krogi razdalje na vsakih (km)
+Griglia dei locatori	Mreža lokatorjev
+Escursione dal driver del rotore (come Hamlib; con rotctld la dice il rotore configurato)	Območje vrtenja iz gonilnika rotatorja (kot Hamlib; pri rotctld ga sporoči nastavljeni rotator)
+Usa l'overlap: con escursione oltre 360° sceglie il giro più corto	Uporabi prekrivanje: pri območju nad 360° izbere najkrajši obrat
+Escursione del rotore	Območje vrtenja rotatorja
+Azimut minimo / massimo (°)	Najmanjši / največji azimut (°)
+Elevazione min / max (°)	Najmanjša / največja elevacija (°)
+Mostra i settori sulla mappa	Prikaži sektorje na zemljevidu
+Settori vietati (l'antenna non ci punta e non ci passa)	Prepovedani sektorji (antena se vanje ne usmeri in skoznje ne potuje)
+Gradi geografici da…a in senso orario. Un comando verso un settore vietato, o che dovrebbe attraversarlo, viene rifiutato con un avviso.	Geografske stopinje od…do v smeri urnega kazalca. Ukaz proti prepovedanemu sektorju ali takšen, ki bi ga moral prečkati, je zavrnjen z opozorilom.
+Mostra sulla mappa dove l'orizzonte è chiuso	Na zemljevidu prikaži, kje je obzorje zaprto
+Calcola dal terreno	Izračunaj iz terena
+Orizzonte dal terreno (facoltativo, solo informativo)	Obzorje iz terena (neobvezno, samo informativno)
+Quote del Copernicus DEM GLO-90 (ESA) tramite Open-Meteo, entro 50 km, rifrazione standard. Il programma ti avvisa quando punti dove l'orizzonte è chiuso, ma non ti impedisce di girare.	Višine iz Copernicus DEM GLO-90 (ESA) prek Open-Meteo, do 50 km, standardna refrakcija. Program te opozori, ko usmerjaš tja, kjer je obzorje zaprto, vendar ti vrtenja ne prepreči.
+Chiuso oltre (° di elevazione)	Zaprto nad (° elevacije)
+N1MM Logger+ (rotore)	N1MM Logger+ (rotator)
+Comandi dai programmi (porte UDP)	Ukazi iz programov (vrata UDP)
+AirScout: in Options › Track scegli l'uscita UDP «AirScout» o «Win-Test» e attiva il tracking: YA-ROT gira in azimut anche senza modulo di elevazione.	AirScout: v Options › Track izberi izhod UDP »AirScout« ali »Win-Test« in vklopi sledenje: YA-ROT se vrti po azimutu tudi brez elevacijskega modula.
+Ascolta WSJT-X / JTDX / MSHV in UDP	Poslušaj WSJT-X / JTDX / MSHV prek UDP
+Ripeti i pacchetti verso	Posreduj pakete na
+Leggi i file di stato dei programmi FT8	Beri datoteke stanja programov FT8
+Gira verso la stazione scelta (doppio clic su una decodifica)	Obrni proti izbrani postaji (dvoklik na dekodirano sporočilo)
+Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)	Programi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)
+UDP: indirizzo e porta	UDP: naslov in vrata
+I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.	Datoteke wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) se v začasni mapi najdejo same; za MSHV tukaj dodaj pot do njegove mshv_status.txt.
+Prova la scheda	Preizkusi ploščo
+Prova in corso…	Preizkus poteka…
+Scheda raggiungibile	Plošča je dosegljiva
+Nessuna risposta	Ni odgovora
+Scheda	Kartica
+Tipo	Vrsta
+canali	kanali
+Indirizzo IP e porta	Naslov IP in vrata
+Utente e password	Uporabnik in geslo
+Porta seriale e baud	Serijska vrata in baud
+Indirizzo Modbus	Naslov Modbus
+Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)	Blokada TX: vklopljena, dokler se rotator vrti (poveži jo s PTT-inhibit ojačevalnika)
+Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)	Medsebojna blokada: vklopljen je samo en rele antene ali sektorja (najprej izklopi, nato vklopi)
+Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore	Fiksne sektorske antene tudi brez rotatorja: usmeritev izbere rele sektorja
+Spegni tutti i relè all'avvio	Ob zagonu izklopi vse releje
+Relè e regole	Releji in pravila
+Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.	Antena: rele se vklopi, ko usmerjaš s to anteno. Sektor: vklopi se, ko azimut pade v sektor. Pasovi: vklopi se glede na frekvenco, prebrano iz programov FT8. TX: blokada oddaje, dokler se rotator vrti.
+Aggiorna CALL3.TXT	Posodobi CALL3.TXT
+CALL3.TXT (nominativo → locatore)	CALL3.TXT (klicni znak → lokator)
+Stesse fonti di LIVETROPOVHF e MSHV-IC8TEM: WSJT-X Improved, CALL3 EME di W7GJ, grid_data.bin di JTDX, più le voci del file precedente. Le voci a mano e i blocchi di LIVETROPOVHF/NBMODES restano in cima. Puoi usare il CALL3.TXT di LIVETROPOVHF scrivendone qui il percorso.	Isti viri kot LIVETROPOVHF in MSHV-IC8TEM: WSJT-X Improved, CALL3 EME od W7GJ, grid_data.bin od JTDX ter vnosi iz prejšnje datoteke. Ročni vnosi in bloki LIVETROPOVHF/NBMODES ostanejo na vrhu. Uporabiš lahko CALL3.TXT programa LIVETROPOVHF, če tukaj vpišeš pot do njega.
+Percorso (vuoto = Dati/CALL3.TXT)	Pot (prazno = Dati/CALL3.TXT)
+Satelliti	Sateliti
+Elementi kepleriani (URL)	Keplerjevi elementi (URL)
+Riscarica dopo (ore)	Znova prenesi po (urah)
+Inseguimento: ogni (s)	Sledenje: vsakih (s)
+Ultimi messaggi (i più recenti in alto); il registro completo è in Dati/registro.txt.	Zadnja sporočila (najnovejša zgoraj); celoten dnevnik je v Dati/registro.txt.
+Aiuto su questa pagina (F1)	Pomoč za to stran (F1)
+Serve solo se la quota del suolo non si può leggere (senza rete): altrimenti si calcola da suolo + antenna	Potrebno samo, če višine tal ni mogoče prebrati (brez omrežja): sicer se izračuna kot tla + antena
+Per i flussi indicativi delle radiosorgenti	Za okvirne vrednosti pretoka radijskih virov
+Vale dal prossimo avvio del programma	Velja od naslednjega zagona programa
+Le strisce occupano meno del 15% di uno schermo 1366×768 e restano in primo piano	Trakovi zasedejo manj kot 15% zaslona 1366×768 in ostanejo v ospredju
+0 = mondo intero; si cambia anche con la rotellina sull'orologio	0 = ves svet; spremeniš tudi s kolescem miške na uri
+Dal cty.dat (AD1C) in base al nominativo; senza nominativo dalla posizione del locatore	Iz cty.dat (AD1C) glede na klicni znak; brez klicnega znaka glede na položaj lokatorja
+A = azimut; per l'elevazione B (Combi-Track) o E (unità D separata)	A = azimut; za elevacijo B (Combi-Track) ali E (ločena enota D)
+1 per i modelli D, 10 per il Combi-Track (decimi di grado)	1 za modele D, 10 za Combi-Track (desetinke stopinje)
+Hamlib usa 997; i commenti del driver citano 977 (arresto dolce) e 999 (rapido): verifica sul manuale del controllore	Hamlib uporablja 997; komentarji gonilnika navajajo 977 (mehka zaustavitev) in 999 (hitra): preveri v priročniku krmilnika
+Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib	Protokoli, na novo napisani po gonilnikih Hamlib; z »rotctld« uporabiš kateri koli rotator, ki ga podpira Hamlib
+Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)	Pravi azimut = prebrani + popravek (postrani nameščena antena, zamaknjen sever rotatorja)
+In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori	Med sledenjem (Luna, sateliti, AirScout…) se rotator premakne šele, ko odstopanje preseže te vrednosti
+Distanza dal centro al bordo della mappa	Razdalja od središča do roba zemljevida
+Campi (JN) o quadrati (JN70); i quadrati si disegnano fino a circa 7000 km di raggio	Polja (JN) ali kvadrati (JN70); kvadrati se rišejo do polmera približno 7000 km
+una riga per settore, per esempio:\n120-150 tetto del vicino\n350-10 cavo	ena vrstica na sektor, na primer:\n120-150 sosedova streha\n350-10 kabel
+Messaggi <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, richieste AZ? ed EL? (risposta su porta+1): usato da molti log, tracker e SatDump	Sporočila <PST><AZIMUTH>…</AZIMUTH></PST>, <ELEVATION>, <STOP>, <QRA>, zahteve AZ? in EL? (odgovor na vrata+1): uporabljajo jih številni dnevniki, sledilniki in SatDump
+In AirScout: Options › Track › UDP «AirScout» (porta 9872) o «Win-Test» (9871). YA-ROT insegue gli aerei anche senza rotore di elevazione	V AirScoutu: Options › Track › UDP »AirScout« (vrata 9872) ali »Win-Test« (9871). YA-ROT sledi letalom tudi brez elevacijskega rotatorja
+percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)	dodatne poti, ena na vrstico (npr. mapa programa MSHV z mshv_status.txt)
+Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1	Za skupno rabo vrat z drugimi programi uporabi naslov multicast, na primer 224.0.0.1
+KMTronic W8CR / W16CR (rete, come in PstRotator), UDP porta 12345, USB 9600 baud; Modbus per le schede RTU/TCP generiche	KMTronic W8CR / W16CR (omrežje, kot v PstRotatorju), UDP vrata 12345, USB 9600 baud; Modbus za splošne plošče RTU/TCP
+KMTronic: 192.168.1.199, porta 80 (WEB) o 12345 (UDP); Modbus TCP: porta 502	KMTronic: 192.168.1.199, vrata 80 (WEB) ali 12345 (UDP); Modbus TCP: vrata 502
+Quelli della pagina web della scheda (in fabbrica admin / admin)	Podatki s spletne strani plošče (tovarniško admin / admin)
+Predefinito: gruppo «amateur» di CelesTrak; le frequenze vengono da SatNOGS DB	Privzeto: skupina »amateur« na CelesTraku; frekvence so iz SatNOGS DB
+Locatore (fino a 10 caratteri)	Lokator (do 10 znakov)
+Suolo al QTH	Tla na QTH
+Rileggi	Znova preberi
+Antenna sul suolo (m)	Antena nad tlemi (m)
+primo avvio	prvi zagon
+Fatto	Končano
+Più tardi	Pozneje
+Benvenuto in YA-ROT	Dobrodošli v YA-ROT
+Scrivi il tuo locatore: il programma legge la quota del suolo al tuo QTH dal Copernicus DEM. Poi indica a che altezza sul suolo sta l'antenna.	Vpiši svoj lokator: program prebere višino tal na tvojem QTH iz Copernicus DEM. Nato navedi, kako visoko nad tlemi je antena.
+es. JN70CN83CL	npr. JN70CN83CL
+Quota del terreno dal Copernicus DEM GLO-90 (ESA, 90 m) tramite Open-Meteo	Višina terena iz Copernicus DEM GLO-90 (ESA, 90 m) prek Open-Meteo
+Altezza dell'antenna (centro elettrico) sopra il terreno	Višina antene (električno središče) nad terenom
+insegui	sledi
+Mappa	Zemljevid
+Apre la finestra con la mappa grande	Odpre okno z velikim zemljevidom
+Striscia orizzontale o verticale	Vodoravni ali navpični trak
+Chiude YA-ROT	Zapre YA-ROT
+TX bloccata: il rotore gira	TX blokirana: rotator se vrti
+Altre zone…	Druga območja…
+lungo	dolga
+cerco {0} nel CALL3.TXT…	iščem {0} v CALL3.TXT…
+Imposta il tuo locatore in Impostazioni › Stazione	Nastavi svoj lokator v Nastavitve › Postaja
+Sole	Sonce
+Luna	Luna
+Scollega	Prekini povezavo
+rotore scollegato	rotator ni povezan
+nessun TLE: premi TLE	ni TLE: pritisni TLE
+mondo	svet
+quota non letta ({0}): puoi scrivere l'altezza sul mare a mano	višina ni prebrana ({0}): višino nad morjem lahko vpišeš ročno
+Scrivi un locatore valido (4, 6, 8 o 10 caratteri)	Vpiši veljaven lokator (4, 6, 8 ali 10 znakov)
+{0:0} m sul livello del mare	{0:0} m nad morjem
+lettura…	branje…
+scrivi un locatore valido	vpiši veljaven lokator
+antenna a {0:0} m sul livello del mare (per Luna e satelliti)	antena na {0:0} m nad morjem (za Luno in satelite)
+Non giro verso {0}° con {1}	Ne obrnem na {0}° z {1}
+Rotore non collegato: premi Collega	Rotator ni povezan: pritisni Poveži
+Non giro verso {0}°	Ne obrnem na {0}°
+Scrivi un azimut da 0 a 360	Vpiši azimut od 0 do 360
+Imposta il tuo locatore nelle impostazioni	Nastavi svoj lokator v nastavitvah
+Per salvare scrivi «NOMINATIVO LOCATORE», per esempio «IK0ABC JN61FW»	Za shranjevanje vpiši »KLICNI_ZNAK LOKATOR«, na primer »IK0ABC JN61FW«
+CALL3.TXT non scritto	CALL3.TXT ni zapisan
+il controllore non risponde	krmilnik se ne odziva
+{0:0}° è dentro un settore vietato	{0:0}° je v prepovedanem sektorju
+{0:0}° è fuori dall'escursione del rotore ({1:0}…{2:0}°)	{0:0}° je zunaj območja vrtenja rotatorja ({1:0}…{2:0}°)
+per arrivare a {0:0}° l'antenna dovrebbe passare in un settore vietato	da bi dosegla {0:0}°, bi morala antena skozi prepovedani sektor
+rotore non collegato	rotator ni povezan
+rotore	rotator
+comandato	ukazano
+escursione	območje
+senza lettura	brez branja
+Nessuno	Brez
+Satellite	Satelit
+Radiosorgente	Radijski vir
+Orizz.	Obz.
+Verticale	Navpična
+Nome	Ime
+Settore (°)	Sektor (°)
+Bande (MHz)	Pasovi (MHz)
+Trascina per cambiare la misura; doppio clic per tornare alla misura di serie	Povleci za spremembo velikosti; dvoklik za vrnitev na privzeto velikost
+Misure di serie della striscia	Privzeta velikost traku
+Chiudi YA-ROT	Zapri YA-ROT
+Striscia orizzontale: altezza e larghezza (px)	Vodoravni trak: višina in širina (px)
+Altezza da 80 a 260 px; larghezza 0 = tutto lo schermo. Si regolano anche trascinando i bordi della striscia (doppio clic sul bordo = misure di serie) e la striscia si sposta trascinandola	Višina od 80 do 260 px; širina 0 = ves zaslon. Velikost nastaviš tudi z vlečenjem robov traku (dvoklik na rob = privzeta velikost), trak pa premakneš tako, da ga povlečeš
+aggiornamento	posodobitev
+È disponibile YA-ROT {0}	Na voljo je YA-ROT {0}
+Scaricata e controllata (firma valida). L'installazione chiude YA-ROT e lo riapre aggiornato; impostazioni e dati restano.	Prenesena in preverjena (veljaven podpis). Namestitev zapre YA-ROT in ga znova odpre posodobljenega; nastavitve in podatki ostanejo.
+Installa adesso	Namesti zdaj
+YA-ROT {0} installato	YA-ROT {0} nameščen
+La versione nuova entra in funzione al prossimo avvio di YA-ROT.	Nova različica začne veljati ob naslednjem zagonu YA-ROT.
+Su questo sistema l'aggiornamento si fa a mano: apri la pagina dei download.	V tem sistemu posodobitev opraviš ročno: odpri stran za prenose.
+Apri la pagina	Odpri stran
+Controlla da solo le versioni nuove e avvisami	Samodejno preverjaj nove različice in me obvesti
+Aggiornamento	Osveževanje
+Versione installata: {0}. Su Windows il setup nuovo si scarica, si controlla con impronta e firma digitale e si installa dopo la tua conferma; impostazioni e dati restano.	Nameščena različica: {0}. V sistemu Windows se novi namestitveni program prenese, preveri s prstnim odtisom in digitalnim podpisom ter namesti po tvoji potrditvi; nastavitve in podatki ostanejo.
+Controlla adesso	Preveri zdaj
+Pagina dei download	Stran za prenose
+non ancora controllato	še ni preverjeno
+hai già l'ultima versione ({0})	že imaš zadnjo različico ({0})
+versione {0} disponibile su {1}	različica {0} je na voljo na {1}
+versione {0} scaricata e controllata (firma valida): pronta da installare	različica {0} je prenesena in preverjena (veljaven podpis): pripravljena za namestitev
+controllo non riuscito: {0}	preverjanje ni uspelo: {0}
+personali	osebni
+nessun beacon: premi «Aggiorna elenco»	ni svetilnikov: pritisni »Posodobi seznam«
+{0} beacon	svetilniki: {0}
+il sito ha risposto {0}: apri la pagina nel browser, salvala e usa «Importa file…»	spletno mesto je odgovorilo {0}: odpri stran v brskalniku, jo shrani in uporabi »Uvozi datoteko…«
+nessun beacon riconosciuto nella pagina: indica un altro indirizzo o importa un file	na strani ni prepoznanih svetilnikov: navedi drug naslov ali uvozi datoteko
+{0} beacon scaricati	preneseni svetilniki: {0}
+Scarico l'elenco delle città (Natural Earth)…	Prenašam seznam mest (Natural Earth)…
+Elenco delle città non disponibile: {0}	Seznam mest ni na voljo: {0}
+rotctld: collegato {0}	rotctld: povezan {0}
+rotctld: scollegato {0}	rotctld: povezava prekinjena {0}
+spento durante le prove automatiche	izklopljeno med samodejnimi preizkusi
+lo controlla la prima istanza di YA-ROT	to preverja prvi zagnani primerek YA-ROT
+aggiornamento automatico spento nelle impostazioni	samodejna posodobitev je izklopljena v nastavitvah
+aggiornato: l'ultima versione è la {0} ({1})	posodobljeno: zadnja različica je {0} ({1})
+versione {0}: mancano impronta o firma del pacchetto, non si installa	različica {0}: manjka prstni odtis ali podpis paketa, ne bo nameščena
+scarico la versione {0} ({1})	prenašam različico {0} ({1})
+pacchetto troppo grande, non si scarica	paket je prevelik, ne bo prenesen
+versione {0}: impronta SHA-256 diversa, pacchetto scartato	različica {0}: prstni odtis SHA-256 se ne ujema, paket zavržen
+versione {0}: FIRMA NON VALIDA, pacchetto scartato	različica {0}: PODPIS NI VELJAVEN, paket zavržen
+GitHub non risponde ({0}): riprovo alle {1}	GitHub se ne odziva ({0}): znova poskusim ob {1}
+il setup scaricato è cambiato: scartato	preneseni namestitveni program se je spremenil: zavržen
+aggiornato da {0} a {1} il {2}	posodobljeno z {0} na {1} dne {2}
+installazione avviata: {0}	namestitev zagnana: {0}
+il setup non è partito: {0}	namestitveni program se ni zagnal: {0}
+riavvio non riuscito: {0}	ponovni zagon ni uspel: {0}
+versione {0} installata: YA-ROT si chiude e si riapre	različica {0} nameščena: YA-ROT se zapre in znova odpre
+installazione della {0} non riuscita, rimessa la {1}: {2}	namestitev {0} ni uspela, vrnjena je {1}: {2}
+Europa	Evropa
+Nord America	Severna Amerika
+Sud America	Južna Amerika
+Africa	Afrika
+Asia	Azija
+Oceania	Oceanija
+nord passante	prehod čez sever
+Raggio {0} km (rotellina)	Polmer {0} km (kolesce)
+Beacon	Svetilniki
+Cerca nominativo o locatore	Išči klicni znak ali lokator
+solo raggiungibili	samo dosegljivi
+entro	do
+Aggiorna elenco	Posodobi seznam
+scarico l'elenco…	prenašam seznam…
+elenco non scaricato	seznam ni prenesen
+Importa file…	Uvozi datoteko…
+Importa beacon (CSV, testo o pagina HTML)	Uvozi svetilnike (CSV, besedilo ali stran HTML)
+{0} beacon importati nei personali	svetilniki, uvoženi med osebne: {0}
+elenco IARU Regione 1, 50 MHz … 47 GHz	seznam IARU Regija 1, 50 MHz … 47 GHz
+Bande	Pasovi
+Punta	Konec
+Elenco vuoto: premi «Aggiorna elenco» o importa un file.	Seznam je prazen: pritisni »Posodobi seznam« ali uvozi datoteko.
+Nessun beacon con questi filtri.	S temi filtri ni nobenega svetilnika.
+Clic su un beacon nella mappa o nell'elenco; «Punta» gira l'antenna.	Klikni svetilnik na zemljevidu ali na seznamu; »Usmeri« obrne anteno.
+orizzonte	obzorje
+dietro l'orizzonte o oltre la portata tipica	za obzorjem ali zunaj običajnega dosega
+Locatore	Lokator
+Oriz.	Obz.
+taratura del rotore	umerjanje rotatorja
+Calcola	Izračunaj
+Il rotore non legge la posizione: collegalo (serve un controllore che risponde).	Rotator ne bere položaja: poveži ga (potreben je krmilnik, ki se odziva).
+Il Sole è sotto l'orizzonte	Sonce je pod obzorjem
+La Luna è sotto l'orizzonte	Luna je pod obzorjem
+Scrivi il riferimento (locatore o azimut)	Vpiši referenco (lokator ali azimut)
+Riferimento {0:0.0}° · letto {1:0.0}° · correzione proposta {2:+0.0;-0.0;0.0}° (ora {3:+0.0;-0.0;0.0}°)	Referenca {0:0.0}° · prebrano {1:0.0}° · predlagani popravek {2:+0.0;-0.0;0.0}° (zdaj {3:+0.0;-0.0;0.0}°)
+Applica	Uporabi
+Correzione azimut salvata: {0:+0.0;-0.0;0.0}°	Popravek azimuta shranjen: {0:+0.0;-0.0;0.0}°
+1. Nord vero	1. Pravi sever
+Punta l'antenna esattamente sul riferimento (al massimo del segnale per un beacon, con l'ombra o il rumore solare per il Sole), poi premi «Calcola».	Usmeri anteno natančno v referenco (na najmočnejši signal pri svetilniku, s senco ali sončnim šumom pri Soncu), nato pritisni »Izračunaj«.
+Riferimento	Referenca
+Escursione in uso: {0:0}…{1:0}°	Območje vrtenja v uporabi: {0:0}…{1:0}°
+2. Fondi corsa	2. Končne lege
+Porta il rotore a un fondo corsa con i comandi del controllore e leggi l'azimut qui sopra; se l'escursione vera è diversa, scrivila in Impostazioni › Limiti e orizzonte togliendo «Escursione dal driver».	Z ukazi krmilnika zapelji rotator v končno lego in zgoraj odčitaj azimut; če je dejansko območje drugačno, ga vpiši v Nastavitve › Omejitve in obzorje in odstrani kljukico pri »Območje vrtenja iz gonilnika«.
+Apri i limiti	Odpri omejitve
+Parcheggio attuale: {0:0.0}°	Trenutni parkirni položaj: {0:0.0}°
+3. Parcheggio	3. Parkiranje
+La posizione in cui l'antenna resta quando non la usi (vento, notte, chiusura del programma).	Položaj, v katerem antena miruje, ko je ne uporabljaš (veter, noč, zaprtje programa).
+Usa la posizione attuale	Uporabi trenutni položaj
+Rotore: letto {0:0.0}° · con la correzione {1:0.0}°	Rotator: prebrano {0:0.0}° · s popravkom {1:0.0}°
+Rotore: posizione non letta	Rotator: položaj ni prebran
+Azimut scritto	Vpisani azimut
+Rotori	Rotatorji
+Memorie	Pomnilniki
+YA-ROT si chiude e si riapre aggiornato; impostazioni e dati restano.	YA-ROT se zapre in znova odpre posodobljen; nastavitve in podatki ostanejo.
+Riavvia adesso	Znova zaženi zdaj
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)	Nov pomnilnik: točka, izbrana na zemljevidu, ali trenutni azimut antene (desni klik na pomnilnik ga odstrani)
+Puntamenti rapidi	Hitre usmeritve
+Beacon…	Svetilniki…
+Beacon 50 MHz … 47 GHz (B)	Svetilniki 50 MHz … 47 GHz (B)
+Taratura…	Umerjanje…
+Taratura guidata del rotore (T)	Vodeno umerjanje rotatorja (T)
+rotctld in ascolto sulla porta TCP {0}	rotctld posluša na vratih TCP {0}
+(la 4533 la usa il rotore)	(4533 uporablja rotator)
+Si può spostare sullo schermo (stessa misura, senza aggancio ai bordi)	Lahko ga premikaš po zaslonu (ista velikost, brez pripenjanja na robove)
+Vuoi anche la finestra ancorata a lato dello schermo?	Želiš tudi okno, zasidrano ob strani zaslona?
+Una striscia compatta sempre in primo piano con azimut, zone e memorie; la mappa resta la finestra principale.	Strnjen trak, vedno v ospredju, z azimutom, območji in pomnilniki; zemljevid ostane glavno okno.
+Sì, verticale	Da, navpični
+Sì, orizzontale	Da, vodoravni
+No, solo la mappa	Ne, samo zemljevid
+Per riempire il pulsante scegli un punto sulla mappa o collega il rotore	Za polnjenje gumba izberi točko na zemljevidu ali poveži rotator
+pulsante {0}: {1} ({2})	gumb {0}: {1} ({2})
+Pulsante vuoto: un clic memorizza il punto scelto sulla mappa o l'azimut attuale	Prazen gumb: s klikom shraniš točko, izbrano na zemljevidu, ali trenutni azimut
+tasto destro: salva qui o svuota	desni klik: shrani sem ali izprazni
+Salva qui il punto attuale	Shrani sem trenutno točko
+Svuota il pulsante	Izprazni gumb
+Per creare una memoria scegli un punto sulla mappa o collega il rotore	Za nov pomnilnik izberi točko na zemljevidu ali poveži rotator
+memoria aggiunta: ★ {0} ({1})	pomnilnik dodan: ★ {0} ({1})
+memoria tolta: ★ {0}	pomnilnik odstranjen: ★ {0}
+tasto destro: togli	desni klik: odstrani
+Togli la memoria «{0}»	Odstrani pomnilnik »{0}«
+Memoria «{0}»: scrivi un azimut o un locatore	Pomnilnik »{0}«: vpiši azimut ali lokator
+parcheggio dopo {0} minuti di fermo	parkiranje po mirovanju, minute: {0}
+Yagi 144	Yagi 144
+Dipolo 20 m	Dipol 20 m
+Verticale nord	Vertikalka sever
+Verticale sud	Vertikalka jug
+Blocco TX	Blokada TX
+Preamp 144	Predoj. 144
+Memorie e altro	Pomnilniki in drugo
+auto {0}	samod. {0}
+Se la scrivi vale questa, anche se la quota del suolo è nota; vuoto = suolo (Copernicus) + antenna sul suolo	Če jo vpišeš, velja ta, tudi če je višina tal znana; prazno = tla (Copernicus) + antena nad tlemi
+La finestra a lato si sposta liberamente sullo schermo (stessa misura, senza aggancio ai bordi)	Stransko okno prosto premikaš po zaslonu (ista velikost, brez pripenjanja na robove)
+Con la mappa, anche la finestra a lato	Poleg zemljevida tudi stransko okno
+Solo con la vista «Finestra con la mappa»: la striscia resta aperta accanto alla mappa	Samo pri pogledu »Okno z zemljevidom«: trak ostane odprt ob zemljevidu
+Icona con l'azimut nell'area di notifica (Windows), nell'area di stato (Linux) o nella barra dei menu (Mac)	Ikona z azimutom v območju za obvestila (Windows), v območju stanja (Linux) ali v menijski vrstici (Mac)
+Antenna 1 (riferimento del rotore)	Antena 1 (referenca rotatorja)
+Antenna {0}	Antena {0}
+Riconosciuto: {0}. Le zone del tuo continente vanno nella riga regionale, le altre tra le DX; il resto in «Altre zone…».	Prepoznano: {0}. Območja tvoje celine gredo v regionalno vrstico, druga med DX; preostala v »Druga območja…«.
+Mostra le città della mia nazione come pillole	Prikaži mesta moje države kot gumbke
+Automatica (dal locatore)	Samodejno (iz lokatorja)
+Città della mia nazione	Mesta moje države
+Quante (le più popolose)	Koliko (najbolj obljudena)
+Nazione	Država
+L'elenco delle città (Natural Earth) si scarica al primo uso.	Seznam mest (Natural Earth) se prenese ob prvi uporabi.
+Riconosciuta dal locatore: {0}. Le città a meno di 25 km dalla stazione non si mostrano.	Prepoznano iz lokatorja: {0}. Mesta, oddaljena manj kot 25 km od postaje, niso prikazana.
+Prosistel: overlap del controllore (°)	Prosistel: prekrivanje krmilnika (°)
+Fine corsa	Končna lega
+PstRotator (UDP)	PstRotator (UDP)
+Server rotctld (Hamlib)	Strežnik rotctld (Hamlib)
+Accetta anche dagli altri PC della rete	Sprejmi tudi z drugih računalnikov v omrežju
+Controllo esterno rotctld (TCP)	Zunanje upravljanje rotctld (TCP)
+Porta TCP	Vrata TCP
+Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib vedono YA-ROT come un rotore rotctld: leggono la posizione e lo comandano	Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG in drugi programi Hamlib vidijo YA-ROT kot rotator rotctld: berejo položaj in ga upravljajo
+In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost (o l'indirizzo di questo PC), porta 4533. Con altri programmi scegli il rotore Hamlib «NET rotctl» (modello 2).	V Gpredictu: Edit › Preferences › Interfaces › Rotators, host localhost (ali naslov tega računalnika), vrata 4533. V drugih programih izberi rotator Hamlib »NET rotctl« (model 2).
+Trovati: {0}	Najdeno: {0}
+nessuno per ora	za zdaj nič
+una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW	ena na vrstico: ime ; azimut ali lokator\nMost M. Faito ; 95\nIK0ABC ; JN61FW
+Memorie di puntamento	Pomnilniki usmeritev
+Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).	Gumbi ★ na zemljevidu in trakovih, pred območji; tipke 1…9 prikličejo prvih devet. Cilj je azimut v stopinjah ali lokator (do 10 znakov).
+Parcheggia alla chiusura di YA-ROT	Parkiraj ob zaprtju YA-ROT
+Parcheggio automatico	Samodejno parkiranje
+Dopo minuti di fermo (0 = mai)	Po minutah mirovanja (0 = nikoli)
+Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata	Ne med sledenjem; parkirni položaj izbereš v Rotator ali pri vodenem umerjanju
+Taratura guidata…	Vodeno umerjanje…
+Invia la posizione dell'antenna a N1MM Logger+	Pošiljaj položaj antene v N1MM Logger+
+N1MM Logger+ in tutte e due le direzioni	N1MM Logger+ v obe smeri
+N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8; qui YA-ROT rimanda ogni secondo l'azimut letto, come il server di rotori di N1MM (di serie porta 13010).	N1MM upravlja YA-ROT prek vrat v Nastavitve › UDP in FT8; tukaj YA-ROT vsako sekundo vrača prebrani azimut kot strežnik rotatorjev N1MM (privzeta vrata 13010).
+Indirizzo e porta	Naslov in vrata
+Nome del rotore in N1MM	Ime rotatorja v N1MM
+Mappa grande e monitor 4K	Velik zemljevid in zasloni 4K
+Grandezza delle scritte (×)	Velikost napisov (×)
+1 = automatica; le scritte crescono già da sole con la finestra, qui si aggiunge un fattore da 0.7 a 2.5	1 = samodejno; napisi že sami rastejo z oknom, tukaj dodaš faktor od 0.7 do 2.5
+Indirizzo dell'elenco (vuoto = IARU Regione 1)	Naslov seznama (prazno = IARU Regija 1)
+I beacon personali si aggiungono in Dati/beacon-personali.csv (nominativo;MHz;locatore;note) o con «Importa file…» nella finestra dei beacon.	Osebne svetilnike dodaš v Dati/beacon-personali.csv (klicni znak;MHz;lokator;opombe) ali z »Uvozi datoteko…« v oknu svetilnikov.
+Apri la finestra dei beacon	Odpri okno svetilnikov
+Tutti i file stanno in {0} (mai in AppData).	Vse datoteke so v {0} (nikoli v AppData).
+Apri il file di log	Odpri datoteko dnevnika
+Dati/log, un file al giorno	Dati/log, ena datoteka na dan
+Striscia orizzontale	Vodoravni trak
+Striscia verticale	Navpični trak
+Finestra con la mappa	Okno z zemljevidom
+Nessuna	Nobena
+Orizzontale	Vodoravna
+Le più popolose (di serie)	Najbolj obljudena (privzeto)
+Elenco completo di capitali e città (per es. 50 MHz)	Celoten seznam prestolnic in mest (npr. 50 MHz)
+Le mie zone (spunta qui sotto)	Moja območja (označi spodaj)
+Sud passante (fine corsa a Nord, di serie)	Prehod čez jug (končna lega na severu, privzeto)
+Nord passante (fine corsa a Sud)	Prehod čez sever (končna lega na jugu)
+Centro della mappa e punto da cui si calcolano azimut, Luna, Sole e satelliti. Con 10 caratteri la posizione è precisa a circa 20 m: utile per puntare i dischi	Središče zemljevida in točka, iz katere se računajo azimut, Luna, Sonce in sateliti. Z 10 znaki je položaj natančen na približno 20 m: koristno za usmerjanje paraboličnih anten
+antenna a {0:0} m sul livello del mare, scritta a mano: vale questa (per Luna e satelliti)	antena na {0:0} m nad morjem, vpisana ročno: velja ta (za Luno in satelite)
+Posizione e antenna	Položaj in antena
+Rotori a un giro (360°): con il fine corsa a Sud («nord passante») per andare da 283° a 87° si passa per il Nord	Rotatorji z enim obratom (360°): s končno lego na jugu (»prehod čez sever«) gre pot od 283° do 87° čez sever
+Prosistel: 9600 baud. Gli altri dettagli (ID, elevazione, rotctld, limiti) sono in Impostazioni › Rotore.	Prosistel: 9600 baud. Druge podrobnosti (ID, elevacija, rotctld, omejitve) so v Nastavitve › Rotator.
+Aspetto	Videz
+Taratura del rotore	Umerjanje rotatorja
+Nessun beacon: apri «Beacon» per scaricare l'elenco o cambiare i filtri	Ni svetilnikov: odpri »Svetilniki« za prenos seznama ali spremembo filtrov
+Nessuna città: attivale in Impostazioni › Zone	Ni mest: vklopi jih v Nastavitve › Območja
+Città	Mesta
+Imp.	Nast.
+Sposta la striscia sull'altro bordo dello schermo	Premakni trak na drugi rob zaslona
+Finestra dei beacon (B)	Okno svetilnikov (B)
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale (tasto destro su una memoria per toglierla)	Nov pomnilnik: točka, izbrana na zemljevidu, ali trenutni azimut (desni klik na pomnilnik ga odstrani)
+overlap: impostalo in Rotore	prekrivanje: nastavi ga v Rotator
+Chiaro	Svetla
+Notte	Nočna
+Nero	Črna
+Pastello azzurro	Pastelna svetlo modra
+Pastello arancione	Pastelna oranžna
+Pastello acquamarina	Pastelna akvamarin
+Pastello verde	Pastelna zelena
+Pastello rosa	Pastelna rožnata
+Pastello lilla	Pastelna lila
+Pastello indaco	Pastelna indigo
+Pastello marrone	Pastelna rjava
+Scia meteorica	Meteorska sled
+Chiaro (IP-TRX-CTRL)	Svetla (IP-TRX-CTRL)
+Notte (IP-TRX-CTRL)	Noč (IP-TRX-CTRL)
+Nero (IP-TRX-CTRL)	Črna (IP-TRX-CTRL)
+Blu	Modra
+Viola	Vijolična
+Verde	Zelena
+Notte rossa (shack)	Rdeča noč (shack)
+Notte attenuata	Zatemnjena noč
+Finestra dei beacon…	Okno svetilnikov…
+Nascondi la striscia	Skrij trak
+Mostra la striscia	Prikaži trak
+Impostazioni…	Nastavitve…
+Riduci a icona	Pomanjšaj
+Avvia YA-ROT con il sistema operativo (Windows, Linux, Mac)	Zaženi YA-ROT z operacijskim sistemom (Windows, Linux, Mac)
+Avvio automatico non impostato: {0}	Samodejni zagon ni nastavljen: {0}
+Riduci a icona la striscia (la mappa resta aperta)	Pomanjšaj trak (zemljevid ostane odprt)
+Altri rotori, mossi insieme al principale	Drugi rotatorji, ki se premikajo skupaj z glavnim
+Fino a 3 rotori su altre porte: ogni comando va a tutti, verso la stessa direzione, ognuno con la sua escursione e la sua lancetta colorata sulla mappa.	Do 3 rotatorji na drugih vratih: vsak ukaz gre vsem, v isto smer, vsak ima svoje območje vrtenja in svoj barvni kazalec na zemljevidu.
+corr.	popr.
+scollegato	ni povezan
+Fascia orizzontale e finestra con la mappa	Vodoravni trak in okno z zemljevidom
+Fascia verticale e finestra con la mappa	Navpični trak in okno z zemljevidom
+Solo la finestra con la mappa	Samo okno z zemljevidom
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo	Trak zasede manj kot 15% zaslona 1366×768 in ostane v ospredju; zemljevid in trak se pomanjšata vsak zase
+Mostra o nasconde la fascia a lato (la mappa resta aperta)	Prikaže ali skrije stranski trak (zemljevid ostane odprt)
+Chiude la fascia (la mappa resta aperta)	Zapre trak (zemljevid ostane odprt)
+Collm: formato del grafico cambiato ({0}x{1})	Collm: oblika grafa je spremenjena ({0}x{1})
+Collm: istogramma delle quote non trovato	Collm: histograma višin ni mogoče najti
+Collm: quota delle scie {0} km (media {1} km)	Collm: višina meteorskih sledi {0} km (povprečje {1} km)
+Collm non raggiungibile: {0}	Collm ni dosegljiv: {0}
+tutti	vse
+File: {0}	Datoteka: {0}
+Locatore: {0}	Lokator: {0}
+Preset ({0}): {1}	Prednastavitve ({0}): {1}
+Scheda relè {0} {1}:{2}	Relejna plošča {0} {1}:{2}
+Nomi dei relè: {0}	Imena relejev: {0}
+Nessun dato riconosciuto: forse non è un file di PstRotatorAz	Ni prepoznanih podatkov: morda to ni datoteka PstRotatorAz
+locatore {0}	lokator {0}
+{0} memorie dai preset	pomnilniki iz prednastavitev: {0}
+Relè {0}	Rele {0}
+scheda relè {0}:{1}	relejna plošča {0}:{1}
+e {0} nomi	in imena: {0}
+Pagina web: porta TCP {0} non disponibile ({1})	Spletna stran: vrata TCP {0} niso na voljo ({1})
+libreria Hamlib non trovata	knjižnice Hamlib ni mogoče najti
+metti {0}, della stessa architettura di YA-ROT, nella cartella del programma o indica la cartella	postavi {0}, z enako arhitekturo kot YA-ROT, v mapo programa ali navedi mapo
+installa il pacchetto libhamlib4 (o libhamlib-utils)	namesti paket libhamlib4 (ali libhamlib-utils)
+Hamlib: modello {0} non disponibile in questa libreria	Hamlib: model {0} v tej knjižnici ni na voljo
+{0}:{1} non risponde (indirizzo o porta sbagliati, apparecchio spento o porta TCP non attiva)	{0}:{1} se ne odziva (napačen naslov ali vrata, izklopljena naprava ali neaktivna vrata TCP)
+serve un rotore Prosistel collegato	potreben je povezan rotator Prosistel
+{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)	{0}: položaj se {1} s po ukazu ne spreminja (blokiran rotator, končna lega, enkoder ali kabel?)
+{0}: la rotazione dura da più di {1} s senza arrivare	{0}: vrtenje traja že več kot {1} s in ne doseže cilja
+fermato per sicurezza	ustavljeno zaradi varnosti
+rosa grande	velik kompas
+Esci (Esc)	Izhod (Esc)
+arrivo tra {0} s	prihod čez {0} s
+STOP 	STOP 
+di sicurezza	varnostni
+dalla pagina web	s spletne strani
+Rosa grande a schermo intero (Esc per uscire)	Velik kompas čez ves zaslon (Esc za izhod)
+Tema notte rosso su nero e ritorno al tema di prima	Nočna tema, rdeče na črnem, in vrnitev na prejšnjo temo
+ultime direzioni puntate	zadnje usmeritve
+Cronologia	Zgodovina
+Ferma il percorso	Ustavi obhod
+Percorsi a tappe	Obhodi s postanki
+pagina web	spletna stran
+pagina web su http://{0}:{1}/	spletna stran na http://{0}:{1}/
+con password	z geslom
+rotctld di {0} sulla porta TCP {1}	rotctld za {0} na vratih TCP {1}
+Tutti insieme	Vsi skupaj
+con gli scostamenti	z odmiki
+Quale rotore riceve i comandi di puntamento; lo STOP ferma sempre tutti	Kateri rotator prejema ukaze za usmerjanje; STOP vedno ustavi vse
+comando a: {0}	ukazi za: {0}
+Comanda	Upravljaj
+Chiudo YA-ROT o solo la finestra con la mappa?	Zaprem YA-ROT ali samo okno z zemljevidom?
+Chiudendo solo la mappa resta la fascia; la mappa si riapre con il pulsante Mappa della fascia.	Če zapreš samo zemljevid, trak ostane; zemljevid znova odpreš z gumbom Zemljevid na traku.
+Solo la mappa	Samo zemljevid
+tema notte	nočna tema
+tema {0}	tema {0}
+percorso fermato	obhod ustavljen
+percorso «{0}»: {1}	obhod »{0}«: {1}
+{0}: tappa {1}/{2} → {3}°	{0}: postanek {1}/{2} → {3}°
+percorso {0} {1}/{2}	obhod {0} {1}/{2}
+{0}: tappa {1}/{2} a {3}° · ancora {4} s	{0}: postanek {1}/{2} na {3}° · še {4} s
+percorso «{0}» finito	obhod »{0}« končan
+Per arrivare a {0}° il rotore gira di {1}°. Procedo?	Do {0}° se rotator zavrti za {1}°. Nadaljujem?
+Sì, gira	Da, zavrti
+No	Ne
+rotazione di {0}° annullata	vrtenje za {0}° preklicano
+satellite sotto l'orizzonte	satelit pod obzorjem
+{0}: rotore «{1}» sconosciuto, comando a: {2}	{0}: neznan rotator »{1}«, ukazi za: {2}
+Parametri del controllore Prosistel	Parametri krmilnika Prosistel
+in secondi	v sekundah
+Leggi dal controllore	Preberi iz krmilnika
+Scrivi nel controllore…	Zapiši v krmilnik…
+Chiudi	Zapri
+I parametri restano nella memoria del controllore. Con il dip-switch 1 acceso, MODE, LOWLIM, HILIM ed ENA_PWM li decide il dip-switch e la scrittura non li cambia.	Parametri ostanejo v pomnilniku krmilnika. Ko je dip-switch 1 vklopljen, MODE, LOWLIM, HILIM in ENA_PWM določa dip-switch in jih zapisovanje ne spremeni.
+Posizione {0}°, stato {1}, dip-switch {2}, fattore di taratura {3}	Položaj {0}°, stanje {1}, dip-switch {2}, faktor umerjanja {3}
+in rotazione	se vrti
+fermo	miruje
+acceso	vklopljeno
+spento	izklopljeno
+valore non valido per {0}	neveljavna vrednost za {0}
+limiti non validi: LOWLIM deve essere minore di HILIM, tra 0 e 500	neveljavne omejitve: LOWLIM mora biti manjši od HILIM, med 0 in 500
+POS_OFFSET tra −70 e 70	POS_OFFSET med −70 in 70
+Scrivo i parametri nella memoria del controllore Prosistel? Limiti e rampa sbagliati possono forzare il rotore e l'antenna.	Zapišem parametre v pomnilnik krmilnika Prosistel? Napačne omejitve in rampa lahko preobremenijo rotator in anteno.
+Sì, scrivi	Da, zapiši
+scrittura…	zapisovanje…
+parametri scritti	parametri zapisani
+Esporta impostazioni	Izvozi nastavitve
+Impostazioni esportate in {0}	Nastavitve izvožene v {0}
+Importa impostazioni	Uvozi nastavitve
+file di impostazioni non valido	neveljavna datoteka nastavitev
+Impostazioni importate: YA-ROT si riavvia	Nastavitve uvožene: YA-ROT se znova zažene
+Importazione non riuscita: {0}	Uvoz ni uspel: {0}
+Copia da PstRotator	Kopiraj iz PstRotatorja
+Preset come memorie ★	Prednastavitve kot pomnilniki ★
+Scheda relè KMTronic e nomi	Relejna plošča KMTronic in imena
+Altro file…	Druga datoteka…
+Copia	Kopiraj
+niente da copiare	ni česa kopirati
+Copiato da PstRotator: {0}	Kopirano iz PstRotatorja: {0}
+Esporta impostazioni…	Izvozi nastavitve…
+Salva tutte le impostazioni in un file .json	Shrani vse nastavitve v datoteko .json
+Importa impostazioni…	Uvozi nastavitve…
+Carica le impostazioni da un file .json esportato da YA-ROT	Naloži nastavitve iz datoteke .json, ki jo je izvozil YA-ROT
+Copia da PstRotator…	Kopiraj iz PstRotatorja…
+Legge PstRotatorAz.ini e copia locatore, preset, relè e porte	Prebere PstRotatorAz.ini in kopira lokator, prednastavitve, releje in vrata
+Opacità della fascia (%)	Prekrivnost traku (%)
+100 = piena; 40…90 = semitrasparente, si vede cosa c'è sotto (vale dalla prossima apertura della fascia)	100 = polna; 40…90 = polprosojno, vidi se, kaj je spodaj (velja od naslednjega odprtja traku)
+GS-232B: velocità automatica (lenta sotto i 20°, veloce oltre)	GS-232B: samodejna hitrost (počasna pod 20°, hitra nad tem)
+A = azimut; per l'elevazione E (documento ufficiale CBOX) o B (Combi-Track, come in Hamlib)	A = azimut; za elevacijo E (uradni dokument CBOX) ali B (Combi-Track, kot v Hamlib)
+Parametri del controllore…	Parametri krmilnika…
+Legge e scrive nella memoria del controllore: limiti, offset, rampa, ritardo d'inversione (rotore collegato)	Bere in piše v pomnilnik krmilnika: omejitve, odmik, rampa, zakasnitev obrata smeri (rotator povezan)
+Dal documento ufficiale Prosistel: 977 = arresto dolce (rampa PWM), 999 = arresto immediato. Se il dolce non ferma il rotore, YA-ROT manda subito anche 999	Iz uradnega dokumenta Prosistel: 977 = mehka zaustavitev (rampa PWM), 999 = takojšnja zaustavitev. Če mehka ne ustavi rotatorja, YA-ROT takoj pošlje še 999
+scegli dall'elenco della libreria	izberi s seznama knjižnice
+Usa Hamlib 5 (in sviluppo) invece di Hamlib 4	Uporabi Hamlib 5 (v razvoju) namesto Hamlib 4
+{0} modelli da {1}	modeli: {0} iz {1}
+Hamlib: modello	Hamlib: model
+Lo stesso numero di rotctl -m (1 = finto, per prova). L'elenco si legge dalla libreria	Ista številka kot pri rotctl -m (1 = navidezni, za preizkus). Seznam se prebere iz knjižnice
+Hamlib: versione	Hamlib: različica
+Di serie Hamlib 4, la versione stabile (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 si usa solo se la scegli qui	Privzeto Hamlib 4, stabilna različica (libhamlib-4.dll, libhamlib.so.4). Hamlib 5 se uporabi samo, če ga izbereš tukaj
+Hamlib: cartella della libreria	Hamlib: mapa knjižnice
+Vuota = cartella del programma o installazione di Hamlib. Su Windows la DLL deve avere la stessa architettura di YA-ROT (32 o 64 bit)	Prazno = mapa programa ali namestitev Hamlib. V sistemu Windows mora imeti DLL enako arhitekturo kot YA-ROT (32 ali 64 bit)
+Hamlib: parametri in più	Hamlib: dodatni parametri
+Come rotctl --set-conf: nome=valore separati da virgola (per es. post_write_delay=50)	Kot rotctl --set-conf: ime=vrednost, ločeno z vejicami (npr. post_write_delay=50)
+Collegamento	Povezava
+Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP	Isti protokol krmilnika, prek serijskih vrat ali omrežja TCP
+Indirizzo e porta TCP	Naslov in vrata TCP
+rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto	Hamlibov rotctld ali omrežna naprava, ki govori izbrani protokol
+Quota letta ogni ora dal radar meteorico di Collm (SKiYMET, Univ. Lipsia), come in YA-MS	Višina, prebrana vsako uro z meteorskega radarja Collm (SKiYMET, Univ. Leipzig), kot v YA-MS
+HOT geometrico: punto caldo a lato della congiungente (km)	Geometrični HOT: vroča točka ob strani zveznice (km)
+W8WN: il punto caldo giusto è a circa 150 km dalla linea che unisce le due stazioni	W8WN: prava vroča točka je približno 150 km od črte, ki povezuje postaji
+Quota delle scie, punto di riflessione (km)	Višina sledi, točka odboja (km)
+Serve per l'elevazione: 90 km tipici; con il radar di Collm si usa la quota più frequente dell'ultima ora	Potrebno za elevacijo: običajno 90 km; z radarjem Collm se uporabi najpogostejša višina zadnje ure
+Il rotore lavora in meteor scatter?	Ali rotator dela v meteor scatterju?
+Con un corrispondente a distanza nota l'antenna va sul punto caldo e non sulla direzione diretta: locatore preso da NBMODES, WSJT-X, MSHV o JTDX, clic sulla mappa, ricerca, memorie. Le due stazioni devono usare lo stesso lato	Pri sogovorniku na znani razdalji se antena usmeri v vročo točko in ne v neposredno smer: lokator iz NBMODES, WSJT-X, MSHV ali JTDX, klik na zemljevid, iskanje, pomnilniki. Postaji morata uporabljati isto stran
+Lato del punto caldo	Stran vroče točke
+Automatico: percorsi Nord-Sud lato Ovest dalle 18 alle 06 ora locale e lato Est dalle 06 alle 18; percorsi Est-Ovest lato Nord dalle 00 alle 12 e lato Sud dalle 12 alle 24	Samodejno: poti sever-jug zahodna stran od 18 do 06 po krajevnem času in vzhodna stran od 06 do 18; poti vzhod-zahod severna stran od 00 do 12 in južna stran od 12 do 24
+Solo tra (km)	Samo med (km)
+rete	vezje
+Rete TCP (ARCO in LAN, ESP32, ser2net, convertitore seriale-Ethernet)	Omrežje TCP (ARCO v LAN, ESP32, ser2net, pretvornik serijska vrata-Ethernet)
+Scostamento rispetto alla direzione comune (180 = direzione opposta)	Odmik od skupne smeri (180 = nasprotna smer)
+scost.	odm.
+Nome del rotore principale	Ime glavnega rotatorja
+Per la scelta «Comanda» e per N1MM (<rotor>nome</rotor>)	Za izbiro »Upravljaj« in za N1MM (<rotor>ime</rotor>)
+Con «Comanda» nella finestra della mappa e nella fascia scegli se muovere tutti i rotori insieme (ognuno con il suo scostamento) oppure uno solo: così i rotori puntano direzioni diverse.	Z »Upravljaj« v oknu z zemljevidom in na traku izbereš, ali premikaš vse rotatorje skupaj (vsakega z njegovim odmikom) ali samo enega: tako so rotatorji usmerjeni v različne smeri.
+Un rotctld anche per ogni rotore in più (porte successive: 4534, 4535, 4536)	Po en rotctld tudi za vsak dodatni rotator (naslednja vrata: 4534, 4535, 4536)
+Dagli altri PC: YA-ROT con il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo di questo PC (o del Raspberry) e la porta del rotore.	Z drugih računalnikov: YA-ROT s protokolom »rotctld (Hamlib in rete)« na naslov tega računalnika (ali Raspberryja) in vrata rotatorja.
+Pagina web per comandare i rotori dal browser	Spletna stran za upravljanje rotatorjev iz brskalnika
+Raggiungibile dagli altri dispositivi della rete	Dosegljiva z drugih naprav v omrežju
+nessuna	brez
+Pagina web	Spletna stran
+Dal telefono: http://{0}:{1}/ — rosa dei venti cliccabile, Vai, STOP, Park, scelta del rotore	S telefona: http://{0}:{1}/ — kompas za klikanje, Pojdi, STOP, Park, izbira rotatorja
+Obbligatoria se apri la porta sul router per usarla da internet (il browser la chiede una volta; il nome utente è libero). Più sicuro ancora: una VPN come WireGuard o Tailscale	Obvezno, če odpreš vrata na usmerjevalniku za uporabo prek interneta (brskalnik ga vpraša enkrat; uporabniško ime je poljubno). Še varneje: VPN, kot je WireGuard ali Tailscale
+nome ; azimut/secondi, azimut/secondi, … ; ripeti	ime ; azimut/sekunde, azimut/sekunde, … ; repeat
+Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.	Ena vrstica na obhod: rotator gre v vsako smer, počaka na prihod, ostane navedene sekunde in preide na naslednjo; »; repeat« ga začne znova. Primer: Poslušalni obhod ; 0/60, 90/60, 180/60, 270/60 ; repeat. Zaženeš ga iz okna z zemljevidom; STOP ali ■ ga ustavi.
+Chiedi conferma per le rotazioni oltre 180° comandate a mano	Zahtevaj potrditev za ročno ukazane zasuke nad 180°
+Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)	Glavni rotator: ure vrtenja: {0}, polni obrati: {1} ({2}°)
+Sicurezza della rotazione	Varnost vrtenja
+STOP se la posizione non cambia per (s)	STOP, če se položaj ne spremeni (s)
+Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento	Po ukazu: blokiran rotator, končna lega, okvara enkoderja ali kabla. 0 = izklopljeno
+STOP se la rotazione dura più di (s)	STOP, če vrtenje traja več kot (s)
+Il rotore gira ma non arriva mai. 0 = spento	Rotator se vrti, a nikoli ne prispe. 0 = izklopljeno
+Azzera i contatori	Ponastavi števce
+contatori azzerati	števci ponastavljeni
+Porta seriale (USB, RS-232)	Serijska vrata (USB, RS-232)
+No, punta sulla direzione diretta	Ne, usmeri v neposredno smer
+Sì, HOT geometrico	Da, geometrični HOT
+Sì, HOT dalla tabella dell'AMS Bulletin n. 203	Da, HOT iz tabele AMS Bulletin št. 203
+Automatico (ora e direzione del percorso)	Samodejno (ura in smer poti)
+Sempre a destra	Vedno desno
+Sempre a sinistra	Vedno levo
+Parametri Prosistel	Parametri Prosistel
+Rosa grande	Velik kompas
+Tema notte	Nočna tema
+90° · 450° in tutto (G-450, G-650, G-800, G-1000, G-2800, G-5500)	90° · skupaj 450° (G-450, G-650, G-800, G-1000, G-2800, G-5500)
+Nessuno · 360°	Brez · 360°
+Yaesu: overlap	Yaesu: prekrivanje
+Dai manuali Yaesu: G-450, G-650, G-800, G-1000, G-2800 e l'azimut del G-5500 girano 450°, cioè 90° di overlap oltre il fine corsa (a Nord o a Sud). «Nessuno» se il tuo rotore o il controllore è limitato a 360°	Iz priročnikov Yaesu: G-450, G-650, G-800, G-1000, G-2800 in azimut G-5500 se vrtijo 450°, torej 90° prekrivanja čez končno lego (na severu ali jugu). »Brez«, če je tvoj rotator ali krmilnik omejen na 360°
+Quello impostato nel menu del controllore (0 = nessuno); di solito YA-ROT lo legge da solo dal controllore. Con il fine corsa a Nord l'overlap sta a Nord, con il fine corsa a Sud («nord passante») sta a Sud. Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il giro e mostra OVERLAP	Vrednost, nastavljena v meniju krmilnika (0 = brez); običajno jo YA-ROT sam prebere iz krmilnika. S končno lego na severu je prekrivanje na severu, s končno lego na jugu (»prehod čez sever«) pa na jugu. Krmilnik bere 0…359 in sam izbere obrat; YA-ROT obratu sledi in prikaže OVERLAP
+Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore	S končno lego na severu se od 283° do 87° vrti čez jug, morebitno prekrivanje pa je na severu; s končno lego na jugu (»prehod čez sever«) se vrti čez sever, prekrivanje pa je na jugu. Vpliva na prepovedane sektorje, izbrano pot in oznako OVERLAP. Pri Prosistelu to YA-ROT prebere iz krmilnika
+Overlap (°): Prosistel come nel controllore; Yaesu 90 o 0	Prekrivanje (°): Prosistel kot v krmilniku; Yaesu 90 ali 0
+HOT A (azimut − δ)	HOT A (azimut − δ)
+HOT B (azimut + δ)	HOT B (azimut + δ)
+Calcolo di YA-ROT (impostazioni qui sopra)	Izračun YA-ROT (nastavitve zgoraj)
+Con MSHV e NBMODES	Z MSHV in NBMODES
+Nei modi meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) l'antenna va sull'HOT scelto, calcolato come in MSHV e NBMODES: tabella AMS, 13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km; A = a sinistra del percorso diretto, B = a destra. Vale anche con il meteor scatter spento qui sopra	V načinih meteor scatter (MSK144, FSK441, JTMS, JT6M, ISCAT) se antena usmeri v izbrani HOT, izračunan kot v MSHV in NBMODES: tabela AMS, 13° do 1000 km, 11° pri 1250 km, 10° od 1500 km; A = levo od neposredne poti, B = desno. Velja tudi, ko je meteor scatter zgoraj izklopljen
+diretto	neposredno
+orizzonte {0}° a {1}° (ostacolo a {2} km)	obzorje {0}° pri {1}° (ovira na {2} km)
+attenzione	pozor
+il punto caldo scelto	izbrana vroča točka
+quello dall'altro lato	tista na drugi strani
+{0} coperto dal terreno (orizzonte {1}°, punto caldo a {2}°); {3} libero (orizzonte {4}°)	{0}: zakriva teren (obzorje {1}°, vroča točka na {2}°); {3}: prosto (obzorje {4}°)
+{0} e {1} coperti dal terreno (orizzonte {2}° e {3}°, punto caldo a {4}°)	{0} in {1}: zakriva teren (obzorje {2}° in {3}°, vroča točka na {4}°)
+Calcola prima l'orizzonte dal terreno	Najprej izračunaj obzorje iz terena
+terreno, orizzonte fino a {0}°	teren, obzorje do {0}°
+Nessun tratto con l'orizzonte oltre {0}°	Ni odsekov z obzorjem nad {0}°
+Proposti {0} settori nella casella dei settori vietati: controllali, togli quelli che non vuoi e salva. Diventano vincolanti solo se li salvi.	Predlagani sektorji v polju prepovedanih sektorjev: {0}. Preveri jih, odstrani tiste, ki jih ne želiš, in shrani. Zavezujoči postanejo šele, ko jih shraniš.
+Proponi settori dal terreno	Predlagaj sektorje iz terena
+Mette nella casella dei settori vietati i tratti dove il terreno supera la soglia; decidi tu quali tenere	V polje prepovedanih sektorjev vpiše odseke, kjer teren preseže prag; sam odločiš, katere obdržiš
+Sulla mappa e sulle rose: fascia verde dove l'orizzonte è aperto, arancio vicino alla soglia, rosso dove è chiuso; trattino rosso al fine corsa e arco arancio sull'overlap. Il modello vede il terreno, non palazzi e alberi vicini.	Na zemljevidu in kompasih: zelen pas, kjer je obzorje odprto, oranžen blizu praga, rdeč, kjer je zaprto; rdeča črtica pri končni legi in oranžen lok na prekrivanju. Model vidi teren, ne pa bližnjih stavb in dreves.
+riprovo tra 10 s	znova poskusim čez 10 s
+acceso?	vklopljen?
+Collega o scollega il rotore. Se il rotore è spento YA-ROT resta in attesa e si collega da solo appena lo accendi	Poveži rotator ali prekini povezavo. Če je rotator izklopljen, YA-ROT čaka in se sam poveže, takoj ko ga vklopiš
+Collega il rotore	Poveži rotator
+Rotore collegato: premi per scollegarlo	Rotator povezan: pritisni za prekinitev povezave
+In attesa del rotore (spento?): si collega da solo appena risponde. Premi per smettere	Čakam na rotator (izklopljen?): poveže se sam, takoj ko se odzove. Pritisni za prekinitev čakanja
+Solo il fascione orizzontale	Samo vodoravni trak
+Solo il fascione verticale	Samo navpični trak
+La fascia occupa meno del 15% di uno schermo 1366×768 e resta in primo piano; mappa e fascia si riducono a icona ognuna per conto suo. Con «Solo il fascione» la mappa non si apre all'avvio: la apri quando vuoi con il pulsante Mappa del fascione	Trak zasede manj kot 15% zaslona 1366×768 in ostane v ospredju; zemljevid in trak se pomanjšata vsak zase. S »Samo trak« se zemljevid ob zagonu ne odpre: odpreš ga, kadar želiš, z gumbom Zemljevid na traku
+Rotore spento o non raggiungibile: YA-ROT lo aspetta e si collega da solo appena risponde	Rotator izklopljen ali nedosegljiv: YA-ROT ga čaka in se sam poveže, takoj ko se odzove
+Rotore spento?	Rotator izklopljen?
+Con il Prosistel il giro lo sceglie il controllore: i settori vietano solo la direzione da puntare, non il passaggio	Pri Prosistelu obrat izbere krmilnik: sektorji prepovedujejo samo ciljno smer, ne pa prehoda
+Mostra le avanzate	Prikaži napredne
+Di serie si vedono solo le impostazioni di base; le avanzate (zone, mappe, dati, registro, pagina web, altri rotori, beacon…) restano valide anche quando sono nascoste	Privzeto so vidne samo osnovne nastavitve; napredne (območja, zemljevidi, podatki, dnevnik, spletna stran, drugi rotatorji, svetilniki…) veljajo tudi, ko so skrite
+{0}: {1}° è a meno di 3° dalla direzione già comandata ({2}°), ignorato	{0}: {1}° je manj kot 3° od že ukazane smeri ({2}°), prezrto
+HOT {0} a {1}° è in un settore vietato: vado su HOT {2} a {3}°	HOT {0} na {1}° je v prepovedanem sektorju: grem na HOT {2} na {3}°
+il punto caldo a {0}° è in un settore vietato: vado su quello dall'altro lato a {1}°	vroča točka na {0}° je v prepovedanem sektorju: grem na tisto na drugi strani na {1}°
+lato opposto (settore vietato)	nasprotna stran (prepovedani sektor)
+segue di nuovo i programmi FT8	znova sledi programom FT8
+manuale: i programmi FT8 non girano più l'antenna	ročno: programi FT8 ne obračajo več antene
+manuale (premi F o «FT8» per seguire)	ročno (pritisni F ali »FT8« za sledenje)
+banda {0} non seguita	pasu {0} se ne sledi
+Verde: l'antenna segue la stazione scelta nei programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES). Grigio: manuale, i programmi aggiornano solo la mappa. Tasto F	Zeleno: antena sledi postaji, izbrani v programih FT8 (WSJT-X, JTDX, MSHV, NBMODES). Sivo: ročno, programi posodabljajo samo zemljevid. Tipka F
+Solo su queste bande	Samo na teh pasovih
+L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa	Antena sledi programom FT8 samo, ko je radio na označenem pasu; brez oznak = vsi pasovi. Na drugih pasovih programi posodabljajo samo zemljevid
+Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.	Za hiter preklop med »sledi FT8« in »ročno«: gumb FT8 na traku, potrditveno polje v oknu z zemljevidom ali tipka F.
+Capitali del mondo (HF)	Svetovne prestolnice (HF)
+Città entro {0} km (VHF)	Mesta do {0} km (VHF)
+Capitale	Prestolnica
+Altre città…	Druga mesta…
+città: {0}	mesta: {0}
+Città vicine entro {0} km (VHF)	Bližnja mesta do {0} km (VHF)
+Una capitale per ogni nazione	Ena prestolnica za vsako državo
+Le città più importanti attorno alla stazione; il raggio (1000…2500 km) si sceglie in Impostazioni › Zone	Najpomembnejša mesta okoli postaje; polmer (1000…2500 km) izbereš v Nastavitve › Območja
+Solo la mia nazione	Samo moja država
+Le città più popolose della propria nazione	Najbolj obljudena mesta lastne države
+Quali città vuoi vedere?	Katera mesta želiš videti?
+Mostra le città come pillole	Prikaži mesta kot gumbke
+Capitali del mondo (criterio HF)	Svetovne prestolnice (merilo HF)
+Città importanti vicine (criterio VHF)	Pomembna bližnja mesta (merilo VHF)
+Raggio (VHF)	Polmer (VHF)
+Le città più importanti entro questa distanza dalla stazione; le capitali per prime	Najpomembnejša mesta do te razdalje od postaje; prestolnice najprej
+Quali città	Katera mesta
+HF: una capitale per ogni nazione del mondo. VHF: le città più importanti attorno alla stazione	HF: ena prestolnica za vsako državo sveta. VHF: najpomembnejša mesta okoli postaje
+Quante come pillole	Koliko kot gumbki
+Le più importanti diventano pillole, le altre vanno nella tendina «Altre città…»	Najpomembnejša postanejo gumbki, druga gredo na spustni seznam »Druga mesta…«
+Mostra l'arco arancio dell'overlap (mappa e quadranti)	Prikaži oranžni lok prekrivanja (zemljevid in številčnice)
+Il settore in cui il rotore può arrivare per due strade, dal fine corsa (trattino rosso) in poi. Il trattino del fine corsa resta sempre	Sektor, ki ga rotator lahko doseže po dveh poteh, od končne lege (rdeča črtica) naprej. Črtica končne lege je vedno prikazana
+in un settore vietato	v prepovedanem sektorju
+Non punto {0}: {1}	Ne usmerim v {0}: {1}
+{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)	{0}: prezrto, ročni ukaz pred {1} s (programi nadaljujejo čez {2} s)
+Vai su {0}?	Grem na {0}?
+L'ultimo comando arrivato da un programma mentre giravi a mano	Zadnji ukaz, ki je prišel iz programa med tvojim ročnim vrtenjem
+comando in attesa confermato: {0}	čakajoči ukaz potrjen: {0}
+Tasto destro: no	Desni klik: ne
+Collegamento col rotore ripreso: stava girando verso {0}°. Non riprendo il comando: l'antenna resta dov'è ({1}°)	Povezava z rotatorjem je spet vzpostavljena: vrtel se je proti {0}°. Ukaza ne nadaljujem: antena ostane, kjer je ({1}°)
+Il rotore sta girando verso {0}°. Lo fermo o lo lascio finire?	Rotator se vrti proti {0}°. Ga ustavim ali pustim, da konča?
+Il rotore sta girando. Lo fermo o lo lascio finire?	Rotator se vrti. Ga ustavim ali pustim, da konča?
+Ferma e chiudi	Ustavi in zapri
+Lascia finire e chiudi	Pusti, da konča, in zapri
+STOP alla chiusura	STOP ob zaprtju
+chiusura: il controllore finisce il giro da solo	zapiranje: krmilnik sam konča obrat
+Il file delle impostazioni era rovinato: ho ripreso la copia di sicurezza del {0}. Il file rovinato è in {1}	Datoteka nastavitev je bila poškodovana: obnovljena je varnostna kopija z dne {0}. Poškodovana datoteka je v {1}
+Il file delle impostazioni era rovinato e la copia di sicurezza manca: riparto dalle impostazioni di serie. Il file rovinato è in {0}	Datoteka nastavitev je bila poškodovana, varnostne kopije pa ni: začenjam s privzetimi nastavitvami. Poškodovana datoteka je v {0}
+avviate le altre istanze configurate: {0}	zagnani drugi nastavljeni primerki: {0}
+Rotore indipendente in un'altra finestra	Neodvisen rotator v drugem oknu
+Apre un'altra istanza di YA-ROT con le sue impostazioni (YA-ROT-2.json…), per un rotore che si muove per conto suo. Una volta configurata, la prima istanza la fa partire da sola a ogni avvio	Odpre drug primerek YA-ROT z lastnimi nastavitvami (YA-ROT-2.json…) za rotator, ki se premika samostojno. Ko je nastavljen, ga prvi primerek sam zažene ob vsakem zagonu
+Non riesco ad aprire un'altra istanza	Drugega primerka ni mogoče odpreti
+Istanze configurate che partono con questa: {0}	Nastavljeni primerki, ki se zaženejo s tem: {0}
+Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Če YA-ROT znova odpreš, ko je že odprt, ne nastane kopija: v ospredje pride odprto okno.
+tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	odstranjeni vnosi samodejnega zagona drugih primerkov: {0}; zdaj se zažene samo prvi, ki zažene druge nastavljene
+Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	S sistemom se zažene samo prvi primerek, ki nato zažene druge nastavljene: to izbereš v nastavitvah prvega
+Rotori a un giro (360°): con il fine corsa a Nord da 283° a 87° si gira passando per il Sud; con il fine corsa a Sud («nord passante») si passa per il Nord. Conta per i settori vietati e per la strada scelta	Rotatorji z enim obratom (360°): s končno lego na severu se od 283° do 87° vrti čez jug; s končno lego na jugu (»prehod čez sever«) se vrti čez sever. Vpliva na prepovedane sektorje in izbrano pot
+Quello impostato nel menu del controllore (0 = nessuno). Il controllore legge 0…359 e sceglie da sé il giro; YA-ROT segue il passaggio per lo 0 e mostra OVERLAP	Vrednost, nastavljena v meniju krmilnika (0 = brez). Krmilnik bere 0…359 in sam izbere obrat; YA-ROT sledi prehodu čez 0 in prikaže OVERLAP
+oltre 360 = escursione totale (500 → 140)	nad 360 = celotno območje vrtenja (500 → 140)
+Il computer dove gira rotctld (127.0.0.1 = questo) e la sua porta TCP, di serie 4533	Računalnik, na katerem teče rotctld (127.0.0.1 = ta), in njegova vrata TCP, privzeto 4533
+L'elenco si aggiorna anche da solo quando apri la tendina	Seznam se osveži tudi sam, ko odpreš spustni meni
+Mappa e striscia verticale a lato	Zemljevid in navpični trak ob strani
+Mappa e striscia orizzontale a lato	Zemljevid in vodoravni trak ob strani
+Solo striscia orizzontale	Samo vodoravni trak
+Solo striscia verticale	Samo navpični trak
+Rifai la prima configurazione…	Ponovi prvo nastavitev…
+Riapre la finestra di benvenuto: stazione, locatore, rotore, vista e tema	Znova odpre pozdravno okno: postaja, lokator, rotator, pogled in tema
+Impostazioni salvate in {0}	Nastavitve shranjene v {0}
+{0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: dovoljenje zavrnjeno. V Linuxu dodaj uporabnika v skupino dialout (sudo usermod -aG dialout $USER) in se znova prijavi; ali pa vrata uporablja drug program
+Impostazioni non salvate in {0}: {1}	Nastavitve niso shranjene v {0}: {1}
+satelliti pronti: {0}	sateliti pripravljeni: {0}
