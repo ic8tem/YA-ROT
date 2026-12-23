@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.8**:
+- **sloveno**: interfaccia anche in sloveno (Slovenščina), 38 lingue in tutto. *New: the interface is now in Slovenian too (38 languages in all).*
+
 **Novità della 1.0.7**:
 - **niente più 5 o 6 YA-ROT all'avvio del PC**: fino alla 1.0.6 ogni istanza scriveva la sua voce di avvio automatico, e le copie si aprivano tutte insieme. Ora con il sistema parte solo la prima istanza (che poi avvia le altre configurate) e le voci vecchie delle altre si cancellano da sole; un'istanza che è solo una copia della prima (stesso rotore) non si apre più e al suo posto si mostra la prima.
 
