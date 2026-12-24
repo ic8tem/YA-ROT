@@ -782,3 +782,41 @@ Insegui la Luna	تتبع القمر
 Insegui {0}	تتبع {0}
 clic: smetti di inseguire	نقرة: إيقاف التتبع
 
+☾ Finestra Luna	☾ نافذة القمر
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	نافذة صغيرة لتتبع القمر: السماء، مسار اليوم، الأوقات، دوبلر
+la Luna è tramontata: parcheggio	غاب القمر: الوضع المركون
+Sorge	يشرق
+Culmina	يبلغ الذروة
+Tramonta	يغرب
+Distanza	المسافة
+Doppler eco	دوبلر الصدى
+Perdita EME	فقد EME
+passo	الخطوة
+ogni	كل
+park al tramonto	الركن عند غروب القمر
+sempre davanti	دائمًا في المقدمة
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	يتحرك الدوّار عندما يتحرك القمر بهذه الزاوية على الأقل
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	عندما يغرب القمر (أو ينزل تحت الارتفاع الأدنى) يذهب الهوائي إلى وضع الركن
+INSEGUO LA LUNA	أتتبع القمر
+Ora si insegue: {0}	يُتتبع الآن: {0}
+Luna non inseguita	القمر غير متتبَّع
+scarto {0}°	انحراف {0}°
+non sorge nelle prossime 24 ore	لا يشرق خلال الـ24 ساعة القادمة
+non tramonta nelle prossime 24 ore	لا يغرب خلال الـ24 ساعة القادمة
+fase {0} %	الطور {0} %
+terreno (Copernicus)	التضاريس (Copernicus)
+ore UTC	ساعات UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	منحدر: انطلاق وتوقف ناعمان (بدل السرعة التلقائية)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	متوقف ← انطلاق 1 ← انطلاق 2 ← سير 100% ← وصول 2 ← وصول 1 ← توقف. لكل مرحلة: المدة بالثواني والسرعة كنسبة من القصوى.
+Partenza 1	انطلاق 1
+Partenza 2	انطلاق 2
+Arrivo 2 (secondi prima dell'arrivo 1)	وصول 2 (ثوانٍ قبل الوصول 1)
+Arrivo 1 (ultimi secondi)	وصول 1 (الثواني الأخيرة)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	تُحسب ثواني الوصول على السرعة الكاملة المقيسة ({0}). يعمل مع Yaesu GS-232B (أربع سرعات X1…X4: 25، 50، 75، 100%) ومع rotctld عندما يقبل طراز Hamlib السرعة؛ في Prosistel يكون المنحدر في معاملات المتحكم (RAMP، PWM).
+ancora da misurare	لم تُقَس بعد
+rampa: partenza al {0}%	منحدر: انطلاق عند {0}%
+rampa: velocità {0}%	منحدر: السرعة {0}%
+Dopo un comando a mano, i programmi aspettano (s)	بعد أمر يدوي تنتظر البرامج (ث)
+0 = mai: i programmi comandano sempre	0 = أبدًا: البرامج تتحكم دائمًا
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	عند انتهاء الانتظار، التوجه تلقائيًا إلى آخر محطة اختيرت في البرامج (دون نقر)
+finita l'attesa dopo il comando a mano: vado su {0}	انتهى الانتظار بعد الأمر اليدوي: أتوجه إلى {0}

@@ -782,3 +782,41 @@ Insegui la Luna	Sledovat Měsíc
 Insegui {0}	Sledovat {0}
 clic: smetti di inseguire	klik: přestat sledovat
 
+☾ Finestra Luna	☾ Okno Měsíce
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Okénko pro sledování Měsíce: obloha, dnešní dráha, časy, Doppler
+la Luna è tramontata: parcheggio	Měsíc zapadl: parkování
+Sorge	Vychází
+Culmina	Kulminuje
+Tramonta	Zapadá
+Distanza	Vzdálenost
+Doppler eco	Doppler ozvěny
+Perdita EME	Útlum EME
+passo	krok
+ogni	každých
+park al tramonto	parkovat při západu
+sempre davanti	vždy navrchu
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotátor se pohne, když se Měsíc posune alespoň o tento úhel
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Když Měsíc zapadne (nebo klesne pod minimální elevaci), anténa jde do parkovací polohy
+INSEGUO LA LUNA	SLEDUJI MĚSÍC
+Ora si insegue: {0}	Nyní se sleduje: {0}
+Luna non inseguita	Měsíc se nesleduje
+scarto {0}°	odchylka {0}°
+non sorge nelle prossime 24 ore	nevyjde v příštích 24 hodinách
+non tramonta nelle prossime 24 ore	nezapadne v příštích 24 hodinách
+fase {0} %	fáze {0} %
+terreno (Copernicus)	terén (Copernicus)
+ore UTC	hodiny UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: plynulý rozjezd a zastavení (místo automatické rychlosti)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stojí → rozjezd 1 → rozjezd 2 → jízda 100% → dojezd 2 → dojezd 1 → stop. Pro každý úsek: doba v sekundách a rychlost v procentech maxima.
+Partenza 1	Rozjezd 1
+Partenza 2	Rozjezd 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Dojezd 2 (sekundy před dojezdem 1)
+Arrivo 1 (ultimi secondi)	Dojezd 1 (poslední sekundy)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Sekundy dojezdu se počítají při změřené plné rychlosti ({0}). Funguje s Yaesu GS-232B (čtyři rychlosti X1…X4: 25, 50, 75, 100%) a s rotctld, když model Hamlib přijímá rychlost; u Prosistelu je rampa v parametrech řídicí jednotky (RAMP, PWM).
+ancora da misurare	zatím nezměřeno
+rampa: partenza al {0}%	rampa: rozjezd na {0}%
+rampa: velocità {0}%	rampa: rychlost {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Po ručním příkazu programy čekají (s)
+0 = mai: i programmi comandano sempre	0 = nikdy: programy řídí vždy
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Po čekání se sám natoč na poslední stanici zvolenou v programech (bez kliknutí)
+finita l'attesa dopo il comando a mano: vado su {0}	čekání po ručním příkazu skončilo: natáčím na {0}

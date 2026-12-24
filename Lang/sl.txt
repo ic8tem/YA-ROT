@@ -780,3 +780,41 @@ Inseguimento acceso	Sledenje vklopljeno
 Insegui la Luna	Sledi Luni
 Insegui {0}	Sledi: {0}
 clic: smetti di inseguire	klik: nehaj slediti
+☾ Finestra Luna	☾ Okno Lune
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Okence za sledenje Luni: nebo, današnja pot, časi, Doppler
+la Luna è tramontata: parcheggio	Luna je zašla: parkiranje
+Sorge	Vzide
+Culmina	Kulminira
+Tramonta	Zaide
+Distanza	Razdalja
+Doppler eco	Doppler odmeva
+Perdita EME	Izguba EME
+passo	korak
+ogni	vsakih
+park al tramonto	parkiraj ob zahodu
+sempre davanti	vedno na vrhu
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotator se premakne, ko se Luna premakne vsaj za ta kot
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Ko Luna zaide (ali pade pod najmanjšo višino), gre antena v parkirni položaj
+INSEGUO LA LUNA	SLEDIM LUNI
+Ora si insegue: {0}	Zdaj se sledi: {0}
+Luna non inseguita	Luni se ne sledi
+scarto {0}°	odstopanje {0}°
+non sorge nelle prossime 24 ore	v naslednjih 24 urah ne vzide
+non tramonta nelle prossime 24 ore	v naslednjih 24 urah ne zaide
+fase {0} %	faza {0} %
+terreno (Copernicus)	teren (Copernicus)
+ore UTC	ure UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: mehak zagon in ustavitev (namesto samodejne hitrosti)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Miruje → zagon 1 → zagon 2 → vožnja 100% → prihod 2 → prihod 1 → stop. Za vsak odsek: trajanje v sekundah in hitrost v odstotkih največje.
+Partenza 1	Zagon 1
+Partenza 2	Zagon 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Prihod 2 (sekunde pred prihodom 1)
+Arrivo 1 (ultimi secondi)	Prihod 1 (zadnje sekunde)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Sekunde prihoda se štejejo pri izmerjeni polni hitrosti ({0}). Deluje z Yaesu GS-232B (štiri hitrosti X1…X4: 25, 50, 75, 100%) in z rotctld, ko model Hamlib sprejme hitrost; pri Prosistelu je rampa v parametrih krmilnika (RAMP, PWM).
+ancora da misurare	še ni izmerjeno
+rampa: partenza al {0}%	rampa: zagon pri {0}%
+rampa: velocità {0}%	rampa: hitrost {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Po ročnem ukazu programi čakajo (s)
+0 = mai: i programmi comandano sempre	0 = nikoli: programi vedno ukazujejo
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Po čakanju se sam obrni proti zadnji postaji, izbrani v programih (brez klika)
+finita l'attesa dopo il comando a mano: vado su {0}	čakanje po ročnem ukazu je končano: obračam na {0}

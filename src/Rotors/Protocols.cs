@@ -31,6 +31,10 @@ namespace YaRot
         public abstract RotorPos? Read();
         public abstract void Set(double az, double? el);
         public abstract void Stop();
+        /// <summary>1.1: il controllore accetta la velocità durante il giro (per la rampa a tratti).</summary>
+        public virtual bool CanSpeed => false;
+        /// <summary>1.1: velocità in percentuale della massima; restituisce la percentuale davvero impostata (null = non va).</summary>
+        public virtual int? SetSpeed(int pct) => null;
         public virtual void Dispose() { L?.Dispose(); L = null; }
 
         protected static string F0(double v) => Math.Round(v).ToString("0", CultureInfo.InvariantCulture);
@@ -255,7 +259,7 @@ namespace YaRot
             int a = (int)Math.Round(Math.Max(0, Math.Min(450, az)));
             L.Discard();
             // 0.7.6: velocità automatica (solo GS-232B, comandi X1…X4): lenta per i piccoli spostamenti, veloce per i grandi giri
-            if (_b && S.AutoSpeed && _lastAz.HasValue)
+            if (_b && S.AutoSpeed && !S.RampOn && _lastAz.HasValue)
             {
                 int sp = Math.Abs(a - _lastAz.Value) < 20 ? 1 : 4;
                 if (sp != _speed) { L.Write($"X{sp}\r"); L.ReadUntil(0x0D, 300); _speed = sp; L.Discard(); }
@@ -268,6 +272,16 @@ namespace YaRot
         }
 
         public override void Stop() { L.Discard(); L.Write("S\r"); L.ReadUntil(0x0D, 300); }
+
+        // 1.1: GS-232B ha quattro velocità (X1 lenta … X4 veloce): la percentuale si arrotonda al gradino più vicino
+        public override bool CanSpeed => _b;
+        public override int? SetSpeed(int pct)
+        {
+            if (!_b) return null;
+            int sp = Math.Clamp((int)Math.Round(pct / 25.0), 1, 4);
+            if (sp != _speed) { L.Discard(); L.Write($"X{sp}\r"); L.ReadUntil(0x0D, 300); _speed = sp; L.Discard(); }
+            return sp * 25;
+        }
     }
 
     // ------------------------------------------------------------------ SPID Rot2Prog / Rot1Prog (Hamlib: spid.c)
@@ -479,6 +493,20 @@ namespace YaRot
 
         public override void Set(double az, double? el) { Send("P " + F1(az) + " " + F1(HasElevation ? el ?? 0 : 0) + "\n"); Line(); }
         public override void Stop() { Send("S\n"); Line(); }
+
+        // 1.1: rotctld «V SPEED n» (1…100): se il modello di Hamlib non lo accetta, non si riprova più
+        bool _noSpeed; int _lastPct = -1;
+        public override bool CanSpeed => !_noSpeed;
+        public override int? SetSpeed(int pct)
+        {
+            if (_noSpeed) return null;
+            pct = Math.Clamp(pct, 1, 100);
+            if (pct == _lastPct) return pct;
+            Send("V SPEED " + pct + "\n");
+            string r = Line();
+            if (r == null || !r.Trim().StartsWith("RPRT 0")) { _noSpeed = true; Trace?.Invoke("rotctld non accetta la velocità (V SPEED): rampa non usata"); return null; }
+            _lastPct = pct; return pct;
+        }
 
         public override void Dispose()
         {

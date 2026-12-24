@@ -27,3 +27,13 @@ Quando l'inseguimento è acceso:
 - nelle **strisce** e nella **rosa grande** il quadrante ha la linea blu con il simbolo sul bordo, e il pulsante blu dell'inseguimento mostra azimut ed elevazione.
 
 Nelle strisce, a inseguimento spento, lo stesso pulsante si chiama **«☾ Insegui la Luna»**: un clic sceglie la Luna (se non c'è già un altro oggetto scelto) e accende l'inseguimento, un altro clic lo ferma. Quando la Luna è sotto l'orizzonte la scritta lo dice e la linea non c'è.
+
+## Finestrina Luna (dalla 1.1)
+
+Si apre con **☾ Finestra Luna** nel riquadro Inseguimento, dal menu dell'icona o col tasto destro sul pulsante Luna delle strisce; resta aperta tra un avvio e l'altro. Contiene:
+
+- la fascia **«☾ INSEGUO LA LUNA»** con **Ferma** (a inseguimento spento: **Insegui la Luna**);
+- azimut ed elevazione della Luna in grande, la direzione dell'antenna e lo **scarto** (verde se l'antenna è dentro metà del lobo);
+- il **cielo visto dal QTH**: cerchi di 30° e 60°, traccia di oggi da quando sorge a quando tramonta (passato grigio, futuro tratteggiato blu) con le ore UTC pari, la Luna, la direzione dell'antenna e in marrone l'**orizzonte dal terreno** (Copernicus, se il modulo è acceso);
+- **sorge, culmina, tramonta** (UTC), **distanza** stazione-Luna e **fase**, **Doppler dell'eco** a 144 e 432 MHz, **perdita EME** sulla frequenza della radio;
+- **passo** (di quanto si deve spostare la Luna prima che il rotore si muova), **ogni** (intervallo dei comandi), **park al tramonto**, **sempre davanti**.

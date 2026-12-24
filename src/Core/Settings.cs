@@ -51,6 +51,12 @@ namespace YaRot
         public int HamlibModel = 1; public string HamlibFolder = ""; public string HamlibConf = "";
         public bool Hamlib5;   // 0.7.6: di serie Hamlib 4 (stabile); Hamlib 5 (in sviluppo) solo se scelta
         public bool AutoSpeed = true;   // 0.7.6: GS-232B, X1 sotto 20° e X4 oltre
+        // 1.1 (IC8TEM 24/12/2026): rampa a tratti, «fermo, partenza 1 (tempo e percentuale), partenza 2, scorrimento,
+        // arrivo 2, arrivo 1, stop»; dove il controllore accetta la velocità durante il giro (GS-232B, rotctld)
+        public bool RampOn = false;
+        public double RampS1Sec = 1, RampS1Pct = 50, RampS2Sec = 1, RampS2Pct = 75;
+        public double RampE2Sec = 2, RampE2Pct = 75, RampE1Sec = 1, RampE1Pct = 50;
+        public double RampCruiseDps = 0;   // velocità al 100% misurata (°/s); 0 = ancora da misurare
         public bool Network;   // 0.7.6: protocollo del controllore via rete TCP (Host:TcpPort) invece della porta seriale
         public int PollMs = 1000;
         // escursione: se Auto, dai dati del driver (come Hamlib) o da rotctld; altrimenti quella scritta qui
@@ -156,6 +162,9 @@ namespace YaRot
         public bool FollowStatusFiles = true;   // quando nel programma FT8 si sceglie una stazione, l'antenna gira verso di lei
         // 1.0.4 (IC8TEM 16/12/2026): bande su cui seguire i programmi FT8 (vuoto = tutte); "HF", "50", "70", "144", "432", "1296", "2300"
         public List<string> FollowBands = new List<string>();
+        // 1.1 (IC8TEM 24/12/2026): «movimento automatico da NBMODES, JTDX, WSJT-X, MSHV senza clic per partire»
+        public int HandHoldSec = 60;        // dopo un comando a mano i programmi aspettano (0 = mai)
+        public bool HandHoldAuto = true;    // finita l'attesa, si va da soli sull'ultima stazione chiesta (false = pulsante «Vai su…?»)
     }
 
     public sealed class Preset { public string Name = ""; public double Az; }
@@ -236,6 +245,9 @@ namespace YaRot
         };
         public double FreqMHz = 144.300;           // frequenza di lavoro (flussi delle radiosorgenti)
         public int TrackIntervalS = 2;
+        // 1.1: finestrina Luna
+        public bool MoonWindowOpen = false, MoonWindowTopmost = true, MoonParkAtSet = false;
+        public int MoonWindowX = -1, MoonWindowY = -1;
         public string TleUrl = "https://celestrak.org/NORAD/elements/gp.php?GROUP=amateur&FORMAT=tle";
         public double TleMaxAgeH = 12;
         public string LastSatellite = "";

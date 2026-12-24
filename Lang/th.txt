@@ -781,3 +781,41 @@ Inseguimento acceso	เปิดการติดตาม
 Insegui la Luna	ติดตามดวงจันทร์
 Insegui {0}	ติดตาม {0}
 clic: smetti di inseguire	คลิก: หยุดติดตาม
+☾ Finestra Luna	☾ หน้าต่างดวงจันทร์
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	หน้าต่างเล็กสำหรับติดตามดวงจันทร์: ท้องฟ้า เส้นทางวันนี้ เวลา ดอปเปลอร์
+la Luna è tramontata: parcheggio	ดวงจันทร์ตกแล้ว: จอด
+Sorge	ขึ้น
+Culmina	จุดสูงสุด
+Tramonta	ตก
+Distanza	ระยะทาง
+Doppler eco	ดอปเปลอร์ของเสียงสะท้อน
+Perdita EME	การสูญเสีย EME
+passo	ระยะก้าว
+ogni	ทุก
+park al tramonto	จอดเมื่อดวงจันทร์ตก
+sempre davanti	อยู่บนสุดเสมอ
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	โรเตเตอร์จะขยับเมื่อดวงจันทร์เคลื่อนอย่างน้อยเท่ามุมนี้
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	เมื่อดวงจันทร์ตก (หรือต่ำกว่ามุมเงยต่ำสุด) สายอากาศจะไปตำแหน่งจอด
+INSEGUO LA LUNA	กำลังติดตามดวงจันทร์
+Ora si insegue: {0}	ตอนนี้ติดตาม: {0}
+Luna non inseguita	ไม่ได้ติดตามดวงจันทร์
+scarto {0}°	คลาดเคลื่อน {0}°
+non sorge nelle prossime 24 ore	ไม่ขึ้นใน 24 ชั่วโมงข้างหน้า
+non tramonta nelle prossime 24 ore	ไม่ตกใน 24 ชั่วโมงข้างหน้า
+fase {0} %	ข้างขึ้นข้างแรม {0} %
+terreno (Copernicus)	ภูมิประเทศ (Copernicus)
+ore UTC	ชั่วโมง UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	ทางลาด: เริ่มและหยุดนุ่มนวล (แทนความเร็วอัตโนมัติ)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	หยุด → เริ่ม 1 → เริ่ม 2 → วิ่ง 100% → ถึง 2 → ถึง 1 → หยุด สำหรับแต่ละช่วง: ระยะเวลาเป็นวินาทีและความเร็วเป็นเปอร์เซ็นต์ของสูงสุด
+Partenza 1	เริ่ม 1
+Partenza 2	เริ่ม 2
+Arrivo 2 (secondi prima dell'arrivo 1)	ถึง 2 (วินาทีก่อนถึง 1)
+Arrivo 1 (ultimi secondi)	ถึง 1 (วินาทีสุดท้าย)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	วินาทีของการถึงนับตามความเร็วเต็มที่วัดได้ ({0}) ใช้กับ Yaesu GS-232B (สี่ความเร็ว X1…X4: 25, 50, 75, 100%) และ rotctld เมื่อรุ่นของ Hamlib รับความเร็ว สำหรับ Prosistel ทางลาดอยู่ในพารามิเตอร์ของตัวควบคุม (RAMP, PWM)
+ancora da misurare	ยังไม่ได้วัด
+rampa: partenza al {0}%	ทางลาด: เริ่มที่ {0}%
+rampa: velocità {0}%	ทางลาด: ความเร็ว {0}%
+Dopo un comando a mano, i programmi aspettano (s)	หลังคำสั่งด้วยมือ โปรแกรมจะรอ (วินาที)
+0 = mai: i programmi comandano sempre	0 = ไม่เลย: โปรแกรมสั่งการเสมอ
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	เมื่อหมดเวลารอ หันไปยังสถานีล่าสุดที่เลือกในโปรแกรมเอง (ไม่ต้องคลิก)
+finita l'attesa dopo il comando a mano: vado su {0}	หมดเวลารอหลังคำสั่งด้วยมือ: ไปที่ {0}

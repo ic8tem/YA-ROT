@@ -781,3 +781,41 @@ Inseguimento acceso	Супровід увімкнено
 Insegui la Luna	Супроводжувати Місяць
 Insegui {0}	Супроводжувати: {0}
 clic: smetti di inseguire	клік: припинити супровід
+☾ Finestra Luna	☾ Вікно Місяця
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Віконце супроводу Місяця: небо, сьогоднішня траєкторія, час, Доплер
+la Luna è tramontata: parcheggio	Місяць зайшов: паркування
+Sorge	Схід
+Culmina	Кульмінація
+Tramonta	Захід
+Distanza	Відстань
+Doppler eco	Доплер луни
+Perdita EME	Втрати EME
+passo	крок
+ogni	кожні
+park al tramonto	паркування на заході
+sempre davanti	поверх усіх
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	ОПП повертається, коли Місяць змістився щонайменше на цей кут
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Коли Місяць заходить (або опускається нижче мінімального кута місця), антена йде в паркування
+INSEGUO LA LUNA	СУПРОВОДЖУЮ МІСЯЦЬ
+Ora si insegue: {0}	Зараз супроводжується: {0}
+Luna non inseguita	Місяць не супроводжується
+scarto {0}°	відхилення {0}°
+non sorge nelle prossime 24 ore	не сходить у найближчі 24 години
+non tramonta nelle prossime 24 ore	не заходить у найближчі 24 години
+fase {0} %	фаза {0} %
+terreno (Copernicus)	рельєф (Copernicus)
+ore UTC	години UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Рампа: плавний розгін і гальмування (замість автоматичної швидкості)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Стоп → розгін 1 → розгін 2 → хід 100% → підхід 2 → підхід 1 → стоп. Для кожної ділянки: тривалість у секундах і швидкість у відсотках від максимальної.
+Partenza 1	Розгін 1
+Partenza 2	Розгін 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Підхід 2 (секунди до підходу 1)
+Arrivo 1 (ultimi secondi)	Підхід 1 (останні секунди)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Секунди підходу рахуються за виміряною повною швидкістю ({0}). Працює з Yaesu GS-232B (чотири швидкості X1…X4: 25, 50, 75, 100%) і з rotctld, якщо модель Hamlib приймає швидкість; у Prosistel рампа задається в параметрах контролера (RAMP, PWM).
+ancora da misurare	ще не виміряна
+rampa: partenza al {0}%	рампа: розгін на {0}%
+rampa: velocità {0}%	рампа: швидкість {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Після ручної команди програми чекають (с)
+0 = mai: i programmi comandano sempre	0 = ніколи: програми керують завжди
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Після очікування самостійно повернути на останню станцію, вибрану в програмах (без кліку)
+finita l'attesa dopo il comando a mano: vado su {0}	очікування після ручної команди скінчилося: повертаю на {0}

@@ -782,3 +782,41 @@ Insegui la Luna	Sekti Mėnulį
 Insegui {0}	Sekti: {0}
 clic: smetti di inseguire	spustelėjimas: nebesekti
 
+☾ Finestra Luna	☾ Mėnulio langas
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Mažas langas Mėnuliui sekti: dangus, šiandienos kelias, laikai, Dopleris
+la Luna è tramontata: parcheggio	Mėnulis nusileido: stovėjimo padėtis
+Sorge	Teka
+Culmina	Kulminuoja
+Tramonta	Leidžiasi
+Distanza	Atstumas
+Doppler eco	Aido Dopleris
+Perdita EME	EME nuostoliai
+passo	žingsnis
+ogni	kas
+park al tramonto	stovėjimas Mėnuliui nusileidus
+sempre davanti	visada viršuje
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotorius juda, kai Mėnulis pasislenka bent šiuo kampu
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Kai Mėnulis nusileidžia (ar nusileidžia žemiau mažiausio aukščio), antena eina į stovėjimo padėtį
+INSEGUO LA LUNA	SEKU MĖNULĮ
+Ora si insegue: {0}	Dabar sekama: {0}
+Luna non inseguita	Mėnulis nesekamas
+scarto {0}°	nuokrypis {0}°
+non sorge nelle prossime 24 ore	per artimiausias 24 valandas neteka
+non tramonta nelle prossime 24 ore	per artimiausias 24 valandas nesileidžia
+fase {0} %	fazė {0} %
+terreno (Copernicus)	reljefas (Copernicus)
+ore UTC	valandos UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: švelnus pajudėjimas ir sustojimas (vietoj automatinio greičio)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stovi → pajudėjimas 1 → pajudėjimas 2 → važiavimas 100% → atvykimas 2 → atvykimas 1 → stop. Kiekvienam ruožui: trukmė sekundėmis ir greitis procentais nuo didžiausio.
+Partenza 1	Pajudėjimas 1
+Partenza 2	Pajudėjimas 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Atvykimas 2 (sekundės prieš atvykimą 1)
+Arrivo 1 (ultimi secondi)	Atvykimas 1 (paskutinės sekundės)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Atvykimo sekundės skaičiuojamos pagal išmatuotą pilną greitį ({0}). Veikia su Yaesu GS-232B (keturi greičiai X1…X4: 25, 50, 75, 100%) ir su rotctld, kai Hamlib modelis priima greitį; Prosistel rampa yra valdiklio parametruose (RAMP, PWM).
+ancora da misurare	dar neišmatuotas
+rampa: partenza al {0}%	rampa: pajudėjimas {0}%
+rampa: velocità {0}%	rampa: greitis {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Po rankinės komandos programos laukia (s)
+0 = mai: i programmi comandano sempre	0 = niekada: programos visada valdo
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Pasibaigus laukimui, pačiam pasisukti į paskutinę programose pasirinktą stotį (be spustelėjimo)
+finita l'attesa dopo il comando a mano: vado su {0}	laukimas po rankinės komandos baigėsi: suku į {0}

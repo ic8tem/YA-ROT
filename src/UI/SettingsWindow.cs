@@ -498,6 +498,24 @@ namespace YaRot
             sp.Children.Add(U.Field("Fine corsa", stopSide, "Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore"));
             sp.Children.Add(ham); sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros); sp.Children.Add(yae);
             sp.Children.Add(el); sp.Children.Add(autoSp);
+            // 1.1 (IC8TEM 24/12/2026): rampa a tratti, partenza e arrivo dolci
+            string Iv(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
+            var rampOn = U.Check("Rampa: partenza e arrivo dolci (al posto della velocità automatica)", r.RampOn);
+            TextBox Rb(double v) => U.Box(Iv(v), 52, "");
+            var rs1t = Rb(r.RampS1Sec); var rs1p = Rb(r.RampS1Pct); var rs2t = Rb(r.RampS2Sec); var rs2p = Rb(r.RampS2Pct);
+            var re2t = Rb(r.RampE2Sec); var re2p = Rb(r.RampE2Pct); var re1t = Rb(r.RampE1Sec); var re1p = Rb(r.RampE1Pct);
+            Control Stage(string name, TextBox t, TextBox p) => U.Field(name, U.Row(t, U.Lbl("s", 12), p, U.Lbl("%", 12)));
+            var rampBox = new StackPanel { Spacing = 2, Margin = new Thickness(18, 0, 0, 4), Children =
+            {
+                U.Lbl("Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.", 11.5, false, Pal.Muted),
+                Stage("Partenza 1", rs1t, rs1p), Stage("Partenza 2", rs2t, rs2p),
+                Stage("Arrivo 2 (secondi prima dell'arrivo 1)", re2t, re2p), Stage("Arrivo 1 (ultimi secondi)", re1t, re1p),
+                U.Lbl(L.F("I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).",
+                    r.RampCruiseDps > 0.3 ? Iv(r.RampCruiseDps) + " °/s" : L.T("ancora da misurare")), 11.5, false, Pal.Muted)
+            } };
+            rampBox.IsVisible = r.RampOn;
+            rampOn.IsCheckedChanged += (_, _) => rampBox.IsVisible = rampOn.IsChecked == true;
+            sp.Children.Add(rampOn); sp.Children.Add(rampBox);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
             sp.Children.Add(U.Field("Correzione azimut (°)", off, "Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)"));
             sp.Children.Add(U.Field("Posizione di parcheggio (°)", park));
@@ -520,6 +538,11 @@ namespace YaRot
                 r.TrackStepAz = Math.Max(0.1, D(stAz, 3)); r.TrackStepEl = Math.Max(0.1, D(stEl, 3));
                 r.Network = link.SelectedIndex == 1 && !r.Type.StartsWith("rotctld");
                 r.AutoSpeed = autoSp.IsChecked == true;
+                r.RampOn = rampOn.IsChecked == true;
+                double Pc(TextBox t, double d) => Math.Clamp(U.Num(t.Text) ?? d, 1, 100);
+                double Sc(TextBox t, double d) => Math.Clamp(U.Num(t.Text) ?? d, 0, 30);
+                r.RampS1Sec = Sc(rs1t, 1); r.RampS1Pct = Pc(rs1p, 50); r.RampS2Sec = Sc(rs2t, 1); r.RampS2Pct = Pc(rs2p, 75);
+                r.RampE2Sec = Sc(re2t, 2); r.RampE2Pct = Pc(re2p, 75); r.RampE1Sec = Sc(re1t, 1); r.RampE1Pct = Pc(re1p, 50);
                 r.HamlibModel = int.TryParse(hModel.Text, out int hm) ? hm : r.HamlibModel;
                 r.HamlibFolder = (hFolder.Text ?? "").Trim(); r.HamlibConf = (hConf.Text ?? "").Trim(); r.Hamlib5 = h5.IsChecked == true;
                 string after = $"{r.Network}|{r.Type}|{r.Port}|{r.Baud}|{r.Dtr}|{r.Rts}|{r.HasElevation}|{r.ProsistelIdAz}|{r.ProsistelIdEl}|{r.ProsistelMult}|{r.Host}|{r.TcpPort}";
@@ -807,11 +830,15 @@ namespace YaRot
             foreach (var cb in bandChecks) { cb.Margin = new Thickness(0, 0, 10, 0); bandsRow.Children.Add(cb); }
             var files = new TextBox { AcceptsReturn = true, Height = 70, FontSize = 12, Text = string.Join("\n", u.StatusFiles), Watermark = "percorsi in più, uno per riga (per es. la cartella di MSHV con mshv_status.txt)" };
             var found = U.Lbl(L.F("Trovati: {0}", string.Join(", ", StatusFileWatcher.DefaultCandidates().Concat(u.StatusFiles).Where(File.Exists).DefaultIfEmpty(L.T("nessuno per ora")))), 11.5, false, Pal.Muted);
+            // 1.1: attesa dopo un comando a mano e partenza senza clic
+            var hold = U.Box(u.HandHoldSec.ToString(CultureInfo.InvariantCulture), 60, "60");
+            var holdAuto = U.Check("Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)", u.HandHoldAuto);
             sp.Children.Add(U.Card("Programmi FT8 (WSJT-X, JTDX, MSHV, NBMODES-IC8TEM)",
                 U.Field("UDP: indirizzo e porta", U.Row(ws, wsA, wsP), "Per condividere la porta con altri programmi usa un indirizzo multicast, per esempio 224.0.0.1"),
                 U.Field("", U.Row(fw, fwA, fwP)),
                 sf, follow,
                 U.Field("Solo su queste bande", bandsRow, "L'antenna segue i programmi FT8 solo quando la radio è su una banda spuntata; nessuna spunta = tutte le bande. Sulle altre bande i programmi aggiornano solo la mappa"),
+                U.Field("Dopo un comando a mano, i programmi aspettano (s)", hold, "0 = mai: i programmi comandano sempre"), holdAuto,
                 U.Lbl("Per passare al volo da «segue FT8» a «manuale»: pulsante FT8 sulla striscia, casella nella finestra della mappa o tasto F.", 11.5, false, Pal.Muted),
                 U.Lbl("I file wsjtx_status.txt (WSJT-X, JTDX, NBMODES-IC8TEM) si cercano da soli nella cartella temporanea; per MSHV aggiungi qui il percorso del suo mshv_status.txt.", 11.5, false, Pal.Muted),
                 files, found));
@@ -826,6 +853,7 @@ namespace YaRot
                 u.AirScoutEnabled = air.IsChecked == true; u.AirScoutPort = P(airP, 9872);
                 u.WsjtEnabled = ws.IsChecked == true; u.WsjtAddress = (wsA.Text ?? "127.0.0.1").Trim(); u.WsjtPort = P(wsP, 2237);
                 u.WsjtForward = fw.IsChecked == true; u.WsjtForwardAddress = (fwA.Text ?? "127.0.0.1").Trim(); u.WsjtForwardPort = P(fwP, 2238);
+                u.HandHoldSec = int.TryParse(hold.Text, out int hs) ? Math.Clamp(hs, 0, 600) : 60; u.HandHoldAuto = holdAuto.IsChecked == true;
                 u.StatusFilesEnabled = sf.IsChecked == true; u.FollowStatusFiles = follow.IsChecked == true; u.FollowWsjtDx = u.FollowStatusFiles;
                 u.FollowBands = bandIds.Where((b, i) => bandChecks[i].IsChecked == true).ToList();
                 u.StatusFiles = (files.Text ?? "").Split('\n').Select(x => x.Trim().Trim('"')).Where(x => x != "")

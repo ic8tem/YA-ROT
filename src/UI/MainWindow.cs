@@ -189,6 +189,7 @@ namespace YaRot
                     else if (Autostart.IsEnabled()) Autostart.Set(false);
                 }
                 if (S.AutoConnect) Rot.Connect();
+                if (S.MoonWindowOpen && S.ModSky && !Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors) Dispatcher.UIThread.Post(() => MoonWindow.Open(this));
                 // 1.0.6 (IC8TEM 18/12/2026): la prima istanza fa partire le altre istanze configurate (rotori indipendenti)
                 if (!Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors)
                     _ = Task.Run(async () =>
@@ -410,15 +411,15 @@ namespace YaRot
             var goRow = U.Row(U.Lbl("Az", 12.5), txtAz, elRow, U.Pill("Vai", GoTyped, true));
             var stopRow = U.Row(
                 U.Pill("STOP", () => { StopRoute(); Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
-                U.Pill("−10", () => Nudge(-10)), U.Pill("−1", () => Nudge(-1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+←"),
-                U.Pill("+1", () => Nudge(1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+→"), U.Pill("+10", () => Nudge(10)),
                 U.Pill("Park", () => GoHeading(S.Rotor.ParkAz, null, "park")));
+            // 1.1 (IW5DHN, IC8TEM): correzioni di 1, 2, 5 e 10 gradi
+            var nudgeRow = NudgeRow(Nudge);
             // 1.0.8 (IZ7NLJ): inseguimento ben visibile
             lblTrackBanner = new TextBlock { FontSize = 13, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center };
             var stopTrack = U.Pill("Ferma", () => SetTrackOn(false), false, null, "Smetti di inseguire (il rotore resta dov'è)");
             trackBanner = new Border { Background = Pal.B(TrackColor), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 4), IsVisible = false,
                 Child = new DockPanel { Children = { DockRightCtl(stopTrack), lblTrackBanner } } };
-            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, trackBanner, goRow, stopRow));
+            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, trackBanner, goRow, stopRow, nudgeRow));
 
             // antenne sul rotore e lobo
             cbAnt = new ComboBox { ItemsSource = S.Antennas.Select(x => x.Name).ToList(), SelectedIndex = S.ActiveAntenna, Width = 150, FontSize = 12.5 };
@@ -475,7 +476,8 @@ namespace YaRot
             lblTrack = U.Lbl("", 12, false, Pal.Fore);
             side.Children.Add(U.Card("Inseguimento",
                 U.Row(cbMode, S.ModSatellites ? U.Pill("TLE", () => _ = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, true), false, null, "Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)") : null),
-                cbObject, chkTrack, lblTrack));
+                cbObject, chkTrack, lblTrack,
+                S.ModSky ? U.Pill("☾ Finestra Luna", () => MoonWindow.Toggle(this), false, null, "Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler") : null));
 
             // comandi da altri programmi
             lblRemote = U.Lbl("", 11.5, false, Pal.Muted);
@@ -1527,7 +1529,7 @@ namespace YaRot
         static readonly AsyncLocal<bool> _fromProgram = new AsyncLocal<bool>();
 
         // 1.0.5 (IC8TEM 17/12/2026): dopo un comando a mano i programmi (WSJT-X, MSHV, N1MM…) aspettano 60 s
-        public const int HandHoldSec = 60;
+        public int HandHoldSec => Math.Clamp(S.Udp.HandHoldSec, 0, 600);
         DateTime _manualAt = DateTime.MinValue;
         bool _auto;   // comandi automatici (inseguimento, percorsi, parcheggio, rotctld): né a mano né da programma
 
@@ -1537,7 +1539,7 @@ namespace YaRot
         /// L'ultimo comando ignorato resta in attesa: finiti i 60 s si propone con un pulsante (scelta di IC8TEM).</summary>
         bool HeldByHand(string why, double az, Func<bool> replay)
         {
-            if (!_fromProgram.Value) return false;
+            if (!_fromProgram.Value || HandHoldSec == 0) return false;
             double s = (DateTime.UtcNow - _manualAt).TotalSeconds;
             if (s >= HandHoldSec) return false;
             string w = L.F("{0}: ignorato, comando a mano {1} s fa (i programmi riprendono tra {2} s)", why, U.F(s, "0"), U.F(HandHoldSec - s, "0"));
@@ -1554,11 +1556,15 @@ namespace YaRot
         /// <summary>Il comando in attesa si propone solo a 60 s finiti.</summary>
         public bool PendingReady => _pendingGo != null && HandHoldLeft == 0;
 
-        public void RunPending()
+        public void RunPending() => RunPending(false);
+
+        /// <summary>auto = finita l'attesa, senza clic (1.1): il comando resta «del programma», non conta come mossa a mano.</summary>
+        void RunPending(bool auto)
         {
             var go = _pendingGo; string t = PendingText;
             ClearPending();
             if (go == null) return;
+            if (auto) { Log(L.F("finita l'attesa dopo il comando a mano: vado su {0}", t), true); Auto(go); return; }
             Log(L.F("comando in attesa confermato: {0}", t), true);
             AskNext = true; go();
         }
@@ -1569,6 +1575,7 @@ namespace YaRot
         WrapPanel pendingRow;
         void UpdatePending()
         {
+            if (PendingReady && S.Udp.HandHoldAuto) { RunPending(true); return; }
             if (pendingRow == null) return;
             bool show = PendingReady;
             pendingRow.IsVisible = show;
@@ -1669,6 +1676,21 @@ namespace YaRot
             AskNext = true; GoTarget(a.Value, Rot.HasElevation ? U.Num(txtEl.Text) : null, "a mano");
         }
 
+        /// <summary>1.1: riga dei passi −10 −5 −2 −1 +1 +2 +5 +10 (finestra principale e strisce).</summary>
+        public static WrapPanel NudgeRow(Action<double> nudge, double pad = 6)
+        {
+            var w = new WrapPanel();
+            foreach (int st in new[] { -10, -5, -2, -1, 1, 2, 5, 10 })
+            {
+                int v = st;
+                var b = U.Pill((v > 0 ? "+" : "−") + Math.Abs(v), () => nudge(v), false, null,
+                    Math.Abs(v) == 1 ? (v > 0 ? "Un grado (per lobi stretti e parabole) · Maiusc+→" : "Un grado (per lobi stretti e parabole) · Maiusc+←") : null);
+                b.Padding = new Thickness(pad, 3); b.Margin = new Thickness(0, 0, 3, 3); b.MinWidth = 0;
+                w.Children.Add(b);
+            }
+            return w;
+        }
+
         public void Nudge(double d)
         {
             // 1.0.8: mentre il rotore va ancora verso il comando precedente si somma a quello (+1 +1 +1 = +3), non alla posizione di passaggio
@@ -1734,6 +1756,7 @@ namespace YaRot
         // ============================================================ inseguimento
 
         public string TrackMode = "Nessuno";
+        bool? _moonWasUp;
         public static readonly Color TrackColor = Pal.Rgb(30, 136, 229);   // 1.0.8: colore dell'inseguimento (mappa, quadranti, strisce)
         Border trackBanner; TextBlock lblTrackBanner;
         /// <summary>Direzione dell'oggetto inseguito (null = non si insegue o è sotto l'orizzonte).</summary>
@@ -1848,6 +1871,12 @@ namespace YaRot
             {
                 var (_, _, minElB, _) = Rot.Range;
                 bool below = pos.El < Math.Max(-1, minElB - 1);
+                // 1.1: park al tramonto della Luna (finestrina Luna)
+                if (ModeName == "Luna" && S.MoonParkAtSet)
+                {
+                    if (below && _moonWasUp == true && Rot.Connected) { Log(L.T("la Luna è tramontata: parcheggio"), true); Auto(() => GoHeading(S.Rotor.ParkAz, null, "park al tramonto della Luna")); }
+                    _moonWasUp = !below;
+                }
                 TrackShort = $"{TrackIcon(ModeName)} {pos.Az:0}° · {pos.El:0}°" + (below ? " ↓" : "");
                 SetTrackBadge($"{TrackIcon(ModeName)} {L.F("INSEGUO {0}", L.T(name).ToUpper())} · az {pos.Az:0}° · el {pos.El:0}°" + (below ? " · " + L.T("sotto l'orizzonte") : ""),
                     below ? null : pos.Az);
@@ -2044,7 +2073,8 @@ namespace YaRot
             Map.Refresh();
         }
 
-        void Log(string s, bool status)
+        public bool Quitting => _quit;
+        public void Log(string s, bool status)
         {
             DiagLog.Write("registro", s);
             string line = $"{DateTime.UtcNow:HH:mm:ss} {s}";

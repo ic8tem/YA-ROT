@@ -783,3 +783,41 @@ Insegui la Luna	Poursuivre la Lune
 Insegui {0}	Poursuivre {0}
 clic: smetti di inseguire	clic : arrêter la poursuite
 
+☾ Finestra Luna	☾ Fenêtre Lune
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Petite fenêtre pour la poursuite de la Lune : ciel, trajectoire du jour, horaires, Doppler
+la Luna è tramontata: parcheggio	la Lune s'est couchée : parking
+Sorge	Lever
+Culmina	Culmination
+Tramonta	Coucher
+Distanza	Distance
+Doppler eco	Doppler de l'écho
+Perdita EME	Perte EME
+passo	pas
+ogni	toutes les
+park al tramonto	parking au coucher
+sempre davanti	toujours devant
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Le rotor bouge quand la Lune s'est déplacée d'au moins cet angle
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Quand la Lune se couche (ou passe sous l'élévation minimale) l'antenne va au parking
+INSEGUO LA LUNA	POURSUITE DE LA LUNE
+Ora si insegue: {0}	Poursuite en cours : {0}
+Luna non inseguita	Lune non poursuivie
+scarto {0}°	écart {0}°
+non sorge nelle prossime 24 ore	ne se lève pas dans les 24 prochaines heures
+non tramonta nelle prossime 24 ore	ne se couche pas dans les 24 prochaines heures
+fase {0} %	phase {0} %
+terreno (Copernicus)	relief (Copernicus)
+ore UTC	heures UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampe : démarrage et arrêt doux (au lieu de la vitesse automatique)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Arrêt → démarrage 1 → démarrage 2 → croisière à 100% → arrivée 2 → arrivée 1 → stop. Pour chaque étape : durée en secondes et vitesse en pourcentage du maximum.
+Partenza 1	Démarrage 1
+Partenza 2	Démarrage 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Arrivée 2 (secondes avant l'arrivée 1)
+Arrivo 1 (ultimi secondi)	Arrivée 1 (dernières secondes)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Les secondes d'arrivée se comptent à la vitesse pleine mesurée ({0}). Fonctionne avec Yaesu GS-232B (quatre vitesses X1…X4 : 25, 50, 75, 100%) et avec rotctld quand le modèle Hamlib accepte la vitesse ; pour le Prosistel la rampe est dans les paramètres du contrôleur (RAMP, PWM).
+ancora da misurare	pas encore mesurée
+rampa: partenza al {0}%	rampe : démarrage à {0}%
+rampa: velocità {0}%	rampe : vitesse {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Après une commande manuelle, les programmes attendent (s)
+0 = mai: i programmi comandano sempre	0 = jamais : les programmes commandent toujours
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	À la fin de l'attente, tourner seul vers la dernière station choisie dans les programmes (sans clic)
+finita l'attesa dopo il comando a mano: vado su {0}	attente après la commande manuelle terminée : je vais sur {0}

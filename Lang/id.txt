@@ -782,3 +782,41 @@ Insegui la Luna	Lacak Bulan
 Insegui {0}	Lacak {0}
 clic: smetti di inseguire	klik: berhenti melacak
 
+☾ Finestra Luna	☾ Jendela Bulan
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Jendela kecil untuk melacak Bulan: langit, lintasan hari ini, waktu, Doppler
+la Luna è tramontata: parcheggio	Bulan sudah terbenam: parkir
+Sorge	Terbit
+Culmina	Kulminasi
+Tramonta	Terbenam
+Distanza	Jarak
+Doppler eco	Doppler gema
+Perdita EME	Rugi EME
+passo	langkah
+ogni	setiap
+park al tramonto	parkir saat Bulan terbenam
+sempre davanti	selalu di atas
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotator bergerak saat Bulan bergeser minimal sebesar sudut ini
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Saat Bulan terbenam (atau turun di bawah elevasi minimum) antena pergi ke posisi parkir
+INSEGUO LA LUNA	MELACAK BULAN
+Ora si insegue: {0}	Sekarang dilacak: {0}
+Luna non inseguita	Bulan tidak dilacak
+scarto {0}°	selisih {0}°
+non sorge nelle prossime 24 ore	tidak terbit dalam 24 jam ke depan
+non tramonta nelle prossime 24 ore	tidak terbenam dalam 24 jam ke depan
+fase {0} %	fase {0} %
+terreno (Copernicus)	medan (Copernicus)
+ore UTC	jam UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Ramp: mulai dan berhenti halus (pengganti kecepatan otomatis)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Diam → mulai 1 → mulai 2 → jalan 100% → tiba 2 → tiba 1 → berhenti. Untuk tiap tahap: durasi dalam detik dan kecepatan dalam persen dari maksimum.
+Partenza 1	Mulai 1
+Partenza 2	Mulai 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Tiba 2 (detik sebelum tiba 1)
+Arrivo 1 (ultimi secondi)	Tiba 1 (detik terakhir)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Detik kedatangan dihitung pada kecepatan penuh yang terukur ({0}). Bekerja dengan Yaesu GS-232B (empat kecepatan X1…X4: 25, 50, 75, 100%) dan dengan rotctld bila model Hamlib menerima kecepatan; pada Prosistel ramp ada di parameter kontroler (RAMP, PWM).
+ancora da misurare	belum terukur
+rampa: partenza al {0}%	ramp: mulai pada {0}%
+rampa: velocità {0}%	ramp: kecepatan {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Setelah perintah manual, program menunggu (dtk)
+0 = mai: i programmi comandano sempre	0 = tidak pernah: program selalu memerintah
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Setelah menunggu, berputar sendiri ke stasiun terakhir yang dipilih di program (tanpa klik)
+finita l'attesa dopo il comando a mano: vado su {0}	penantian setelah perintah manual selesai: menuju {0}

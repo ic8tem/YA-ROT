@@ -350,6 +350,7 @@ namespace YaRot
                         RotorAz = Unwrap(p.Value.Az); El = p.Value.El; LastRead = DateTime.UtcNow; fails = 0;
                         if (Error != "") Error = "";
                         Watch();
+                        Ramp();
                         Changed?.Invoke();
                     }
                     else if (++fails >= 3)
@@ -396,6 +397,38 @@ namespace YaRot
             : null;
 
         public double? Eta => Speed is > 0.2 && ToGo is double g && g > 2.5 ? g / Speed.Value : null;
+
+        // ------------------------------------------------------------ 1.1: rampa a tratti
+        // partenza 1 (tempo, %) → partenza 2 (tempo, %) → scorrimento al 100% → arrivo 2 (%) → arrivo 1 (%) → stop.
+        // I tempi d'arrivo si misurano con la velocità al 100% (misurata e ricordata): «mancano 2 s di giro a tutta velocità».
+        DateTime _rampStart; int _rampPct = -1;
+        public bool RampActive => RS.RampOn && _r != null && _r.CanSpeed;
+        /// <summary>Percentuale di velocità in uso nella rampa (null = rampa spenta o non supportata).</summary>
+        public int? RampPct => RampActive && _rampPct > 0 ? _rampPct : null;
+
+        void RampBegin()
+        {
+            if (!RampActive) return;
+            int p = (int)Math.Clamp(RS.RampS1Sec > 0 ? RS.RampS1Pct : RS.RampS2Sec > 0 ? RS.RampS2Pct : 100, 1, 100);
+            var got = _r.SetSpeed(p);
+            _rampPct = got ?? -1;
+            if (got.HasValue) Trace?.Invoke(L.F("rampa: partenza al {0}%", got.Value));
+        }
+
+        void Ramp()
+        {
+            if (!RampActive || !_watch || ToGo is not double togo) return;
+            double el = (DateTime.UtcNow - _rampStart).TotalSeconds;
+            double start = el < RS.RampS1Sec ? RS.RampS1Pct : el < RS.RampS1Sec + RS.RampS2Sec ? RS.RampS2Pct : 100;
+            if (_rampPct == 100 && Speed is double v && v > 0.3) RS.RampCruiseDps = RS.RampCruiseDps > 0 ? RS.RampCruiseDps * 0.8 + v * 0.2 : v;
+            double cruise = RS.RampCruiseDps > 0.3 ? RS.RampCruiseDps : 4;   // finché non è misurata: 4 °/s
+            double rem = togo / cruise;
+            double arrive = rem <= RS.RampE1Sec ? RS.RampE1Pct : rem <= RS.RampE1Sec + RS.RampE2Sec ? RS.RampE2Pct : 100;
+            int want = (int)Math.Clamp(Math.Min(start, arrive), 1, 100);
+            if (want == _rampPct) return;
+            var got = _r.SetSpeed(want);
+            if (got.HasValue && got.Value != _rampPct) { _rampPct = got.Value; Trace?.Invoke(L.F("rampa: velocità {0}%", got.Value)); }
+        }
 
         void Watch()
         {
@@ -469,7 +502,9 @@ namespace YaRot
                     if (seq != _cmdSeq || !_run) return;
                     _moveStart = _lastProgress = DateTime.UtcNow; _progressAz = RotorAz;
                 }
+                RampBegin();
                 _r.Set(rot.Value, e); Trace?.Invoke($"comando: az {rot.Value:0.0}° (rotore){(e.HasValue ? $", el {e.Value:0.0}°" : "")}");
+                _rampStart = DateTime.UtcNow;
             });
             Changed?.Invoke();
             return "";

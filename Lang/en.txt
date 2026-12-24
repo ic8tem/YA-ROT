@@ -783,3 +783,41 @@ Insegui la Luna	Track the Moon
 Insegui {0}	Track {0}
 clic: smetti di inseguire	click: stop tracking
 
+☾ Finestra Luna	☾ Moon window
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Small window for Moon tracking: sky, today's track, times, Doppler
+la Luna è tramontata: parcheggio	the Moon has set: parking
+Sorge	Rises
+Culmina	Culminates
+Tramonta	Sets
+Distanza	Distance
+Doppler eco	Echo Doppler
+Perdita EME	EME loss
+passo	step
+ogni	every
+park al tramonto	park at moonset
+sempre davanti	always on top
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	The rotator moves when the Moon has moved by at least this angle
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	When the Moon sets (or drops below the minimum elevation) the antenna goes to park
+INSEGUO LA LUNA	TRACKING THE MOON
+Ora si insegue: {0}	Now tracking: {0}
+Luna non inseguita	Moon not tracked
+scarto {0}°	offset {0}°
+non sorge nelle prossime 24 ore	does not rise in the next 24 hours
+non tramonta nelle prossime 24 ore	does not set in the next 24 hours
+fase {0} %	phase {0} %
+terreno (Copernicus)	terrain (Copernicus)
+ore UTC	UTC hours
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Ramp: soft start and stop (instead of automatic speed)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stopped → start 1 → start 2 → cruise at 100% → arrival 2 → arrival 1 → stop. For each stage: duration in seconds and speed as a percentage of maximum.
+Partenza 1	Start 1
+Partenza 2	Start 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Arrival 2 (seconds before arrival 1)
+Arrivo 1 (ultimi secondi)	Arrival 1 (last seconds)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Arrival seconds are counted at the measured full speed ({0}). Works with Yaesu GS-232B (four speeds X1…X4: 25, 50, 75, 100%) and with rotctld when the Hamlib model accepts speed; for Prosistel the ramp is in the controller parameters (RAMP, PWM).
+ancora da misurare	not measured yet
+rampa: partenza al {0}%	ramp: start at {0}%
+rampa: velocità {0}%	ramp: speed {0}%
+Dopo un comando a mano, i programmi aspettano (s)	After a manual command, programs wait (s)
+0 = mai: i programmi comandano sempre	0 = never: programs always command
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	When the wait is over, turn by itself to the last station chosen in the programs (no click)
+finita l'attesa dopo il comando a mano: vado su {0}	wait after the manual command is over: going to {0}

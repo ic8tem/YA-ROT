@@ -782,3 +782,41 @@ Insegui la Luna	Elta tunglið
 Insegui {0}	Elta {0}
 clic: smetti di inseguire	smellur: hætta að elta
 
+☾ Finestra Luna	☾ Tunglgluggi
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Lítill gluggi til að elta tunglið: himinn, braut dagsins, tímar, Doppler
+la Luna è tramontata: parcheggio	tunglið er sest: lagt
+Sorge	Rís
+Culmina	Hæst
+Tramonta	Sest
+Distanza	Fjarlægð
+Doppler eco	Doppler bergmáls
+Perdita EME	EME-tap
+passo	skref
+ogni	á
+park al tramonto	leggja við tunglsetur
+sempre davanti	alltaf efst
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Mótorinn hreyfist þegar tunglið hefur færst að minnsta kosti um þetta horn
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Þegar tunglið sest (eða fer undir lágmarkshæð) fer loftnetið í lagða stöðu
+INSEGUO LA LUNA	ELTI TUNGLIÐ
+Ora si insegue: {0}	Nú elt: {0}
+Luna non inseguita	Tunglið ekki elt
+scarto {0}°	frávik {0}°
+non sorge nelle prossime 24 ore	rís ekki næstu 24 klukkustundir
+non tramonta nelle prossime 24 ore	sest ekki næstu 24 klukkustundir
+fase {0} %	kvartil {0} %
+terreno (Copernicus)	landslag (Copernicus)
+ore UTC	klukkustundir UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampur: mjúk ræsing og stöðvun (í stað sjálfvirks hraða)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Kyrrt → ræsing 1 → ræsing 2 → fullur hraði 100% → koma 2 → koma 1 → stopp. Fyrir hvert stig: tími í sekúndum og hraði í prósentum af hámarki.
+Partenza 1	Ræsing 1
+Partenza 2	Ræsing 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Koma 2 (sekúndur fyrir komu 1)
+Arrivo 1 (ultimi secondi)	Koma 1 (síðustu sekúndur)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Sekúndur komu eru taldar á mældum fullum hraða ({0}). Virkar með Yaesu GS-232B (fjórir hraðar X1…X4: 25, 50, 75, 100%) og með rotctld þegar Hamlib-gerðin tekur við hraða; hjá Prosistel er rampurinn í stillingum stýringarinnar (RAMP, PWM).
+ancora da misurare	ekki mælt enn
+rampa: partenza al {0}%	rampur: ræsing á {0}%
+rampa: velocità {0}%	rampur: hraði {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Eftir handvirka skipun bíða forritin (s)
+0 = mai: i programmi comandano sempre	0 = aldrei: forritin stjórna alltaf
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Þegar biðinni lýkur, snúa sjálft að síðustu stöð sem valin var í forritunum (án smells)
+finita l'attesa dopo il comando a mano: vado su {0}	bið eftir handvirka skipun lokið: sný að {0}

@@ -765,3 +765,41 @@ Inseguimento acceso
 Insegui la Luna
 Insegui {0}
 clic: smetti di inseguire
+☾ Finestra Luna
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler
+la Luna è tramontata: parcheggio
+Sorge
+Culmina
+Tramonta
+Distanza
+Doppler eco
+Perdita EME
+passo
+ogni
+park al tramonto
+sempre davanti
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio
+INSEGUO LA LUNA
+Ora si insegue: {0}
+Luna non inseguita
+scarto {0}°
+non sorge nelle prossime 24 ore
+non tramonta nelle prossime 24 ore
+fase {0} %
+terreno (Copernicus)
+ore UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.
+Partenza 1
+Partenza 2
+Arrivo 2 (secondi prima dell'arrivo 1)
+Arrivo 1 (ultimi secondi)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).
+ancora da misurare
+rampa: partenza al {0}%
+rampa: velocità {0}%
+Dopo un comando a mano, i programmi aspettano (s)
+0 = mai: i programmi comandano sempre
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)
+finita l'attesa dopo il comando a mano: vado su {0}

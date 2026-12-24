@@ -782,3 +782,41 @@ Insegui la Luna	चंद्रमा ट्रैक करें
 Insegui {0}	{0} ट्रैक करें
 clic: smetti di inseguire	क्लिक: ट्रैकिंग बंद करें
 
+☾ Finestra Luna	☾ चंद्र विंडो
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	चंद्रमा ट्रैकिंग की छोटी विंडो: आकाश, आज का पथ, समय, डॉप्लर
+la Luna è tramontata: parcheggio	चंद्रमा अस्त हुआ: पार्किंग
+Sorge	उदय
+Culmina	शिखर
+Tramonta	अस्त
+Distanza	दूरी
+Doppler eco	प्रतिध्वनि डॉप्लर
+Perdita EME	EME हानि
+passo	चरण
+ogni	हर
+park al tramonto	चंद्रास्त पर पार्क
+sempre davanti	हमेशा ऊपर
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	चंद्रमा कम से कम इतने कोण खिसकने पर रोटेटर चलता है
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	चंद्रमा अस्त होने (या न्यूनतम ऊँचाई से नीचे जाने) पर एंटीना पार्किंग में जाता है
+INSEGUO LA LUNA	चंद्रमा ट्रैक हो रहा है
+Ora si insegue: {0}	अभी ट्रैकिंग: {0}
+Luna non inseguita	चंद्रमा ट्रैक नहीं
+scarto {0}°	विचलन {0}°
+non sorge nelle prossime 24 ore	अगले 24 घंटों में उदय नहीं
+non tramonta nelle prossime 24 ore	अगले 24 घंटों में अस्त नहीं
+fase {0} %	कला {0} %
+terreno (Copernicus)	भूभाग (Copernicus)
+ore UTC	UTC घंटे
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	रैंप: कोमल शुरुआत और रुकना (स्वचालित गति के बदले)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	रुका → शुरुआत 1 → शुरुआत 2 → 100% गति → आगमन 2 → आगमन 1 → रुकना। हर खंड के लिए: सेकंड में अवधि और अधिकतम के प्रतिशत में गति।
+Partenza 1	शुरुआत 1
+Partenza 2	शुरुआत 2
+Arrivo 2 (secondi prima dell'arrivo 1)	आगमन 2 (आगमन 1 से पहले सेकंड)
+Arrivo 1 (ultimi secondi)	आगमन 1 (अंतिम सेकंड)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	आगमन के सेकंड मापी गई पूरी गति पर गिने जाते हैं ({0})। Yaesu GS-232B (चार गतियाँ X1…X4: 25, 50, 75, 100%) और rotctld के साथ काम करता है जब Hamlib मॉडल गति स्वीकार करे; Prosistel में रैंप कंट्रोलर के पैरामीटर में है (RAMP, PWM)।
+ancora da misurare	अभी मापी नहीं गई
+rampa: partenza al {0}%	रैंप: {0}% पर शुरुआत
+rampa: velocità {0}%	रैंप: गति {0}%
+Dopo un comando a mano, i programmi aspettano (s)	हाथ से आदेश के बाद प्रोग्राम रुकते हैं (से.)
+0 = mai: i programmi comandano sempre	0 = कभी नहीं: प्रोग्राम हमेशा नियंत्रित करते हैं
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	प्रतीक्षा समाप्त होने पर प्रोग्रामों में अंतिम चुने स्टेशन की ओर खुद घूमें (बिना क्लिक)
+finita l'attesa dopo il comando a mano: vado su {0}	हाथ के आदेश के बाद प्रतीक्षा समाप्त: {0} की ओर जा रहा हूँ

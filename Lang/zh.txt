@@ -781,3 +781,41 @@ Inseguimento acceso	跟踪已开启
 Insegui la Luna	跟踪月球
 Insegui {0}	跟踪 {0}
 clic: smetti di inseguire	点击：停止跟踪
+☾ Finestra Luna	☾ 月球窗口
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	月球跟踪小窗口：天空、今日轨迹、时间、多普勒
+la Luna è tramontata: parcheggio	月球已落：停放
+Sorge	升起
+Culmina	中天
+Tramonta	落下
+Distanza	距离
+Doppler eco	回波多普勒
+Perdita EME	EME 损耗
+passo	步长
+ogni	每
+park al tramonto	月落时停放
+sempre davanti	始终置顶
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	月球移动至少这个角度时旋转器才转动
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	月球落下（或低于最低仰角）时天线转到停放位置
+INSEGUO LA LUNA	正在跟踪月球
+Ora si insegue: {0}	当前跟踪：{0}
+Luna non inseguita	未跟踪月球
+scarto {0}°	偏差 {0}°
+non sorge nelle prossime 24 ore	未来 24 小时内不升起
+non tramonta nelle prossime 24 ore	未来 24 小时内不落下
+fase {0} %	月相 {0} %
+terreno (Copernicus)	地形（Copernicus）
+ore UTC	UTC 小时
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	缓坡：平缓起步和停止（代替自动速度）
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	停止 → 起步 1 → 起步 2 → 100% 巡航 → 到达 2 → 到达 1 → 停止。每段：持续秒数和最大速度的百分比。
+Partenza 1	起步 1
+Partenza 2	起步 2
+Arrivo 2 (secondi prima dell'arrivo 1)	到达 2（到达 1 之前的秒数）
+Arrivo 1 (ultimi secondi)	到达 1（最后几秒）
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	到达的秒数按测得的全速计算（{0}）。适用于 Yaesu GS-232B（四档速度 X1…X4：25、50、75、100%）以及 Hamlib 型号接受速度时的 rotctld；Prosistel 的缓坡在控制器参数中（RAMP、PWM）。
+ancora da misurare	尚未测得
+rampa: partenza al {0}%	缓坡：以 {0}% 起步
+rampa: velocità {0}%	缓坡：速度 {0}%
+Dopo un comando a mano, i programmi aspettano (s)	手动命令后程序等待（秒）
+0 = mai: i programmi comandano sempre	0 = 从不：程序始终控制
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	等待结束后自动转向程序中最后选择的电台（无需点击）
+finita l'attesa dopo il comando a mano: vado su {0}	手动命令后的等待结束：转向 {0}

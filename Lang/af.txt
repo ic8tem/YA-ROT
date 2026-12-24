@@ -782,3 +782,41 @@ Insegui la Luna	Volg die maan
 Insegui {0}	Volg {0}
 clic: smetti di inseguire	klik: hou op volg
 
+☾ Finestra Luna	☾ Maanvenster
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Klein venster om die maan te volg: hemel, vandag se baan, tye, Doppler
+la Luna è tramontata: parcheggio	die maan het gesak: parkeer
+Sorge	Kom op
+Culmina	Kulmineer
+Tramonta	Sak
+Distanza	Afstand
+Doppler eco	Eggo-Doppler
+Perdita EME	EME-verlies
+passo	stap
+ogni	elke
+park al tramonto	parkeer by maansondergang
+sempre davanti	altyd bo
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Die rotor beweeg wanneer die maan minstens hierdie hoek geskuif het
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Wanneer die maan sak (of onder die minimum elevasie daal) gaan die antenna na die parkeerstand
+INSEGUO LA LUNA	VOLG DIE MAAN
+Ora si insegue: {0}	Volg nou: {0}
+Luna non inseguita	Maan word nie gevolg nie
+scarto {0}°	afwyking {0}°
+non sorge nelle prossime 24 ore	kom nie in die volgende 24 uur op nie
+non tramonta nelle prossime 24 ore	sak nie in die volgende 24 uur nie
+fase {0} %	fase {0} %
+terreno (Copernicus)	terrein (Copernicus)
+ore UTC	ure UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Helling: sagte begin en stop (in plaas van outomatiese spoed)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stil → begin 1 → begin 2 → vaart 100% → aankoms 2 → aankoms 1 → stop. Vir elke stuk: duur in sekondes en spoed as persentasie van die maksimum.
+Partenza 1	Begin 1
+Partenza 2	Begin 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Aankoms 2 (sekondes voor aankoms 1)
+Arrivo 1 (ultimi secondi)	Aankoms 1 (laaste sekondes)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Die sekondes van aankoms word op die gemete volle spoed getel ({0}). Werk met Yaesu GS-232B (vier spoede X1…X4: 25, 50, 75, 100%) en met rotctld as die Hamlib-model spoed aanvaar; vir Prosistel is die helling in die beheerder se parameters (RAMP, PWM).
+ancora da misurare	nog nie gemeet nie
+rampa: partenza al {0}%	helling: begin op {0}%
+rampa: velocità {0}%	helling: spoed {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Na 'n handopdrag wag die programme (s)
+0 = mai: i programmi comandano sempre	0 = nooit: die programme beheer altyd
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Na die wag, draai self na die laaste stasie wat in die programme gekies is (sonder klik)
+finita l'attesa dopo il comando a mano: vado su {0}	wag na handopdrag verby: gaan na {0}

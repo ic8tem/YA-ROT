@@ -95,3 +95,16 @@ In **Impostazioni › Memorie**: STOP se la posizione **non cambia per 10 s** do
 
 ## Velocità
 Con il GS-232B YA-ROT sceglie da sé la velocità: lenta (X1) per gli spostamenti sotto i 20°, veloce (X4) per i grandi giri. Per tutti i rotori che leggono la posizione mostra la velocità misurata e il tempo d'arrivo.
+
+## Rampa a tratti (dalla 1.1)
+
+In Impostazioni › Rotore, **«Rampa: partenza e arrivo dolci»**: fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto si scrivono i secondi e la velocità in percentuale (per esempio partenza 1: 1 s al 50%, partenza 2: 1 s al 75%, arrivo 2: 2 s al 75%, arrivo 1: 1 s al 50%). I secondi dell'arrivo si contano sulla velocità piena, che YA-ROT misura e ricorda.
+
+| Controllore | Rampa |
+|---|---|
+| Yaesu GS-232B | sì, con le quattro velocità X1…X4 (25, 50, 75, 100%): la percentuale va al gradino più vicino |
+| rotctld (Hamlib) | sì, con «V SPEED», se il modello di Hamlib accetta la velocità; se no YA-ROT lo scrive nel registro e non la usa |
+| Prosistel | la rampa è nei parametri del controllore (RAMP, PWM, MIN_ON_VALUE), finestra «Parametri del controllore» |
+| GS-232A, SPID, EasyComm, DCU-1 | no: il protocollo non ha la velocità |
+
+Con la rampa accesa, la «velocità automatica» del GS-232B non si usa.

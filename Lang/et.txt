@@ -782,3 +782,41 @@ Insegui la Luna	Jälgi Kuud
 Insegui {0}	Jälgi: {0}
 clic: smetti di inseguire	klõps: lõpeta jälgimine
 
+☾ Finestra Luna	☾ Kuu aken
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Väike aken Kuu jälgimiseks: taevas, tänane rada, ajad, Doppler
+la Luna è tramontata: parcheggio	Kuu loojus: parkimine
+Sorge	Tõuseb
+Culmina	Kulmineerub
+Tramonta	Loojub
+Distanza	Kaugus
+Doppler eco	Kaja Doppler
+Perdita EME	EME kadu
+passo	samm
+ogni	iga
+park al tramonto	parkimine Kuu loojumisel
+sempre davanti	alati pealmine
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rootor liigub, kui Kuu on nihkunud vähemalt selle nurga võrra
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Kui Kuu loojub (või laskub alla minimaalse kõrguse), läheb antenn parkimisasendisse
+INSEGUO LA LUNA	JÄLGIN KUUD
+Ora si insegue: {0}	Praegu jälgitakse: {0}
+Luna non inseguita	Kuud ei jälgita
+scarto {0}°	kõrvalekalle {0}°
+non sorge nelle prossime 24 ore	ei tõuse järgmise 24 tunni jooksul
+non tramonta nelle prossime 24 ore	ei looju järgmise 24 tunni jooksul
+fase {0} %	faas {0} %
+terreno (Copernicus)	maastik (Copernicus)
+ore UTC	tunnid UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Kald: sujuv käivitus ja peatus (automaatse kiiruse asemel)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Seisab → käivitus 1 → käivitus 2 → sõit 100% → saabumine 2 → saabumine 1 → stopp. Iga lõigu kohta: kestus sekundites ja kiirus protsendina maksimaalsest.
+Partenza 1	Käivitus 1
+Partenza 2	Käivitus 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Saabumine 2 (sekundid enne saabumist 1)
+Arrivo 1 (ultimi secondi)	Saabumine 1 (viimased sekundid)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Saabumise sekundeid loetakse mõõdetud täiskiirusel ({0}). Töötab Yaesu GS-232B-ga (neli kiirust X1…X4: 25, 50, 75, 100%) ja rotctld-ga, kui Hamlibi mudel kiirust võtab; Prosisteli puhul on kald kontrolleri parameetrites (RAMP, PWM).
+ancora da misurare	veel mõõtmata
+rampa: partenza al {0}%	kald: käivitus {0}%
+rampa: velocità {0}%	kald: kiirus {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Pärast käsitsi käsku ootavad programmid (s)
+0 = mai: i programmi comandano sempre	0 = mitte kunagi: programmid juhivad alati
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Ootamise lõppedes pööra ise programmides viimati valitud jaama poole (ilma klõpsuta)
+finita l'attesa dopo il comando a mano: vado su {0}	ootamine pärast käsitsi käsku läbi: pööran {0} poole

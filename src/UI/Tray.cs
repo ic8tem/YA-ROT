@@ -104,6 +104,10 @@ namespace YaRot
                 _menu.Items.Add(Item("Park", () => M.GoHeading(S.Rotor.ParkAz, null, "park"), "P"));
                 _menu.Items.Add(Item("−10°", () => M.Nudge(-10), "←"));
                 _menu.Items.Add(Item("+10°", () => M.Nudge(10), "→"));
+                _menu.Items.Add(Item("−5°", () => M.Nudge(-5)));
+                _menu.Items.Add(Item("+5°", () => M.Nudge(5)));
+                _menu.Items.Add(Item("−2°", () => M.Nudge(-2)));
+                _menu.Items.Add(Item("+2°", () => M.Nudge(2)));
                 _menu.Items.Add(Item("−1°", () => M.Nudge(-1), "Maiusc+←"));
                 _menu.Items.Add(Item("+1°", () => M.Nudge(1), "Maiusc+→"));
                 _menu.Items.Add(new NativeMenuItemSeparator());
@@ -147,6 +151,7 @@ namespace YaRot
                 var on = new NativeMenuItem(L.T("Insegui con il rotore")) { ToggleType = NativeMenuItemToggleType.CheckBox, IsChecked = M.TrackOn };
                 on.Click += (_, _) => M.SetTrackOn(!M.TrackOn);
                 tm.Items.Add(on);
+                if (M.S.ModSky) tm.Items.Add(Item("☾ Finestra Luna", () => MoonWindow.Toggle(M)));
                 _menu.Items.Add(new NativeMenuItem(L.T("Inseguimento") + ": " + L.T(M.TrackMode)) { Menu = tm });
                 _menu.Items.Add(new NativeMenuItemSeparator());
                 _menu.Items.Add(Item(M.StripVisible ? "Nascondi la striscia" : "Mostra la striscia", M.ToggleStrip));

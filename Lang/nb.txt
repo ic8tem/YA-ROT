@@ -782,3 +782,41 @@ Insegui la Luna	Følg månen
 Insegui {0}	Følg {0}
 clic: smetti di inseguire	klikk: slutt å følge
 
+☾ Finestra Luna	☾ Månevindu
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Lite vindu for månefølging: himmel, dagens bane, tider, Doppler
+la Luna è tramontata: parcheggio	månen har gått ned: parkering
+Sorge	Står opp
+Culmina	Kulminerer
+Tramonta	Går ned
+Distanza	Avstand
+Doppler eco	Ekkodoppler
+Perdita EME	EME-tap
+passo	steg
+ogni	hvert
+park al tramonto	parker ved månenedgang
+sempre davanti	alltid øverst
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotoren beveger seg når månen har flyttet seg minst denne vinkelen
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Når månen går ned (eller synker under minste elevasjon) går antennen til parkering
+INSEGUO LA LUNA	FØLGER MÅNEN
+Ora si insegue: {0}	Følger nå: {0}
+Luna non inseguita	Månen følges ikke
+scarto {0}°	avvik {0}°
+non sorge nelle prossime 24 ore	står ikke opp de neste 24 timene
+non tramonta nelle prossime 24 ore	går ikke ned de neste 24 timene
+fase {0} %	fase {0} %
+terreno (Copernicus)	terreng (Copernicus)
+ore UTC	timer UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampe: myk start og stopp (i stedet for automatisk hastighet)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stille → start 1 → start 2 → full fart 100% → ankomst 2 → ankomst 1 → stopp. For hvert trinn: tid i sekunder og hastighet i prosent av maks.
+Partenza 1	Start 1
+Partenza 2	Start 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Ankomst 2 (sekunder før ankomst 1)
+Arrivo 1 (ultimi secondi)	Ankomst 1 (siste sekunder)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Ankomstens sekunder regnes på målt full hastighet ({0}). Virker med Yaesu GS-232B (fire hastigheter X1…X4: 25, 50, 75, 100%) og med rotctld når Hamlib-modellen godtar hastighet; for Prosistel ligger rampen i styreboksens parametere (RAMP, PWM).
+ancora da misurare	ikke målt ennå
+rampa: partenza al {0}%	rampe: start på {0}%
+rampa: velocità {0}%	rampe: hastighet {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Etter en manuell kommando venter programmene (s)
+0 = mai: i programmi comandano sempre	0 = aldri: programmene styrer alltid
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Når ventetiden er over, drei selv mot den sist valgte stasjonen i programmene (uten klikk)
+finita l'attesa dopo il comando a mano: vado su {0}	ventetid etter manuell kommando over: dreier mot {0}

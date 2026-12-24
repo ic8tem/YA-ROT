@@ -782,3 +782,41 @@ Insegui la Luna	月を追尾
 Insegui {0}	{0} を追尾
 clic: smetti di inseguire	クリック：追尾をやめる
 
+☾ Finestra Luna	☾ 月ウィンドウ
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	月追尾用の小さなウィンドウ：空、今日の軌跡、時刻、ドップラー
+la Luna è tramontata: parcheggio	月が沈みました：パーク
+Sorge	出
+Culmina	南中
+Tramonta	入り
+Distanza	距離
+Doppler eco	エコーのドップラー
+Perdita EME	EME 損失
+passo	ステップ
+ogni	間隔
+park al tramonto	月の入りでパーク
+sempre davanti	常に手前
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	月がこの角度以上動いたときにローテーターが動きます
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	月が沈む（または最低仰角より下がる）とアンテナはパーク位置へ
+INSEGUO LA LUNA	月を追尾中
+Ora si insegue: {0}	現在の追尾：{0}
+Luna non inseguita	月は追尾していません
+scarto {0}°	ずれ {0}°
+non sorge nelle prossime 24 ore	今後 24 時間は昇りません
+non tramonta nelle prossime 24 ore	今後 24 時間は沈みません
+fase {0} %	月齢 {0} %
+terreno (Copernicus)	地形（Copernicus）
+ore UTC	UTC 時
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	ランプ：ゆるやかな起動と停止（自動速度の代わり）
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	停止 → 起動 1 → 起動 2 → 100% で巡航 → 到着 2 → 到着 1 → 停止。各区間：秒数と最大速度に対する割合。
+Partenza 1	起動 1
+Partenza 2	起動 2
+Arrivo 2 (secondi prima dell'arrivo 1)	到着 2（到着 1 の前の秒数）
+Arrivo 1 (ultimi secondi)	到着 1（最後の秒数）
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	到着の秒数は測定した最大速度で数えます（{0}）。Yaesu GS-232B（4 段階 X1…X4：25、50、75、100%）と、Hamlib のモデルが速度を受け付けるときの rotctld で使えます。Prosistel ではランプはコントローラーのパラメーター（RAMP、PWM）です。
+ancora da misurare	まだ測定していません
+rampa: partenza al {0}%	ランプ：{0}% で起動
+rampa: velocità {0}%	ランプ：速度 {0}%
+Dopo un comando a mano, i programmi aspettano (s)	手動操作の後、プログラムは待ちます（秒）
+0 = mai: i programmi comandano sempre	0 = 待たない：プログラムが常に操作
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	待ち時間が終わったら、プログラムで最後に選んだ局へ自動で向ける（クリック不要）
+finita l'attesa dopo il comando a mano: vado su {0}	手動操作後の待ち時間終了：{0} へ向けます

@@ -782,3 +782,41 @@ Insegui la Luna	Seguir a Lua
 Insegui {0}	Seguir {0}
 clic: smetti di inseguire	clique: deixar de seguir
 
+☾ Finestra Luna	☾ Janela Lua
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Janela pequena para seguir a Lua: céu, trajetória de hoje, horários, Doppler
+la Luna è tramontata: parcheggio	a Lua pôs-se: estacionamento
+Sorge	Nasce
+Culmina	Culmina
+Tramonta	Põe-se
+Distanza	Distância
+Doppler eco	Doppler do eco
+Perdita EME	Perda EME
+passo	passo
+ogni	cada
+park al tramonto	estacionar ao ocaso
+sempre davanti	sempre à frente
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	O rotor move-se quando a Lua se deslocou pelo menos este ângulo
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Quando a Lua se põe (ou desce abaixo da elevação mínima) a antena vai para estacionamento
+INSEGUO LA LUNA	A SEGUIR A LUA
+Ora si insegue: {0}	Agora a seguir: {0}
+Luna non inseguita	Lua não seguida
+scarto {0}°	desvio {0}°
+non sorge nelle prossime 24 ore	não nasce nas próximas 24 horas
+non tramonta nelle prossime 24 ore	não se põe nas próximas 24 horas
+fase {0} %	fase {0} %
+terreno (Copernicus)	terreno (Copernicus)
+ore UTC	horas UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: arranque e chegada suaves (em vez da velocidade automática)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Parado → arranque 1 → arranque 2 → cruzeiro a 100% → chegada 2 → chegada 1 → stop. Para cada troço: duração em segundos e velocidade em percentagem da máxima.
+Partenza 1	Arranque 1
+Partenza 2	Arranque 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Chegada 2 (segundos antes da chegada 1)
+Arrivo 1 (ultimi secondi)	Chegada 1 (últimos segundos)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Os segundos de chegada contam-se com a velocidade plena medida ({0}). Funciona com Yaesu GS-232B (quatro velocidades X1…X4: 25, 50, 75, 100%) e com rotctld quando o modelo do Hamlib aceita a velocidade; no Prosistel a rampa está nos parâmetros do controlador (RAMP, PWM).
+ancora da misurare	ainda por medir
+rampa: partenza al {0}%	rampa: arranque a {0}%
+rampa: velocità {0}%	rampa: velocidade {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Depois de um comando manual, os programas esperam (s)
+0 = mai: i programmi comandano sempre	0 = nunca: os programas comandam sempre
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	No fim da espera, rodar sozinho para a última estação escolhida nos programas (sem clique)
+finita l'attesa dopo il comando a mano: vado su {0}	fim da espera após o comando manual: vou para {0}

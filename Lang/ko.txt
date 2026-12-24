@@ -782,3 +782,41 @@ Insegui la Luna	달 추적
 Insegui {0}	{0} 추적
 clic: smetti di inseguire	클릭: 추적 중지
 
+☾ Finestra Luna	☾ 달 창
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	달 추적용 작은 창: 하늘, 오늘의 궤적, 시각, 도플러
+la Luna è tramontata: parcheggio	달이 졌습니다: 주차
+Sorge	뜸
+Culmina	남중
+Tramonta	짐
+Distanza	거리
+Doppler eco	에코 도플러
+Perdita EME	EME 손실
+passo	단계
+ogni	매
+park al tramonto	월몰 시 주차
+sempre davanti	항상 위
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	달이 이 각도 이상 움직이면 로테이터가 움직입니다
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	달이 지면(또는 최소 앙각 아래로 내려가면) 안테나가 주차 위치로 갑니다
+INSEGUO LA LUNA	달 추적 중
+Ora si insegue: {0}	지금 추적: {0}
+Luna non inseguita	달을 추적하지 않음
+scarto {0}°	편차 {0}°
+non sorge nelle prossime 24 ore	앞으로 24시간 동안 뜨지 않음
+non tramonta nelle prossime 24 ore	앞으로 24시간 동안 지지 않음
+fase {0} %	위상 {0} %
+terreno (Copernicus)	지형 (Copernicus)
+ore UTC	UTC 시
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	램프: 부드러운 출발과 정지 (자동 속도 대신)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	정지 → 출발 1 → 출발 2 → 100% 주행 → 도착 2 → 도착 1 → 정지. 각 구간: 초 단위 시간과 최대 속도 대비 백분율.
+Partenza 1	출발 1
+Partenza 2	출발 2
+Arrivo 2 (secondi prima dell'arrivo 1)	도착 2 (도착 1 전 초)
+Arrivo 1 (ultimi secondi)	도착 1 (마지막 초)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	도착 초는 측정한 최대 속도로 셉니다 ({0}). Yaesu GS-232B(네 속도 X1…X4: 25, 50, 75, 100%)와, Hamlib 모델이 속도를 받을 때 rotctld에서 동작합니다; Prosistel은 램프가 컨트롤러 매개변수(RAMP, PWM)에 있습니다.
+ancora da misurare	아직 측정 안 됨
+rampa: partenza al {0}%	램프: {0}%로 출발
+rampa: velocità {0}%	램프: 속도 {0}%
+Dopo un comando a mano, i programmi aspettano (s)	수동 명령 후 프로그램 대기 (초)
+0 = mai: i programmi comandano sempre	0 = 대기 안 함: 프로그램이 항상 제어
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	대기가 끝나면 프로그램에서 마지막으로 고른 국으로 스스로 돌리기 (클릭 없이)
+finita l'attesa dopo il comando a mano: vado su {0}	수동 명령 후 대기 끝: {0}(으)로 갑니다

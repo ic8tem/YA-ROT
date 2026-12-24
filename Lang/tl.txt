@@ -781,3 +781,41 @@ Inseguimento acceso	Bukas ang pagsubaybay
 Insegui la Luna	Subaybayan ang Buwan
 Insegui {0}	Subaybayan ang {0}
 clic: smetti di inseguire	click: ihinto ang pagsubaybay
+☾ Finestra Luna	☾ Window ng Buwan
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Maliit na window para subaybayan ang Buwan: langit, landas ngayon, oras, Doppler
+la Luna è tramontata: parcheggio	lumubog na ang Buwan: park
+Sorge	Sumisikat
+Culmina	Pinakamataas
+Tramonta	Lumulubog
+Distanza	Layo
+Doppler eco	Doppler ng echo
+Perdita EME	Kawalan sa EME
+passo	hakbang
+ogni	bawat
+park al tramonto	i-park sa paglubog
+sempre davanti	laging nasa ibabaw
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Gumagalaw ang rotator kapag lumipat ang Buwan nang hindi bababa sa anggulong ito
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Kapag lumubog ang Buwan (o bumaba sa minimum na elebasyon) pupunta sa park ang antena
+INSEGUO LA LUNA	SINUSUBAYBAYAN ANG BUWAN
+Ora si insegue: {0}	Sinusubaybayan ngayon: {0}
+Luna non inseguita	Hindi sinusubaybayan ang Buwan
+scarto {0}°	layo {0}°
+non sorge nelle prossime 24 ore	hindi sisikat sa susunod na 24 oras
+non tramonta nelle prossime 24 ore	hindi lulubog sa susunod na 24 oras
+fase {0} %	yugto {0} %
+terreno (Copernicus)	lupain (Copernicus)
+ore UTC	oras UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Ramp: marahang simula at hinto (kapalit ng awtomatikong bilis)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Nakahinto → simula 1 → simula 2 → takbo 100% → dating 2 → dating 1 → hinto. Para sa bawat yugto: tagal sa segundo at bilis bilang porsiyento ng pinakamataas.
+Partenza 1	Simula 1
+Partenza 2	Simula 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Dating 2 (mga segundo bago ang dating 1)
+Arrivo 1 (ultimi secondi)	Dating 1 (huling mga segundo)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Ang mga segundo ng pagdating ay binibilang sa sinukat na buong bilis ({0}). Gumagana sa Yaesu GS-232B (apat na bilis X1…X4: 25, 50, 75, 100%) at sa rotctld kapag tumatanggap ng bilis ang modelo ng Hamlib; sa Prosistel ang ramp ay nasa mga parameter ng controller (RAMP, PWM).
+ancora da misurare	hindi pa nasusukat
+rampa: partenza al {0}%	ramp: simula sa {0}%
+rampa: velocità {0}%	ramp: bilis {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Pagkatapos ng manwal na utos, naghihintay ang mga programa (s)
+0 = mai: i programmi comandano sempre	0 = hindi kailanman: laging ang mga programa ang nag-uutos
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Pagkatapos maghintay, kusang umikot sa huling istasyong pinili sa mga programa (walang click)
+finita l'attesa dopo il comando a mano: vado su {0}	tapos na ang paghihintay pagkatapos ng manwal na utos: pupunta sa {0}

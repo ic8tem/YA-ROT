@@ -781,3 +781,41 @@ Inseguimento acceso	تعاقب جاری
 Insegui la Luna	چاند کا تعاقب
 Insegui {0}	{0} کا تعاقب
 clic: smetti di inseguire	کلک: تعاقب بند کریں
+☾ Finestra Luna	☾ چاند ونڈو
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	چاند کے تعاقب کی چھوٹی ونڈو: آسمان، آج کا راستہ، اوقات، ڈوپلر
+la Luna è tramontata: parcheggio	چاند غروب ہو گیا: پارکنگ
+Sorge	طلوع
+Culmina	عروج
+Tramonta	غروب
+Distanza	فاصلہ
+Doppler eco	بازگشت ڈوپلر
+Perdita EME	EME نقصان
+passo	قدم
+ogni	ہر
+park al tramonto	غروبِ ماہ پر پارک
+sempre davanti	ہمیشہ اوپر
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	جب چاند کم از کم اتنا زاویہ سرکے تو روٹیٹر حرکت کرتا ہے
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	جب چاند غروب ہو (یا کم از کم بلندی سے نیچے جائے) تو اینٹینا پارکنگ میں جاتا ہے
+INSEGUO LA LUNA	چاند کا تعاقب
+Ora si insegue: {0}	اب تعاقب: {0}
+Luna non inseguita	چاند کا تعاقب نہیں
+scarto {0}°	انحراف {0}°
+non sorge nelle prossime 24 ore	اگلے 24 گھنٹوں میں طلوع نہیں ہوتا
+non tramonta nelle prossime 24 ore	اگلے 24 گھنٹوں میں غروب نہیں ہوتا
+fase {0} %	مرحلہ {0} %
+terreno (Copernicus)	زمین (Copernicus)
+ore UTC	UTC گھنٹے
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	ریمپ: نرم آغاز اور رکاوٹ (خودکار رفتار کی جگہ)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	رکا ہوا → آغاز 1 → آغاز 2 → 100% رفتار → آمد 2 → آمد 1 → رکنا۔ ہر حصے کے لیے: سیکنڈوں میں دورانیہ اور زیادہ سے زیادہ کے فیصد میں رفتار۔
+Partenza 1	آغاز 1
+Partenza 2	آغاز 2
+Arrivo 2 (secondi prima dell'arrivo 1)	آمد 2 (آمد 1 سے پہلے کے سیکنڈ)
+Arrivo 1 (ultimi secondi)	آمد 1 (آخری سیکنڈ)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	آمد کے سیکنڈ ناپی گئی پوری رفتار پر گنے جاتے ہیں ({0})۔ Yaesu GS-232B (چار رفتاریں X1…X4: 25، 50، 75، 100%) اور rotctld کے ساتھ کام کرتا ہے جب Hamlib ماڈل رفتار قبول کرے؛ Prosistel میں ریمپ کنٹرولر کے پیرامیٹرز میں ہے (RAMP، PWM)۔
+ancora da misurare	ابھی ناپی نہیں گئی
+rampa: partenza al {0}%	ریمپ: آغاز {0}% پر
+rampa: velocità {0}%	ریمپ: رفتار {0}%
+Dopo un comando a mano, i programmi aspettano (s)	دستی حکم کے بعد پروگرام انتظار کرتے ہیں (سیکنڈ)
+0 = mai: i programmi comandano sempre	0 = کبھی نہیں: پروگرام ہمیشہ چلاتے ہیں
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	انتظار ختم ہونے پر خود پروگراموں میں آخری منتخب اسٹیشن کی طرف مڑیں (بغیر کلک)
+finita l'attesa dopo il comando a mano: vado su {0}	دستی حکم کے بعد انتظار ختم: {0} کی طرف جا رہا ہوں

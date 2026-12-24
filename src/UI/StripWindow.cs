@@ -290,14 +290,14 @@ namespace YaRot
             txtAz.KeyDown += (_, e) => { if (e.Key == Key.Enter) GoTyped(); };
             var vai = U.Pill("Vai", GoTyped, true);
             var stop = U.Pill("STOP", M.StopRotor, false, Pal.Red);
-            var minus = U.Pill("−10", () => M.Nudge(-10)); var plus = U.Pill("+10", () => M.Nudge(10));
-            // 1.0.8 (IW5DHN): passi di un grado per lobi stretti e parabole
-            var minus1 = U.Pill("−1", () => M.Nudge(-1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+←");
-            var plus1 = U.Pill("+1", () => M.Nudge(1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+→");
-            foreach (var pb in new[] { minus, minus1, plus1, plus }) pb.Padding = new Thickness(7, 3);
+            // 1.1: passi di 1, 2, 5 e 10 gradi
+            var nudges = MainWindow.NudgeRow(M.Nudge, 5);
             // 1.0.8 (IZ7NLJ): inseguimento ben visibile: targa blu (clic = ferma); spento, «☾ Luna» lo avvia
             bTrack = U.Pill("☾", () => { M.QuickTrack(); OnRefresh(); }, false, null, "Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare");
             bTrack.HorizontalAlignment = HorizontalAlignment.Stretch;
+            var moonWin = new MenuItem { Header = L.T("☾ Finestra Luna") };
+            moonWin.Click += (_, _) => MoonWindow.Toggle(M);
+            bTrack.ContextMenu = new ContextMenu { ItemsSource = new[] { moonWin } };
             cbAnt = new ComboBox { ItemsSource = S.Antennas.Select(a => a.Name).ToList(), SelectedIndex = S.ActiveAntenna, FontSize = 12, MinHeight = 24 };
             cbAnt.SelectionChanged += (_, _) => { if (!_filling && cbAnt.SelectedIndex >= 0) M.SetActiveAntenna(cbAnt.SelectedIndex); };
 
@@ -448,9 +448,9 @@ namespace YaRot
                 var body = new StackPanel { Spacing = 5, Margin = new Thickness(8, 6) };
                 body.Children.Add(dial);
                 body.Children.Add(lblAz); body.Children.Add(lblTarget); body.Children.Add(overlap);
-                body.Children.Add(U.Row(txtAz, vai));
+                body.Children.Add(U.Row(txtAz, vai, stop));
                 body.Children.Add(bTrack);
-                body.Children.Add(U.Row(stop, minus, minus1, plus1, plus));
+                nudges.MaxWidth = StripVW - 16; body.Children.Add(nudges);
                 body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
                 if (M.RotorSelector(StripVW - 90) is Control rsv) body.Children.Add(rsv);
                 body.Children.Add(panelSwitch); body.Children.Add(wp); body.Children.Add(cbOther);
@@ -477,7 +477,7 @@ namespace YaRot
                 double dh = StripH - 8;
                 dial.Width = dh; dial.Height = dh; dial.Margin = new Thickness(4);
                 string c0 = ((int)StripH).ToString();
-                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? c0 + ",150,195,*,232,215" : c0 + ",150,195,*,0,215"), Margin = new Thickness(0, 0, 4, 0), MinWidth = S.ModRelays ? 1260 : 1030, Background = Brushes.Transparent };
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions(S.ModRelays ? c0 + ",150,245,*,232,215" : c0 + ",150,245,*,0,215"), Margin = new Thickness(0, 0, 4, 0), MinWidth = S.ModRelays ? 1310 : 1080, Background = Brushes.Transparent };
                 void Col(Control c, int i, bool sep = false)
                 {
                     Grid.SetColumn(c, i);
@@ -489,7 +489,7 @@ namespace YaRot
                 c1.Children.Add(lblAz); c1.Children.Add(lblTarget); c1.Children.Add(lblRotor); c1.Children.Add(overlap); c1.Children.Add(bTrack);
                 Col(c1, 1);
                 var c2 = new StackPanel { Spacing = 5, Margin = new Thickness(6, 8, 6, 0) };
-                c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, minus1, plus1, plus)); c2.Children.Add(M.RotorSelector(118) ?? (Control)cbAnt); cbAnt.Width = 180;
+                c2.Children.Add(U.Row(txtAz, vai, stop)); nudges.MaxWidth = 236; c2.Children.Add(nudges); c2.Children.Add(M.RotorSelector(118) ?? (Control)cbAnt); cbAnt.Width = 180;
                 Col(c2, 2);
                 var c3 = new DockPanel { Margin = new Thickness(10, 6, 6, 4) };
                 var zt = U.Row(panelSwitch, cbOther); cbOther.Width = 150;

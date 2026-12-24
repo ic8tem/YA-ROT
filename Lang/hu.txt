@@ -782,3 +782,41 @@ Insegui la Luna	A Hold követése
 Insegui {0}	{0} követése
 clic: smetti di inseguire	kattintás: követés leállítása
 
+☾ Finestra Luna	☾ Hold ablak
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Kis ablak a Hold követéséhez: égbolt, mai pálya, időpontok, Doppler
+la Luna è tramontata: parcheggio	a Hold lenyugodott: parkolás
+Sorge	Kel
+Culmina	Delel
+Tramonta	Nyugszik
+Distanza	Távolság
+Doppler eco	Visszhang Doppler
+Perdita EME	EME csillapítás
+passo	lépés
+ogni	minden
+park al tramonto	parkolás holdnyugtakor
+sempre davanti	mindig felül
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	A rotor akkor mozdul, ha a Hold legalább ennyit elmozdult
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Ha a Hold lenyugszik (vagy a minimális eleváció alá süllyed), az antenna parkolóállásba megy
+INSEGUO LA LUNA	KÖVETEM A HOLDAT
+Ora si insegue: {0}	Most követve: {0}
+Luna non inseguita	A Hold nincs követve
+scarto {0}°	eltérés {0}°
+non sorge nelle prossime 24 ore	a következő 24 órában nem kel fel
+non tramonta nelle prossime 24 ore	a következő 24 órában nem nyugszik le
+fase {0} %	fázis {0} %
+terreno (Copernicus)	terep (Copernicus)
+ore UTC	UTC óra
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rámpa: lágy indulás és megállás (az automatikus sebesség helyett)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Áll → indulás 1 → indulás 2 → haladás 100% → érkezés 2 → érkezés 1 → stop. Minden szakaszra: időtartam másodpercben és sebesség a maximum százalékában.
+Partenza 1	Indulás 1
+Partenza 2	Indulás 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Érkezés 2 (másodperc az érkezés 1 előtt)
+Arrivo 1 (ultimi secondi)	Érkezés 1 (utolsó másodpercek)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Az érkezés másodperceit a mért teljes sebességgel számolja ({0}). Yaesu GS-232B-vel (négy sebesség X1…X4: 25, 50, 75, 100%) és rotctld-vel működik, ha a Hamlib modell elfogadja a sebességet; Prosistelnél a rámpa a vezérlő paramétereiben van (RAMP, PWM).
+ancora da misurare	még nincs mérve
+rampa: partenza al {0}%	rámpa: indulás {0}%-on
+rampa: velocità {0}%	rámpa: sebesség {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Kézi parancs után a programok várnak (s)
+0 = mai: i programmi comandano sempre	0 = soha: a programok mindig vezérelnek
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	A várakozás után magától forduljon a programokban utoljára választott állomásra (kattintás nélkül)
+finita l'attesa dopo il comando a mano: vado su {0}	a kézi parancs utáni várakozás vége: fordulok erre: {0}

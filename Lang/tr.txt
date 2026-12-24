@@ -781,3 +781,41 @@ Inseguimento acceso	Takip açık
 Insegui la Luna	Ay'ı takip et
 Insegui {0}	{0} takip et
 clic: smetti di inseguire	tıkla: takibi bırak
+☾ Finestra Luna	☾ Ay penceresi
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Ay takibi için küçük pencere: gökyüzü, bugünkü yol, saatler, Doppler
+la Luna è tramontata: parcheggio	Ay battı: park
+Sorge	Doğuş
+Culmina	Tepe noktası
+Tramonta	Batış
+Distanza	Uzaklık
+Doppler eco	Yankı Doppler
+Perdita EME	EME kaybı
+passo	adım
+ogni	her
+park al tramonto	Ay batınca park
+sempre davanti	her zaman üstte
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Ay en az bu açı kadar kaydığında rotor hareket eder
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Ay battığında (ya da en düşük yüksekliğin altına indiğinde) anten park konumuna gider
+INSEGUO LA LUNA	AY'I TAKİP EDİYORUM
+Ora si insegue: {0}	Şimdi takip edilen: {0}
+Luna non inseguita	Ay takip edilmiyor
+scarto {0}°	sapma {0}°
+non sorge nelle prossime 24 ore	önümüzdeki 24 saatte doğmuyor
+non tramonta nelle prossime 24 ore	önümüzdeki 24 saatte batmıyor
+fase {0} %	evre {0} %
+terreno (Copernicus)	arazi (Copernicus)
+ore UTC	UTC saatleri
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: yumuşak kalkış ve duruş (otomatik hız yerine)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Duruyor → kalkış 1 → kalkış 2 → %100 seyir → varış 2 → varış 1 → dur. Her aşama için: saniye cinsinden süre ve en yüksek hızın yüzdesi olarak hız.
+Partenza 1	Kalkış 1
+Partenza 2	Kalkış 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Varış 2 (varış 1'den önceki saniyeler)
+Arrivo 1 (ultimi secondi)	Varış 1 (son saniyeler)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Varışın saniyeleri ölçülen tam hıza göre sayılır ({0}). Yaesu GS-232B (dört hız X1…X4: 25, 50, 75, 100%) ve Hamlib modeli hızı kabul ettiğinde rotctld ile çalışır; Prosistel'de rampa kontrol ünitesinin parametrelerindedir (RAMP, PWM).
+ancora da misurare	henüz ölçülmedi
+rampa: partenza al {0}%	rampa: kalkış %{0}
+rampa: velocità {0}%	rampa: hız %{0}
+Dopo un comando a mano, i programmi aspettano (s)	Elle verilen komuttan sonra programlar bekler (sn)
+0 = mai: i programmi comandano sempre	0 = asla: programlar her zaman yönetir
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Bekleme bitince programlarda son seçilen istasyona kendiliğinden dön (tıklamadan)
+finita l'attesa dopo il comando a mano: vado su {0}	elle komuttan sonraki bekleme bitti: {0} yönüne gidiyorum

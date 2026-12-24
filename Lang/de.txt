@@ -783,3 +783,41 @@ Insegui la Luna	Mond verfolgen
 Insegui {0}	{0} verfolgen
 clic: smetti di inseguire	Klick: Nachführung beenden
 
+☾ Finestra Luna	☾ Mondfenster
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Kleines Fenster für die Mondverfolgung: Himmel, heutige Bahn, Zeiten, Doppler
+la Luna è tramontata: parcheggio	der Mond ist untergegangen: Parkposition
+Sorge	Aufgang
+Culmina	Kulmination
+Tramonta	Untergang
+Distanza	Entfernung
+Doppler eco	Echo-Doppler
+Perdita EME	EME-Dämpfung
+passo	Schritt
+ogni	alle
+park al tramonto	Park bei Monduntergang
+sempre davanti	immer im Vordergrund
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Der Rotor dreht, wenn sich der Mond mindestens um diesen Winkel bewegt hat
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Wenn der Mond untergeht (oder unter die Mindestelevation sinkt), geht die Antenne in die Parkposition
+INSEGUO LA LUNA	VERFOLGE DEN MOND
+Ora si insegue: {0}	Jetzt verfolgt: {0}
+Luna non inseguita	Mond nicht verfolgt
+scarto {0}°	Abweichung {0}°
+non sorge nelle prossime 24 ore	geht in den nächsten 24 Stunden nicht auf
+non tramonta nelle prossime 24 ore	geht in den nächsten 24 Stunden nicht unter
+fase {0} %	Phase {0} %
+terreno (Copernicus)	Gelände (Copernicus)
+ore UTC	Stunden UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampe: sanfter Anlauf und Halt (statt automatischer Geschwindigkeit)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stillstand → Anlauf 1 → Anlauf 2 → Fahrt mit 100% → Ankunft 2 → Ankunft 1 → Halt. Für jede Stufe: Dauer in Sekunden und Geschwindigkeit in Prozent der höchsten.
+Partenza 1	Anlauf 1
+Partenza 2	Anlauf 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Ankunft 2 (Sekunden vor Ankunft 1)
+Arrivo 1 (ultimi secondi)	Ankunft 1 (letzte Sekunden)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Die Sekunden der Ankunft werden mit der gemessenen vollen Geschwindigkeit gezählt ({0}). Funktioniert mit Yaesu GS-232B (vier Geschwindigkeiten X1…X4: 25, 50, 75, 100%) und mit rotctld, wenn das Hamlib-Modell die Geschwindigkeit annimmt; beim Prosistel steckt die Rampe in den Parametern des Steuergeräts (RAMP, PWM).
+ancora da misurare	noch nicht gemessen
+rampa: partenza al {0}%	Rampe: Anlauf mit {0}%
+rampa: velocità {0}%	Rampe: Geschwindigkeit {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Nach einem Handbefehl warten die Programme (s)
+0 = mai: i programmi comandano sempre	0 = nie: die Programme steuern immer
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Nach der Wartezeit selbst zur letzten in den Programmen gewählten Station drehen (ohne Klick)
+finita l'attesa dopo il comando a mano: vado su {0}	Wartezeit nach dem Handbefehl vorbei: drehe nach {0}

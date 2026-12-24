@@ -782,3 +782,41 @@ Insegui la Luna	Sekot Mēnesim
 Insegui {0}	Sekot: {0}
 clic: smetti di inseguire	klikšķis: beigt sekot
 
+☾ Finestra Luna	☾ Mēness logs
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Mazs logs Mēness sekošanai: debesis, šodienas ceļš, laiki, Doplers
+la Luna è tramontata: parcheggio	Mēness norietējis: stāvvieta
+Sorge	Lec
+Culmina	Kulminē
+Tramonta	Noriet
+Distanza	Attālums
+Doppler eco	Atbalss Doplers
+Perdita EME	EME zudumi
+passo	solis
+ogni	ik
+park al tramonto	stāvvieta pie noriets
+sempre davanti	vienmēr virspusē
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotors kustas, kad Mēness pārvietojies vismaz par šo leņķi
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Kad Mēness noriet (vai nolaižas zem minimālā augstuma), antena dodas uz stāvvietu
+INSEGUO LA LUNA	SEKOJU MĒNESIM
+Ora si insegue: {0}	Tagad sekoju: {0}
+Luna non inseguita	Mēnesim neseko
+scarto {0}°	novirze {0}°
+non sorge nelle prossime 24 ore	nākamās 24 stundās nelec
+non tramonta nelle prossime 24 ore	nākamās 24 stundās nenoriet
+fase {0} %	fāze {0} %
+terreno (Copernicus)	reljefs (Copernicus)
+ore UTC	stundas UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: maiga palaišana un apstāšanās (automātiskā ātruma vietā)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Stāv → palaišana 1 → palaišana 2 → gaita 100% → pienākšana 2 → pienākšana 1 → stop. Katram posmam: ilgums sekundēs un ātrums procentos no maksimālā.
+Partenza 1	Palaišana 1
+Partenza 2	Palaišana 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Pienākšana 2 (sekundes pirms pienākšanas 1)
+Arrivo 1 (ultimi secondi)	Pienākšana 1 (pēdējās sekundes)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Pienākšanas sekundes skaita pēc izmērītā pilnā ātruma ({0}). Darbojas ar Yaesu GS-232B (četri ātrumi X1…X4: 25, 50, 75, 100%) un ar rotctld, ja Hamlib modelis pieņem ātrumu; Prosistel rampa ir kontroliera parametros (RAMP, PWM).
+ancora da misurare	vēl nav izmērīts
+rampa: partenza al {0}%	rampa: palaišana ar {0}%
+rampa: velocità {0}%	rampa: ātrums {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Pēc manuālas komandas programmas gaida (s)
+0 = mai: i programmi comandano sempre	0 = nekad: programmas vienmēr vada
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Pēc gaidīšanas pašam pagriezties uz programmās pēdējo izvēlēto staciju (bez klikšķa)
+finita l'attesa dopo il comando a mano: vado su {0}	gaidīšana pēc manuālās komandas beigusies: pagriežu uz {0}

@@ -782,3 +782,41 @@ Insegui la Luna	Παρακολούθηση Σελήνης
 Insegui {0}	Παρακολούθηση: {0}
 clic: smetti di inseguire	κλικ: σταμάτα την παρακολούθηση
 
+☾ Finestra Luna	☾ Παράθυρο Σελήνης
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Μικρό παράθυρο για την παρακολούθηση της Σελήνης: ουρανός, σημερινή τροχιά, ώρες, Doppler
+la Luna è tramontata: parcheggio	η Σελήνη έδυσε: στάθμευση
+Sorge	Ανατολή
+Culmina	Μεσουράνηση
+Tramonta	Δύση
+Distanza	Απόσταση
+Doppler eco	Doppler ηχούς
+Perdita EME	Απώλεια EME
+passo	βήμα
+ogni	κάθε
+park al tramonto	στάθμευση στη δύση
+sempre davanti	πάντα μπροστά
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Ο ρότορας κινείται όταν η Σελήνη μετακινηθεί τουλάχιστον κατά αυτή τη γωνία
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Όταν η Σελήνη δύσει (ή πέσει κάτω από την ελάχιστη ανύψωση) η κεραία πάει σε στάθμευση
+INSEGUO LA LUNA	ΠΑΡΑΚΟΛΟΥΘΩ ΤΗ ΣΕΛΗΝΗ
+Ora si insegue: {0}	Τώρα παρακολουθείται: {0}
+Luna non inseguita	Η Σελήνη δεν παρακολουθείται
+scarto {0}°	απόκλιση {0}°
+non sorge nelle prossime 24 ore	δεν ανατέλλει τις επόμενες 24 ώρες
+non tramonta nelle prossime 24 ore	δεν δύει τις επόμενες 24 ώρες
+fase {0} %	φάση {0} %
+terreno (Copernicus)	έδαφος (Copernicus)
+ore UTC	ώρες UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Ράμπα: ομαλή εκκίνηση και στάση (αντί για αυτόματη ταχύτητα)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Στάση → εκκίνηση 1 → εκκίνηση 2 → πορεία 100% → άφιξη 2 → άφιξη 1 → στοπ. Για κάθε τμήμα: διάρκεια σε δευτερόλεπτα και ταχύτητα σε ποσοστό της μέγιστης.
+Partenza 1	Εκκίνηση 1
+Partenza 2	Εκκίνηση 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Άφιξη 2 (δευτερόλεπτα πριν την άφιξη 1)
+Arrivo 1 (ultimi secondi)	Άφιξη 1 (τελευταία δευτερόλεπτα)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Τα δευτερόλεπτα της άφιξης μετρούνται με τη μετρημένη πλήρη ταχύτητα ({0}). Λειτουργεί με Yaesu GS-232B (τέσσερις ταχύτητες X1…X4: 25, 50, 75, 100%) και με rotctld όταν το μοντέλο Hamlib δέχεται ταχύτητα· στο Prosistel η ράμπα είναι στις παραμέτρους του ελεγκτή (RAMP, PWM).
+ancora da misurare	δεν έχει μετρηθεί ακόμη
+rampa: partenza al {0}%	ράμπα: εκκίνηση στο {0}%
+rampa: velocità {0}%	ράμπα: ταχύτητα {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Μετά από χειροκίνητη εντολή τα προγράμματα περιμένουν (s)
+0 = mai: i programmi comandano sempre	0 = ποτέ: τα προγράμματα ελέγχουν πάντα
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Μετά την αναμονή, στρέψου μόνος στον τελευταίο σταθμό που επιλέχθηκε στα προγράμματα (χωρίς κλικ)
+finita l'attesa dopo il comando a mano: vado su {0}	τέλος αναμονής μετά τη χειροκίνητη εντολή: πάω στο {0}

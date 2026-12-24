@@ -782,3 +782,41 @@ Insegui la Luna	Śledź Księżyc
 Insegui {0}	Śledź {0}
 clic: smetti di inseguire	klik: przestań śledzić
 
+☾ Finestra Luna	☾ Okno Księżyca
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	Małe okno śledzenia Księżyca: niebo, dzisiejsza droga, godziny, Doppler
+la Luna è tramontata: parcheggio	Księżyc zaszedł: parkowanie
+Sorge	Wschód
+Culmina	Górowanie
+Tramonta	Zachód
+Distanza	Odległość
+Doppler eco	Doppler echa
+Perdita EME	Tłumienie EME
+passo	krok
+ogni	co
+park al tramonto	parkuj przy zachodzie
+sempre davanti	zawsze na wierzchu
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	Rotor rusza, gdy Księżyc przesunie się co najmniej o ten kąt
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	Gdy Księżyc zajdzie (lub zejdzie poniżej minimalnej elewacji), antena idzie do pozycji parkowania
+INSEGUO LA LUNA	ŚLEDZĘ KSIĘŻYC
+Ora si insegue: {0}	Teraz śledzone: {0}
+Luna non inseguita	Księżyc nieśledzony
+scarto {0}°	odchyłka {0}°
+non sorge nelle prossime 24 ore	nie wschodzi w ciągu 24 godzin
+non tramonta nelle prossime 24 ore	nie zachodzi w ciągu 24 godzin
+fase {0} %	faza {0} %
+terreno (Copernicus)	teren (Copernicus)
+ore UTC	godziny UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	Rampa: łagodny start i zatrzymanie (zamiast automatycznej prędkości)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	Postój → start 1 → start 2 → jazda 100% → dojazd 2 → dojazd 1 → stop. Dla każdego odcinka: czas w sekundach i prędkość w procentach maksymalnej.
+Partenza 1	Start 1
+Partenza 2	Start 2
+Arrivo 2 (secondi prima dell'arrivo 1)	Dojazd 2 (sekundy przed dojazdem 1)
+Arrivo 1 (ultimi secondi)	Dojazd 1 (ostatnie sekundy)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	Sekundy dojazdu liczy się przy zmierzonej pełnej prędkości ({0}). Działa z Yaesu GS-232B (cztery prędkości X1…X4: 25, 50, 75, 100%) i z rotctld, gdy model Hamlib przyjmuje prędkość; w Prosistel rampa jest w parametrach sterownika (RAMP, PWM).
+ancora da misurare	jeszcze niezmierzona
+rampa: partenza al {0}%	rampa: start z {0}%
+rampa: velocità {0}%	rampa: prędkość {0}%
+Dopo un comando a mano, i programmi aspettano (s)	Po poleceniu ręcznym programy czekają (s)
+0 = mai: i programmi comandano sempre	0 = nigdy: programy zawsze sterują
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Po odczekaniu obróć sam na ostatnią stację wybraną w programach (bez kliknięcia)
+finita l'attesa dopo il comando a mano: vado su {0}	koniec czekania po poleceniu ręcznym: obracam na {0}

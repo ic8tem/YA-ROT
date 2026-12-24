@@ -782,3 +782,41 @@ Insegui la Luna	עקוב אחרי הירח
 Insegui {0}	עקוב אחרי {0}
 clic: smetti di inseguire	לחיצה: הפסק לעקוב
 
+☾ Finestra Luna	☾ חלון הירח
+Finestrina per l'inseguimento della Luna: cielo, traccia di oggi, orari, Doppler	חלון קטן למעקב אחרי הירח: שמיים, מסלול היום, שעות, דופלר
+la Luna è tramontata: parcheggio	הירח שקע: חניה
+Sorge	זריחה
+Culmina	שיא
+Tramonta	שקיעה
+Distanza	מרחק
+Doppler eco	דופלר ההד
+Perdita EME	הפסד EME
+passo	צעד
+ogni	כל
+park al tramonto	חניה בשקיעת הירח
+sempre davanti	תמיד למעלה
+Il rotore si muove quando la Luna si è spostata di almeno questo angolo	הרוטור זז כשהירח זז לפחות בזווית הזו
+Quando la Luna tramonta (o scende sotto l'elevazione minima) l'antenna va in parcheggio	כשהירח שוקע (או יורד מתחת לגובה המינימלי) האנטנה עוברת לחניה
+INSEGUO LA LUNA	עוקב אחרי הירח
+Ora si insegue: {0}	נעקב כעת: {0}
+Luna non inseguita	הירח לא נעקב
+scarto {0}°	סטייה {0}°
+non sorge nelle prossime 24 ore	לא זורח ב-24 השעות הבאות
+non tramonta nelle prossime 24 ore	לא שוקע ב-24 השעות הבאות
+fase {0} %	מופע {0} %
+terreno (Copernicus)	פני השטח (Copernicus)
+ore UTC	שעות UTC
+Rampa: partenza e arrivo dolci (al posto della velocità automatica)	שיפוע: התחלה ועצירה רכות (במקום מהירות אוטומטית)
+Fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto: durata in secondi e velocità in percentuale della massima.	עומד ← התחלה 1 ← התחלה 2 ← שיוט 100% ← הגעה 2 ← הגעה 1 ← עצירה. לכל קטע: משך בשניות ומהירות באחוזים מהמרבית.
+Partenza 1	התחלה 1
+Partenza 2	התחלה 2
+Arrivo 2 (secondi prima dell'arrivo 1)	הגעה 2 (שניות לפני הגעה 1)
+Arrivo 1 (ultimi secondi)	הגעה 1 (השניות האחרונות)
+I secondi dell'arrivo si contano sulla velocità piena misurata ({0}). Funziona con Yaesu GS-232B (quattro velocità X1…X4: 25, 50, 75, 100%) e con rotctld quando il modello di Hamlib accetta la velocità; per il Prosistel la rampa è nei parametri del controllore (RAMP, PWM).	שניות ההגעה נספרות לפי המהירות המלאה שנמדדה ({0}). עובד עם Yaesu GS-232B (ארבע מהירויות X1…X4: 25, 50, 75, 100%) ועם rotctld כשדגם Hamlib מקבל מהירות; ב-Prosistel השיפוע נמצא בפרמטרים של הבקר (RAMP, PWM).
+ancora da misurare	עדיין לא נמדדה
+rampa: partenza al {0}%	שיפוע: התחלה ב-{0}%
+rampa: velocità {0}%	שיפוע: מהירות {0}%
+Dopo un comando a mano, i programmi aspettano (s)	אחרי פקודה ידנית התוכנות ממתינות (ש')
+0 = mai: i programmi comandano sempre	0 = אף פעם: התוכנות תמיד שולטות
+Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	בסוף ההמתנה, לפנות לבד לתחנה האחרונה שנבחרה בתוכנות (בלי לחיצה)
+finita l'attesa dopo il comando a mano: vado su {0}	ההמתנה אחרי הפקודה הידנית נגמרה: פונה אל {0}
