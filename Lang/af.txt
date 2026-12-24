@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Na 'n handopdrag wag die progr
 0 = mai: i programmi comandano sempre	0 = nooit: die programme beheer altyd
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Na die wag, draai self na die laaste stasie wat in die programme gekies is (sonder klik)
 finita l'attesa dopo il comando a mano: vado su {0}	wag na handopdrag verby: gaan na {0}
+Apri YAEC	Maak YAEC oop
+YAEC su GitHub	YAEC op GitHub
+YAEC trovato in {0}	YAEC gevind in {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME-verlies, Tsky, degradasie en gemeenskaplike vensters: YAEC (Yet Another EME Calc) deur IC8TEM
+apro la pagina di YAEC su GitHub	maak die YAEC-bladsy op GitHub oop
+apro YAEC: {0}	maak YAEC oop: {0}
+YAEC non si apre: {0}	YAEC maak nie oop nie: {0}

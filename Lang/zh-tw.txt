@@ -819,3 +819,10 @@ Dopo un comando a mano, i programmi aspettano (s)	手動命令後程式等待（
 0 = mai: i programmi comandano sempre	0 = 從不：程式一律控制
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	等待結束後自動轉向程式中最後選擇的電台（不需點擊）
 finita l'attesa dopo il comando a mano: vado su {0}	手動命令後的等待結束：轉向 {0}
+Apri YAEC	開啟 YAEC
+YAEC su GitHub	GitHub 上的 YAEC
+YAEC trovato in {0}	在 {0} 找到 YAEC
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME 損耗、Tsky、衰減和共同視窗：IC8TEM 的 YAEC（Yet Another EME Calc）
+apro la pagina di YAEC su GitHub	正在開啟 GitHub 上的 YAEC 頁面
+apro YAEC: {0}	正在開啟 YAEC：{0}
+YAEC non si apre: {0}	YAEC 無法開啟：{0}

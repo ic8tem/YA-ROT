@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Eftir handvirka skipun bíða 
 0 = mai: i programmi comandano sempre	0 = aldrei: forritin stjórna alltaf
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Þegar biðinni lýkur, snúa sjálft að síðustu stöð sem valin var í forritunum (án smells)
 finita l'attesa dopo il comando a mano: vado su {0}	bið eftir handvirka skipun lokið: sný að {0}
+Apri YAEC	Opna YAEC
+YAEC su GitHub	YAEC á GitHub
+YAEC trovato in {0}	YAEC fannst í {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME-tap, Tsky, rýrnun og sameiginlegir gluggar: YAEC (Yet Another EME Calc) eftir IC8TEM
+apro la pagina di YAEC su GitHub	opna YAEC-síðuna á GitHub
+apro YAEC: {0}	opna YAEC: {0}
+YAEC non si apre: {0}	YAEC opnast ekki: {0}

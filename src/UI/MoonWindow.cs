@@ -75,7 +75,16 @@ namespace YaRot
                 _val[i] = U.Lbl("", 11.5, false, Pal.Fore); Grid.SetRow(_val[i], i); Grid.SetColumn(_val[i], 1);
                 grid.Children.Add(n); grid.Children.Add(_val[i]);
             }
-            var dataCard = Card(grid);
+            // 1.1 (IC8TEM 24/12/2026): «per la perdita EME o per maggiori specificità rimanda a YAEC su GitHub o se lo
+            // cerchi installato nel PC»
+            string yaec = FindYaec();
+            var yaecBtn = U.Pill(yaec != null ? "Apri YAEC" : "YAEC su GitHub", () => OpenYaec(yaec), false, null,
+                yaec != null ? L.F("YAEC trovato in {0}", yaec) : "https://github.com/ic8tem/YAEC");
+            var yaecRow = new DockPanel { Margin = new Thickness(0, 6, 0, 0) };
+            DockPanel.SetDock(yaecBtn, Dock.Right); yaecRow.Children.Add(yaecBtn);
+            var yaecLbl = U.Lbl("Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM", 11, false, Pal.Muted);
+            yaecLbl.TextWrapping = TextWrapping.Wrap; yaecLbl.VerticalAlignment = VerticalAlignment.Center; yaecRow.Children.Add(yaecLbl);
+            var dataCard = Card(new StackPanel { Children = { grid, yaecRow } });
 
             // comandi: passo, intervallo, parcheggio al tramonto, sempre davanti
             var steps = new List<string> { "1°", "2°", "3°", "5°" };
@@ -106,6 +115,45 @@ namespace YaRot
                 S.Save();
             };
             KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Escape) Close(); };
+        }
+
+        /// <summary>YAEC installato sul PC: Windows (Documenti\YAEC, Programmi, accanto a YA-ROT), Linux (/usr/bin/yaec), Mac (YAEC.app).</summary>
+        static string FindYaec()
+        {
+            var c = new List<string>();
+            string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+            if (OperatingSystem.IsWindows())
+            {
+                c.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "YAEC", "YAEC.exe"));
+                c.Add(Path.Combine(home, "Documents", "YAEC", "YAEC.exe"));
+                c.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "YAEC", "YAEC.exe"));
+                c.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), "YAEC", "YAEC.exe"));
+                c.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "YAEC", "YAEC.exe"));
+                try { c.Add(Path.Combine(Directory.GetParent(AppContext.BaseDirectory.TrimEnd('\\', '/'))!.FullName, "YAEC", "YAEC.exe")); } catch { }
+            }
+            else if (OperatingSystem.IsMacOS())
+            {
+                c.Add("/Applications/YAEC.app"); c.Add(Path.Combine(home, "Applications", "YAEC.app"));
+            }
+            else
+            {
+                c.Add("/usr/bin/yaec"); c.Add("/usr/local/bin/yaec"); c.Add(Path.Combine(home, ".local", "bin", "yaec")); c.Add("/opt/yaec/yaec");
+            }
+            return c.FirstOrDefault(x => File.Exists(x) || Directory.Exists(x) && x.EndsWith(".app"));
+        }
+
+        void OpenYaec(string path)
+        {
+            try
+            {
+                System.Diagnostics.ProcessStartInfo psi;
+                if (path == null) psi = new System.Diagnostics.ProcessStartInfo("https://github.com/ic8tem/YAEC") { UseShellExecute = true };
+                else if (path.EndsWith(".app")) { psi = new System.Diagnostics.ProcessStartInfo("open") { UseShellExecute = false }; psi.ArgumentList.Add("-a"); psi.ArgumentList.Add(path); }
+                else psi = new System.Diagnostics.ProcessStartInfo(path) { UseShellExecute = false, WorkingDirectory = Path.GetDirectoryName(path) ?? "" };
+                System.Diagnostics.Process.Start(psi);
+                M.Log(path == null ? L.T("apro la pagina di YAEC su GitHub") : L.F("apro YAEC: {0}", path), false);
+            }
+            catch (Exception ex) { M.Log(L.F("YAEC non si apre: {0}", ex.Message), true); }
         }
 
         static Border Card(Control c) => new Border { Background = Pal.B(Pal.Panel), BorderBrush = Pal.B(Pal.Border), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(10), Padding = new Thickness(10, 8), Child = c };

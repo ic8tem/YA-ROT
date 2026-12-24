@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Pärast käsitsi käsku ootava
 0 = mai: i programmi comandano sempre	0 = mitte kunagi: programmid juhivad alati
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Ootamise lõppedes pööra ise programmides viimati valitud jaama poole (ilma klõpsuta)
 finita l'attesa dopo il comando a mano: vado su {0}	ootamine pärast käsitsi käsku läbi: pööran {0} poole
+Apri YAEC	Ava YAEC
+YAEC su GitHub	YAEC GitHubis
+YAEC trovato in {0}	YAEC leitud: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME kadu, Tsky, halvenemine ja ühised aknad: YAEC (Yet Another EME Calc), IC8TEM
+apro la pagina di YAEC su GitHub	avan YAEC lehe GitHubis
+apro YAEC: {0}	avan YAEC: {0}
+YAEC non si apre: {0}	YAEC ei avane: {0}

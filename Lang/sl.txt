@@ -818,3 +818,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Po ročnem ukazu programi čak
 0 = mai: i programmi comandano sempre	0 = nikoli: programi vedno ukazujejo
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Po čakanju se sam obrni proti zadnji postaji, izbrani v programih (brez klika)
 finita l'attesa dopo il comando a mano: vado su {0}	čakanje po ročnem ukazu je končano: obračam na {0}
+Apri YAEC	Odpri YAEC
+YAEC su GitHub	YAEC na GitHubu
+YAEC trovato in {0}	YAEC najden v {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	Izguba EME, Tsky, degradacija in skupna okna: YAEC (Yet Another EME Calc) od IC8TEM
+apro la pagina di YAEC su GitHub	odpiram stran YAEC na GitHubu
+apro YAEC: {0}	odpiram YAEC: {0}
+YAEC non si apre: {0}	YAEC se ne odpre: {0}

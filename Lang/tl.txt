@@ -819,3 +819,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Pagkatapos ng manwal na utos, 
 0 = mai: i programmi comandano sempre	0 = hindi kailanman: laging ang mga programa ang nag-uutos
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Pagkatapos maghintay, kusang umikot sa huling istasyong pinili sa mga programa (walang click)
 finita l'attesa dopo il comando a mano: vado su {0}	tapos na ang paghihintay pagkatapos ng manwal na utos: pupunta sa {0}
+Apri YAEC	Buksan ang YAEC
+YAEC su GitHub	YAEC sa GitHub
+YAEC trovato in {0}	Nakita ang YAEC sa {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	Kawalan sa EME, Tsky, degradation at sabayang window: YAEC (Yet Another EME Calc) ni IC8TEM
+apro la pagina di YAEC su GitHub	binubuksan ang pahina ng YAEC sa GitHub
+apro YAEC: {0}	binubuksan ang YAEC: {0}
+YAEC non si apre: {0}	hindi bumubukas ang YAEC: {0}

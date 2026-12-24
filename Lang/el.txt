@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Μετά από χειροκί
 0 = mai: i programmi comandano sempre	0 = ποτέ: τα προγράμματα ελέγχουν πάντα
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Μετά την αναμονή, στρέψου μόνος στον τελευταίο σταθμό που επιλέχθηκε στα προγράμματα (χωρίς κλικ)
 finita l'attesa dopo il comando a mano: vado su {0}	τέλος αναμονής μετά τη χειροκίνητη εντολή: πάω στο {0}
+Apri YAEC	Άνοιγμα YAEC
+YAEC su GitHub	Το YAEC στο GitHub
+YAEC trovato in {0}	Το YAEC βρέθηκε στο {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	Απώλεια EME, Tsky, υποβάθμιση και κοινά παράθυρα: YAEC (Yet Another EME Calc) του IC8TEM
+apro la pagina di YAEC su GitHub	ανοίγω τη σελίδα του YAEC στο GitHub
+apro YAEC: {0}	ανοίγω το YAEC: {0}
+YAEC non si apre: {0}	το YAEC δεν ανοίγει: {0}

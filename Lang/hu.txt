@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Kézi parancs után a programo
 0 = mai: i programmi comandano sempre	0 = soha: a programok mindig vezérelnek
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	A várakozás után magától forduljon a programokban utoljára választott állomásra (kattintás nélkül)
 finita l'attesa dopo il comando a mano: vado su {0}	a kézi parancs utáni várakozás vége: fordulok erre: {0}
+Apri YAEC	YAEC megnyitása
+YAEC su GitHub	YAEC a GitHubon
+YAEC trovato in {0}	YAEC itt: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME csillapítás, Tsky, degradáció és közös ablakok: YAEC (Yet Another EME Calc), IC8TEM
+apro la pagina di YAEC su GitHub	megnyitom a YAEC oldalát a GitHubon
+apro YAEC: {0}	megnyitom a YAEC-et: {0}
+YAEC non si apre: {0}	a YAEC nem nyílik meg: {0}

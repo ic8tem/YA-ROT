@@ -819,3 +819,10 @@ Dopo un comando a mano, i programmi aspettano (s)	دستی حکم کے بعد پ
 0 = mai: i programmi comandano sempre	0 = کبھی نہیں: پروگرام ہمیشہ چلاتے ہیں
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	انتظار ختم ہونے پر خود پروگراموں میں آخری منتخب اسٹیشن کی طرف مڑیں (بغیر کلک)
 finita l'attesa dopo il comando a mano: vado su {0}	دستی حکم کے بعد انتظار ختم: {0} کی طرف جا رہا ہوں
+Apri YAEC	YAEC کھولیں
+YAEC su GitHub	GitHub پر YAEC
+YAEC trovato in {0}	YAEC ملا: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME نقصان، Tsky، تنزل اور مشترکہ اوقات: IC8TEM کا YAEC (Yet Another EME Calc)
+apro la pagina di YAEC su GitHub	GitHub پر YAEC کا صفحہ کھول رہا ہوں
+apro YAEC: {0}	YAEC کھول رہا ہوں: {0}
+YAEC non si apre: {0}	YAEC نہیں کھلتا: {0}

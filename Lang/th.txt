@@ -819,3 +819,10 @@ Dopo un comando a mano, i programmi aspettano (s)	หลังคำสั่ง
 0 = mai: i programmi comandano sempre	0 = ไม่เลย: โปรแกรมสั่งการเสมอ
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	เมื่อหมดเวลารอ หันไปยังสถานีล่าสุดที่เลือกในโปรแกรมเอง (ไม่ต้องคลิก)
 finita l'attesa dopo il comando a mano: vado su {0}	หมดเวลารอหลังคำสั่งด้วยมือ: ไปที่ {0}
+Apri YAEC	เปิด YAEC
+YAEC su GitHub	YAEC บน GitHub
+YAEC trovato in {0}	พบ YAEC ที่ {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	การสูญเสีย EME, Tsky, การเสื่อม และช่วงเวลาร่วม: YAEC (Yet Another EME Calc) ของ IC8TEM
+apro la pagina di YAEC su GitHub	กำลังเปิดหน้า YAEC บน GitHub
+apro YAEC: {0}	กำลังเปิด YAEC: {0}
+YAEC non si apre: {0}	เปิด YAEC ไม่ได้: {0}

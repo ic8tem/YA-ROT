@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	手動操作の後、プログ
 0 = mai: i programmi comandano sempre	0 = 待たない：プログラムが常に操作
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	待ち時間が終わったら、プログラムで最後に選んだ局へ自動で向ける（クリック不要）
 finita l'attesa dopo il comando a mano: vado su {0}	手動操作後の待ち時間終了：{0} へ向けます
+Apri YAEC	YAEC を開く
+YAEC su GitHub	GitHub の YAEC
+YAEC trovato in {0}	YAEC を {0} で見つけました
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME 損失、Tsky、劣化、共通の時間帯：IC8TEM の YAEC（Yet Another EME Calc）
+apro la pagina di YAEC su GitHub	GitHub の YAEC のページを開きます
+apro YAEC: {0}	YAEC を開きます：{0}
+YAEC non si apre: {0}	YAEC が開けません：{0}

@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	수동 명령 후 프로그램
 0 = mai: i programmi comandano sempre	0 = 대기 안 함: 프로그램이 항상 제어
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	대기가 끝나면 프로그램에서 마지막으로 고른 국으로 스스로 돌리기 (클릭 없이)
 finita l'attesa dopo il comando a mano: vado su {0}	수동 명령 후 대기 끝: {0}(으)로 갑니다
+Apri YAEC	YAEC 열기
+YAEC su GitHub	GitHub의 YAEC
+YAEC trovato in {0}	YAEC 발견: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME 손실, Tsky, 열화, 공통 시간대: IC8TEM의 YAEC (Yet Another EME Calc)
+apro la pagina di YAEC su GitHub	GitHub의 YAEC 페이지를 엽니다
+apro YAEC: {0}	YAEC를 엽니다: {0}
+YAEC non si apre: {0}	YAEC가 열리지 않음: {0}

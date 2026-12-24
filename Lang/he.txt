@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	אחרי פקודה ידנית
 0 = mai: i programmi comandano sempre	0 = אף פעם: התוכנות תמיד שולטות
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	בסוף ההמתנה, לפנות לבד לתחנה האחרונה שנבחרה בתוכנות (בלי לחיצה)
 finita l'attesa dopo il comando a mano: vado su {0}	ההמתנה אחרי הפקודה הידנית נגמרה: פונה אל {0}
+Apri YAEC	פתח את YAEC
+YAEC su GitHub	YAEC ב-GitHub
+YAEC trovato in {0}	YAEC נמצא ב-{0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	הפסד EME, Tsky, השפלה וחלונות משותפים: YAEC (Yet Another EME Calc) של IC8TEM
+apro la pagina di YAEC su GitHub	פותח את דף YAEC ב-GitHub
+apro YAEC: {0}	פותח את YAEC: {0}
+YAEC non si apre: {0}	YAEC לא נפתח: {0}

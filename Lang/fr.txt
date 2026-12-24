@@ -821,3 +821,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Après une commande manuelle, 
 0 = mai: i programmi comandano sempre	0 = jamais : les programmes commandent toujours
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	À la fin de l'attente, tourner seul vers la dernière station choisie dans les programmes (sans clic)
 finita l'attesa dopo il comando a mano: vado su {0}	attente après la commande manuelle terminée : je vais sur {0}
+Apri YAEC	Ouvrir YAEC
+YAEC su GitHub	YAEC sur GitHub
+YAEC trovato in {0}	YAEC trouvé dans {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	Perte EME, Tsky, dégradation et fenêtres communes : YAEC (Yet Another EME Calc) d'IC8TEM
+apro la pagina di YAEC su GitHub	j'ouvre la page de YAEC sur GitHub
+apro YAEC: {0}	j'ouvre YAEC : {0}
+YAEC non si apre: {0}	YAEC ne s'ouvre pas : {0}

@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Setelah perintah manual, progr
 0 = mai: i programmi comandano sempre	0 = tidak pernah: program selalu memerintah
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Setelah menunggu, berputar sendiri ke stasiun terakhir yang dipilih di program (tanpa klik)
 finita l'attesa dopo il comando a mano: vado su {0}	penantian setelah perintah manual selesai: menuju {0}
+Apri YAEC	Buka YAEC
+YAEC su GitHub	YAEC di GitHub
+YAEC trovato in {0}	YAEC ditemukan di {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	Rugi EME, Tsky, degradasi, dan jendela bersama: YAEC (Yet Another EME Calc) dari IC8TEM
+apro la pagina di YAEC su GitHub	membuka halaman YAEC di GitHub
+apro YAEC: {0}	membuka YAEC: {0}
+YAEC non si apre: {0}	YAEC tidak terbuka: {0}

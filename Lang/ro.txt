@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	După o comandă manuală, pro
 0 = mai: i programmi comandano sempre	0 = niciodată: programele comandă mereu
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	La sfârșitul așteptării, rotește singur spre ultima stație aleasă în programe (fără clic)
 finita l'attesa dopo il comando a mano: vado su {0}	s-a terminat așteptarea după comanda manuală: merg pe {0}
+Apri YAEC	Deschide YAEC
+YAEC su GitHub	YAEC pe GitHub
+YAEC trovato in {0}	YAEC găsit în {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	Pierdere EME, Tsky, degradare și ferestre comune: YAEC (Yet Another EME Calc) de IC8TEM
+apro la pagina di YAEC su GitHub	deschid pagina YAEC pe GitHub
+apro YAEC: {0}	deschid YAEC: {0}
+YAEC non si apre: {0}	YAEC nu se deschide: {0}

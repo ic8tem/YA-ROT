@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Etter en manuell kommando vent
 0 = mai: i programmi comandano sempre	0 = aldri: programmene styrer alltid
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Når ventetiden er over, drei selv mot den sist valgte stasjonen i programmene (uten klikk)
 finita l'attesa dopo il comando a mano: vado su {0}	ventetid etter manuell kommando over: dreier mot {0}
+Apri YAEC	Åpne YAEC
+YAEC su GitHub	YAEC på GitHub
+YAEC trovato in {0}	YAEC funnet i {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME-tap, Tsky, degradering og felles vinduer: YAEC (Yet Another EME Calc) av IC8TEM
+apro la pagina di YAEC su GitHub	åpner YAEC-siden på GitHub
+apro YAEC: {0}	åpner YAEC: {0}
+YAEC non si apre: {0}	YAEC åpnes ikke: {0}

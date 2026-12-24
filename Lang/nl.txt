@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Na een handmatige opdracht wac
 0 = mai: i programmi comandano sempre	0 = nooit: de programma's sturen altijd
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Na het wachten vanzelf draaien naar het laatst gekozen station in de programma's (zonder klik)
 finita l'attesa dopo il comando a mano: vado su {0}	wachten na handmatige opdracht voorbij: ik ga naar {0}
+Apri YAEC	YAEC openen
+YAEC su GitHub	YAEC op GitHub
+YAEC trovato in {0}	YAEC gevonden in {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME-verlies, Tsky, degradatie en gemeenschappelijke vensters: YAEC (Yet Another EME Calc) van IC8TEM
+apro la pagina di YAEC su GitHub	ik open de YAEC-pagina op GitHub
+apro YAEC: {0}	ik open YAEC: {0}
+YAEC non si apre: {0}	YAEC opent niet: {0}

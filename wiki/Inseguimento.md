@@ -35,5 +35,5 @@ Si apre con **☾ Finestra Luna** nel riquadro Inseguimento, dal menu dell'icona
 - la fascia **«☾ INSEGUO LA LUNA»** con **Ferma** (a inseguimento spento: **Insegui la Luna**);
 - azimut ed elevazione della Luna in grande, la direzione dell'antenna e lo **scarto** (verde se l'antenna è dentro metà del lobo);
 - il **cielo visto dal QTH**: cerchi di 30° e 60°, traccia di oggi da quando sorge a quando tramonta (passato grigio, futuro tratteggiato blu) con le ore UTC pari, la Luna, la direzione dell'antenna e in marrone l'**orizzonte dal terreno** (Copernicus, se il modulo è acceso);
-- **sorge, culmina, tramonta** (UTC), **distanza** stazione-Luna e **fase**, **Doppler dell'eco** a 144 e 432 MHz, **perdita EME** sulla frequenza della radio;
+- **sorge, culmina, tramonta** (UTC), **distanza** stazione-Luna e **fase**, **Doppler dell'eco** a 144 e 432 MHz, **perdita EME** sulla frequenza della radio; per tutti i dettagli EME (Tsky, degrado, finestre in comune) il pulsante **Apri YAEC** apre YAEC se è installato sul PC (Documenti\YAEC, Programmi, accanto a YA-ROT; su Linux /usr/bin/yaec; su Mac YAEC.app), altrimenti **YAEC su GitHub** apre la sua pagina;
 - **passo** (di quanto si deve spostare la Luna prima che il rotore si muova), **ogni** (intervallo dei comandi), **park al tramonto**, **sempre davanti**.

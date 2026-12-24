@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Po rankinės komandos programo
 0 = mai: i programmi comandano sempre	0 = niekada: programos visada valdo
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Pasibaigus laukimui, pačiam pasisukti į paskutinę programose pasirinktą stotį (be spustelėjimo)
 finita l'attesa dopo il comando a mano: vado su {0}	laukimas po rankinės komandos baigėsi: suku į {0}
+Apri YAEC	Atidaryti YAEC
+YAEC su GitHub	YAEC GitHub
+YAEC trovato in {0}	YAEC rastas: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME nuostoliai, Tsky, degradacija ir bendri langai: YAEC (Yet Another EME Calc), IC8TEM
+apro la pagina di YAEC su GitHub	atidarau YAEC puslapį GitHub
+apro YAEC: {0}	atidarau YAEC: {0}
+YAEC non si apre: {0}	YAEC neatsidaro: {0}

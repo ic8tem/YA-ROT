@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	হাতে নির্দ�
 0 = mai: i programmi comandano sempre	0 = কখনো না: প্রোগ্রাম সবসময় নিয়ন্ত্রণ করে
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	অপেক্ষা শেষে প্রোগ্রামে শেষ বাছাই করা স্টেশনের দিকে নিজেই ঘুরুন (ক্লিক ছাড়া)
 finita l'attesa dopo il comando a mano: vado su {0}	হাতে নির্দেশের পর অপেক্ষা শেষ: {0}-এর দিকে যাচ্ছি
+Apri YAEC	YAEC খুলুন
+YAEC su GitHub	GitHub-এ YAEC
+YAEC trovato in {0}	YAEC পাওয়া গেছে: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME ক্ষতি, Tsky, অবনতি ও সাধারণ সময়: IC8TEM-এর YAEC (Yet Another EME Calc)
+apro la pagina di YAEC su GitHub	GitHub-এ YAEC পাতা খুলছি
+apro YAEC: {0}	YAEC খুলছি: {0}
+YAEC non si apre: {0}	YAEC খুলছে না: {0}

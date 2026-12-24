@@ -803,3 +803,10 @@ Dopo un comando a mano, i programmi aspettano (s)
 0 = mai: i programmi comandano sempre
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)
 finita l'attesa dopo il comando a mano: vado su {0}
+Apri YAEC
+YAEC su GitHub
+YAEC trovato in {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM
+apro la pagina di YAEC su GitHub
+apro YAEC: {0}
+YAEC non si apre: {0}

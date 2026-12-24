@@ -819,3 +819,10 @@ Dopo un comando a mano, i programmi aspettano (s)	Elle verilen komuttan sonra pr
 0 = mai: i programmi comandano sempre	0 = asla: programlar her zaman yönetir
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	Bekleme bitince programlarda son seçilen istasyona kendiliğinden dön (tıklamadan)
 finita l'attesa dopo il comando a mano: vado su {0}	elle komuttan sonraki bekleme bitti: {0} yönüne gidiyorum
+Apri YAEC	YAEC'i aç
+YAEC su GitHub	GitHub'da YAEC
+YAEC trovato in {0}	YAEC bulundu: {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	EME kaybı, Tsky, bozulma ve ortak pencereler: IC8TEM'in YAEC'i (Yet Another EME Calc)
+apro la pagina di YAEC su GitHub	GitHub'daki YAEC sayfasını açıyorum
+apro YAEC: {0}	YAEC açılıyor: {0}
+YAEC non si apre: {0}	YAEC açılmıyor: {0}

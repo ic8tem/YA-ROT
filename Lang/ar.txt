@@ -820,3 +820,10 @@ Dopo un comando a mano, i programmi aspettano (s)	بعد أمر يدوي تنت�
 0 = mai: i programmi comandano sempre	0 = أبدًا: البرامج تتحكم دائمًا
 Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi (senza clic)	عند انتهاء الانتظار، التوجه تلقائيًا إلى آخر محطة اختيرت في البرامج (دون نقر)
 finita l'attesa dopo il comando a mano: vado su {0}	انتهى الانتظار بعد الأمر اليدوي: أتوجه إلى {0}
+Apri YAEC	افتح YAEC
+YAEC su GitHub	YAEC على GitHub
+YAEC trovato in {0}	عُثر على YAEC في {0}
+Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di IC8TEM	فقد EME وTsky والتدهور والنوافذ المشتركة: YAEC (Yet Another EME Calc) من IC8TEM
+apro la pagina di YAEC su GitHub	أفتح صفحة YAEC على GitHub
+apro YAEC: {0}	أفتح YAEC: {0}
+YAEC non si apre: {0}	لا يُفتح YAEC: {0}
