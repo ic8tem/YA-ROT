@@ -294,7 +294,7 @@ namespace YaRot
             // 1.0.8 (IW5DHN): passi di un grado per lobi stretti e parabole
             var minus1 = U.Pill("−1", () => M.Nudge(-1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+←");
             var plus1 = U.Pill("+1", () => M.Nudge(1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+→");
-            foreach (var b in new[] { minus, minus1, plus1, plus }) b.Padding = new Thickness(7, 3);
+            foreach (var pb in new[] { minus, minus1, plus1, plus }) pb.Padding = new Thickness(7, 3);
             // 1.0.8 (IZ7NLJ): inseguimento ben visibile: targa blu (clic = ferma); spento, «☾ Luna» lo avvia
             bTrack = U.Pill("☾", () => { M.QuickTrack(); OnRefresh(); }, false, null, "Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare");
             bTrack.HorizontalAlignment = HorizontalAlignment.Stretch;
