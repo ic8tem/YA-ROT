@@ -17,3 +17,13 @@ Nel riquadro **Inseguimento** scegli cosa seguire, poi spunta **«Insegui con il
 Se il rotore ha solo l'azimut, YA-ROT insegue lo stesso: segue l'azimut e ignora l'elevazione. Vale anche per gli aerei di AirScout.
 
 Quando l'oggetto è sotto l'orizzonte, il rotore aspetta.
+
+## Si vede quando YA-ROT insegue (dalla 1.0.9)
+
+Quando l'inseguimento è acceso:
+
+- sulla **mappa** c'è una linea blu dal centro verso l'oggetto, con la targa **«☾ INSEGUO LUNA · az … · el …»** (☀ per il Sole, ▲ per un satellite, ✦ per una radiosorgente);
+- nella **finestra principale**, nel riquadro Antenna, una fascia blu con la stessa scritta e il pulsante **Ferma**;
+- nelle **strisce** e nella **rosa grande** il quadrante ha la linea blu con il simbolo sul bordo, e il pulsante blu dell'inseguimento mostra azimut ed elevazione.
+
+Nelle strisce, a inseguimento spento, lo stesso pulsante si chiama **«☾ Insegui la Luna»**: un clic sceglie la Luna (se non c'è già un altro oggetto scelto) e accende l'inseguimento, un altro clic lo ferma. Quando la Luna è sotto l'orizzonte la scritta lo dice e la linea non c'è.

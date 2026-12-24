@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	اس کے ساتھ شروع ہو
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT کھلا ہونے پر دوبارہ کھولنے سے نقل نہیں بنتی: کھلی ونڈو سامنے آ جاتی ہے۔
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	دیگر نسخوں کے خودکار آغاز کے {0} اندراجات ہٹا دیے: اب صرف پہلا شروع ہوتا ہے، جو دیگر ترتیب شدہ نسخے شروع کرتا ہے
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	سسٹم کے ساتھ صرف پہلا نسخہ شروع ہوتا ہے، پھر وہ دیگر ترتیب شدہ نسخے شروع کرتا ہے: یہ پہلے کی ترتیبات میں منتخب ہوتا ہے
+Un grado (per lobi stretti e parabole) · Maiusc+←	ایک درجہ (تنگ لوب اور ڈش کے لیے) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	ایک درجہ (تنگ لوب اور ڈش کے لیے) · Shift+→
+Ferma	روکیں
+Smetti di inseguire (il rotore resta dov'è)	تعاقب بند کریں (روٹیٹر وہیں رہتا ہے)
+INSEGUO {0}	تعاقب: {0}
+sotto l'orizzonte	افق سے نیچے
+inseguimento fermato	تعاقب بند
+inseguo {0}	تعاقب: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	چاند (یا منتخب شے) کا تعاقب · روکنے کے لیے دوبارہ کلک کریں
+Inseguimento acceso	تعاقب جاری
+Insegui la Luna	چاند کا تعاقب
+Insegui {0}	{0} کا تعاقب
+clic: smetti di inseguire	کلک: تعاقب بند کریں

@@ -17,6 +17,7 @@ namespace YaRot
         public bool Overlap;
         public Horizon Hz;                         // 1.0.1: orizzonte dal terreno (fascia colorata sul bordo)
         public double? StopAz; public double OverlapSpan;   // 1.0.1: fine corsa e zona di overlap (gradi geografici)
+        public double? TrackAz; public string TrackIcon = "☾";   // 1.0.8: oggetto inseguito (linea blu e simbolo sul bordo)
         public event Action<double> Clicked;
         public event Action Zoomed;
 
@@ -128,6 +129,16 @@ namespace YaRot
                 for (double a = 0; a < OverlapSpan; a += 2)
                     ctx.DrawLine(Pal.P(Pal.A(200, Pal.Orange), band * 0.8), Polar(StopAz.Value + a, _R - band * 1.6), Polar(StopAz.Value + Math.Min(OverlapSpan, a + 2), _R - band * 1.6));
                 ctx.DrawLine(Pal.P(Pal.Red, 2.5), Polar(StopAz.Value, _R - band * 3), Polar(StopAz.Value, _R));
+            }
+            if (TrackAz.HasValue)
+            {
+                var tc = MainWindow.TrackColor;
+                ctx.DrawLine(Pal.P(Pal.A(220, tc), Math.Max(2, _R / 30)), Polar(TrackAz.Value, _R * 0.15), Polar(TrackAz.Value, _R));
+                double rr = Math.Max(6, _R / 9);
+                var pc = Polar(TrackAz.Value, _R - rr);
+                ctx.DrawEllipse(Pal.B(tc), Pal.P(Pal.Rgb(255, 255, 255), 1.2), pc, rr, rr);
+                var ft = Txt(TrackIcon, rr * 1.3, Pal.Rgb(255, 255, 255), true);
+                ctx.DrawText(ft, new Point(pc.X - ft.Width / 2, pc.Y - ft.Height / 2));
             }
             var pen = Pal.P(Pal.Muted, 1);
             for (int a = 0; a < 360; a += 30) ctx.DrawLine(pen, Polar(a, _R), Polar(a, _R - (a % 90 == 0 ? 7 : 4)));

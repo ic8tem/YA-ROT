@@ -769,3 +769,17 @@ Istanze configurate che partono con questa: {0}	Eingerichtete Instanzen, die mit
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Wird YA-ROT geöffnet, während es schon läuft, entsteht keine Kopie: das offene Fenster kommt nach vorne.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	{0} Autostart-Einträge der anderen Instanzen entfernt: jetzt startet nur die erste, die die anderen eingerichteten startet
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Mit dem System startet nur die erste Instanz, die dann die anderen eingerichteten startet: einstellen in den Einstellungen der ersten
+Un grado (per lobi stretti e parabole) · Maiusc+←	Ein Grad (für schmale Keulen und Spiegel) · Umschalt+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Ein Grad (für schmale Keulen und Spiegel) · Umschalt+→
+Ferma	Stopp
+Smetti di inseguire (il rotore resta dov'è)	Nachführung beenden (der Rotor bleibt, wo er ist)
+INSEGUO {0}	FÜHRE NACH: {0}
+sotto l'orizzonte	unter dem Horizont
+inseguimento fermato	Nachführung beendet
+inseguo {0}	führe nach: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Den Mond (oder das gewählte Objekt) verfolgen · nochmals klicken zum Beenden
+Inseguimento acceso	Nachführung an
+Insegui la Luna	Mond verfolgen
+Insegui {0}	{0} verfolgen
+clic: smetti di inseguire	Klick: Nachführung beenden
+

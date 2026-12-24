@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Ρυθμισμένες εκδό�
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Αν ανοίξεις το YA-ROT ενώ είναι ήδη ανοιχτό, δεν δημιουργείται αντίγραφο: το ανοιχτό παράθυρο έρχεται μπροστά.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	αφαιρέθηκαν {0} καταχωρίσεις αυτόματης εκκίνησης των άλλων εκδόσεων: τώρα ξεκινά μόνο η πρώτη, που ξεκινά τις άλλες ρυθμισμένες
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Με το σύστημα ξεκινά μόνο η πρώτη έκδοση, που μετά ξεκινά τις άλλες ρυθμισμένες: επιλέγεται στις ρυθμίσεις της πρώτης
+Un grado (per lobi stretti e parabole) · Maiusc+←	Μία μοίρα (για στενούς λοβούς και πιάτα) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Μία μοίρα (για στενούς λοβούς και πιάτα) · Shift+→
+Ferma	Στοπ
+Smetti di inseguire (il rotore resta dov'è)	Σταμάτα την παρακολούθηση (ο ρότορας μένει όπου είναι)
+INSEGUO {0}	ΠΑΡΑΚΟΛΟΥΘΩ: {0}
+sotto l'orizzonte	κάτω από τον ορίζοντα
+inseguimento fermato	η παρακολούθηση σταμάτησε
+inseguo {0}	παρακολουθώ: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Παρακολούθηση της Σελήνης (ή του επιλεγμένου αντικειμένου) · ξανά κλικ για στοπ
+Inseguimento acceso	Παρακολούθηση ενεργή
+Insegui la Luna	Παρακολούθηση Σελήνης
+Insegui {0}	Παρακολούθηση: {0}
+clic: smetti di inseguire	κλικ: σταμάτα την παρακολούθηση
+

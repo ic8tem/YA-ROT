@@ -410,9 +410,15 @@ namespace YaRot
             var goRow = U.Row(U.Lbl("Az", 12.5), txtAz, elRow, U.Pill("Vai", GoTyped, true));
             var stopRow = U.Row(
                 U.Pill("STOP", () => { StopRoute(); Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
-                U.Pill("−10", () => Nudge(-10)), U.Pill("+10", () => Nudge(10)),
+                U.Pill("−10", () => Nudge(-10)), U.Pill("−1", () => Nudge(-1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+←"),
+                U.Pill("+1", () => Nudge(1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+→"), U.Pill("+10", () => Nudge(10)),
                 U.Pill("Park", () => GoHeading(S.Rotor.ParkAz, null, "park")));
-            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, goRow, stopRow));
+            // 1.0.8 (IZ7NLJ): inseguimento ben visibile
+            lblTrackBanner = new TextBlock { FontSize = 13, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center };
+            var stopTrack = U.Pill("Ferma", () => SetTrackOn(false), false, null, "Smetti di inseguire (il rotore resta dov'è)");
+            trackBanner = new Border { Background = Pal.B(TrackColor), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 4), IsVisible = false,
+                Child = new DockPanel { Children = { DockRightCtl(stopTrack), lblTrackBanner } } };
+            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, trackBanner, goRow, stopRow));
 
             // antenne sul rotore e lobo
             cbAnt = new ComboBox { ItemsSource = S.Antennas.Select(x => x.Name).ToList(), SelectedIndex = S.ActiveAntenna, Width = 150, FontSize = 12.5 };
@@ -465,7 +471,7 @@ namespace YaRot
             cbObject = new ComboBox { Width = 230, FontSize = 12.5, IsVisible = false, MaxDropDownHeight = 420 };
             cbMode.SelectionChanged += (_, _) => { TrackMode = cbMode.SelectedItem as string ?? "Nessuno"; FillObjects(); _lastTrackCalc = DateTime.MinValue; Refreshed?.Invoke(); };
             cbObject.SelectionChanged += (_, _) => { _pass = null; _lastPassCalc = DateTime.MinValue; RememberObject(); };
-            chkTrack = U.Check("Insegui con il rotore", TrackOn, v => { TrackOn = v; if (!v) _lastTrackCmd = DateTime.MinValue; Refreshed?.Invoke(); });
+            chkTrack = U.Check("Insegui con il rotore", TrackOn, v => { if (v != TrackOn) SetTrackOn(v); });
             lblTrack = U.Lbl("", 12, false, Pal.Fore);
             side.Children.Add(U.Card("Inseguimento",
                 U.Row(cbMode, S.ModSatellites ? U.Pill("TLE", () => _ = Sats.LoadAsync(Http, S.TleUrl, S.TleMaxAgeH, true), false, null, "Riscarica gli elementi kepleriani (CelesTrak) e le frequenze (SatNOGS)") : null),
@@ -1665,7 +1671,9 @@ namespace YaRot
 
         public void Nudge(double d)
         {
-            var cur = Rot.CommandedRotorAz.HasValue && !Rot.CanRead ? Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset) : Rot.GeoAz ?? 0;
+            // 1.0.8: mentre il rotore va ancora verso il comando precedente si somma a quello (+1 +1 +1 = +3), non alla posizione di passaggio
+            bool going = Rot.CommandedRotorAz.HasValue && (!Rot.CanRead || RotorMoving);
+            var cur = going ? Geo.Norm360(Rot.CommandedRotorAz.Value + S.Rotor.AzOffset) : Rot.GeoAz ?? 0;
             GoHeading(cur + d, null, (d > 0 ? "+" : "") + d + "°");
         }
 
@@ -1726,6 +1734,26 @@ namespace YaRot
         // ============================================================ inseguimento
 
         public string TrackMode = "Nessuno";
+        public static readonly Color TrackColor = Pal.Rgb(30, 136, 229);   // 1.0.8: colore dell'inseguimento (mappa, quadranti, strisce)
+        Border trackBanner; TextBlock lblTrackBanner;
+        /// <summary>Direzione dell'oggetto inseguito (null = non si insegue o è sotto l'orizzonte).</summary>
+        public double? TrackAzNow { get; private set; }
+        /// <summary>Scritta dell'inseguimento per strisce e mappa ("" = non si insegue).</summary>
+        public string TrackBadge { get; private set; } = "";
+        /// <summary>Scritta corta per la striscia orizzontale («☾ 123° · 34°»).</summary>
+        public string TrackShort { get; private set; } = "";
+        static Control DockRightCtl(Control c) { DockPanel.SetDock(c, Avalonia.Controls.Dock.Right); c.Margin = new Thickness(6, 0, 0, 0); return c; }
+        public string TrackIconNow => TrackIcon(TrackMode);
+        static string TrackIcon(string mode) => mode switch { "Luna" => "☾", "Sole" => "☀", "Satellite" => "▲", "Radiosorgente" => "✦", _ => "◎" };
+
+        void SetTrackBadge(string badge, double? az)
+        {
+            bool changed = badge != TrackBadge || az != TrackAzNow;
+            TrackBadge = badge; TrackAzNow = az;
+            Map.TrackAz = az; Map.TrackLabel = badge;
+            if (trackBanner != null) { trackBanner.IsVisible = badge != ""; lblTrackBanner.Text = badge; }
+            if (changed) { Map.Refresh(); Refreshed?.Invoke(); }
+        }
         public bool TrackOn;
         public string TrackText => lblTrack?.Text ?? "";
         public string RemoteText => lblRemote?.Text ?? "";
@@ -1744,7 +1772,22 @@ namespace YaRot
         public System.Collections.IEnumerable TrackObjects => cbObject?.IsVisible == true ? cbObject.ItemsSource : null;
         public object TrackObject { get => cbObject?.SelectedItem; set { if (cbObject != null) cbObject.SelectedItem = value; } }
         public void SetTrackMode(string m) { if (cbMode != null) cbMode.SelectedItem = m; else TrackMode = m; }
-        public void SetTrackOn(bool on) { TrackOn = on; if (chkTrack != null) chkTrack.IsChecked = on; }
+        public void SetTrackOn(bool on)
+        {
+            TrackOn = on; if (chkTrack != null) chkTrack.IsChecked = on;
+            if (!on) { _lastTrackCmd = DateTime.MinValue; SetTrackBadge("", null); }
+            else if (lblTrack != null && Locator.TryParse(S.Locator, out var me)) TrackTick(DateTime.UtcNow, me);
+            Refreshed?.Invoke();
+        }
+
+        /// <summary>1.0.8: avvio rapido dalla striscia: Luna se non c'è un oggetto scelto, poi inseguimento acceso.</summary>
+        public void QuickTrack()
+        {
+            if (TrackOn) { SetTrackOn(false); Log(L.T("inseguimento fermato"), true); return; }
+            if (TrackMode == "Nessuno" && TrackModes.Contains("Luna")) SetTrackMode("Luna");
+            if (TrackMode == "Nessuno") return;
+            SetTrackOn(true); Log(L.F("inseguo {0}", L.T(TrackMode)), true);
+        }
 
         void FillObjects()
         {
@@ -1799,6 +1842,16 @@ namespace YaRot
         {
             var (pos, name) = TrackTarget(now, me);
             Map.SatSky = null; Map.SourceSky = null; Map.SatSub = null; Map.SatName = "";
+            // 1.0.8 (IZ7NLJ): «deve essere più visibile sullo schermo e nei fascioni il tracking della luna»
+            if (!TrackOn || !pos.Valid) SetTrackBadge("", null);
+            else
+            {
+                var (_, _, minElB, _) = Rot.Range;
+                bool below = pos.El < Math.Max(-1, minElB - 1);
+                TrackShort = $"{TrackIcon(ModeName)} {pos.Az:0}° · {pos.El:0}°" + (below ? " ↓" : "");
+                SetTrackBadge($"{TrackIcon(ModeName)} {L.F("INSEGUO {0}", L.T(name).ToUpper())} · az {pos.Az:0}° · el {pos.El:0}°" + (below ? " · " + L.T("sotto l'orizzonte") : ""),
+                    below ? null : pos.Az);
+            }
             if (!pos.Valid) { lblTrack.Text = ModeName == "Satellite" && Sats.All.Count == 0 ? L.T("nessun TLE: premi TLE") + (Sats.Status != "" ? " · " + Sats.Status : "") : ""; if (ModeName != "Satellite") Map.SatTrack = null; return; }
             var sb = new System.Text.StringBuilder();
             sb.Append($"{name}: az {pos.Az:0.0}° · el {pos.El:0.0}°");

@@ -49,3 +49,7 @@ YA-ROT mette un'icona con l'azimut nell'area di notifica di Windows, nell'area d
 ## Finestra a lato insieme alla mappa
 
 Con la vista «Finestra con la mappa» si può tenere aperta anche la striscia (verticale o orizzontale) ancorata a un lato dello schermo: Impostazioni › Viste e moduli › «Con la mappa, anche la finestra a lato». Con «La finestra a lato si sposta liberamente» la striscia mantiene la sua misura ma si trascina dove vuoi, senza agganciarsi ai bordi.
+
+## Passi di un grado e inseguimento (dalla 1.0.9)
+
+Accanto a −10 e +10 ci sono **−1** e **+1**, per antenne a lobo stretto e parabole: premuti di seguito si sommano anche mentre il rotore gira. Il pulsante **«☾ Insegui la Luna»** accende e spegne l'inseguimento con un clic; acceso diventa blu con azimut ed elevazione, e sul quadrante compare la linea blu verso l'oggetto.

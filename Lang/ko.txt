@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	이 인스턴스와 함께 시�
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT가 이미 열려 있을 때 다시 열면 복사본이 생기지 않고 열린 창이 앞으로 옵니다.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	다른 인스턴스의 자동 시작 항목 {0}개를 삭제했습니다: 이제 첫 인스턴스만 시작하고, 그것이 설정된 다른 인스턴스를 시작합니다
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	시스템과 함께 첫 인스턴스만 시작하고, 그것이 설정된 다른 인스턴스를 시작합니다: 첫 인스턴스의 설정에서 고릅니다
+Un grado (per lobi stretti e parabole) · Maiusc+←	1도 (좁은 빔과 접시 안테나용) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	1도 (좁은 빔과 접시 안테나용) · Shift+→
+Ferma	정지
+Smetti di inseguire (il rotore resta dov'è)	추적 중지 (로테이터는 그 자리에)
+INSEGUO {0}	추적 중: {0}
+sotto l'orizzonte	지평선 아래
+inseguimento fermato	추적을 멈췄습니다
+inseguo {0}	추적: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	달(또는 선택한 대상) 추적 · 다시 클릭하면 정지
+Inseguimento acceso	추적 켜짐
+Insegui la Luna	달 추적
+Insegui {0}	{0} 추적
+clic: smetti di inseguire	클릭: 추적 중지
+

@@ -39,6 +39,7 @@ namespace YaRot
         public event Action<double> LongPathClicked;
         public double? MarkerAz;
         public double? MsAz;   // 0.7.6: direzione del punto caldo meteor scatter (tratteggio arancio)
+        public double? TrackAz; public string TrackLabel = "";   // 1.0.8: oggetto inseguito (Luna, Sole, satellite…), linea blu e targa sul bordo
         Rect _lpBox;
         /// <summary>Come un clic sul riquadro «LP» (per la prova della CI).</summary>
         public void ClickLongPath() { if (MarkerAz.HasValue) LongPathClicked?.Invoke(Geo.Norm360(MarkerAz.Value + 180)); }
@@ -513,6 +514,21 @@ namespace YaRot
             {
                 ctx.DrawLine(Pal.P(Pal.Orange, 1.6, Pal.Dash), new Point(_cx, _cy), PolarPx(MsAz.Value, _R * 0.9));
                 ctx.DrawText(Txt("MS HOT", 10, Pal.Orange, true), PolarPx(MsAz.Value, _R * 0.62));
+            }
+            if (TrackAz.HasValue)
+            {
+                var tc = MainWindow.TrackColor;
+                ctx.DrawLine(Pal.P(Pal.A(230, tc), 3), new Point(_cx, _cy), PolarPx(TrackAz.Value, _R));
+                ctx.DrawEllipse(Pal.B(tc), Pal.P(Pal.Rgb(255, 255, 255), 1.5), PolarPx(TrackAz.Value, _R), 7, 7);
+                if (TrackLabel != "")
+                {
+                    var t = Txt(TrackLabel, 12, Pal.Rgb(255, 255, 255), true);
+                    var c = PolarPx(TrackAz.Value, _R * 0.55);
+                    double w = t.Width + 14, h = t.Height + 8;
+                    var box = new Rect(Math.Clamp(c.X - w / 2, 2, Math.Max(2, Bounds.Width - w - 2)), Math.Clamp(c.Y - h / 2, 2, Math.Max(2, Bounds.Height - h - 2)), w, h);
+                    ctx.DrawRectangle(Pal.B(Pal.A(235, tc)), Pal.P(Pal.Rgb(255, 255, 255), 1), box, 7, 7);
+                    ctx.DrawText(t, new Point(box.X + 7, box.Y + 4));
+                }
             }
             _lpBox = default;
             if (Marker.HasValue && MarkerAz.HasValue)

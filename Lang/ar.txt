@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	النسخ المهيأة الت
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	فتح YA-ROT وهو مفتوح بالفعل لا يُنشئ نسخة: تأتي النافذة المفتوحة إلى الأمام.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	أُزيلت {0} مدخلات تشغيل تلقائي للنسخ الأخرى: الآن تبدأ الأولى فقط، وهي تشغّل النسخ المهيأة الأخرى
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	مع النظام تبدأ النسخة الأولى فقط، ثم تشغّل النسخ المهيأة الأخرى: يُختار ذلك في إعدادات الأولى
+Un grado (per lobi stretti e parabole) · Maiusc+←	درجة واحدة (للفصوص الضيقة والأطباق) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	درجة واحدة (للفصوص الضيقة والأطباق) · Shift+→
+Ferma	إيقاف
+Smetti di inseguire (il rotore resta dov'è)	إيقاف التتبع (يبقى الدوّار مكانه)
+INSEGUO {0}	أتتبع {0}
+sotto l'orizzonte	تحت الأفق
+inseguimento fermato	توقف التتبع
+inseguo {0}	أتتبع {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	تتبع القمر (أو الجسم المختار) · انقر ثانية للإيقاف
+Inseguimento acceso	التتبع مُفعّل
+Insegui la Luna	تتبع القمر
+Insegui {0}	تتبع {0}
+clic: smetti di inseguire	نقرة: إيقاف التتبع
+

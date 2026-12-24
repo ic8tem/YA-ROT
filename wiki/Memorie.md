@@ -22,7 +22,7 @@ N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8. Con **Invia la po
 | Tasto | Azione |
 |---|---|
 | Esc o Spazio | STOP |
-| ← / → | −10° / +10° (con Maiusc ±1°) |
+| ← / → | −10° / +10° (con Maiusc ±1°; ci sono anche i pulsanti −1 e +1) |
 | P | parcheggio |
 | A | antenna successiva sul rotore |
 | 1…9 | memorie (senza memorie: le zone) |

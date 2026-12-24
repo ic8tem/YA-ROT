@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	Bununla birlikte başlayan yapı
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT zaten açıkken yeniden açmak kopya oluşturmaz: açık pencere öne gelir.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	diğer örneklerin {0} otomatik başlatma kaydı kaldırıldı: artık yalnızca ilki başlar ve yapılandırılmış diğerlerini o başlatır
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Sistemle yalnızca ilk örnek başlar, ardından yapılandırılmış diğerlerini başlatır: ilk örneğin ayarlarından seçilir
+Un grado (per lobi stretti e parabole) · Maiusc+←	Bir derece (dar huzmeler ve çanaklar için) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Bir derece (dar huzmeler ve çanaklar için) · Shift+→
+Ferma	Durdur
+Smetti di inseguire (il rotore resta dov'è)	Takibi bırak (rotor olduğu yerde kalır)
+INSEGUO {0}	TAKİP: {0}
+sotto l'orizzonte	ufkun altında
+inseguimento fermato	takip durduruldu
+inseguo {0}	takip: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Ay'ı (veya seçilen nesneyi) takip et · durdurmak için tekrar tıkla
+Inseguimento acceso	Takip açık
+Insegui la Luna	Ay'ı takip et
+Insegui {0}	{0} takip et
+clic: smetti di inseguire	tıkla: takibi bırak

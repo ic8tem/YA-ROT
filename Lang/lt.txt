@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Sukonfigūruoti egzemplioriai, p
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Atidarius jau veikiantį YA-ROT kopija nesukuriama: atidarytas langas iškeliamas į priekį.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	pašalinta {0} kitų egzempliorių automatinio paleidimo įrašų: dabar paleidžiamas tik pirmasis, kuris paleidžia kitus sukonfigūruotus
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Su sistema paleidžiamas tik pirmasis egzempliorius, kuris paskui paleidžia kitus sukonfigūruotus: pasirenkama pirmojo nustatymuose
+Un grado (per lobi stretti e parabole) · Maiusc+←	Vienas laipsnis (siauriems spinduliams ir lėkštėms) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Vienas laipsnis (siauriems spinduliams ir lėkštėms) · Shift+→
+Ferma	Stabdyti
+Smetti di inseguire (il rotore resta dov'è)	Nebesekti (rotorius lieka ten, kur yra)
+INSEGUO {0}	SEKU: {0}
+sotto l'orizzonte	po horizontu
+inseguimento fermato	sekimas sustabdytas
+inseguo {0}	seku: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Sekti Mėnulį (ar pasirinktą objektą) · spustelėkite dar kartą, kad sustabdytumėte
+Inseguimento acceso	Sekimas įjungtas
+Insegui la Luna	Sekti Mėnulį
+Insegui {0}	Sekti: {0}
+clic: smetti di inseguire	spustelėjimas: nebesekti
+

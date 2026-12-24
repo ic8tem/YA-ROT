@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	Inställda instanser som startar
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Öppnar du YA-ROT när det redan är öppet blir det ingen kopia: det öppna fönstret kommer fram.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	tog bort {0} autostartposter för de andra instanserna: nu startar bara den första, som startar de andra inställda
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Med systemet startar bara den första instansen, som sedan startar de andra inställda: välj det i den förstas inställningar
+Un grado (per lobi stretti e parabole) · Maiusc+←	En grad (för smala lober och paraboler) · Skift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	En grad (för smala lober och paraboler) · Skift+→
+Ferma	Stoppa
+Smetti di inseguire (il rotore resta dov'è)	Sluta följa (rotorn stannar där den är)
+INSEGUO {0}	FÖLJER {0}
+sotto l'orizzonte	under horisonten
+inseguimento fermato	följning stoppad
+inseguo {0}	följer {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Följ månen (eller valt objekt) · klicka igen för att stoppa
+Inseguimento acceso	Följning på
+Insegui la Luna	Följ månen
+Insegui {0}	Följ {0}
+clic: smetti di inseguire	klick: sluta följa

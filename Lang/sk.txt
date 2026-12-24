@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Nastavené inštancie spúšťan
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Opätovné otvorenie bežiaceho YA-ROT nevytvorí kópiu: otvorené okno sa presunie dopredu.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	odstránených {0} položiek automatického spustenia ostatných inštancií: teraz štartuje len prvá, ktorá spustí ostatné nastavené
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	So systémom štartuje len prvá inštancia, ktorá potom spustí ostatné nastavené: volí sa v nastavení prvej
+Un grado (per lobi stretti e parabole) · Maiusc+←	Jeden stupeň (pre úzke zväzky a paraboly) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Jeden stupeň (pre úzke zväzky a paraboly) · Shift+→
+Ferma	Zastaviť
+Smetti di inseguire (il rotore resta dov'è)	Prestať sledovať (rotátor zostane, kde je)
+INSEGUO {0}	SLEDUJEM {0}
+sotto l'orizzonte	pod obzorom
+inseguimento fermato	sledovanie zastavené
+inseguo {0}	sledujem {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Sledovať Mesiac (alebo zvolený objekt) · ďalším klikom zastaviť
+Inseguimento acceso	Sledovanie zapnuté
+Insegui la Luna	Sledovať Mesiac
+Insegui {0}	Sledovať {0}
+clic: smetti di inseguire	klik: prestať sledovať
+

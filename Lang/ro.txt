@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Instanțe configurate care porne
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Redeschiderea YA-ROT când e deja deschis nu creează o copie: fereastra deschisă vine în față.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	eliminate {0} intrări de pornire automată ale celorlalte instanțe: acum pornește doar prima, care le pornește pe celelalte configurate
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Cu sistemul pornește doar prima instanță, care apoi le pornește pe celelalte configurate: se alege în setările primei
+Un grado (per lobi stretti e parabole) · Maiusc+←	Un grad (pentru lobi înguști și parabole) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Un grad (pentru lobi înguști și parabole) · Shift+→
+Ferma	Oprește
+Smetti di inseguire (il rotore resta dov'è)	Oprește urmărirea (rotorul rămâne unde este)
+INSEGUO {0}	URMĂRESC {0}
+sotto l'orizzonte	sub orizont
+inseguimento fermato	urmărire oprită
+inseguo {0}	urmăresc {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Urmărește Luna (sau obiectul ales) · clic din nou pentru oprire
+Inseguimento acceso	Urmărire pornită
+Insegui la Luna	Urmărește Luna
+Insegui {0}	Urmărește {0}
+clic: smetti di inseguire	clic: oprește urmărirea
+

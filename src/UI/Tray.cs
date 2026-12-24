@@ -104,6 +104,8 @@ namespace YaRot
                 _menu.Items.Add(Item("Park", () => M.GoHeading(S.Rotor.ParkAz, null, "park"), "P"));
                 _menu.Items.Add(Item("−10°", () => M.Nudge(-10), "←"));
                 _menu.Items.Add(Item("+10°", () => M.Nudge(10), "→"));
+                _menu.Items.Add(Item("−1°", () => M.Nudge(-1), "Maiusc+←"));
+                _menu.Items.Add(Item("+1°", () => M.Nudge(1), "Maiusc+→"));
                 _menu.Items.Add(new NativeMenuItemSeparator());
                 for (int i = 0; i < S.Memories.Count; i++)
                 {

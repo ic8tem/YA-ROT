@@ -752,3 +752,16 @@ Istanze configurate che partono con questa: {0}
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima
+Un grado (per lobi stretti e parabole) · Maiusc+←
+Un grado (per lobi stretti e parabole) · Maiusc+→
+Ferma
+Smetti di inseguire (il rotore resta dov'è)
+INSEGUO {0}
+sotto l'orizzonte
+inseguimento fermato
+inseguo {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare
+Inseguimento acceso
+Insegui la Luna
+Insegui {0}
+clic: smetti di inseguire

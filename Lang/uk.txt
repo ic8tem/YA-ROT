@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	Налаштовані екзе�
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Повторний запуск уже відкритого YA-ROT не створює копію: відкрите вікно виходить наперед.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	видалено {0} записів автозапуску інших екземплярів: тепер запускається лише перший, а він запускає інші налаштовані
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Із системою запускається лише перший екземпляр, потім він запускає інші налаштовані: вибирається в налаштуваннях першого
+Un grado (per lobi stretti e parabole) · Maiusc+←	Один градус (для вузьких пелюсток і тарілок) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Один градус (для вузьких пелюсток і тарілок) · Shift+→
+Ferma	Стоп
+Smetti di inseguire (il rotore resta dov'è)	Припинити супровід (ОПП лишається на місці)
+INSEGUO {0}	СУПРОВОДЖУЮ: {0}
+sotto l'orizzonte	під горизонтом
+inseguimento fermato	супровід зупинено
+inseguo {0}	супроводжую: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Супроводжувати Місяць (або вибраний об'єкт) · клацніть знову, щоб зупинити
+Inseguimento acceso	Супровід увімкнено
+Insegui la Luna	Супроводжувати Місяць
+Insegui {0}	Супроводжувати: {0}
+clic: smetti di inseguire	клік: припинити супровід

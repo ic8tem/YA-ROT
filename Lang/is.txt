@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Uppsett tilvik sem ræsast með 
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Ef YA-ROT er opnað meðan það er þegar opið verður ekkert afrit: opni glugginn kemur fram.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	fjarlægði {0} sjálfræsingarfærslur hinna tilvikanna: nú ræsist aðeins það fyrsta, sem ræsir hin uppsettu
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Aðeins fyrsta tilvikið ræsist með kerfinu og ræsir síðan hin uppsettu: valið í stillingum þess fyrsta
+Un grado (per lobi stretti e parabole) · Maiusc+←	Ein gráða (fyrir mjóa geisla og diska) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Ein gráða (fyrir mjóa geisla og diska) · Shift+→
+Ferma	Stöðva
+Smetti di inseguire (il rotore resta dov'è)	Hætta að elta (mótorinn er kyrr)
+INSEGUO {0}	ELTI {0}
+sotto l'orizzonte	undir sjóndeildarhring
+inseguimento fermato	eltingu hætt
+inseguo {0}	elti {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Elta tunglið (eða valinn hlut) · smelltu aftur til að stöðva
+Inseguimento acceso	Elting á
+Insegui la Luna	Elta tunglið
+Insegui {0}	Elta {0}
+clic: smetti di inseguire	smellur: hætta að elta
+

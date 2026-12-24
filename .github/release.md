@@ -1,5 +1,9 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.0.9**:
+- **passi di un grado**: pulsanti **−1** e **+1** accanto a −10 e +10, nella finestra della mappa, nelle strisce e nel menu dell'icona, per antenne a lobo stretto e parabole (suggerimento di Matteo IW5DHN). Premuti di seguito si sommano (+1 +1 +1 = +3) anche mentre il rotore gira. Da tastiera restano Maiusc+← e Maiusc+→. *New: −1/+1 degree buttons for narrow beams and dishes.*
+- **inseguimento ben visibile** (suggerimento di Fabio IZ7NLJ): quando YA-ROT insegue la Luna (o Sole, satellite, radiosorgente) la mappa mostra una linea blu verso l'oggetto con la targa «☾ INSEGUO LUNA · az · el», la finestra principale una fascia blu con il pulsante «Ferma», i quadranti delle strisce e la rosa grande la linea blu con il simbolo. Nelle strisce c'è un pulsante «☾ Insegui la Luna» che avvia e ferma l'inseguimento con un clic. *New: Moon tracking is now clearly visible on the map, the strips and the main window.*
+
 **Novità della 1.0.8**:
 - **sloveno**: interfaccia anche in sloveno (Slovenščina), 38 lingue in tutto. *New: the interface is now in Slovenian too (38 languages in all).*
 

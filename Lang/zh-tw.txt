@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	隨本執行個體啟動的已�
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	在 YA-ROT 已開啟時再次開啟不會產生副本：已開啟的視窗會切到前面。
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	已刪除其他執行個體的 {0} 個自動啟動項目：現在只啟動第一個執行個體，由它啟動其他已設定的執行個體
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	隨系統啟動的只有第一個執行個體，再由它啟動其他已設定的執行個體：在第一個執行個體的設定中選擇
+Un grado (per lobi stretti e parabole) · Maiusc+←	一度（用於窄波束和拋物面天線）· Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	一度（用於窄波束和拋物面天線）· Shift+→
+Ferma	停止
+Smetti di inseguire (il rotore resta dov'è)	停止追蹤（旋轉器停在原處）
+INSEGUO {0}	正在追蹤 {0}
+sotto l'orizzonte	在地平線以下
+inseguimento fermato	已停止追蹤
+inseguo {0}	追蹤 {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	追蹤月球（或所選目標）· 再點一次停止
+Inseguimento acceso	追蹤已開啟
+Insegui la Luna	追蹤月球
+Insegui {0}	追蹤 {0}
+clic: smetti di inseguire	點擊：停止追蹤

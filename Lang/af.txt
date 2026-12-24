@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Opgestelde instansies wat saam m
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	As jy YA-ROT oopmaak terwyl dit reeds oop is, kom daar geen kopie nie: die oop venster kom na vore.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	{0} outobegin-inskrywings van die ander instansies verwyder: nou begin net die eerste, wat die ander opgestelde begin
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Met die stelsel begin net die eerste instansie, wat dan die ander opgestelde begin: kies dit in die eerste se instellings
+Un grado (per lobi stretti e parabole) · Maiusc+←	Een graad (vir smal lobbe en skottels) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Een graad (vir smal lobbe en skottels) · Shift+→
+Ferma	Stop
+Smetti di inseguire (il rotore resta dov'è)	Hou op volg (die rotor bly waar dit is)
+INSEGUO {0}	VOLG {0}
+sotto l'orizzonte	onder die horison
+inseguimento fermato	volg gestop
+inseguo {0}	volg {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Volg die maan (of die gekose voorwerp) · klik weer om te stop
+Inseguimento acceso	Volg aan
+Insegui la Luna	Volg die maan
+Insegui {0}	Volg {0}
+clic: smetti di inseguire	klik: hou op volg
+

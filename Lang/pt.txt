@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Instâncias configuradas que arr
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Abrir o YA-ROT quando já está aberto não cria uma cópia: a janela aberta vem para a frente.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	removidas {0} entradas de arranque automático das outras instâncias: agora só arranca a primeira, que inicia as outras configuradas
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Com o sistema arranca só a primeira instância, que depois inicia as outras configuradas: escolhe-se nas definições da primeira
+Un grado (per lobi stretti e parabole) · Maiusc+←	Um grau (para lóbulos estreitos e parabólicas) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Um grau (para lóbulos estreitos e parabólicas) · Shift+→
+Ferma	Parar
+Smetti di inseguire (il rotore resta dov'è)	Deixar de seguir (o rotor fica onde está)
+INSEGUO {0}	A SEGUIR {0}
+sotto l'orizzonte	abaixo do horizonte
+inseguimento fermato	seguimento parado
+inseguo {0}	sigo {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Seguir a Lua (ou o objeto escolhido) · clique de novo para parar
+Inseguimento acceso	Seguimento ligado
+Insegui la Luna	Seguir a Lua
+Insegui {0}	Seguir {0}
+clic: smetti di inseguire	clique: deixar de seguir
+

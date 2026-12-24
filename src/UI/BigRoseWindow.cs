@@ -53,7 +53,7 @@ namespace YaRot
             var r = M.Rot;
             var az = M.AntennaAz;
             _az.Text = az.HasValue ? $"{az.Value:0}°" : "---°";
-            _dial.Heading = r.GeoAz; _dial.TargetAz = M.CommandedAntennaAz; _dial.Overlap = r.InOverlap;
+            _dial.TrackAz = M.TrackAzNow; _dial.TrackIcon = M.TrackIconNow; _dial.Heading = r.GeoAz; _dial.TargetAz = M.CommandedAntennaAz; _dial.Overlap = r.InOverlap;
             _dial.Hz = M.Hz; (var stopAz, _dial.OverlapSpan) = r.StopAndOverlap; if (!M.S.ShowOverlapArc) _dial.OverlapSpan = 0; _dial.StopAz = r.Connected ? stopAz : null;
             _dial.InvalidateVisual();
             var lines = new List<string>();

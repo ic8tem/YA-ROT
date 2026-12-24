@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Seadistatud eksemplarid, mis kä
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Juba avatud YA-ROT-i uuesti avamine ei loo koopiat: avatud aken tuleb esile.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	eemaldati {0} teiste eksemplaride automaatkäivituse kirjet: nüüd käivitub ainult esimene, mis käivitab teised seadistatud
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Süsteemiga käivitub ainult esimene eksemplar, mis siis käivitab teised seadistatud: valitakse esimese seadetes
+Un grado (per lobi stretti e parabole) · Maiusc+←	Üks kraad (kitsaste kiirte ja taldrike jaoks) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Üks kraad (kitsaste kiirte ja taldrike jaoks) · Shift+→
+Ferma	Peata
+Smetti di inseguire (il rotore resta dov'è)	Lõpeta jälgimine (rootor jääb paigale)
+INSEGUO {0}	JÄLGIN: {0}
+sotto l'orizzonte	horisondi all
+inseguimento fermato	jälgimine peatatud
+inseguo {0}	jälgin: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Jälgi Kuud (või valitud objekti) · klõpsa uuesti peatamiseks
+Inseguimento acceso	Jälgimine sees
+Insegui la Luna	Jälgi Kuud
+Insegui {0}	Jälgi: {0}
+clic: smetti di inseguire	klõps: lõpeta jälgimine
+

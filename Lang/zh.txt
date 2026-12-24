@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	随本实例启动的已配置�
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	在 YA-ROT 已打开时再次打开不会产生副本：已打开的窗口会切到前面。
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	已删除其他实例的 {0} 个自动启动项：现在只启动第一个实例，由它启动其他已配置的实例
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	随系统启动的只有第一个实例，再由它启动其他已配置的实例：在第一个实例的设置中选择
+Un grado (per lobi stretti e parabole) · Maiusc+←	一度（用于窄波束和抛物面天线）· Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	一度（用于窄波束和抛物面天线）· Shift+→
+Ferma	停止
+Smetti di inseguire (il rotore resta dov'è)	停止跟踪（旋转器停在原处）
+INSEGUO {0}	正在跟踪 {0}
+sotto l'orizzonte	在地平线以下
+inseguimento fermato	已停止跟踪
+inseguo {0}	跟踪 {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	跟踪月球（或所选目标）· 再点一次停止
+Inseguimento acceso	跟踪已开启
+Insegui la Luna	跟踪月球
+Insegui {0}	跟踪 {0}
+clic: smetti di inseguire	点击：停止跟踪

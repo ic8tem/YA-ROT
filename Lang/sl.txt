@@ -767,3 +767,16 @@ Impostazioni salvate in {0}	Nastavitve shranjene v {0}
 {0}: permesso negato. Su Linux aggiungi l'utente al gruppo dialout (sudo usermod -aG dialout $USER) e rientra nella sessione; oppure la porta è usata da un altro programma	{0}: dovoljenje zavrnjeno. V Linuxu dodaj uporabnika v skupino dialout (sudo usermod -aG dialout $USER) in se znova prijavi; ali pa vrata uporablja drug program
 Impostazioni non salvate in {0}: {1}	Nastavitve niso shranjene v {0}: {1}
 satelliti pronti: {0}	sateliti pripravljeni: {0}
+Un grado (per lobi stretti e parabole) · Maiusc+←	Ena stopinja (za ozke snope in parabole) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Ena stopinja (za ozke snope in parabole) · Shift+→
+Ferma	Ustavi
+Smetti di inseguire (il rotore resta dov'è)	Nehaj slediti (rotator ostane, kjer je)
+INSEGUO {0}	SLEDIM: {0}
+sotto l'orizzonte	pod obzorjem
+inseguimento fermato	sledenje ustavljeno
+inseguo {0}	sledim: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Sledi Luni (ali izbranemu objektu) · klikni znova za ustavitev
+Inseguimento acceso	Sledenje vklopljeno
+Insegui la Luna	Sledi Luni
+Insegui {0}	Sledi: {0}
+clic: smetti di inseguire	klik: nehaj slediti

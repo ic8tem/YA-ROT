@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	এটির সাথে চা
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	YA-ROT খোলা অবস্থায় আবার খুললে কপি তৈরি হয় না: খোলা উইন্ডো সামনে আসে।
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	অন্য ইনস্ট্যান্সের {0}টি স্বয়ংক্রিয় চালু এন্ট্রি সরানো হয়েছে: এখন শুধু প্রথমটি চালু হয়, যা অন্য কনফিগার করা ইনস্ট্যান্স চালু করে
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	সিস্টেমের সাথে শুধু প্রথম ইনস্ট্যান্স চালু হয়, তারপর সেটি অন্য কনফিগার করা ইনস্ট্যান্স চালু করে: প্রথমটির সেটিংসে বেছে নিন
+Un grado (per lobi stretti e parabole) · Maiusc+←	এক ডিগ্রি (সরু লোব ও ডিশের জন্য) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	এক ডিগ্রি (সরু লোব ও ডিশের জন্য) · Shift+→
+Ferma	থামান
+Smetti di inseguire (il rotore resta dov'è)	অনুসরণ বন্ধ করুন (রোটেটর যেখানে আছে সেখানেই থাকে)
+INSEGUO {0}	অনুসরণ: {0}
+sotto l'orizzonte	দিগন্তের নিচে
+inseguimento fermato	অনুসরণ থেমেছে
+inseguo {0}	অনুসরণ: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	চাঁদ (বা বাছাই করা বস্তু) অনুসরণ · থামাতে আবার ক্লিক করুন
+Inseguimento acceso	অনুসরণ চালু
+Insegui la Luna	চাঁদ অনুসরণ
+Insegui {0}	{0} অনুসরণ
+clic: smetti di inseguire	ক্লিক: অনুসরণ বন্ধ
+

@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	מופעים מוגדרים שמ
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	פתיחת YA-ROT כשהוא כבר פתוח לא יוצרת עותק: החלון הפתוח עולה לחזית.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	הוסרו {0} רשומות הפעלה אוטומטית של המופעים האחרים: עכשיו מופעל רק הראשון, והוא מפעיל את שאר המוגדרים
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	עם המערכת מופעל רק המופע הראשון, ואז הוא מפעיל את שאר המוגדרים: בוחרים זאת בהגדרות של הראשון
+Un grado (per lobi stretti e parabole) · Maiusc+←	מעלה אחת (לאלומות צרות ולצלחות) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	מעלה אחת (לאלומות צרות ולצלחות) · Shift+→
+Ferma	עצור
+Smetti di inseguire (il rotore resta dov'è)	הפסק לעקוב (הרוטור נשאר במקומו)
+INSEGUO {0}	עוקב אחרי {0}
+sotto l'orizzonte	מתחת לאופק
+inseguimento fermato	המעקב הופסק
+inseguo {0}	עוקב אחרי {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	עקוב אחרי הירח (או העצם שנבחר) · לחיצה נוספת עוצרת
+Inseguimento acceso	מעקב פעיל
+Insegui la Luna	עקוב אחרי הירח
+Insegui {0}	עקוב אחרי {0}
+clic: smetti di inseguire	לחיצה: הפסק לעקוב
+

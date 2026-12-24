@@ -768,3 +768,16 @@ Istanze configurate che partono con questa: {0}	Mga naka-configure na instance n
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Ang pagbukas ng YA-ROT habang bukas na ay hindi gagawa ng kopya: lalabas sa harap ang bukas na window.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	inalis ang {0} autostart entry ng ibang instance: ngayon ang una lang ang nagsisimula, at siya ang nagsisimula sa iba pang naka-configure
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Kasabay ng system, ang unang instance lang ang nagsisimula, saka nito sinisimulan ang iba pang naka-configure: piliin ito sa settings ng una
+Un grado (per lobi stretti e parabole) · Maiusc+←	Isang digri (para sa makitid na lobe at dish) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Isang digri (para sa makitid na lobe at dish) · Shift+→
+Ferma	Ihinto
+Smetti di inseguire (il rotore resta dov'è)	Ihinto ang pagsubaybay (mananatili ang rotator kung nasaan ito)
+INSEGUO {0}	SINUSUBAYBAYAN ANG {0}
+sotto l'orizzonte	sa ilalim ng abot-tanaw
+inseguimento fermato	itinigil ang pagsubaybay
+inseguo {0}	sinusubaybayan ang {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Subaybayan ang Buwan (o ang piniling bagay) · i-click muli para ihinto
+Inseguimento acceso	Bukas ang pagsubaybay
+Insegui la Luna	Subaybayan ang Buwan
+Insegui {0}	Subaybayan ang {0}
+clic: smetti di inseguire	click: ihinto ang pagsubaybay

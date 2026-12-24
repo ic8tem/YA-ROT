@@ -67,7 +67,7 @@ namespace YaRot
         bool Vertical => S.View == "verticale" || (S.View == "mappa" && M.SideKind == "verticale");
         public bool IsVertical => Vertical;
         /// <summary>Finestra a lato aperta insieme alla mappa (0.7.0).</summary>
-        Button bConn, bFollow;
+        Button bConn, bFollow, bTrack;
         public bool Side => S.View == "mappa" && M.SideKind != "";
 
         /// <summary>
@@ -291,6 +291,13 @@ namespace YaRot
             var vai = U.Pill("Vai", GoTyped, true);
             var stop = U.Pill("STOP", M.StopRotor, false, Pal.Red);
             var minus = U.Pill("−10", () => M.Nudge(-10)); var plus = U.Pill("+10", () => M.Nudge(10));
+            // 1.0.8 (IW5DHN): passi di un grado per lobi stretti e parabole
+            var minus1 = U.Pill("−1", () => M.Nudge(-1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+←");
+            var plus1 = U.Pill("+1", () => M.Nudge(1), false, null, "Un grado (per lobi stretti e parabole) · Maiusc+→");
+            foreach (var b in new[] { minus, minus1, plus1, plus }) b.Padding = new Thickness(7, 3);
+            // 1.0.8 (IZ7NLJ): inseguimento ben visibile: targa blu (clic = ferma); spento, «☾ Luna» lo avvia
+            bTrack = U.Pill("☾", () => { M.QuickTrack(); OnRefresh(); }, false, null, "Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare");
+            bTrack.HorizontalAlignment = HorizontalAlignment.Stretch;
             cbAnt = new ComboBox { ItemsSource = S.Antennas.Select(a => a.Name).ToList(), SelectedIndex = S.ActiveAntenna, FontSize = 12, MinHeight = 24 };
             cbAnt.SelectionChanged += (_, _) => { if (!_filling && cbAnt.SelectedIndex >= 0) M.SetActiveAntenna(cbAnt.SelectedIndex); };
 
@@ -442,7 +449,8 @@ namespace YaRot
                 body.Children.Add(dial);
                 body.Children.Add(lblAz); body.Children.Add(lblTarget); body.Children.Add(overlap);
                 body.Children.Add(U.Row(txtAz, vai));
-                body.Children.Add(U.Row(stop, minus, plus));
+                body.Children.Add(bTrack);
+                body.Children.Add(U.Row(stop, minus, minus1, plus1, plus));
                 body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
                 if (M.RotorSelector(StripVW - 90) is Control rsv) body.Children.Add(rsv);
                 body.Children.Add(panelSwitch); body.Children.Add(wp); body.Children.Add(cbOther);
@@ -478,10 +486,10 @@ namespace YaRot
                 }
                 Col(dial, 0);
                 var c1 = new StackPanel { Spacing = 1, Margin = new Thickness(2, 6, 4, 0) };
-                c1.Children.Add(lblAz); c1.Children.Add(lblTarget); c1.Children.Add(lblRotor); c1.Children.Add(overlap);
+                c1.Children.Add(lblAz); c1.Children.Add(lblTarget); c1.Children.Add(lblRotor); c1.Children.Add(overlap); c1.Children.Add(bTrack);
                 Col(c1, 1);
                 var c2 = new StackPanel { Spacing = 5, Margin = new Thickness(6, 8, 6, 0) };
-                c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, plus)); c2.Children.Add(M.RotorSelector(118) ?? (Control)cbAnt); cbAnt.Width = 180;
+                c2.Children.Add(U.Row(txtAz, vai)); c2.Children.Add(U.Row(stop, minus, minus1, plus1, plus)); c2.Children.Add(M.RotorSelector(118) ?? (Control)cbAnt); cbAnt.Width = 180;
                 Col(c2, 2);
                 var c3 = new DockPanel { Margin = new Thickness(10, 6, 6, 4) };
                 var zt = U.Row(panelSwitch, cbOther); cbOther.Width = 150;
@@ -595,6 +603,16 @@ namespace YaRot
             overlap.Background = Pal.B(rot.InOverlap ? Pal.Orange : M.RotorOffWarning && !alert.Contains("⚠") ? Pal.Rgb(230, 190, 0) : Pal.Red);
             if (M.RotorOffWarning && !rot.InOverlap) lblOverlap.Text = L.T("Rotore spento?");
             ToolTip.SetTip(overlap, alert);
+            dial.TrackAz = M.TrackAzNow; dial.TrackIcon = M.TrackIconNow;
+            if (bTrack != null)
+            {
+                bool on = M.TrackBadge != "";
+                bTrack.Content = on ? (Vertical ? M.TrackBadge : M.TrackShort) : M.TrackOn ? M.TrackIconNow + " " + L.T("Inseguimento acceso") : M.TrackMode == "Nessuno" || M.TrackMode == "Luna" ? "☾ " + L.T("Insegui la Luna") : M.TrackIconNow + " " + L.F("Insegui {0}", L.T(M.TrackMode));
+                bTrack.Background = Pal.B(M.TrackOn ? MainWindow.TrackColor : Pal.Rgb(110, 110, 110));
+                bTrack.FontWeight = M.TrackOn ? FontWeight.Bold : FontWeight.Normal;
+                bTrack.IsVisible = S.ModSky || S.ModSatellites;
+                ToolTip.SetTip(bTrack, on ? M.TrackBadge + " · " + L.T("clic: smetti di inseguire") : L.T("Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare"));
+            }
             dial.Heading = rot.GeoAz ?? (MainWindow.Screenshots ? 40 : null); dial.TargetAz = tgt ?? (MainWindow.Screenshots ? 302 : null); dial.Overlap = rot.InOverlap;
             dial.Hz = M.Hz; (var stopAz, dial.OverlapSpan) = rot.StopAndOverlap; if (!S.ShowOverlapArc) dial.OverlapSpan = 0; dial.StopAz = rot.Connected || MainWindow.Screenshots ? stopAz : null;
             dial.InvalidateVisual();

@@ -768,3 +768,17 @@ Istanze configurate che partono con questa: {0}	Iestatītās instances, kas star
 Riaprendo YA-ROT mentre è già aperto non nasce una copia: torna davanti la finestra aperta.	Atverot jau atvērtu YA-ROT, kopija neveidojas: atvērtais logs nāk priekšā.
 tolte {0} voci di avvio automatico delle altre istanze: ora parte solo la prima, che avvia le altre configurate	noņemti {0} pārējo instanču automātiskās palaišanas ieraksti: tagad startē tikai pirmā, kas palaiž pārējās iestatītās
 Con il sistema parte solo la prima istanza, che poi avvia le altre configurate: si sceglie nelle impostazioni della prima	Ar sistēmu startē tikai pirmā instance, kas pēc tam palaiž pārējās iestatītās: izvēlas pirmās iestatījumos
+Un grado (per lobi stretti e parabole) · Maiusc+←	Viens grāds (šauriem stariem un šķīvjiem) · Shift+←
+Un grado (per lobi stretti e parabole) · Maiusc+→	Viens grāds (šauriem stariem un šķīvjiem) · Shift+→
+Ferma	Apturēt
+Smetti di inseguire (il rotore resta dov'è)	Beigt sekot (rotors paliek, kur ir)
+INSEGUO {0}	SEKOJU: {0}
+sotto l'orizzonte	zem horizonta
+inseguimento fermato	sekošana apturēta
+inseguo {0}	sekoju: {0}
+Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare	Sekot Mēnesim (vai izvēlētajam objektam) · klikšķis vēlreiz aptur
+Inseguimento acceso	Sekošana ieslēgta
+Insegui la Luna	Sekot Mēnesim
+Insegui {0}	Sekot: {0}
+clic: smetti di inseguire	klikšķis: beigt sekot
+
