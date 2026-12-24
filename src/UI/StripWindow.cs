@@ -291,7 +291,7 @@ namespace YaRot
             var vai = U.Pill("Vai", GoTyped, true);
             var stop = U.Pill("STOP", M.StopRotor, false, Pal.Red);
             // 1.1: passi di 1, 2, 5 e 10 gradi
-            var nudges = MainWindow.NudgeRow(M.Nudge, 5);
+            var nudges = MainWindow.NudgeRow(M.Nudge, 3);
             // 1.0.8 (IZ7NLJ): inseguimento ben visibile: targa blu (clic = ferma); spento, «☾ Luna» lo avvia
             bTrack = U.Pill("☾", () => { M.QuickTrack(); OnRefresh(); }, false, null, "Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare");
             bTrack.HorizontalAlignment = HorizontalAlignment.Stretch;
@@ -610,6 +610,8 @@ namespace YaRot
                 bTrack.Content = on ? (Vertical ? M.TrackBadge : M.TrackShort) : M.TrackOn ? M.TrackIconNow + " " + L.T("Inseguimento acceso") : M.TrackMode == "Nessuno" || M.TrackMode == "Luna" ? "☾ " + L.T("Insegui la Luna") : M.TrackIconNow + " " + L.F("Insegui {0}", L.T(M.TrackMode));
                 bTrack.Background = Pal.B(M.TrackOn ? MainWindow.TrackColor : Pal.Rgb(110, 110, 110));
                 bTrack.FontWeight = M.TrackOn ? FontWeight.Bold : FontWeight.Normal;
+                bTrack.Foreground = Pal.B(Pal.Rgb(255, 255, 255));
+                if (!Vertical) { bTrack.FontSize = 11; bTrack.Padding = new Thickness(6, 1); }
                 bTrack.IsVisible = S.ModSky || S.ModSatellites;
                 ToolTip.SetTip(bTrack, on ? M.TrackBadge + " · " + L.T("clic: smetti di inseguire") : L.T("Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare"));
             }

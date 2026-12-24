@@ -413,7 +413,7 @@ namespace YaRot
                 U.Pill("STOP", () => { StopRoute(); Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
                 U.Pill("Park", () => GoHeading(S.Rotor.ParkAz, null, "park")));
             // 1.1 (IW5DHN, IC8TEM): correzioni di 1, 2, 5 e 10 gradi
-            var nudgeRow = NudgeRow(Nudge);
+            var nudgeRow = NudgeRow(Nudge, 4);
             // 1.0.8 (IZ7NLJ): inseguimento ben visibile
             lblTrackBanner = new TextBlock { FontSize = 13, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center };
             var stopTrack = U.Pill("Ferma", () => SetTrackOn(false), false, null, "Smetti di inseguire (il rotore resta dov'è)");
@@ -1677,7 +1677,7 @@ namespace YaRot
         }
 
         /// <summary>1.1: riga dei passi −10 −5 −2 −1 +1 +2 +5 +10 (finestra principale e strisce).</summary>
-        public static WrapPanel NudgeRow(Action<double> nudge, double pad = 6)
+        public static WrapPanel NudgeRow(Action<double> nudge, double pad = 3)
         {
             var w = new WrapPanel();
             foreach (int st in new[] { -10, -5, -2, -1, 1, 2, 5, 10 })
@@ -1685,7 +1685,7 @@ namespace YaRot
                 int v = st;
                 var b = U.Pill((v > 0 ? "+" : "−") + Math.Abs(v), () => nudge(v), false, null,
                     Math.Abs(v) == 1 ? (v > 0 ? "Un grado (per lobi stretti e parabole) · Maiusc+→" : "Un grado (per lobi stretti e parabole) · Maiusc+←") : null);
-                b.Padding = new Thickness(pad, 3); b.Margin = new Thickness(0, 0, 3, 3); b.MinWidth = 0;
+                b.Padding = new Thickness(pad, 2); b.Margin = new Thickness(0, 0, 2, 3); b.MinWidth = 0; b.FontSize = 11.5;
                 w.Children.Add(b);
             }
             return w;
