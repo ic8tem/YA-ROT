@@ -361,6 +361,12 @@ namespace YaRot
 
         // ============================================================ interfaccia
 
+        /// <summary>Apre un indirizzo nel browser (pulsanti GitHub e Ko-fi).</summary>
+        async void OpenLink(string url)
+        {
+            try { await Launcher.LaunchUriAsync(new Uri(url)); } catch (Exception ex) { ErrorLog.Write("apertura di " + url, ex); }
+        }
+
         void BuildUi()
         {
             Background = Pal.B(Pal.Back);
@@ -389,7 +395,17 @@ namespace YaRot
             // barra di stato
             var st = new Border { Background = Pal.B(Pal.Track), Padding = new Thickness(10, 3) };
             lblStatus = new TextBlock { FontSize = 12, Foreground = Pal.B(Pal.BarFore), TextTrimming = TextTrimming.CharacterEllipsis };
-            st.Child = lblStatus;
+            // pulsanti Ko-fi e GitHub, a destra nella barra di stato (in alto toglievano posto allo stato del rotore)
+            var stLine = new DockPanel();
+            foreach (var (testo, url) in new[] { ("♥ Ko-fi", "https://ko-fi.com/ic8tem"), ("GitHub", "https://github.com/ic8tem/YA-ROT") })
+            {
+                var bl = U.Pill(testo, () => OpenLink(url), false, null, url);
+                bl.Padding = new Thickness(9, 0); bl.FontSize = 11; bl.Margin = new Thickness(6, 0, 0, 0);
+                DockPanel.SetDock(bl, Dock.Right); stLine.Children.Add(bl);
+            }
+            lblStatus.VerticalAlignment = VerticalAlignment.Center;
+            stLine.Children.Add(lblStatus);
+            st.Child = stLine;
             DockPanel.SetDock(st, Dock.Bottom); root.Children.Add(st);
 
             // colonna destra
