@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.1.1**:
+- pulsanti **GitHub** (la pagina del programma) e **Ko-fi** nella finestra principale. *New: GitHub and Ko-fi buttons in the main window.*
+
 **Novità della 1.1**:
 - **finestrina Luna** (☾ Finestra Luna, nel riquadro Inseguimento, nel menu dell'icona e col tasto destro sul pulsante Luna delle strisce): fascia blu «INSEGUO LA LUNA» con Ferma, azimut ed elevazione grandi, scarto dell'antenna (verde se dentro il lobo), il cielo visto dal QTH con la traccia di oggi, le ore UTC e l'orizzonte del terreno, orari di levata, culminazione e tramonto, distanza e fase, Doppler dell'eco a 144 e 432 MHz, perdita EME e, per tutti i dettagli EME (Tsky, degrado, finestre in comune), il pulsante che apre **YAEC** se è installato sul PC o la sua pagina su GitHub; passo, intervallo, parcheggio al tramonto e «sempre davanti». *New: Moon tracking window.*
 - **passi di 1, 2, 5 e 10 gradi**: riga −10 −5 −2 −1 +1 +2 +5 +10 nella finestra della mappa e nelle strisce, e nel menu dell'icona. *New: ±1, ±2, ±5, ±10 degree steps.*
