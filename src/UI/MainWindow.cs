@@ -413,7 +413,7 @@ namespace YaRot
                 U.Pill("STOP", () => { StopRoute(); Rot.Stop(); Log("STOP", true); }, false, Pal.Red),
                 U.Pill("Park", () => GoHeading(S.Rotor.ParkAz, null, "park")));
             // 1.1 (IW5DHN, IC8TEM): correzioni di 1, 2, 5 e 10 gradi
-            var nudgeRow = NudgeRow(Nudge, 4);
+            var nudgeRow = NudgeRow(Nudge, 3);
             // 1.0.8 (IZ7NLJ): inseguimento ben visibile
             lblTrackBanner = new TextBlock { FontSize = 13, FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Rgb(255, 255, 255)), TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center };
             var stopTrack = U.Pill("Ferma", () => SetTrackOn(false), false, null, "Smetti di inseguire (il rotore resta dov'è)");
