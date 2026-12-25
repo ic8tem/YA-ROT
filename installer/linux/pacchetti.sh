@@ -39,6 +39,8 @@ printf '%s\n' "$POST" > "$D/DEBIAN/postinst"; chmod 755 "$D/DEBIAN/postinst"
 mkdir -p "$OUT"
 dpkg-deb --root-owner-group -Zxz --build "$D" "$OUT/ya-rot_${VER}_${DEB}.deb"
 # --- .rpm
+# librerie richieste con il nome della libreria, uguale in Fedora e openSUSE (i nomi dei pacchetti sono diversi)
+if [ "$RPM" = armv7hl ]; then LIB=""; else LIB="()(64bit)"; fi
 T=$(mktemp -d); mkdir -p "$T"/{BUILD,RPMS,SOURCES,SPECS,SRPMS,BUILDROOT}
 cat > "$T/SPECS/ya-rot.spec" <<EOS
 Name: ya-rot
@@ -48,7 +50,7 @@ Summary: YA-ROT - antenna rotator control with azimuthal map
 License: GPL-3.0
 URL: https://github.com/ic8tem/YA-ROT
 AutoReqProv: no
-Requires: fontconfig, libICE, libSM, libX11
+Requires: fontconfig, libICE.so.6${LIB}, libSM.so.6${LIB}, libX11.so.6${LIB}
 %description
 Controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM. Self-contained: .NET is included.
 %global __os_install_post %{nil}
