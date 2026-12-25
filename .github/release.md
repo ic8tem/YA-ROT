@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.1.2**:
+- la **finestra** ricorda anche posizione, stato massimizzato e monitor; se non entra più nello schermo si riduce e torna dentro, con la barra del titolo sempre visibile. *New: the window remembers size, position, maximized state and monitor, and always stays inside the screen with the title bar visible.*
+
 **Novità della 1.1.1**:
 - pulsanti **GitHub** (la pagina del programma) e **Ko-fi** nella finestra principale. *New: GitHub and Ko-fi buttons in the main window.*
 
