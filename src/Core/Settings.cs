@@ -253,6 +253,7 @@ namespace YaRot
         public string LastSatellite = "";
         public string LastSource = "Cas A";
         public double WinW = 900, WinH = 600;
+        public int WinX = int.MinValue, WinY = int.MinValue; public bool WinMax;   // posizione e stato della finestra (richiesta di IC8TEM del 20-25/12/2026)
         public bool AutoConnect = false;
         public bool ShowAdvanced = false;   // 1.0.2: impostazioni avanzate visibili (di serie solo quelle di base)
         public bool AutoUpdate = true;

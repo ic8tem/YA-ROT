@@ -11,6 +11,35 @@ namespace YaRot
 {
     public sealed class MainWindow : Window
     {
+        FinestraMemorizzata placement;
+        // chiavi di FinestraMemorizzata sui campi delle impostazioni (WinX/WinY/WinW/WinH/WinMax)
+        string WinGet(string k)
+        {
+            var ci = System.Globalization.CultureInfo.InvariantCulture;
+            switch (k)
+            {
+                case "finestra_x": return S.WinX == int.MinValue ? null : S.WinX.ToString(ci);
+                case "finestra_y": return S.WinY == int.MinValue ? null : S.WinY.ToString(ci);
+                case "finestra_larghezza": return S.WinX == int.MinValue ? null : S.WinW.ToString(ci);
+                case "finestra_altezza": return S.WinX == int.MinValue ? null : S.WinH.ToString(ci);
+                case "finestra_massimizzata": return S.WinMax ? "1" : "0";
+            }
+            return null;
+        }
+        void WinSet(string k, string v)
+        {
+            var ci = System.Globalization.CultureInfo.InvariantCulture;
+            int n; double d;
+            switch (k)
+            {
+                case "finestra_x": if (int.TryParse(v, System.Globalization.NumberStyles.Integer, ci, out n)) S.WinX = n; break;
+                case "finestra_y": if (int.TryParse(v, System.Globalization.NumberStyles.Integer, ci, out n)) S.WinY = n; break;
+                case "finestra_larghezza": if (double.TryParse(v, System.Globalization.NumberStyles.Float, ci, out d)) S.WinW = d; break;
+                case "finestra_altezza": if (double.TryParse(v, System.Globalization.NumberStyles.Float, ci, out d)) S.WinH = d; break;
+                case "finestra_massimizzata": S.WinMax = v == "1"; break;
+            }
+        }
+
         public static readonly string Version = typeof(MainWindow).Assembly.GetName().Version?.ToString(3) ?? "0.1.0";
 
         public readonly AppSettings S;
@@ -118,7 +147,9 @@ namespace YaRot
             Rot = new RotorController(S);
             Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale");
             try { Icon = new WindowIcon(Avalonia.Platform.AssetLoader.Open(new Uri("avares://YA-ROT/assets/ya-rot-256.png"))); } catch { }
-            Width = S.WinW; Height = S.WinH; MinWidth = 680; MinHeight = 460;
+            MinWidth = 680; MinHeight = 460;
+            // dimensione, posizione, stato massimizzato e monitor ricordati, sempre dentro lo schermo (richiesta di IC8TEM del 20-25/12/2026)
+            placement = new FinestraMemorizzata(this, WinGet, S.WinW, S.WinH);
             BuildUi();
 
             Rot.Changed += () => Dispatcher.UIThread.Post(UpdateRotor);
@@ -348,6 +379,7 @@ namespace YaRot
                 var st = _strip; _strip = null;
                 try { st?.Close(); } catch { }
                 if (double.IsFinite(Width) && Width > 0) S.WinW = Width; if (double.IsFinite(Height) && Height > 0) S.WinH = Height;
+                try { placement?.Save(WinSet); } catch { }
                 if (!_noSave) S.Save();
                 Udp.Stop();
                 Rctl.Stop(); foreach (var x in RctlExtra) x.Stop(); Web.StopServer();
