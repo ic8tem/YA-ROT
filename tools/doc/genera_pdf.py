@@ -1,4 +1,4 @@
-# YA-ROT - guide PDF per Raspberry Pi e Arduino/ESP32 (1.0). Uso: python3 tools/doc/genera_pdf.py docs/
+# YA-ROT - guide PDF per Raspberry Pi e Arduino/ESP32 (1.1.2). Uso: python3 tools/doc/genera_pdf.py docs/
 import sys, os, datetime
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
@@ -109,7 +109,7 @@ rpi += [P("4. Cosa serve", "h1")] + L([
 rpi += [P("5. Installazione di YA-ROT (modo A)", "h1"),
         P("Dalla pagina delle release di YA-ROT scarica il pacchetto per Raspberry: il .deb arm64 per Raspberry Pi OS a 64 bit, il .deb armhf per quello a 32 bit, oppure gli archivi «raspberry-pi-64bit» e «raspberry-pi-32bit». Con il pacchetto il programma va in " + M("/opt/YA-ROT") + ":"),
         C("""
-sudo apt install ./ya-rot_1.0.0_arm64.deb
+sudo apt install ./ya-rot_1.1.2_arm64.deb
 sudo usermod -aG dialout $USER   # accesso alle porte seriali; poi esci e rientra
 YA-ROT --view-cfg                # impostazioni, registri, porte trovate
 """),
@@ -124,6 +124,8 @@ ls -l /dev/serial/by-id/
 
 rpi += [P("6. Configurazione", "h1"),
         P("Il modo più comodo è preparare tutto su un PC con le finestre (rotori, porte, rotori in più con colori e scostamenti, pagina web e password, sicurezza) e poi <b>Impostazioni › Stazione › Esporta impostazioni…</b>. Copia il file .json sul Raspberry come " + M("/opt/YA-ROT/Dati/YA-ROT.json") + " e correggi le porte seriali con i nomi di Linux. In alternativa apri YA-ROT con le finestre sul Raspberry (monitor o VNC) e configuralo lì: le impostazioni sono le stesse e il server le legge all'avvio."),
+        # aggiunta Claude 27/12/2026: cosa è cambiato dopo la 1.0, dalle note delle release
+        P("Dalla 1.0.2 pagina web, altri rotori, registro e dati si trovano nelle Impostazioni dopo aver premuto <b>Mostra le avanzate</b>; restano attivi anche quando sono nascosti. Dalla 1.0.6 a ogni salvataggio l'ultimo file buono resta come " + M("YA-ROT.json.bak") + ": se il file si rovina per una mancanza di corrente, YA-ROT riparte dalla copia e avvisa."),
         P("Prova a mano prima di farne un servizio:"),
         C("""
 YA-ROT --server              # Ctrl+C per uscire
@@ -242,7 +244,7 @@ rpi += REFS([
     ("WireGuard", "VPN veloce e semplice, inclusa nel kernel Linux.", "https://www.wireguard.com"),
     ("Debian / Raspberry Pi OS", "gruppo dialout, systemd, nomi /dev/serial/by-id (udev).", "https://www.raspberrypi.com/documentation"),
 ])
-rpi += [Spacer(1, 8), P(f"Costantino IC8TEM · YA-ROT 1.0 · {OGGI} · https://github.com/ic8tem/YA-ROT", "note")]
+rpi += [Spacer(1, 8), P(f"Costantino IC8TEM · YA-ROT 1.1.2 · {OGGI} · https://github.com/ic8tem/YA-ROT", "note")]
 
 # ======================================================================== Arduino / ESP32
 A_PST, A_KIT, A_DMH, A_ERM, A_JAN, A_DL2, A_STE, A_LSF, A_GS, A_ESP, A_H, A_ARCO = range(1, 13)
@@ -371,7 +373,7 @@ ard += REFS([
     ("Hamlib", "protocollo rotctld e programma rotctl.", "https://github.com/Hamlib/Hamlib"),
     ("microHAM, ARCO", "manuale del controllore ARCO.", "https://www.microham.com"),
 ])
-ard += [Spacer(1, 8), P(f"Costantino IC8TEM · YA-ROT 1.0 · {OGGI} · https://github.com/ic8tem/YA-ROT", "note")]
+ard += [Spacer(1, 8), P(f"Costantino IC8TEM · YA-ROT 1.1.2 · {OGGI} · https://github.com/ic8tem/YA-ROT", "note")]
 
 out = sys.argv[1] if len(sys.argv) > 1 else "."
 os.makedirs(out, exist_ok=True)
