@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	opna YAEC-síðuna á GitHub
 apro YAEC: {0}	opna YAEC: {0}
 YAEC non si apre: {0}	YAEC opnast ekki: {0}
+tutte le bande	öll bönd
+In quali bande girano i rotori	Á hvaða böndum mótorarnir snúast
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Á hvaða böndum á hver mótor að snúast? Á hinum böndunum hreyfa skipanir forrita (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) og elting hann ekki: á lágu böndunum með lóðréttum loftnetum er til dæmis tilgangslaust að snúa stefnuloftnetinu. Handvirkar skipanir snúa alltaf. Ekkert band merkt = öll.
+Tutte	Öll
+HF alte (20–10 m)	Há HF (20–10 m)
+HF alte + 6 m	Há HF + 6 m
+VHF e su (6 m…)	VHF og ofar (6 m…)
+Solo 2 m	Aðeins 2 m
+Rotore principale ({0})	Aðalmótor ({0})
+Rotore in più	Auka mótor
+bande dei rotori: {0}	bönd mótoranna: {0}
+banda {0}: {1} non gira (bande del rotore)	band {0}: {1} snýst ekki (bönd mótorsins)
+Scegli le bande	Velja bönd
+Tutte le bande	Öll bönd
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Á hvaða böndum eiga mótorarnir að snúast? Á lágu böndunum, með lóðréttum loftnetum, er tilgangslaust að snúa stefnuloftnetinu.
+Gira in: {0}	Snýst á: {0}
+Bande dei rotori	Bönd mótoranna
+In quali bande girano…	Á hvaða böndum þeir snúast…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Á hinum böndunum hreyfa sjálfvirkar skipanir ekki þennan mótor; handvirkar gera það

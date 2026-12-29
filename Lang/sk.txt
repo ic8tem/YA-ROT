@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	otváram stránku YAEC na GitHube
 apro YAEC: {0}	otváram YAEC: {0}
 YAEC non si apre: {0}	YAEC sa neotvorí: {0}
+tutte le bande	všetky pásma
+In quali bande girano i rotori	Na ktorých pásmach sa rotátory točia
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Na ktorých pásmach sa má každý rotátor točiť? Na ostatných pásmach ním príkazy programov (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) a sledovanie nehýbu: napr. na spodných pásmach s vertikálmi nemá zmysel točiť smerovkou. Ručné príkazy točia vždy. Žiadne pásmo nezaškrtnuté = všetky.
+Tutte	Všetky
+HF alte (20–10 m)	Horné KV (20–10 m)
+HF alte + 6 m	Horné KV + 6 m
+VHF e su (6 m…)	VKV a vyššie (6 m…)
+Solo 2 m	Len 2 m
+Rotore principale ({0})	Hlavný rotátor ({0})
+Rotore in più	Ďalší rotátor
+bande dei rotori: {0}	pásma rotátorov: {0}
+banda {0}: {1} non gira (bande del rotore)	pásmo {0}: {1} sa netočí (pásma rotátora)
+Scegli le bande	Vybrať pásma
+Tutte le bande	Všetky pásma
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Na ktorých pásmach sa majú rotátory točiť? Na spodných pásmach s vertikálmi nemá zmysel točiť smerovkou.
+Gira in: {0}	Točí sa na: {0}
+Bande dei rotori	Pásma rotátorov
+In quali bande girano…	Na ktorých pásmach sa točia…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na ostatných pásmach automatické príkazy týmto rotátorom nehýbu, ručné áno

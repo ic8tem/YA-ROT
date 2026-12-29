@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	membuka halaman YAEC di GitHub
 apro YAEC: {0}	membuka YAEC: {0}
 YAEC non si apre: {0}	YAEC tidak terbuka: {0}
+tutte le bande	semua band
+In quali bande girano i rotori	Di band mana rotator berputar
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Di band mana setiap rotator harus berputar? Di band lain perintah program (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) dan pelacakan tidak menggerakkannya: misalnya di band rendah dengan antena vertikal tidak ada gunanya memutar antena terarah. Perintah manual selalu memutar. Tidak ada band dicentang = semua.
+Tutte	Semua
+HF alte (20–10 m)	HF tinggi (20–10 m)
+HF alte + 6 m	HF tinggi + 6 m
+VHF e su (6 m…)	VHF ke atas (6 m…)
+Solo 2 m	Hanya 2 m
+Rotore principale ({0})	Rotator utama ({0})
+Rotore in più	Rotator tambahan
+bande dei rotori: {0}	band rotator: {0}
+banda {0}: {1} non gira (bande del rotore)	band {0}: {1} tidak berputar (band rotator)
+Scegli le bande	Pilih band
+Tutte le bande	Semua band
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Di band mana rotator harus berputar? Di band rendah, dengan antena vertikal, tidak ada gunanya memutar antena terarah.
+Gira in: {0}	Berputar di: {0}
+Bande dei rotori	Band rotator
+In quali bande girano…	Di band mana berputar…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Di band lain perintah otomatis tidak menggerakkan rotator itu; perintah manual menggerakkan

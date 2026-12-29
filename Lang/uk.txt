@@ -826,3 +826,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	відкриваю сторінку YAEC на GitHub
 apro YAEC: {0}	відкриваю YAEC: {0}
 YAEC non si apre: {0}	YAEC не відкривається: {0}
+tutte le bande	усі діапазони
+In quali bande girano i rotori	На яких діапазонах обертаються ОПП
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	На яких діапазонах має обертатися кожне ОПП? На інших діапазонах команди програм (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) і супровід його не рухають: наприклад, на нижніх діапазонах із вертикалами немає сенсу обертати спрямовану антену. Ручні команди обертають завжди. Жоден діапазон не позначено = усі.
+Tutte	Усі
+HF alte (20–10 m)	Верхні КХ (20–10 м)
+HF alte + 6 m	Верхні КХ + 6 м
+VHF e su (6 m…)	УКХ і вище (6 м…)
+Solo 2 m	Лише 2 м
+Rotore principale ({0})	Основне ОПП ({0})
+Rotore in più	Додаткове ОПП
+bande dei rotori: {0}	діапазони ОПП: {0}
+banda {0}: {1} non gira (bande del rotore)	діапазон {0}: {1} не обертається (діапазони ОПП)
+Scegli le bande	Вибрати діапазони
+Tutte le bande	Усі діапазони
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	На яких діапазонах мають обертатися ОПП? На нижніх діапазонах, із вертикалами, немає сенсу обертати спрямовану антену.
+Gira in: {0}	Обертається на: {0}
+Bande dei rotori	Діапазони ОПП
+In quali bande girano…	На яких діапазонах обертаються…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	На інших діапазонах автоматичні команди це ОПП не рухають, ручні — так

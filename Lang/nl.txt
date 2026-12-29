@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	ik open de YAEC-pagina op GitHub
 apro YAEC: {0}	ik open YAEC: {0}
 YAEC non si apre: {0}	YAEC opent niet: {0}
+tutte le bande	alle banden
+In quali bande girano i rotori	Op welke banden de rotors draaien
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Op welke banden moet elke rotor draaien? Op de andere banden bewegen opdrachten van programma's (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) en het volgen hem niet: op de lage banden met verticalen heeft het bijvoorbeeld geen zin de beam te draaien. Handmatige opdrachten draaien altijd. Geen band aangevinkt = alle.
+Tutte	Alle
+HF alte (20–10 m)	Hoge HF (20–10 m)
+HF alte + 6 m	Hoge HF + 6 m
+VHF e su (6 m…)	VHF en hoger (6 m…)
+Solo 2 m	Alleen 2 m
+Rotore principale ({0})	Hoofdrotor ({0})
+Rotore in più	Extra rotor
+bande dei rotori: {0}	banden van de rotors: {0}
+banda {0}: {1} non gira (bande del rotore)	band {0}: {1} draait niet (banden van de rotor)
+Scegli le bande	Banden kiezen
+Tutte le bande	Alle banden
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Op welke banden moeten de rotors draaien? Op de lage banden, met verticalen, heeft het geen zin de beam te draaien.
+Gira in: {0}	Draait op: {0}
+Bande dei rotori	Banden van de rotors
+In quali bande girano…	Op welke banden ze draaien…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Op de andere banden bewegen automatische opdrachten deze rotor niet, handmatige wel

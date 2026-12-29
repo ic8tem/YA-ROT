@@ -108,3 +108,15 @@ In Impostazioni › Rotore, **«Rampa: partenza e arrivo dolci»**: fermo → pa
 | GS-232A, SPID, EasyComm, DCU-1 | no: il protocollo non ha la velocità |
 
 Con la rampa accesa, la «velocità automatica» del GS-232B non si usa.
+
+## In quali bande gira ogni rotore (dalla 1.1.3)
+
+Sulle bande basse, con le verticali, è inutile far girare la direttiva. Per ogni rotore (principale e rotori in più) si spuntano le bande in cui deve girare: **Impostazioni › Rotore › «In quali bande girano…»** (YA-ROT lo chiede anche al primo avvio, nel riquadro Antenna).
+
+- Bande: 160, 80, 60, 40, 30, 20, 17, 15, 12, 10, 6, 4, 2 m, 70, 23, 13 e 3 cm; scelte rapide «HF alte (20–10 m)», «HF alte + 6 m», «VHF e su», «Solo 2 m», «Tutte».
+- Nessuna banda spuntata = il rotore gira su tutte.
+- La banda è quella della frequenza della radio (CAT, WSJT-X, JTDX, MSHV, NBMODES, N1MM…). Frequenza sconosciuta o fuori banda = il rotore gira.
+- Sulle bande non scelte **i comandi dei programmi e gli inseguimenti** non muovono quel rotore (il registro scrive «banda 40 m: R1 non gira»); **i comandi dati a mano** (mappa, pulsanti, frecce, memorie) girano sempre.
+- Con più rotori, i comandi «a tutti» muovono solo quelli della banda in uso.
+
+È diverso da «Solo su queste bande» dei programmi FT8 (Altri programmi), che decide se seguire o no un programma: queste sono le bande di ciascun rotore.

@@ -516,6 +516,11 @@ namespace YaRot
             rampBox.IsVisible = r.RampOn;
             rampOn.IsCheckedChanged += (_, _) => rampBox.IsVisible = rampOn.IsChecked == true;
             sp.Children.Add(rampOn); sp.Children.Add(rampBox);
+            // 1.1.3: bande in cui gira ogni rotore
+            var bandsLbl = U.Lbl(L.F("Gira in: {0}", Bands.Summary(S.Rotor)) + (S.ExtraRotors.Any(x => x.Enabled) ? " · " + string.Join(" · ", S.ExtraRotors.Where(x => x.Enabled).Select(x => (x.Name is { Length: > 0 } n ? n : "R+") + ": " + Bands.Summary(x.R))) : ""), 11.5, false, Pal.Muted);
+            bandsLbl.TextWrapping = TextWrapping.Wrap;
+            sp.Children.Add(U.Field("Bande dei rotori", U.Pill("In quali bande girano…", () => { if (MainWindow.Current != null) new BandsWindow(MainWindow.Current).ShowDialog(this); }), "Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì"));
+            sp.Children.Add(bandsLbl);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
             sp.Children.Add(U.Field("Correzione azimut (°)", off, "Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)"));
             sp.Children.Add(U.Field("Posizione di parcheggio (°)", park));

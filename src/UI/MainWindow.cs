@@ -467,7 +467,7 @@ namespace YaRot
             var stopTrack = U.Pill("Ferma", () => SetTrackOn(false), false, null, "Smetti di inseguire (il rotore resta dov'è)");
             trackBanner = new Border { Background = Pal.B(TrackColor), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 4), IsVisible = false,
                 Child = new DockPanel { Children = { DockRightCtl(stopTrack), lblTrackBanner } } };
-            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, trackBanner, goRow, stopRow, nudgeRow));
+            side.Children.Add(U.Card("Antenna", U.Row(lblAz, lblEl), lblTarget, alertBox, trackBanner, BandsAsk(), goRow, stopRow, nudgeRow));
 
             // antenne sul rotore e lobo
             cbAnt = new ComboBox { ItemsSource = S.Antennas.Select(x => x.Name).ToList(), SelectedIndex = S.ActiveAntenna, Width = 150, FontSize = 12.5 };
@@ -1356,6 +1356,7 @@ namespace YaRot
         void SetFreq(double mhz, string source)
         {
             FreqMHz = mhz;
+            Rot.CurrentBand = Bands.Of(mhz);   // 1.1.3: bande dei rotori
             if (!string.IsNullOrEmpty(source)) _srcFreq[source] = mhz;
             string band = ((int)Math.Floor(mhz)).ToString(CultureInfo.InvariantCulture);
             if (mhz >= 1.8 && mhz < 2) band = "1.8";
@@ -1701,8 +1702,17 @@ namespace YaRot
                 return true;
             }
             AddHistory(az, why);
+            Rot.ManualCommand = !_fromProgram.Value && !_auto;
             string r = Rot.GoTo(az, el);
+            Rot.ManualCommand = false;
             if (r != "") { Alert(L.F("Non giro verso {0}°", U.F(az, "0")) + ": " + r); return false; }
+            if (Rot.BandSkipped.Count > 0)
+            {
+                // 1.1.3: rotori di altre bande lasciati fermi (nessun avviso: è voluto)
+                string bs = L.F("banda {0}: {1} non gira (bande del rotore)", Rot.CurrentBand, string.Join(", ", Rot.BandSkipped));
+                Log(bs, false); lblRemote.Text = "· " + bs;
+                if (Rot.BandSkipped.Contains(Rot.MainName) && (Rot.Followers.Count == 0 || Rot.Target == 0)) return true;
+            }
             _alert = "";
             string info = $"→ {az:0.0}°" + (el.HasValue && Rot.HasElevation ? $" el {el.Value:0.0}°" : "") + $" ({why})";
             // 1.0.1: avviso con l'altezza dell'orizzonte e la distanza dell'ostacolo (solo un avviso: decide l'utente)
@@ -2122,6 +2132,25 @@ namespace YaRot
         }
 
         public bool Quitting => _quit;
+
+        /// <summary>1.1.3: al primo avvio si chiede in quali bande girano i rotori (con le verticali sulle bande basse non serve girare).</summary>
+        Control BandsAsk()
+        {
+            if (S.BandsAsked || Screenshots || TestMapSwitch || TestRealClicks || TestRotors) return null;
+            var box = new Border { Background = Pal.B(Pal.A(40, Pal.Accent)), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 6) };
+            var row = new WrapPanel { Children =
+            {
+                U.Pill("Scegli le bande", () => new BandsWindow(this).ShowDialog(this), true),
+                U.Pill("Tutte le bande", () => { S.BandsAsked = true; S.Save(); BandsChanged(); }),
+            } };
+            foreach (var c in row.Children) c.Margin = new Thickness(0, 4, 4, 0);
+            var t = U.Lbl("In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.", 11.5, true, Pal.Fore);
+            t.TextWrapping = TextWrapping.Wrap;
+            box.Child = new StackPanel { Children = { t, row } };
+            return box;
+        }
+
+        public void BandsChanged() { BuildUi(); _strip?.Rebuild(); }
         public void Log(string s, bool status)
         {
             DiagLog.Write("registro", s);

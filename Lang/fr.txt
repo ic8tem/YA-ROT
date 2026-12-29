@@ -828,3 +828,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	j'ouvre la page de YAEC sur GitHub
 apro YAEC: {0}	j'ouvre YAEC : {0}
 YAEC non si apre: {0}	YAEC ne s'ouvre pas : {0}
+tutte le bande	toutes les bandes
+In quali bande girano i rotori	Sur quelles bandes tournent les rotors
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Sur quelles bandes chaque rotor doit-il tourner ? Sur les autres bandes, les commandes des programmes (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) et les poursuites ne le bougent pas : par exemple, sur les bandes basses avec des verticales, inutile de tourner la directive. Les commandes manuelles tournent toujours. Aucune bande cochée = toutes.
+Tutte	Toutes
+HF alte (20–10 m)	HF hautes (20–10 m)
+HF alte + 6 m	HF hautes + 6 m
+VHF e su (6 m…)	VHF et plus (6 m…)
+Solo 2 m	2 m seulement
+Rotore principale ({0})	Rotor principal ({0})
+Rotore in più	Rotor supplémentaire
+bande dei rotori: {0}	bandes des rotors : {0}
+banda {0}: {1} non gira (bande del rotore)	bande {0} : {1} ne tourne pas (bandes du rotor)
+Scegli le bande	Choisir les bandes
+Tutte le bande	Toutes les bandes
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Sur quelles bandes les rotors doivent-ils tourner ? Sur les bandes basses, avec des verticales, inutile de tourner la directive.
+Gira in: {0}	Tourne sur : {0}
+Bande dei rotori	Bandes des rotors
+In quali bande girano…	Sur quelles bandes ils tournent…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Sur les autres bandes, les commandes automatiques ne bougent pas ce rotor ; les manuelles oui

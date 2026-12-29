@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	ανοίγω τη σελίδα του YAEC στο GitHub
 apro YAEC: {0}	ανοίγω το YAEC: {0}
 YAEC non si apre: {0}	το YAEC δεν ανοίγει: {0}
+tutte le bande	όλες οι μπάντες
+In quali bande girano i rotori	Σε ποιες μπάντες γυρίζουν οι ρότορες
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Σε ποιες μπάντες πρέπει να γυρίζει κάθε ρότορας; Στις άλλες μπάντες οι εντολές των προγραμμάτων (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) και η παρακολούθηση δεν τον κινούν: π.χ. στις χαμηλές μπάντες με κάθετες κεραίες δεν έχει νόημα να γυρίζει η κατευθυντική. Οι χειροκίνητες εντολές γυρίζουν πάντα. Καμία μπάντα επιλεγμένη = όλες.
+Tutte	Όλες
+HF alte (20–10 m)	Υψηλά HF (20–10 m)
+HF alte + 6 m	Υψηλά HF + 6 m
+VHF e su (6 m…)	VHF και πάνω (6 m…)
+Solo 2 m	Μόνο 2 m
+Rotore principale ({0})	Κύριος ρότορας ({0})
+Rotore in più	Επιπλέον ρότορας
+bande dei rotori: {0}	μπάντες ροτόρων: {0}
+banda {0}: {1} non gira (bande del rotore)	μπάντα {0}: ο {1} δεν γυρίζει (μπάντες του ρότορα)
+Scegli le bande	Επιλογή μπαντών
+Tutte le bande	Όλες οι μπάντες
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Σε ποιες μπάντες πρέπει να γυρίζουν οι ρότορες; Στις χαμηλές μπάντες, με κάθετες κεραίες, δεν έχει νόημα να γυρίζει η κατευθυντική.
+Gira in: {0}	Γυρίζει σε: {0}
+Bande dei rotori	Μπάντες ροτόρων
+In quali bande girano…	Σε ποιες μπάντες γυρίζουν…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Στις άλλες μπάντες οι αυτόματες εντολές δεν κινούν αυτόν τον ρότορα· οι χειροκίνητες ναι

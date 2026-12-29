@@ -826,3 +826,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	binubuksan ang pahina ng YAEC sa GitHub
 apro YAEC: {0}	binubuksan ang YAEC: {0}
 YAEC non si apre: {0}	hindi bumubukas ang YAEC: {0}
+tutte le bande	lahat ng band
+In quali bande girano i rotori	Saang mga band umiikot ang mga rotator
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Saang mga band dapat umikot ang bawat rotator? Sa ibang band hindi ito ginagalaw ng mga utos ng programa (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) at pagsubaybay: halimbawa, sa mababang band na may vertical ay walang saysay paikutin ang beam. Laging umiikot ang manwal na utos. Walang band na may tsek = lahat.
+Tutte	Lahat
+HF alte (20–10 m)	Mataas na HF (20–10 m)
+HF alte + 6 m	Mataas na HF + 6 m
+VHF e su (6 m…)	VHF pataas (6 m…)
+Solo 2 m	2 m lang
+Rotore principale ({0})	Pangunahing rotator ({0})
+Rotore in più	Dagdag na rotator
+bande dei rotori: {0}	mga band ng rotator: {0}
+banda {0}: {1} non gira (bande del rotore)	band {0}: hindi umiikot ang {1} (mga band ng rotator)
+Scegli le bande	Pumili ng band
+Tutte le bande	Lahat ng band
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Saang mga band dapat umikot ang mga rotator? Sa mababang band, na may vertical, walang saysay paikutin ang beam.
+Gira in: {0}	Umiikot sa: {0}
+Bande dei rotori	Mga band ng rotator
+In quali bande girano…	Saang mga band umiikot…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Sa ibang band hindi ginagalaw ng awtomatikong utos ang rotator na iyon; ang manwal ay oo

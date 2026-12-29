@@ -1,5 +1,8 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.1.3**:
+- **bande dei rotori**: per ogni rotore (principale e rotori in più) si scelgono le bande in cui deve girare. Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono, perché sulle bande basse con le verticali è inutile girare la direttiva; i comandi dati a mano girano sempre. YA-ROT lo chiede al primo avvio; poi Impostazioni › Rotore › «In quali bande girano…», con scelte rapide (HF alte, HF alte + 6 m, VHF e su, solo 2 m). La banda si prende dalla frequenza della radio (CAT o programmi). *New: per-rotator band selection.*
+
 **Novità della 1.1.2**:
 - la **finestra** ricorda anche posizione, stato massimizzato e monitor; se non entra più nello schermo si riduce e torna dentro, con la barra del titolo sempre visibile. *New: the window remembers size, position, maximized state and monitor, and always stays inside the screen with the title bar visible.*
 

@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	avan YAEC lehe GitHubis
 apro YAEC: {0}	avan YAEC: {0}
 YAEC non si apre: {0}	YAEC ei avane: {0}
+tutte le bande	kõik alad
+In quali bande girano i rotori	Millistel aladel rootorid pöörlevad
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Millistel sagedusaladel peab iga rootor pöörlema? Teistel aladel ei liiguta seda programmide (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) käsud ega jälgimine: näiteks madalatel aladel vertikaalidega pole mõtet suunaantenni pöörata. Käsitsi käsud pööravad alati. Ühtegi ala pole märgitud = kõik.
+Tutte	Kõik
+HF alte (20–10 m)	Kõrged KL (20–10 m)
+HF alte + 6 m	Kõrged KL + 6 m
+VHF e su (6 m…)	UKL ja üles (6 m…)
+Solo 2 m	Ainult 2 m
+Rotore principale ({0})	Põhirootor ({0})
+Rotore in più	Lisarootor
+bande dei rotori: {0}	rootorite alad: {0}
+banda {0}: {1} non gira (bande del rotore)	ala {0}: {1} ei pööra (rootori alad)
+Scegli le bande	Vali alad
+Tutte le bande	Kõik alad
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Millistel aladel peavad rootorid pöörlema? Madalatel aladel, vertikaalidega, pole mõtet suunaantenni pöörata.
+Gira in: {0}	Pöörab: {0}
+Bande dei rotori	Rootorite alad
+In quali bande girano…	Millistel aladel nad pöörlevad…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Teistel aladel automaatsed käsud seda rootorit ei liiguta, käsitsi käsud liigutavad

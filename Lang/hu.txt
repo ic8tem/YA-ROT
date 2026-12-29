@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	megnyitom a YAEC oldalát a GitHubon
 apro YAEC: {0}	megnyitom a YAEC-et: {0}
 YAEC non si apre: {0}	a YAEC nem nyílik meg: {0}
+tutte le bande	minden sáv
+In quali bande girano i rotori	Mely sávokon forognak a rotorok
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Mely sávokon forogjon az egyes rotor? A többi sávon a programok (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) parancsai és a követés nem mozdítja: például az alsó sávokon vertikálokkal felesleges forgatni az irányantennát. A kézi parancsok mindig forgatnak. Nincs bejelölt sáv = mind.
+Tutte	Mind
+HF alte (20–10 m)	Felső RH (20–10 m)
+HF alte + 6 m	Felső RH + 6 m
+VHF e su (6 m…)	URH és felette (6 m…)
+Solo 2 m	Csak 2 m
+Rotore principale ({0})	Fő rotor ({0})
+Rotore in più	További rotor
+bande dei rotori: {0}	a rotorok sávjai: {0}
+banda {0}: {1} non gira (bande del rotore)	{0} sáv: {1} nem forog (a rotor sávjai)
+Scegli le bande	Sávok választása
+Tutte le bande	Minden sáv
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Mely sávokon forogjanak a rotorok? Az alsó sávokon, vertikálokkal, felesleges forgatni az irányantennát.
+Gira in: {0}	Forog: {0}
+Bande dei rotori	A rotorok sávjai
+In quali bande girano…	Mely sávokon forognak…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	A többi sávon az automatikus parancsok nem mozdítják ezt a rotort, a kézi parancsok igen

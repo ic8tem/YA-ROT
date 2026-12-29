@@ -825,3 +825,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	odpiram stran YAEC na GitHubu
 apro YAEC: {0}	odpiram YAEC: {0}
 YAEC non si apre: {0}	YAEC se ne odpre: {0}
+tutte le bande	vsi pasovi
+In quali bande girano i rotori	Na katerih pasovih se vrtijo rotatorji
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Na katerih pasovih naj se vrti vsak rotator? Na drugih pasovih ga ukazi programov (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) in sledenje ne premikajo: npr. na nizkih pasovih z vertikalkami ni smisla vrteti usmerjene antene. Ročni ukazi vrtijo vedno. Noben pas ni označen = vsi.
+Tutte	Vsi
+HF alte (20–10 m)	Visoki KV (20–10 m)
+HF alte + 6 m	Visoki KV + 6 m
+VHF e su (6 m…)	UKV in višje (6 m…)
+Solo 2 m	Samo 2 m
+Rotore principale ({0})	Glavni rotator ({0})
+Rotore in più	Dodatni rotator
+bande dei rotori: {0}	pasovi rotatorjev: {0}
+banda {0}: {1} non gira (bande del rotore)	pas {0}: {1} se ne vrti (pasovi rotatorja)
+Scegli le bande	Izberi pasove
+Tutte le bande	Vsi pasovi
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Na katerih pasovih naj se vrtijo rotatorji? Na nizkih pasovih z vertikalkami ni smisla vrteti usmerjene antene.
+Gira in: {0}	Vrti se na: {0}
+Bande dei rotori	Pasovi rotatorjev
+In quali bande girano…	Na katerih pasovih se vrtijo…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na drugih pasovih samodejni ukazi tega rotatorja ne premikajo, ročni pa

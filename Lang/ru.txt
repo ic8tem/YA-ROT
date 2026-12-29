@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	открываю страницу YAEC на GitHub
 apro YAEC: {0}	открываю YAEC: {0}
 YAEC non si apre: {0}	YAEC не открывается: {0}
+tutte le bande	все диапазоны
+In quali bande girano i rotori	На каких диапазонах вращаются ОПУ
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	На каких диапазонах должно вращаться каждое ОПУ? На остальных диапазонах команды программ (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) и сопровождение его не двигают: например, на нижних диапазонах с вертикалами нет смысла вращать направленную антенну. Ручные команды вращают всегда. Ни один диапазон не отмечен = все.
+Tutte	Все
+HF alte (20–10 m)	Верхние КВ (20–10 м)
+HF alte + 6 m	Верхние КВ + 6 м
+VHF e su (6 m…)	УКВ и выше (6 м…)
+Solo 2 m	Только 2 м
+Rotore principale ({0})	Основное ОПУ ({0})
+Rotore in più	Дополнительное ОПУ
+bande dei rotori: {0}	диапазоны ОПУ: {0}
+banda {0}: {1} non gira (bande del rotore)	диапазон {0}: {1} не вращается (диапазоны ОПУ)
+Scegli le bande	Выбрать диапазоны
+Tutte le bande	Все диапазоны
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	На каких диапазонах должны вращаться ОПУ? На нижних диапазонах, с вертикалами, нет смысла вращать направленную антенну.
+Gira in: {0}	Вращается на: {0}
+Bande dei rotori	Диапазоны ОПУ
+In quali bande girano…	На каких диапазонах вращаются…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	На остальных диапазонах автоматические команды это ОПУ не двигают, ручные — да

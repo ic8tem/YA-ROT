@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	deschid pagina YAEC pe GitHub
 apro YAEC: {0}	deschid YAEC: {0}
 YAEC non si apre: {0}	YAEC nu se deschide: {0}
+tutte le bande	toate benzile
+In quali bande girano i rotori	Pe ce benzi se rotesc rotoarele
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Pe ce benzi trebuie să se rotească fiecare rotor? Pe celelalte benzi comenzile programelor (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) și urmăririle nu-l mișcă: de exemplu, pe benzile joase cu verticale nu are rost să rotești directiva. Comenzile manuale rotesc mereu. Nicio bandă bifată = toate.
+Tutte	Toate
+HF alte (20–10 m)	US înalte (20–10 m)
+HF alte + 6 m	US înalte + 6 m
+VHF e su (6 m…)	UUS și mai sus (6 m…)
+Solo 2 m	Doar 2 m
+Rotore principale ({0})	Rotor principal ({0})
+Rotore in più	Rotor suplimentar
+bande dei rotori: {0}	benzile rotoarelor: {0}
+banda {0}: {1} non gira (bande del rotore)	banda {0}: {1} nu se rotește (benzile rotorului)
+Scegli le bande	Alege benzile
+Tutte le bande	Toate benzile
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Pe ce benzi trebuie să se rotească rotoarele? Pe benzile joase, cu verticale, nu are rost să rotești directiva.
+Gira in: {0}	Se rotește pe: {0}
+Bande dei rotori	Benzile rotoarelor
+In quali bande girano…	Pe ce benzi se rotesc…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Pe celelalte benzi comenzile automate nu mișcă acest rotor; cele manuale da

@@ -54,6 +54,12 @@ namespace YaRot
         public int Index { get; private set; }
         public readonly List<RotorController> Followers = new List<RotorController>();
         public const int MaxFollowers = 3;
+        // 1.1.3: bande dei rotori. CurrentBand = banda della radio (null = sconosciuta); ManualCommand = comando dato a mano
+        // (quelli a mano girano sempre). Sulle bande non scelte i comandi automatici non muovono quel rotore.
+        public string CurrentBand;
+        public bool ManualCommand;
+        /// <summary>Rotori lasciati fermi dall'ultimo comando perché non sono della banda in uso.</summary>
+        public readonly List<string> BandSkipped = new List<string>();
 
         RotorController(AppSettings s, ExtraRotor x, int index) { _s = s; _own = x.R; Label = x.Name; Color = x.Color; Index = index; Offset = x.Offset; }
         public double Offset { get; private set; }
@@ -468,6 +474,8 @@ namespace YaRot
         /// <summary>Punta il rotore scelto (target come <see cref="Target"/>).</summary>
         public string GoTo(double geoAz, double? el, int target)
         {
+            bool gate = _own == null && !ManualCommand && CurrentBand != null;
+            if (_own == null) BandSkipped.Clear();
             if (_own == null && target != 0)
             {
                 // rotori in più: tutti insieme (con il loro scostamento) o uno solo; un loro errore va nel registro
@@ -475,12 +483,14 @@ namespace YaRot
                 {
                     var f = Followers[i];
                     if (target > 0 && target != i + 1) continue;
+                    if (gate && !Bands.Allows(f.RS, CurrentBand)) { BandSkipped.Add(f.Label); continue; }
                     if (!f.Connected) { if (target > 0) return f.Label + ": " + L.T("rotore non collegato"); continue; }
                     var fw = f.GoTo(Geo.Norm360(geoAz + (target < 0 ? f.Offset : 0)), el, 0);
                     if (fw != "") { if (target > 0) return f.Label + ": " + fw; Trace?.Invoke("[" + f.Label + "] " + fw); }
                 }
                 if (target > 0) { Changed?.Invoke(); return ""; }
             }
+            if (gate && !Bands.Allows(RS, CurrentBand)) { BandSkipped.Add(MainName); return ""; }
             if (!Connected) return L.T("rotore non collegato");
             double? rot = Plan(geoAz, out string why);
             if (rot == null) return why;

@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	atidarau YAEC puslapį GitHub
 apro YAEC: {0}	atidarau YAEC: {0}
 YAEC non si apre: {0}	YAEC neatsidaro: {0}
+tutte le bande	visi diapazonai
+In quali bande girano i rotori	Kuriuose diapazonuose sukasi rotoriai
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Kuriuose diapazonuose turi suktis kiekvienas rotorius? Kituose diapazonuose programų (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) komandos ir sekimas jo nejudina: pvz., žemuosiuose diapazonuose su vertikaliomis antenomis nėra prasmės sukti kryptinės antenos. Rankinės komandos suka visada. Nepažymėtas nė vienas diapazonas = visi.
+Tutte	Visi
+HF alte (20–10 m)	Aukštieji TB (20–10 m)
+HF alte + 6 m	Aukštieji TB + 6 m
+VHF e su (6 m…)	UTB ir aukščiau (6 m…)
+Solo 2 m	Tik 2 m
+Rotore principale ({0})	Pagrindinis rotorius ({0})
+Rotore in più	Papildomas rotorius
+bande dei rotori: {0}	rotorių diapazonai: {0}
+banda {0}: {1} non gira (bande del rotore)	diapazonas {0}: {1} nesisuka (rotoriaus diapazonai)
+Scegli le bande	Pasirinkti diapazonus
+Tutte le bande	Visi diapazonai
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Kuriuose diapazonuose turi suktis rotoriai? Žemuosiuose diapazonuose su vertikaliomis antenomis nėra prasmės sukti kryptinės antenos.
+Gira in: {0}	Sukasi: {0}
+Bande dei rotori	Rotorių diapazonai
+In quali bande girano…	Kuriuose diapazonuose sukasi…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Kituose diapazonuose automatinės komandos šio rotoriaus nejudina, rankinės – taip

@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	أفتح صفحة YAEC على GitHub
 apro YAEC: {0}	أفتح YAEC: {0}
 YAEC non si apre: {0}	لا يُفتح YAEC: {0}
+tutte le bande	كل النطاقات
+In quali bande girano i rotori	في أي نطاقات تدور الدوّارات
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	في أي نطاقات يجب أن يدور كل دوّار؟ في النطاقات الأخرى لا تحركه أوامر البرامج (WSJT-X وJTDX وMSHV وNBMODES وN1MM…) ولا التتبع: مثلًا في النطاقات المنخفضة مع الهوائيات العمودية لا فائدة من تدوير الهوائي الموجّه. الأوامر اليدوية تدور دائمًا. عدم تحديد أي نطاق = الكل.
+Tutte	الكل
+HF alte (20–10 m)	HF العالية (20–10 م)
+HF alte + 6 m	HF العالية + 6 م
+VHF e su (6 m…)	VHF وما فوق (6 م…)
+Solo 2 m	2 م فقط
+Rotore principale ({0})	الدوّار الرئيسي ({0})
+Rotore in più	دوّار إضافي
+bande dei rotori: {0}	نطاقات الدوّارات: {0}
+banda {0}: {1} non gira (bande del rotore)	النطاق {0}: {1} لا يدور (نطاقات الدوّار)
+Scegli le bande	اختر النطاقات
+Tutte le bande	كل النطاقات
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	في أي نطاقات يجب أن تدور الدوّارات؟ في النطاقات المنخفضة، مع الهوائيات العمودية، لا فائدة من تدوير الهوائي الموجّه.
+Gira in: {0}	يدور في: {0}
+Bande dei rotori	نطاقات الدوّارات
+In quali bande girano…	في أي نطاقات تدور…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	في النطاقات الأخرى لا تحرك الأوامر التلقائية هذا الدوّار؛ اليدوية تحركه

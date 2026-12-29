@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	otwieram stronę YAEC na GitHub
 apro YAEC: {0}	otwieram YAEC: {0}
 YAEC non si apre: {0}	YAEC się nie otwiera: {0}
+tutte le bande	wszystkie pasma
+In quali bande girano i rotori	Na jakich pasmach obracają się rotory
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Na jakich pasmach ma się obracać każdy rotor? Na pozostałych pasmach polecenia programów (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) i śledzenie go nie ruszają: np. na niskich pasmach z antenami pionowymi nie ma sensu obracać kierunkowej. Polecenia ręczne obracają zawsze. Żadne pasmo nie zaznaczone = wszystkie.
+Tutte	Wszystkie
+HF alte (20–10 m)	Wysokie KF (20–10 m)
+HF alte + 6 m	Wysokie KF + 6 m
+VHF e su (6 m…)	UKF i wyżej (6 m…)
+Solo 2 m	Tylko 2 m
+Rotore principale ({0})	Rotor główny ({0})
+Rotore in più	Dodatkowy rotor
+bande dei rotori: {0}	pasma rotorów: {0}
+banda {0}: {1} non gira (bande del rotore)	pasmo {0}: {1} się nie obraca (pasma rotora)
+Scegli le bande	Wybierz pasma
+Tutte le bande	Wszystkie pasma
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Na jakich pasmach mają się obracać rotory? Na niskich pasmach, z antenami pionowymi, nie ma sensu obracać kierunkowej.
+Gira in: {0}	Obraca się na: {0}
+Bande dei rotori	Pasma rotorów
+In quali bande girano…	Na jakich pasmach się obracają…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na pozostałych pasmach polecenia automatyczne nie ruszają tego rotora; ręczne tak

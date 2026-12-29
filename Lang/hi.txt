@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	GitHub पर YAEC का पेज खोल रहा हूँ
 apro YAEC: {0}	YAEC खोल रहा हूँ: {0}
 YAEC non si apre: {0}	YAEC नहीं खुलता: {0}
+tutte le bande	सभी बैंड
+In quali bande girano i rotori	रोटेटर किन बैंड पर घूमते हैं
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	हर रोटेटर किन बैंड पर घूमे? अन्य बैंड पर प्रोग्रामों (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) के आदेश और ट्रैकिंग उसे नहीं हिलाते: जैसे निचले बैंड पर वर्टिकल एंटीना के साथ दिशात्मक एंटीना घुमाना बेकार है। हाथ से आदेश हमेशा घुमाते हैं। कोई बैंड चिह्नित नहीं = सभी।
+Tutte	सभी
+HF alte (20–10 m)	ऊँचे HF (20–10 m)
+HF alte + 6 m	ऊँचे HF + 6 m
+VHF e su (6 m…)	VHF और ऊपर (6 m…)
+Solo 2 m	केवल 2 m
+Rotore principale ({0})	मुख्य रोटेटर ({0})
+Rotore in più	अतिरिक्त रोटेटर
+bande dei rotori: {0}	रोटेटरों के बैंड: {0}
+banda {0}: {1} non gira (bande del rotore)	बैंड {0}: {1} नहीं घूमता (रोटेटर के बैंड)
+Scegli le bande	बैंड चुनें
+Tutte le bande	सभी बैंड
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	रोटेटर किन बैंड पर घूमें? निचले बैंड पर, वर्टिकल के साथ, दिशात्मक एंटीना घुमाना बेकार है।
+Gira in: {0}	घूमता है: {0}
+Bande dei rotori	रोटेटरों के बैंड
+In quali bande girano…	किन बैंड पर घूमते हैं…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	अन्य बैंड पर स्वचालित आदेश उस रोटेटर को नहीं हिलाते; हाथ के आदेश हिलाते हैं

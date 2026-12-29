@@ -828,3 +828,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	opening the YAEC page on GitHub
 apro YAEC: {0}	opening YAEC: {0}
 YAEC non si apre: {0}	YAEC does not open: {0}
+tutte le bande	all bands
+In quali bande girano i rotori	Which bands the rotators turn on
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	On which bands should each rotator turn? On the other bands commands from programs (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) and tracking do not move it: for example, on the low bands with verticals there is no point turning the beam. Manual commands always turn. No band ticked = all.
+Tutte	All
+HF alte (20–10 m)	High HF (20–10 m)
+HF alte + 6 m	High HF + 6 m
+VHF e su (6 m…)	VHF and up (6 m…)
+Solo 2 m	2 m only
+Rotore principale ({0})	Main rotator ({0})
+Rotore in più	Additional rotator
+bande dei rotori: {0}	rotator bands: {0}
+banda {0}: {1} non gira (bande del rotore)	band {0}: {1} does not turn (rotator bands)
+Scegli le bande	Choose bands
+Tutte le bande	All bands
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	On which bands should the rotators turn? On the low bands, with verticals, there is no point turning the beam.
+Gira in: {0}	Turns on: {0}
+Bande dei rotori	Rotator bands
+In quali bande girano…	Which bands they turn on…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	On the other bands automatic commands do not move that rotator; manual ones do

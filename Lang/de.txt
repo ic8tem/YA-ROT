@@ -828,3 +828,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	öffne die YAEC-Seite auf GitHub
 apro YAEC: {0}	öffne YAEC: {0}
 YAEC non si apre: {0}	YAEC öffnet nicht: {0}
+tutte le bande	alle Bänder
+In quali bande girano i rotori	Auf welchen Bändern die Rotoren drehen
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Auf welchen Bändern soll jeder Rotor drehen? Auf den anderen Bändern bewegen ihn Befehle der Programme (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) und Nachführungen nicht: auf den unteren Bändern mit Vertikalantennen ist es z. B. sinnlos, den Richtstrahler zu drehen. Handbefehle drehen immer. Kein Band angehakt = alle.
+Tutte	Alle
+HF alte (20–10 m)	Obere KW (20–10 m)
+HF alte + 6 m	Obere KW + 6 m
+VHF e su (6 m…)	UKW und höher (6 m…)
+Solo 2 m	Nur 2 m
+Rotore principale ({0})	Hauptrotor ({0})
+Rotore in più	Zusätzlicher Rotor
+bande dei rotori: {0}	Bänder der Rotoren: {0}
+banda {0}: {1} non gira (bande del rotore)	Band {0}: {1} dreht nicht (Bänder des Rotors)
+Scegli le bande	Bänder wählen
+Tutte le bande	Alle Bänder
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Auf welchen Bändern sollen die Rotoren drehen? Auf den unteren Bändern mit Vertikalantennen ist es sinnlos, den Richtstrahler zu drehen.
+Gira in: {0}	Dreht auf: {0}
+Bande dei rotori	Bänder der Rotoren
+In quali bande girano…	Auf welchen Bändern sie drehen…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Auf den anderen Bändern bewegen automatische Befehle diesen Rotor nicht, Handbefehle schon

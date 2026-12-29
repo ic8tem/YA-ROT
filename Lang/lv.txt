@@ -827,3 +827,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	atveru YAEC lapu GitHub
 apro YAEC: {0}	atveru YAEC: {0}
 YAEC non si apre: {0}	YAEC neatveras: {0}
+tutte le bande	visi diapazoni
+In quali bande girano i rotori	Kuros diapazonos rotori griežas
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	Kuros diapazonos jāgriežas katram rotoram? Pārējos diapazonos programmu (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) komandas un sekošana to nekustina: piemēram, zemajos diapazonos ar vertikālajām antenām nav jēgas griezt virziena antenu. Manuālās komandas griež vienmēr. Neviens diapazons nav atzīmēts = visi.
+Tutte	Visi
+HF alte (20–10 m)	Augstie ĪV (20–10 m)
+HF alte + 6 m	Augstie ĪV + 6 m
+VHF e su (6 m…)	UĪV un augstāk (6 m…)
+Solo 2 m	Tikai 2 m
+Rotore principale ({0})	Galvenais rotors ({0})
+Rotore in più	Papildu rotors
+bande dei rotori: {0}	rotoru diapazoni: {0}
+banda {0}: {1} non gira (bande del rotore)	diapazons {0}: {1} negriežas (rotora diapazoni)
+Scegli le bande	Izvēlēties diapazonus
+Tutte le bande	Visi diapazoni
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	Kuros diapazonos jāgriežas rotoriem? Zemajos diapazonos ar vertikālajām antenām nav jēgas griezt virziena antenu.
+Gira in: {0}	Griežas: {0}
+Bande dei rotori	Rotoru diapazoni
+In quali bande girano…	Kuros diapazonos griežas…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Pārējos diapazonos automātiskās komandas šo rotoru nekustina, manuālās gan

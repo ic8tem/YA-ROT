@@ -53,6 +53,7 @@ namespace YaRot
         public bool AutoSpeed = true;   // 0.7.6: GS-232B, X1 sotto 20° e X4 oltre
         // 1.1 (IC8TEM 24/12/2026): rampa a tratti, «fermo, partenza 1 (tempo e percentuale), partenza 2, scorrimento,
         // arrivo 2, arrivo 1, stop»; dove il controllore accetta la velocità durante il giro (GS-232B, rotctld)
+        public List<string> Bands = new List<string>();   // 1.1.3: bande in cui gira (vuota = tutte), vedi Bands.cs
         public bool RampOn = false;
         public double RampS1Sec = 1, RampS1Pct = 50, RampS2Sec = 1, RampS2Pct = 75;
         public double RampE2Sec = 2, RampE2Pct = 75, RampE1Sec = 1, RampE1Pct = 50;
@@ -217,6 +218,7 @@ namespace YaRot
         public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false, ModTray = true;
         public bool AutoStartOs;
         public List<ExtraRotor> ExtraRotors = new List<ExtraRotor>();
+        public bool BandsAsked = false;   // 1.1.3: si è già chiesto in quali bande girano i rotori
         public string MainRotorName = "R1";     // 0.7.6: nome del rotore principale (scelta del rotore, N1MM <rotor>)
         public int RotorTarget = -1;            // 0.7.6: quale rotore comandare: -1 tutti, 0 il principale, 1…3 i rotori in più   // 0.7.6: fino a 3 rotori in più   // 0.7.6: avvio automatico con il sistema operativo
         public RelaySettings Relay = new RelaySettings();
@@ -408,6 +410,7 @@ namespace YaRot
             foreach (var r in new[] { Rotor }.Concat(ExtraRotors.Select(x => x.R))) if (r.ProsistelStop == 997 || r.ProsistelStop == 9777 || r.ProsistelStop == 9999) r.ProsistelStop = 977;
             ExtraRotors.RemoveAll(x => x == null);
             foreach (var x in ExtraRotors) { x.R ??= new RotorSettings(); x.Name ??= ""; x.Color ??= "#E8A33D"; }
+            foreach (var r in new[] { Rotor }.Concat(ExtraRotors.Select(x => x.R))) r.Bands ??= new List<string>();
             if (ExtraRotors.Count > 3) ExtraRotors.RemoveRange(3, ExtraRotors.Count - 3);
             Memories ??= new List<Memory>();
             QuickSlots ??= new List<Memory>(); while (QuickSlots.Count < 6) QuickSlots.Add(new Memory()); if (QuickSlots.Count > 6) QuickSlots.RemoveRange(6, QuickSlots.Count - 6);

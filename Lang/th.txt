@@ -826,3 +826,22 @@ Perdita EME, Tsky, degrado e finestre in comune: YAEC (Yet Another EME Calc) di 
 apro la pagina di YAEC su GitHub	กำลังเปิดหน้า YAEC บน GitHub
 apro YAEC: {0}	กำลังเปิด YAEC: {0}
 YAEC non si apre: {0}	เปิด YAEC ไม่ได้: {0}
+tutte le bande	ทุกย่าน
+In quali bande girano i rotori	โรเตเตอร์หมุนในย่านใด
+Su quali bande deve girare ogni rotore? Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono: per esempio, sulle bande basse con le verticali è inutile girare la direttiva. I comandi dati a mano girano sempre. Nessuna banda spuntata = tutte.	โรเตเตอร์แต่ละตัวควรหมุนในย่านใด? ในย่านอื่น คำสั่งจากโปรแกรม (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) และการติดตามจะไม่ขยับมัน เช่น ในย่านต่ำที่ใช้สายอากาศแนวตั้งก็ไม่มีประโยชน์ที่จะหมุนสายอากาศทิศทาง คำสั่งด้วยมือหมุนเสมอ ไม่เลือกย่านใด = ทุกย่าน
+Tutte	ทั้งหมด
+HF alte (20–10 m)	HF ย่านสูง (20–10 m)
+HF alte + 6 m	HF ย่านสูง + 6 m
+VHF e su (6 m…)	VHF ขึ้นไป (6 m…)
+Solo 2 m	เฉพาะ 2 m
+Rotore principale ({0})	โรเตเตอร์หลัก ({0})
+Rotore in più	โรเตเตอร์เพิ่มเติม
+bande dei rotori: {0}	ย่านของโรเตเตอร์: {0}
+banda {0}: {1} non gira (bande del rotore)	ย่าน {0}: {1} ไม่หมุน (ย่านของโรเตเตอร์)
+Scegli le bande	เลือกย่าน
+Tutte le bande	ทุกย่าน
+In quali bande devono girare i rotori? Sulle bande basse, con le verticali, è inutile girare la direttiva.	โรเตเตอร์ควรหมุนในย่านใด? ในย่านต่ำที่ใช้สายอากาศแนวตั้ง การหมุนสายอากาศทิศทางไม่มีประโยชน์
+Gira in: {0}	หมุนในย่าน: {0}
+Bande dei rotori	ย่านของโรเตเตอร์
+In quali bande girano…	หมุนในย่านใด…
+Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	ในย่านอื่น คำสั่งอัตโนมัติไม่ขยับโรเตเตอร์นั้น คำสั่งด้วยมือขยับ
