@@ -876,3 +876,16 @@ Togli questa memoria	یہ میموری ہٹائیں
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	اینٹینا کی موجودہ سمت کے ساتھ ایک قطار شامل کرتا ہے؛ پھر نام لکھیں
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	کال سائن لوکیٹر فائل (CALL3.TXT) میں تلاش کر کے لوکیٹر کے طور پر محفوظ کیا جاتا ہے
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	نئی میموری: نقشے پر چنا گیا نقطہ یا اینٹینا کا موجودہ ازیمتھ (تبدیل کرنے یا ہٹانے کے لیے میموری پر دایاں کلک)
+Eccentrica	غیر مرکزی
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	جہاں چاہیں مرکز والا ازیمتھل نقشہ: اسٹیشن اپنی جگہ رہتا ہے اور لوب اصلی عظیم دائروں پر چلتا ہے
+Eccentrica · centro {0} · {1} km	غیر مرکزی · مرکز {0} · {1} کلومیٹر
+locatore	لوکیٹر
+Centro	مرکز
+Su di me	مجھ پر
+Rimette il centro sul tuo QTH	مرکز واپس آپ کے QTH پر لاتا ہے
+Centra sul lobo	لوب پر مرکز
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	پورا لوب دیکھنے کے لیے مرکز کو اینٹینا کی سمت میں سرکاتا ہے
+Allarga (più territorio)	دور (زیادہ علاقہ)
+Stringe (più dettaglio)	قریب (زیادہ تفصیل)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	مرکز سرکانے کے لیے گھسیٹیں · پہیہ = زوم · ڈبل کلک = وہاں گھمائیں · دایاں کلک = میموری
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	نقشے کا مرکز: لوکیٹر (مثلاً JO70CL83CL) یا کال سائن لکھیں

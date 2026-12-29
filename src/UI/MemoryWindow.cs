@@ -28,8 +28,8 @@ namespace YaRot
         public static async Task<(string text, string grid)> Describe(MainWindow m, string t)
         {
             t = (t ?? "").Trim();
-            LatLon me = Locator.TryParse(m.S.Locator, out var ml) ? ml : null;
-            string Dir(LatLon p) => me != null ? $"{Geo.Azimuth(me, p):0}° · {Geo.DistKm(me, p):0} km" : L.T("manca il tuo locatore");
+            bool haveMe = Locator.TryParse(m.S.Locator, out var me);
+            string Dir(LatLon p) => haveMe ? $"{Geo.Azimuth(me, p):0}° · {Geo.DistKm(me, p):0} km" : L.T("manca il tuo locatore");
             if (t == "") return ("⚠ " + L.T("manca il bersaglio"), null);
             if (U.Num(t.TrimEnd('°')) is double a) return ($"→ {Geo.Norm360(a):0}°", null);
             if (Locator.TryParse(t, out var p)) return ("→ " + Dir(p), null);

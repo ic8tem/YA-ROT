@@ -876,3 +876,16 @@ Togli questa memoria	Bu hafızayı kaldır
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Antenin şu anki yönüyle bir satır ekler; sonra adı yazın
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Çağrı işareti lokatör dosyasında (CALL3.TXT) aranır ve lokatör olarak kaydedilir
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Yeni hafıza: haritada seçilen nokta veya antenin şu anki azimutu (değiştirmek veya kaldırmak için hafızaya sağ tıklayın)
+Eccentrica	Eksantrik
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	İstediğiniz yerde merkezli azimut harita: istasyon yerinde kalır, lob gerçek büyük çemberleri izler
+Eccentrica · centro {0} · {1} km	Eksantrik · merkez {0} · {1} km
+locatore	lokatör
+Centro	Merkez
+Su di me	Bana
+Rimette il centro sul tuo QTH	Merkezi QTH'nize geri koyar
+Centra sul lobo	Loba ortala
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Tüm lobu görmek için merkezi anten yönünde kaydırır
+Allarga (più territorio)	Uzaklaş (daha geniş alan)
+Stringe (più dettaglio)	Yakınlaş (daha fazla ayrıntı)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Merkezi kaydırmak için sürükleyin · tekerlek = yakınlaştırma · çift tık = oraya git · sağ tık = hafıza
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Harita merkezi: bir lokatör (örn. JO70CL83CL) veya çağrı işareti yazın

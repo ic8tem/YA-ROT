@@ -877,3 +877,16 @@ Togli questa memoria	Eemalda see mälu
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Lisab rea antenni praeguse suunaga; seejärel kirjuta nimi
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Kutsungit otsitakse lokaatorite failist (CALL3.TXT) ja see salvestatakse lokaatorina
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Uus mälu: kaardil valitud punkt või antenni praegune asimuut (paremklõps mälul selle muutmiseks või eemaldamiseks)
+Eccentrica	Ekstsentriline
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Asimutaalkaart keskpunktiga kus soovid: jaam jääb paigale ja kiir järgib tõelisi suurringe
+Eccentrica · centro {0} · {1} km	Ekstsentriline · kese {0} · {1} km
+locatore	lokaator
+Centro	Kese
+Su di me	Minule
+Rimette il centro sul tuo QTH	Paneb keskpunkti tagasi sinu QTH-le
+Centra sul lobo	Kiire keskele
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Nihutab keskpunkti antenni suunas, et näha kogu kiirt
+Allarga (più territorio)	Vähenda (rohkem ala)
+Stringe (più dettaglio)	Suurenda (rohkem detaile)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Lohista keskpunkti nihutamiseks · ratas = suum · topeltklõps = pööra sinna · paremklõps = mälu
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaardi kese: kirjuta lokaator (nt JO70CL83CL) või kutsung

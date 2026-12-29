@@ -877,3 +877,16 @@ Togli questa memoria	Noņemt šo atmiņu
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Pievieno rindu ar antenas pašreizējo virzienu; tad ieraksti nosaukumu
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Izsaukumu meklē lokatoru failā (CALL3.TXT) un saglabā kā lokatoru
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Jauna atmiņa: kartē izvēlētais punkts vai antenas pašreizējais azimuts (labais klikšķis uz atmiņas, lai to mainītu vai noņemtu)
+Eccentrica	Ekscentriska
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimutāla karte ar centru, kur vēlies: stacija paliek vietā un daiva seko īstajiem lielajiem riņķiem
+Eccentrica · centro {0} · {1} km	Ekscentriska · centrs {0} · {1} km
+locatore	lokators
+Centro	Centrs
+Su di me	Uz mani
+Rimette il centro sul tuo QTH	Atliek centru atpakaļ uz tavu QTH
+Centra sul lobo	Centrēt uz daivu
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Pārvieto centru antenas virzienā, lai redzētu visu daivu
+Allarga (più territorio)	Attālināt (vairāk teritorijas)
+Stringe (più dettaglio)	Pietuvināt (vairāk detaļu)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Velc, lai pārvietotu centru · ritenis = tālummaiņa · dubultklikšķis = griezt turp · labais klikšķis = atmiņa
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kartes centrs: ieraksti lokatoru (piem. JO70CL83CL) vai izsaukumu

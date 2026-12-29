@@ -876,3 +876,16 @@ Togli questa memoria	ลบหน่วยความจำนี้
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	เพิ่มแถวพร้อมทิศปัจจุบันของสายอากาศ แล้วพิมพ์ชื่อ
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	ค้นหานามเรียกขานในไฟล์โลเคเตอร์ (CALL3.TXT) และบันทึกเป็นโลเคเตอร์
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	หน่วยความจำใหม่: จุดที่เลือกบนแผนที่หรือแอซิมัทปัจจุบันของสายอากาศ (คลิกขวาที่หน่วยความจำเพื่อแก้ไขหรือลบ)
+Eccentrica	นอกศูนย์
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	แผนที่แอซิมัทที่กำหนดจุดศูนย์กลางได้ตามใจ: สถานีอยู่ที่เดิมและลำคลื่นตามวงกลมใหญ่จริง
+Eccentrica · centro {0} · {1} km	นอกศูนย์ · ศูนย์กลาง {0} · {1} กม.
+locatore	โลเคเตอร์
+Centro	ศูนย์กลาง
+Su di me	ที่ฉัน
+Rimette il centro sul tuo QTH	ย้ายศูนย์กลางกลับไปที่ QTH ของคุณ
+Centra sul lobo	จัดกึ่งกลางที่ลำคลื่น
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	เลื่อนศูนย์กลางไปตามทิศสายอากาศเพื่อเห็นลำคลื่นทั้งหมด
+Allarga (più territorio)	ย่อ (พื้นที่มากขึ้น)
+Stringe (più dettaglio)	ขยาย (รายละเอียดมากขึ้น)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	ลากเพื่อย้ายศูนย์กลาง · ล้อเมาส์ = ซูม · ดับเบิลคลิก = หมุนไปที่นั่น · คลิกขวา = หน่วยความจำ
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	ศูนย์กลางแผนที่: พิมพ์โลเคเตอร์ (เช่น JO70CL83CL) หรือนามเรียกขาน

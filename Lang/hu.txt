@@ -877,3 +877,16 @@ Togli questa memoria	Ennek a memóriának a törlése
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Sort ad hozzá az antenna jelenlegi irányával; aztán írd be a nevet
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	A hívójelet a lokátorfájlban (CALL3.TXT) keresi, és lokátorként menti
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Új memória: a térképen választott pont vagy az antenna jelenlegi azimutja (jobb klikk egy memórián a módosításhoz vagy törléshez)
+Eccentrica	Excentrikus
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimutális térkép tetszőleges középponttal: az állomás a helyén marad, a nyaláb a valódi főköröket követi
+Eccentrica · centro {0} · {1} km	Excentrikus · középpont {0} · {1} km
+locatore	lokátor
+Centro	Középpont
+Su di me	Rám
+Rimette il centro sul tuo QTH	A középpontot visszateszi a QTH-dra
+Centra sul lobo	Középre a nyalábot
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Az antenna irányába tolja a középpontot, hogy az egész nyaláb látsszon
+Allarga (più territorio)	Kicsinyítés (nagyobb terület)
+Stringe (più dettaglio)	Nagyítás (több részlet)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Húzással mozgatod a középpontot · görgő = zoom · dupla klikk = forgatás oda · jobb klikk = memória
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Térkép középpontja: írj lokátort (pl. JO70CL83CL) vagy hívójelet

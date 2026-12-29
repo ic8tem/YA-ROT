@@ -877,3 +877,16 @@ Togli questa memoria	Hapus memori ini
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Menambahkan baris dengan arah antena saat ini; lalu tulis namanya
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Callsign dicari di file lokator (CALL3.TXT) dan disimpan sebagai lokator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Memori baru: titik yang dipilih di peta atau azimut antena saat ini (klik kanan pada memori untuk mengubah atau menghapusnya)
+Eccentrica	Eksentrik
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Peta azimut dengan pusat di mana saja: stasiun tetap di tempatnya dan lobus mengikuti lingkaran besar yang sebenarnya
+Eccentrica · centro {0} · {1} km	Eksentrik · pusat {0} · {1} km
+locatore	lokator
+Centro	Pusat
+Su di me	Di saya
+Rimette il centro sul tuo QTH	Mengembalikan pusat ke QTH Anda
+Centra sul lobo	Pusatkan pada lobus
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Menggeser pusat ke arah antena untuk melihat seluruh lobus
+Allarga (più territorio)	Perkecil (wilayah lebih luas)
+Stringe (più dettaglio)	Perbesar (lebih detail)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Seret untuk menggeser pusat · roda = zoom · klik ganda = putar ke sana · klik kanan = memori
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Pusat peta: tulis lokator (mis. JO70CL83CL) atau callsign

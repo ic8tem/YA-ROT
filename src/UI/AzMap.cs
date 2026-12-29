@@ -62,7 +62,14 @@ namespace YaRot
         public void Refresh() => InvalidateVisual();
         public void Rebuild() { _key = ""; _nightKey = ""; InvalidateVisual(); }
 
-        public LatLon Center => Locator.TryParse(S?.Locator ?? "", out var p) ? p : new LatLon(41, 14);
+        /// <summary>Stazione (QTH).</summary>
+        public LatLon Me => Locator.TryParse(S?.Locator ?? "", out var p) ? p : new LatLon(41, 14);
+        /// <summary>1.2: mappa azimutale eccentrica, centrata su un punto diverso dal QTH (S.EccCenter).</summary>
+        public bool Ecc => S?.MapMode == "eccentrica";
+        /// <summary>Centro della proiezione: il QTH, o nella eccentrica il centro scelto.</summary>
+        public LatLon Center => Ecc && Locator.TryParse(S.EccCenter ?? "", out var c) ? c : Me;
+        public event Action CenterChanged;
+        double _sx, _sy, _roseR;   // 1.2: stazione sullo schermo e raggio della rosa attorno a lei (eccentrica)
 
         // ------------------------------------------------------------ colori (dalla tavolozza di YA-NEC)
 
@@ -83,7 +90,75 @@ namespace YaRot
 
         Point Px(double ux, double uy) => new Point(_cx + ux * _R, _cy + uy * _R);
 
-        Point PolarPx(double az, double r) => new Point(_cx + r * Math.Sin(az * Geo.Deg), _cy - r * Math.Cos(az * Geo.Deg));
+        Point PolarPx(double az, double r)
+        {
+            if (!Ecc) return new Point(_cx + r * Math.Sin(az * Geo.Deg), _cy - r * Math.Cos(az * Geo.Deg));
+            // 1.2: nella eccentrica il bordo graduato, l'orizzonte e i fine corsa stanno su una rosa attorno alla stazione,
+            // orientata come le direzioni vere che partono da lei
+            double a = ScreenAng(az), rr = RoseR(r);
+            return new Point(_sx + rr * Math.Sin(a), _sy - rr * Math.Cos(a));
+        }
+
+        double RoseR(double r) => !Ecc ? r : r > _R ? _roseR + (r - _R) : r >= _R * 0.85 ? _roseR + (r - _R) * 0.5 : r / _R * _roseR;
+
+        /// <summary>1.2: angolo sullo schermo (radianti, da «su» in senso orario) del cerchio massimo che parte dal QTH con azimut az.</summary>
+        double ScreenAng(double az)
+        {
+            if (_proj == null) return az * Geo.Deg;
+            var me = Me;
+            _proj.Project(me.Lat, me.Lon, out double x0, out double y0);
+            var q = Geo.Destination(me, az, 20 / Geo.R);
+            _proj.Project(q.Lat, q.Lon, out double x1, out double y1);
+            return Math.Atan2(x1 - x0, -(y1 - y0));
+        }
+
+        /// <summary>Km fino a cui arrivano le linee dalla stazione (il bordo della mappa, anche se la stazione non è al centro).</summary>
+        double ReachKm => _proj == null ? 0 : _proj.MaxAngle * Geo.R + (Ecc ? Geo.DistKm(Center, Me) : 0);
+
+        /// <summary>Punto a frac del raggio lungo l'azimut az dalla stazione (cerchio massimo, anche nella eccentrica).</summary>
+        Point RayPt(double az, double frac)
+        {
+            if (!Ecc || _proj == null) return new Point(_cx + frac * _R * Math.Sin(az * Geo.Deg), _cy - frac * _R * Math.Cos(az * Geo.Deg));
+            var q = Geo.Destination(Me, az, frac * _proj.MaxAngle);
+            return ProjPx(q, out _) ?? new Point(_sx, _sy);
+        }
+
+        /// <summary>Linea dalla stazione lungo l'azimut az: retta sulla mappa centrata, cerchio massimo nella eccentrica.</summary>
+        void RayLine(DrawingContext ctx, IPen pen, double az, double frac = 1)
+        {
+            if (!Ecc || _proj == null) { ctx.DrawLine(pen, new Point(_cx, _cy), PolarPx(az, frac * _R)); return; }
+            double km = ReachKm * frac;
+            ctx.DrawGeometry(null, pen, GeoPath(Enumerable.Range(0, 81).Select(i => Geo.Destination(Me, az, km * i / 80 / Geo.R))));
+        }
+
+        /// <summary>Linea dalla stazione a un punto lungo il cerchio massimo.</summary>
+        void GcLine(DrawingContext ctx, IPen pen, LatLon b)
+        {
+            var px = ProjPx(b, out bool inside);
+            if (px == null) return;
+            if (!Ecc) { if (inside) ctx.DrawLine(pen, new Point(_cx, _cy), px.Value); return; }
+            double az = Geo.Azimuth(Me, b), c = Geo.Angle(Me, b);
+            ctx.DrawGeometry(null, pen, GeoPath(Enumerable.Range(0, 61).Select(i => Geo.Destination(Me, az, c * i / 60))));
+        }
+
+        StreamGeometry GeoPath(IEnumerable<LatLon> pts)
+        {
+            var g = new StreamGeometry();
+            using (var c = g.Open())
+            {
+                bool open = false; Point last = default;
+                foreach (var p in pts)
+                {
+                    var q = ProjPx(p, out _); if (q == null) continue;
+                    if (!open) { c.BeginFigure(q.Value, false); open = true; }
+                    else if (Math.Abs(q.Value.X - last.X) + Math.Abs(q.Value.Y - last.Y) > _R * 0.8) { c.EndFigure(false); c.BeginFigure(q.Value, false); }
+                    else c.LineTo(q.Value);
+                    last = q.Value;
+                }
+                if (open) c.EndFigure(false);
+            }
+            return g;
+        }
 
         void EnsureGeometry()
         {
@@ -91,7 +166,7 @@ namespace YaRot
             var mp = S.Map;
             bool world = S.MapMode == "mondiale";
             var set = mp.HighDetail && Data.High.Loaded ? Data.High : Data.Low;
-            string key = $"{S.Locator}|{mp.RadiusKm}|{Bounds.Width}x{Bounds.Height}|{(set == Data.High ? 10 : 50)}|{set.Loaded}|{mp.Grid}|{mp.Borders}|{mp.Graticule}|{mp.GridLabels}";
+            string key = $"{S.Locator}|{S.MapMode}|{Center.Lat:0.0000},{Center.Lon:0.0000}|{mp.RadiusKm}|{Bounds.Width}x{Bounds.Height}|{(set == Data.High ? 10 : 50)}|{set.Loaded}|{mp.Grid}|{mp.Borders}|{mp.Graticule}|{mp.GridLabels}";
             if (key == _key) return;
             _key = key;
             _proj = new AzProjection(Center, world ? 20015 : mp.RadiusKm);
@@ -293,11 +368,22 @@ namespace YaRot
             double span = Geo.Norm360(az2 - az1); if (span == 0) span = 360;
             using (var c = g.Open())
             {
+                double s1 = RoseR(r1), s0 = RoseR(r0);
+                if (Ecc && r0 <= 0 && _proj != null)
+                {
+                    // 1.2: lobi e settori nella eccentrica: ventaglio di cerchi massimi dalla stazione fino al bordo
+                    double reach = ReachKm / Geo.R;
+                    int n = Math.Max(8, (int)(span / 1.5));
+                    c.BeginFigure(new Point(_sx, _sy), true);
+                    for (int i = 0; i <= n; i++) { var q = ProjPx(Geo.Destination(Me, az1 + span * i / n, reach), out _); if (q != null) c.LineTo(q.Value); }
+                    c.EndFigure(true);
+                    return g;
+                }
                 if (span >= 359.9)
                 {
                     c.BeginFigure(PolarPx(0, r1), true);
-                    c.ArcTo(PolarPx(180, r1), new Size(r1, r1), 0, false, SweepDirection.Clockwise);
-                    c.ArcTo(PolarPx(0, r1), new Size(r1, r1), 0, false, SweepDirection.Clockwise);
+                    c.ArcTo(PolarPx(180, r1), new Size(s1, s1), 0, false, SweepDirection.Clockwise);
+                    c.ArcTo(PolarPx(0, r1), new Size(s1, s1), 0, false, SweepDirection.Clockwise);
                     c.EndFigure(true);
                     return g;
                 }
@@ -306,15 +392,15 @@ namespace YaRot
                 {
                     c.BeginFigure(new Point(_cx, _cy), true);
                     c.LineTo(PolarPx(az1, r1));
-                    c.ArcTo(PolarPx(az1 + span, r1), new Size(r1, r1), 0, large, SweepDirection.Clockwise);
+                    c.ArcTo(PolarPx(az1 + span, r1), new Size(s1, s1), 0, large, SweepDirection.Clockwise);
                 }
                 else
                 {
                     c.BeginFigure(PolarPx(az1, r0), true);
                     c.LineTo(PolarPx(az1, r1));
-                    c.ArcTo(PolarPx(az1 + span, r1), new Size(r1, r1), 0, large, SweepDirection.Clockwise);
+                    c.ArcTo(PolarPx(az1 + span, r1), new Size(s1, s1), 0, large, SweepDirection.Clockwise);
                     c.LineTo(PolarPx(az1 + span, r0));
-                    c.ArcTo(PolarPx(az1, r0), new Size(r0, r0), 0, large, SweepDirection.CounterClockwise);
+                    c.ArcTo(PolarPx(az1, r0), new Size(s0, s0), 0, large, SweepDirection.CounterClockwise);
                 }
                 c.EndFigure(true);
             }
@@ -330,12 +416,28 @@ namespace YaRot
             return Px(x, y);
         }
 
+        // 1.2: trascinamento della eccentrica: mentre si trascina la mappa scorre, al rilascio si ricentra
+        Point? _dragStart; bool _dragging; AzProjection _dragProj; Vector _dragOff;
+
         public override void Render(DrawingContext ctx)
+        {
+            if (_dragOff != default) { using (ctx.PushTransform(Matrix.CreateTranslation(_dragOff.X, _dragOff.Y))) RenderCore(ctx); }
+            else RenderCore(ctx);
+        }
+
+        void RenderCore(DrawingContext ctx)
         {
             TextScale = Math.Max(1, Math.Min(2.6, Math.Min(Bounds.Width, Bounds.Height) / 720.0)) * (S?.MapTextScale ?? 1);
             if (S == null) return;
             Layout(Bounds.Size);
             EnsureGeometry();
+            _sx = _cx; _sy = _cy; _roseR = _R;
+            if (Ecc && _proj != null)
+            {
+                var sp = ProjPx(Me, out _);
+                if (sp != null) { _sx = sp.Value.X; _sy = sp.Value.Y; }
+                _roseR = Math.Max(46, _R * 0.17);
+            }
             EnsureNight();
             var disk = new EllipseGeometry(new Rect(_cx - _R, _cy - _R, 2 * _R, 2 * _R));
             ctx.DrawGeometry(Pal.B(Ocean), null, disk);
@@ -359,10 +461,17 @@ namespace YaRot
             }
 
             ctx.DrawGeometry(null, Pal.P(Pal.Border, 1.5), disk);
+            if (Ecc)
+            {
+                // 1.2: crocetta sul centro della proiezione e cerchio della rosa attorno alla stazione
+                var cpen = Pal.P(Pal.A(200, Pal.Red), 1.6);
+                ctx.DrawLine(cpen, new Point(_cx - 8, _cy), new Point(_cx + 8, _cy)); ctx.DrawLine(cpen, new Point(_cx, _cy - 8), new Point(_cx, _cy + 8));
+                ctx.DrawEllipse(Pal.B(Pal.A(Pal.Dark ? 90 : 120, Pal.ChartBg)), Pal.P(Pal.A(150, Pal.Muted), 1), new Point(_sx, _sy), _roseR, _roseR);
+            }
             DrawRim(ctx);
 
             // scritte in alto e in basso
-            string mode = S.MapMode == "mondiale" ? "Mondiale" : $"Continentale · {S.Map.RadiusKm:0} km";
+            string mode = S.MapMode == "mondiale" ? L.T("Mondiale") : Ecc ? L.F("Eccentrica · centro {0} · {1} km", (S.EccCenter ?? "").ToUpperInvariant(), S.Map.RadiusKm.ToString("0")) : $"{L.T("Continentale")} · {S.Map.RadiusKm:0} km";
             ctx.DrawText(Txt(mode, 11, Pal.Muted), new Point(4, 2));
             if (Data != null && Data.Status != "") ctx.DrawText(Txt(Data.Status, 10.5, Pal.Orange), new Point(4, 16));
             if (_hover != "") ctx.DrawText(Txt(_hover, 11, Pal.Fore), new Point(4, Bounds.Height - 18));
@@ -401,6 +510,18 @@ namespace YaRot
         {
             double maxKm = _proj.MaxAngle * Geo.R, step = Math.Max(50, S.Map.RingKm);
             var pen = Pal.P(Pal.A(90, Pal.Muted), 0.7, Pal.Dot);
+            if (Ecc)
+            {
+                // 1.2: cerchi di distanza dalla stazione, veri cerchi sulla Terra (nella proiezione si deformano)
+                for (double km = step; km < ReachKm; km += step)
+                {
+                    var pts = Enumerable.Range(0, 121).Select(i => Geo.Destination(Me, i * 3, km / Geo.R)).ToList();
+                    ctx.DrawGeometry(null, pen, GeoPath(pts));
+                    var lp = ProjPx(pts[30], out bool ins);
+                    if (lp != null && ins) ctx.DrawText(Txt(km >= 1000 ? (km / 1000).ToString("0.#", CultureInfo.InvariantCulture) + "k" : km.ToString("0"), 9.5, Pal.A(200, Pal.Muted)), new Point(lp.Value.X + 2, lp.Value.Y - 12));
+                }
+                return;
+            }
             for (double km = step; km < maxKm - step * 0.3; km += step)
             {
                 double r = km / maxKm * _R;
@@ -449,7 +570,7 @@ namespace YaRot
         void DrawLobe(DrawingContext ctx)
         {
             if (TargetAz.HasValue)
-                ctx.DrawLine(Pal.P(Pal.Orange, 1.6, Pal.Dash), new Point(_cx, _cy), PolarPx(TargetAz.Value, _R));
+                RayLine(ctx, Pal.P(Pal.Orange, 1.6, Pal.Dash), TargetAz.Value);
             if (!AntennaAz.HasValue) return;
             for (int i = 0; i < S.Antennas.Count; i++)
             {
@@ -460,19 +581,19 @@ namespace YaRot
                 foreach (var dir in a.Bidirectional ? new[] { az, az + 180 } : new[] { az })
                 {
                     if (S.ShowLobe) ctx.DrawGeometry(Pal.B(Pal.A(act ? 52 : 30, c)), Pal.P(Pal.A(act ? 120 : 70, c), 1), Wedge(dir - bw / 2, dir + bw / 2, 0, _R));
-                    ctx.DrawLine(Pal.P(act && Overlap ? Pal.Orange : c, act ? 2.4 : 1.4), new Point(_cx, _cy), PolarPx(dir, _R));
+                    RayLine(ctx, Pal.P(act && Overlap ? Pal.Orange : c, act ? 2.4 : 1.4), dir);
                 }
-                if (S.Antennas.Count > 1) ctx.DrawText(Txt(a.Name, 10, c, true), PolarPx(az, _R * 0.55));
+                if (S.Antennas.Count > 1) ctx.DrawText(Txt(a.Name, 10, c, true), RayPt(az, 0.55));
             }
             foreach (var x in Extra)
             {
                 if (!x.Az.HasValue) continue;
                 Color c; try { c = Color.Parse(x.Color); } catch { c = Pal.Orange; }
                 if (S.ShowLobe) ctx.DrawGeometry(Pal.B(Pal.A(26, c)), Pal.P(Pal.A(90, c), 1), Wedge(x.Az.Value - S.Antenna.BeamWidth / 2, x.Az.Value + S.Antenna.BeamWidth / 2, 0, _R));
-                ctx.DrawLine(Pal.P(c, 1.8), new Point(_cx, _cy), PolarPx(x.Az.Value, _R));
-                ctx.DrawText(Txt(x.Name, 10, c, true), PolarPx(x.Az.Value, _R * 0.42));
+                RayLine(ctx, Pal.P(c, 1.8), x.Az.Value);
+                ctx.DrawText(Txt(x.Name, 10, c, true), RayPt(x.Az.Value, 0.42));
             }
-            ctx.DrawEllipse(Pal.B(Overlap ? Pal.Orange : Pal.Accent), null, new Point(_cx, _cy), 4, 4);
+            ctx.DrawEllipse(Pal.B(Overlap ? Pal.Orange : Pal.Accent), Ecc ? Pal.P(Pal.Rgb(255, 255, 255), 1.5) : null, new Point(_sx, _sy), Ecc ? 6 : 4, Ecc ? 6 : 4);
         }
 
         void Dot(DrawingContext ctx, LatLon p, Color c, double r, string label)
@@ -502,30 +623,28 @@ namespace YaRot
             if (SatSub.HasValue) Dot(ctx, SatSub.Value, Pal.Violet, 5, SatName);
             if (Dx.HasValue)
             {
-                var px = ProjPx(Dx.Value, out bool inside);
-                if (px != null && inside) ctx.DrawLine(Pal.P(Pal.A(150, Pal.Green), 1.2), new Point(_cx, _cy), px.Value);
+                GcLine(ctx, Pal.P(Pal.A(150, Pal.Green), 1.2), Dx.Value);
                 Dot(ctx, Dx.Value, Pal.Green, 5, DxLabel);
             }
             if (Marker.HasValue)
             {
-                var px = ProjPx(Marker.Value, out bool inside);
-                if (px != null && inside) ctx.DrawLine(Pal.P(Pal.A(170, Pal.Red), 1.2), new Point(_cx, _cy), px.Value);
+                GcLine(ctx, Pal.P(Pal.A(170, Pal.Red), 1.2), Marker.Value);
                 Dot(ctx, Marker.Value, Pal.Red, 5, MarkerLabel);
             }
             if (MsAz.HasValue && Marker.HasValue)
             {
-                ctx.DrawLine(Pal.P(Pal.Orange, 1.6, Pal.Dash), new Point(_cx, _cy), PolarPx(MsAz.Value, _R * 0.9));
-                ctx.DrawText(Txt("MS HOT", 10, Pal.Orange, true), PolarPx(MsAz.Value, _R * 0.62));
+                RayLine(ctx, Pal.P(Pal.Orange, 1.6, Pal.Dash), MsAz.Value, 0.9);
+                ctx.DrawText(Txt("MS HOT", 10, Pal.Orange, true), RayPt(MsAz.Value, 0.62));
             }
             if (TrackAz.HasValue)
             {
                 var tc = MainWindow.TrackColor;
-                ctx.DrawLine(Pal.P(Pal.A(230, tc), 3), new Point(_cx, _cy), PolarPx(TrackAz.Value, _R));
-                ctx.DrawEllipse(Pal.B(tc), Pal.P(Pal.Rgb(255, 255, 255), 1.5), PolarPx(TrackAz.Value, _R), 7, 7);
+                RayLine(ctx, Pal.P(Pal.A(230, tc), 3), TrackAz.Value);
+                ctx.DrawEllipse(Pal.B(tc), Pal.P(Pal.Rgb(255, 255, 255), 1.5), Ecc ? RayPt(TrackAz.Value, 0.9) : PolarPx(TrackAz.Value, _R), 7, 7);
                 if (TrackLabel != "")
                 {
                     var t = Txt(TrackLabel, 12, Pal.Rgb(255, 255, 255), true);
-                    var c = PolarPx(TrackAz.Value, _R * 0.55);
+                    var c = RayPt(TrackAz.Value, 0.55);
                     double w = t.Width + 14, h = t.Height + 8;
                     var box = new Rect(Math.Clamp(c.X - w / 2, 2, Math.Max(2, Bounds.Width - w - 2)), Math.Clamp(c.Y - h / 2, 2, Math.Max(2, Bounds.Height - h - 2)), w, h);
                     ctx.DrawRectangle(Pal.B(Pal.A(235, tc)), Pal.P(Pal.Rgb(255, 255, 255), 1), box, 7, 7);
@@ -537,9 +656,9 @@ namespace YaRot
             {
                 // percorso lungo: linea tratteggiata verso l'azimut opposto e un riquadro «LP» cliccabile sul bordo
                 double lp = Geo.Norm360(MarkerAz.Value + 180);
-                ctx.DrawLine(Pal.P(Pal.A(150, Pal.Red), 1.2, Pal.Dash), new Point(_cx, _cy), PolarPx(lp, _R));
+                RayLine(ctx, Pal.P(Pal.A(150, Pal.Red), 1.2, Pal.Dash), lp);
                 var t = Txt($"LP {lp:0}°", 11, Pal.Rgb(255, 255, 255), true);
-                var c = PolarPx(lp, _R * 0.82);
+                var c = RayPt(lp, 0.82);
                 double w = t.Width + 12, h = t.Height + 6;
                 _lpBox = new Rect(c.X - w / 2, c.Y - h / 2, w, h);
                 ctx.DrawRectangle(Pal.B(Pal.A(220, Pal.Red)), Pal.P(Pal.Rgb(255, 255, 255), 1), _lpBox, 5, 5);
@@ -583,12 +702,20 @@ namespace YaRot
             az = 0; geo = default; km = 0;
             if (_proj == null) return false;
             double ux = (p.X - _cx) / _R, uy = (p.Y - _cy) / _R;
-            return _proj.Inverse(ux, uy, out geo, out az, out km);
+            bool ok = _proj.Inverse(ux, uy, out geo, out az, out km);
+            if (Ecc) { az = Geo.Azimuth(Me, geo); km = Geo.DistKm(Me, geo); }   // 1.2: direzione e distanza sempre dalla stazione
+            return ok;
         }
 
         protected override void OnPointerMoved(PointerEventArgs e)
         {
             base.OnPointerMoved(e);
+            if (_dragStart.HasValue && e.GetCurrentPoint(this).Properties.IsLeftButtonPressed)
+            {
+                var d = e.GetPosition(this) - _dragStart.Value;
+                if (!_dragging && Math.Abs(d.X) + Math.Abs(d.Y) > 5) _dragging = true;
+                if (_dragging) { _dragOff = d; _hover = ""; InvalidateVisual(); return; }
+            }
             if (At(e.GetPosition(this), out double az, out var g, out double km))
                 _hover = $"{Locator.FromLatLon(g.Lat, g.Lon, 8)} · {km:0.0} km · {az:0.0}°" + (Hz != null && Hz.Valid ? $" · orizzonte {Hz.At(az):0.0}°" : "");
             else _hover = "";
@@ -609,9 +736,45 @@ namespace YaRot
             var pos = e.GetPosition(this);
             if (_lpBox.Width > 0 && _lpBox.Contains(pos) && MarkerAz.HasValue) { LongPathClicked?.Invoke(Geo.Norm360(MarkerAz.Value + 180)); e.Handled = true; return; }
             if (!At(pos, out double az, out var g, out double km)) return;
+            if (Ecc && e.ClickCount < 2)
+            {
+                // 1.2: nella eccentrica il clic si decide al rilascio: se il mouse si è spostato è un trascinamento del centro
+                _dragStart = pos; _dragging = false; _dragProj = _proj; _dragOff = default;
+                e.Pointer.Capture(this); e.Handled = true;
+                return;
+            }
             if (e.ClickCount >= 2 && e.KeyModifiers.HasFlag(KeyModifiers.Shift)) { Clicked?.Invoke(az, g, km); LongPathClicked?.Invoke(Geo.Norm360(az + 180)); return; }
             if (e.ClickCount >= 2) DoubleClicked?.Invoke(az, g, km);
             else Clicked?.Invoke(az, g, km);
+        }
+
+        protected override void OnPointerReleased(PointerReleasedEventArgs e)
+        {
+            base.OnPointerReleased(e);
+            if (!_dragStart.HasValue) return;
+            var start = _dragStart.Value; _dragStart = null;
+            e.Pointer.Capture(null);
+            if (_dragging && _dragProj != null)
+            {
+                var d = e.GetPosition(this) - start;
+                _dragProj.Inverse(-d.X / _R, -d.Y / _R, out var nc, out _, out _);
+                S.EccCenter = Locator.FromLatLon(nc.Lat, nc.Lon, 10);
+                _dragging = false; _dragOff = default;
+                Rebuild(); CenterChanged?.Invoke();
+                return;
+            }
+            _dragging = false; _dragOff = default;
+            if (At(start, out double az, out var g, out double km)) Clicked?.Invoke(az, g, km);
+        }
+
+        /// <summary>1.2: sposta il centro della eccentrica (locatore) e ridisegna.</summary>
+        public void SetCenter(LatLon c) { S.EccCenter = Locator.FromLatLon(c.Lat, c.Lon, 10); Rebuild(); CenterChanged?.Invoke(); }
+
+        /// <summary>1.2: centra la eccentrica a metà del lobo dell'antenna (o della direzione data).</summary>
+        public void CenterOnLobe(double az)
+        {
+            double km = S.Continental.RadiusKm * 0.6;
+            SetCenter(Geo.Destination(Me, az, km / Geo.R));
         }
 
         protected override void OnPointerWheelChanged(PointerWheelEventArgs e)

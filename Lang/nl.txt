@@ -877,3 +877,16 @@ Togli questa memoria	Dit geheugen verwijderen
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Voegt een regel toe met de huidige antennerichting; typ dan de naam
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	De roepnaam wordt opgezocht in het locatorbestand (CALL3.TXT) en als locator opgeslagen
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nieuw geheugen: het op de kaart gekozen punt of de huidige antenne-azimut (rechtsklik op een geheugen om het te wijzigen of te verwijderen)
+Eccentrica	Excentrisch
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimutale kaart met het midden waar je wilt: het station blijft op zijn plaats en de lob volgt de echte grootcirkels
+Eccentrica · centro {0} · {1} km	Excentrisch · midden {0} · {1} km
+locatore	locator
+Centro	Midden
+Su di me	Op mij
+Rimette il centro sul tuo QTH	Zet het midden terug op je QTH
+Centra sul lobo	Op de lob centreren
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Verplaatst het midden in de antennerichting om de hele lob te zien
+Allarga (più territorio)	Uitzoomen (meer gebied)
+Stringe (più dettaglio)	Inzoomen (meer detail)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Sleep om het midden te verplaatsen · wieltje = zoom · dubbelklik = ga daarheen · rechtsklik = geheugen
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaartmidden: vul een locator (bv. JO70CL83CL) of een roepnaam in

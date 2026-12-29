@@ -877,3 +877,16 @@ Togli questa memoria	Αφαίρεση αυτής της μνήμης
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Προσθέτει γραμμή με την τρέχουσα κατεύθυνση της κεραίας· μετά γράψτε το όνομα
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Το διακριτικό αναζητείται στο αρχείο locator (CALL3.TXT) και αποθηκεύεται ως locator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Νέα μνήμη: το σημείο που επιλέχθηκε στον χάρτη ή το τρέχον αζιμούθιο της κεραίας (δεξί κλικ σε μνήμη για αλλαγή ή αφαίρεση)
+Eccentrica	Έκκεντρος
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Αζιμουθιακός χάρτης με κέντρο όπου θέλετε: ο σταθμός μένει στη θέση του και ο λοβός ακολουθεί τους πραγματικούς μέγιστους κύκλους
+Eccentrica · centro {0} · {1} km	Έκκεντρος · κέντρο {0} · {1} km
+locatore	locator
+Centro	Κέντρο
+Su di me	Σε μένα
+Rimette il centro sul tuo QTH	Επαναφέρει το κέντρο στο QTH σας
+Centra sul lobo	Κέντρο στον λοβό
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Μετακινεί το κέντρο προς την κατεύθυνση της κεραίας για να φαίνεται όλος ο λοβός
+Allarga (più territorio)	Σμίκρυνση (περισσότερη περιοχή)
+Stringe (più dettaglio)	Μεγέθυνση (περισσότερη λεπτομέρεια)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Σύρετε για να μετακινήσετε το κέντρο · ροδέλα = ζουμ · διπλό κλικ = στροφή εκεί · δεξί κλικ = μνήμη
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Κέντρο χάρτη: γράψτε locator (π.χ. JO70CL83CL) ή διακριτικό

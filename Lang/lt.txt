@@ -877,3 +877,16 @@ Togli questa memoria	Pašalinti šią atmintį
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Prideda eilutę su dabartine antenos kryptimi; tada įrašykite pavadinimą
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Šaukinys ieškomas lokatorių faile (CALL3.TXT) ir išsaugomas kaip lokatorius
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nauja atmintis: žemėlapyje pasirinktas taškas arba dabartinis antenos azimutas (dešiniu mygtuku ant atminties ją pakeisite arba pašalinsite)
+Eccentrica	Ekscentrinis
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimutinis žemėlapis su centru, kur norite: stotis lieka vietoje, o spindulys eina tikrais didžiaisiais apskritimais
+Eccentrica · centro {0} · {1} km	Ekscentrinis · centras {0} · {1} km
+locatore	lokatorius
+Centro	Centras
+Su di me	Į mane
+Rimette il centro sul tuo QTH	Grąžina centrą į jūsų QTH
+Centra sul lobo	Centruoti į spindulį
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Perkelia centrą antenos kryptimi, kad matytųsi visas spindulys
+Allarga (più territorio)	Tolinti (daugiau teritorijos)
+Stringe (più dettaglio)	Artinti (daugiau detalių)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Tempkite centrui perkelti · ratukas = mastelis · dvigubas spustelėjimas = sukti ten · dešinysis mygtukas = atmintis
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Žemėlapio centras: įrašykite lokatorių (pvz. JO70CL83CL) arba šaukinį

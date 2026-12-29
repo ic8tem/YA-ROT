@@ -8,7 +8,17 @@ La mappa è **azimutale equidistante** e centrata sul tuo locatore. Ogni retta c
 
 ![Mappa mondiale con la Luna](immagini/02-mappa-mondiale-luna.png)
 
-Le due configurazioni si regolano in **Impostazioni › Mappe**: raggio, cerchi di distanza, griglia, scritte, confini, dettaglio, meridiani e paralleli.
+## Eccentrica (1.2)
+Con **Eccentrica** il centro della mappa non è più il tuo QTH ma un punto a scelta: per esempio da JN70CN83CL puoi mettere il centro in **JO70CL83CL** e vedere insieme il Mediterraneo, l'Europa centrale e la Scandinavia. Il centro si sceglie:
+- scrivendo un **locatore** (o un nominativo, cercato nel file dei locatori) e premendo **Vai** o Invio;
+- **trascinando** la mappa con il mouse;
+- con **Su di me** (torna sul QTH) o **Centra sul lobo** (sposta il centro lungo la direzione dell'antenna).
+
+La **rotellina** e i pulsanti **− +** cambiano il raggio. La stazione resta al suo posto sulla mappa e tutto ciò che parte da lei segue i veri cerchi massimi: il **lobo**, la linea dell'antenna, la direzione comandata, il percorso lungo, le linee verso le stazioni e i **cerchi di distanza** (che nella proiezione si deformano). Il bordo graduato, l'orizzonte e i fine corsa stanno su una **rosa attorno alla stazione**, orientata come le direzioni vere. Puntatore, clic, doppio clic e tasto destro danno sempre azimut e distanza dalla tua stazione; la crocetta rossa è il centro della mappa.
+
+![Mappa eccentrica](immagini/35-mappa-eccentrica.png)
+
+Le configurazioni si regolano in **Impostazioni › Mappe** (la eccentrica usa quella continentale): raggio, cerchi di distanza, griglia, scritte, confini, dettaglio, meridiani e paralleli.
 
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
 

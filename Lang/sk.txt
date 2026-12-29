@@ -877,3 +877,16 @@ Togli questa memoria	Odobrať túto pamäť
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Pridá riadok s aktuálnym smerom antény; potom napíšte názov
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Značka sa hľadá v súbore lokátorov (CALL3.TXT) a uloží sa ako lokátor
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nová pamäť: bod zvolený na mape alebo aktuálny azimut antény (pravým tlačidlom na pamäti ju zmeníte alebo odoberiete)
+Eccentrica	Excentrická
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimutálna mapa so stredom, kde chcete: stanica zostáva na mieste a lalok sleduje skutočné hlavné kružnice
+Eccentrica · centro {0} · {1} km	Excentrická · stred {0} · {1} km
+locatore	lokátor
+Centro	Stred
+Su di me	Na mňa
+Rimette il centro sul tuo QTH	Vráti stred na váš QTH
+Centra sul lobo	Vystrediť na lalok
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Posunie stred v smere antény, aby bol vidieť celý lalok
+Allarga (più territorio)	Oddialiť (väčšie územie)
+Stringe (più dettaglio)	Priblížiť (viac detailov)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Ťahaním posuniete stred · koliesko = zoom · dvojklik = otočiť tam · pravé tlačidlo = pamäť
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Stred mapy: zadajte lokátor (napr. JO70CL83CL) alebo značku

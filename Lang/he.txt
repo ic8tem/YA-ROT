@@ -877,3 +877,16 @@ Togli questa memoria	הסר זיכרון זה
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	מוסיף שורה עם הכיוון הנוכחי של האנטנה; אחר כך הקלד את השם
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	אות הקריאה מחופש בקובץ הלוקטורים (CALL3.TXT) ונשמר כלוקטור
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	זיכרון חדש: הנקודה שנבחרה במפה או האזימוט הנוכחי של האנטנה (לחיצה ימנית על זיכרון כדי לערוך או להסיר אותו)
+Eccentrica	אקסצנטרית
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	מפה אזימוטלית שמרכזה היכן שתרצה: התחנה נשארת במקומה והאונה עוקבת אחר המעגלים הגדולים האמיתיים
+Eccentrica · centro {0} · {1} km	אקסצנטרית · מרכז {0} · {1} ק"מ
+locatore	לוקטור
+Centro	מרכז
+Su di me	עליי
+Rimette il centro sul tuo QTH	מחזיר את המרכז ל-QTH שלך
+Centra sul lobo	מרכז על האונה
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	מזיז את המרכז בכיוון האנטנה כדי לראות את כל האונה
+Allarga (più territorio)	הקטן (יותר שטח)
+Stringe (più dettaglio)	הגדל (יותר פרטים)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	גרור כדי להזיז את המרכז · גלגלת = זום · לחיצה כפולה = סובב לשם · לחיצה ימנית = זיכרון
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	מרכז המפה: הקלד לוקטור (למשל JO70CL83CL) או אות קריאה

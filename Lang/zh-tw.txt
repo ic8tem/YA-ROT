@@ -876,3 +876,16 @@ Togli questa memoria	刪除此記憶
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	新增一列天線目前方向；然後輸入名稱
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	呼號在網格檔案（CALL3.TXT）中查找，並儲存為網格
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	新記憶：地圖上選取的點或天線目前方位角（右鍵點擊記憶可修改或刪除）
+Eccentrica	偏心
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	中心任選的方位圖：電台位置不變，波瓣沿真實大圓
+Eccentrica · centro {0} · {1} km	偏心 · 中心 {0} · {1} km
+locatore	網格
+Centro	中心
+Su di me	回到我
+Rimette il centro sul tuo QTH	把中心放回你的 QTH
+Centra sul lobo	以波瓣為中心
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	沿天線方向移動中心，以看到整個波瓣
+Allarga (più territorio)	縮小（更大範圍）
+Stringe (più dettaglio)	放大（更多細節）
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	拖曳移動中心 · 滾輪 = 縮放 · 雙擊 = 轉到那裡 · 右鍵 = 記憶
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	地圖中心：輸入網格（如 JO70CL83CL）或呼號

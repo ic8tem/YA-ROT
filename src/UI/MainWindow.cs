@@ -108,7 +108,8 @@ namespace YaRot
         readonly List<Button> _relayButtons = new List<Button>();
         TextBlock lblRelay;
         TextBox txtAz, txtEl, txtSearch;
-        Button btnConnect, btnCont, btnWorld;
+        Button btnConnect, btnCont, btnWorld, btnEcc;
+        Border eccBar; TextBox eccCenter;
         ComboBox cbMode, cbObject, cbBeam, cbAnt, cbOther;
         CheckBox chkTrack;
         StackPanel elRow;
@@ -422,6 +423,7 @@ namespace YaRot
             var right = U.Row(
                 btnCont = U.Pill("Continentale", () => SetMode("continentale")),
                 btnWorld = U.Pill("Mondiale", () => SetMode("mondiale")),
+                btnEcc = U.Pill("Eccentrica", () => SetMode("eccentrica"), false, null, "Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi"),
                 btnConnect = U.Pill("Collega", ToggleConnect, true),
                 U.Pill("Striscia", ToggleSideStrip, false, null, "Mostra o nasconde la fascia a lato (la mappa resta aperta)"),
                 U.Pill("Impostazioni", OpenSettings),
@@ -595,6 +597,28 @@ namespace YaRot
             Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); AskNext = true; GoStation(az, km, "mappa"); };
             Map.LongPathClicked += lp => { AskNext = true; GoTarget(lp, null, "percorso lungo" + (_ptCall != "" ? " " + _ptCall : _ptGrid != "" ? " " + _ptGrid : "")); };
             Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
+            // 1.2: barra della mappa eccentrica: centro (locatore), su di me, centra sul lobo, zoom
+            eccCenter = new TextBox { Width = 130, FontSize = 12.5, Text = S.EccCenter, Watermark = L.T("locatore"), VerticalContentAlignment = VerticalAlignment.Center };
+            void ApplyCenter()
+            {
+                var t = (eccCenter.Text ?? "").Trim();
+                if (Locator.TryParse(t, out var c)) Map.SetCenter(c);
+                else if (Memory.LooksLikeCall(t)) _ = CallGridAsync(t).ContinueWith(r => Dispatcher.UIThread.Post(() => { if (r.Result != null && Locator.TryParse(r.Result, out var q)) Map.SetCenter(q); else Alert(L.F("{0} non è nel file dei locatori: scrivi il locatore", t.ToUpperInvariant())); }));
+                else Alert(L.T("Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo"));
+            }
+            eccCenter.KeyDown += (_, e) => { if (e.Key == Avalonia.Input.Key.Enter) ApplyCenter(); };
+            void Zoom(double f) { S.Continental.RadiusKm = Math.Max(150, Math.Min(20015, Math.Round(S.Continental.RadiusKm * f / 50) * 50)); Map.Rebuild(); S.Save(); }
+            var eccRow = U.Row(
+                U.Lbl("Centro", 12.5, false, Pal.Muted), eccCenter,
+                U.Pill("Vai", ApplyCenter, true),
+                U.Pill("Su di me", () => Map.SetCenter(Map.Me), false, null, "Rimette il centro sul tuo QTH"),
+                U.Pill("Centra sul lobo", () => Map.CenterOnLobe(AntennaAz ?? CommandedAntennaAz ?? 0), false, null, "Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo"),
+                U.Pill("−", () => Zoom(1.25), false, null, "Allarga (più territorio)"),
+                U.Pill("+", () => Zoom(0.8), false, null, "Stringe (più dettaglio)"),
+                U.Lbl("Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria", 11, false, Pal.Muted));
+            eccBar = new Border { Child = eccRow, Padding = new Thickness(10, 4), IsVisible = S.MapMode == "eccentrica" };
+            DockPanel.SetDock(eccBar, Dock.Top); root.Children.Add(eccBar);
+            Map.CenterChanged += () => { eccCenter.Text = S.EccCenter; S.Save(); };
             root.Children.Add(Map);
 
             Content = root;
@@ -611,12 +635,18 @@ namespace YaRot
                 b.Foreground = Pal.B(on ? Pal.AccentFore : Pal.PillFore);
                 b.BorderBrush = Pal.B(on ? Pal.Accent : Pal.PillBorder);
             }
-            Set(btnCont, S.MapMode != "mondiale"); Set(btnWorld, S.MapMode == "mondiale");
+            Set(btnCont, S.MapMode == "continentale" || (S.MapMode != "mondiale" && S.MapMode != "eccentrica")); Set(btnWorld, S.MapMode == "mondiale");
+            if (btnEcc != null) Set(btnEcc, S.MapMode == "eccentrica");
+            if (eccBar != null) eccBar.IsVisible = S.MapMode == "eccentrica";
         }
 
         void SetMode(string m)
         {
-            S.MapMode = m; UpdateModeButtons(); Map.Rebuild();
+            S.MapMode = m;
+            // 1.2: la prima volta la eccentrica parte dal QTH; poi si sposta trascinando o scrivendo il centro
+            if (m == "eccentrica" && string.IsNullOrWhiteSpace(S.EccCenter)) S.EccCenter = Locator.FromLatLon(Map.Me.Lat, Map.Me.Lon, 10);
+            if (eccCenter != null) eccCenter.Text = S.EccCenter;
+            UpdateModeButtons(); Map.Rebuild();
             if (S.Map.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http);
         }
 
@@ -1191,9 +1221,10 @@ namespace YaRot
             var t = (m.Target ?? "").Trim();
             var n = U.Num(t.TrimEnd('°'));
             if (n.HasValue) return Geo.Norm360(n.Value);
-            if (Locator.TryParse(S.Locator, out var me) && Locator.TryParse(t, out var p)) return Geo.Azimuth(me, p);
+            bool haveMe = Locator.TryParse(S.Locator, out var me);
+            if (haveMe && Locator.TryParse(t, out var p)) return Geo.Azimuth(me, p);
             // 1.1.4: un nominativo si cerca nel file dei locatori (una volta, poi resta in memoria)
-            if (me != null && Memory.LooksLikeCall(t))
+            if (haveMe && Memory.LooksLikeCall(t))
             {
                 var k = t.ToUpperInvariant();
                 lock (_callGrid) if (_callGrid.TryGetValue(k, out var g)) return g != null && Locator.TryParse(g, out var q) ? Geo.Azimuth(me, q) : null;
@@ -2276,6 +2307,11 @@ namespace YaRot
                 Map.Overlap = true; Map.AntennaAz = 60;
                 await Shot(Map, dir, "04-overlap");
                 Map.Overlap = false;
+                // 1.2: mappa azimutale eccentrica, centro JO70CL83CL, lobo a 339°
+                var oldR = S.Continental.RadiusKm; S.Continental.RadiusKm = 2500;
+                S.EccCenter = "JO70CL83CL"; SetMode("eccentrica"); Map.AntennaAz = 339; Map.TargetAz = 339;
+                await Shot(this, dir, "35-mappa-eccentrica");
+                S.Continental.RadiusKm = oldR; SetMode("continentale"); Map.AntennaAz = 40; Map.TargetAz = 40;
                 var fr = new FirstRunWindow(S, Http);
                 fr.Show(this);
                 await Task.Delay(4000);   // lettura della quota del suolo

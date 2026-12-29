@@ -877,3 +877,16 @@ Togli questa memoria	Fjern dette minnet
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Legger til en rad med antennens nåværende retning; skriv så navnet
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Kallesignalen slås opp i lokatorfilen (CALL3.TXT) og lagres som lokator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nytt minne: punktet valgt på kartet eller antennens nåværende asimut (høyreklikk på et minne for å endre eller fjerne det)
+Eccentrica	Eksentrisk
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Asimutalkart sentrert der du vil: stasjonen blir stående og loben følger de virkelige storsirklene
+Eccentrica · centro {0} · {1} km	Eksentrisk · sentrum {0} · {1} km
+locatore	lokator
+Centro	Sentrum
+Su di me	På meg
+Rimette il centro sul tuo QTH	Setter sentrum tilbake på ditt QTH
+Centra sul lobo	Sentrer på loben
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Flytter sentrum i antenneretningen for å se hele loben
+Allarga (più territorio)	Zoom ut (større område)
+Stringe (più dettaglio)	Zoom inn (mer detalj)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Dra for å flytte sentrum · hjul = zoom · dobbeltklikk = gå dit · høyreklikk = minne
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kartsentrum: skriv en lokator (f.eks. JO70CL83CL) eller en kallesignal

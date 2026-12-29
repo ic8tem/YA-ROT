@@ -877,3 +877,16 @@ Togli questa memoria	Verwyder hierdie geheue
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Voeg 'n ry by met die antenna se huidige rigting; tik dan die naam
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Die roepsein word in die lokatorlêer (CALL3.TXT) opgesoek en as lokator gestoor
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nuwe geheue: die punt gekies op die kaart of die antenna se huidige asimut (regsklik op 'n geheue om dit te verander of te verwyder)
+Eccentrica	Eksentries
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Asimutale kaart gesentreer waar jy wil: die stasie bly op sy plek en die lob volg die ware grootsirkels
+Eccentrica · centro {0} · {1} km	Eksentries · middel {0} · {1} km
+locatore	lokator
+Centro	Middel
+Su di me	Op my
+Rimette il centro sul tuo QTH	Sit die middel terug op jou QTH
+Centra sul lobo	Sentreer op lob
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Skuif die middel in die antenna se rigting om die hele lob te sien
+Allarga (più territorio)	Zoem uit (meer gebied)
+Stringe (più dettaglio)	Zoem in (meer detail)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Sleep om die middel te skuif · wiel = zoem · dubbelklik = gaan daarheen · regsklik = geheue
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaartmiddel: tik 'n lokator (bv. JO70CL83CL) of 'n roepsein

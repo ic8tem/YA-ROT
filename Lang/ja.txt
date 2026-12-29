@@ -877,3 +877,16 @@ Togli questa memoria	このメモリーを削除
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	アンテナの現在の方向で行を追加します。続いて名前を入力
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	コールサインをロケーターファイル（CALL3.TXT）で検索し、ロケーターとして保存します
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	新しいメモリー：地図で選んだ地点またはアンテナの現在の方位角（メモリーを右クリックで変更または削除）
+Eccentrica	偏心
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	中心を自由に選べる方位図：局の位置はそのままで、ビームは本当の大圏に沿います
+Eccentrica · centro {0} · {1} km	偏心 · 中心 {0} · {1} km
+locatore	ロケーター
+Centro	中心
+Su di me	自局へ
+Rimette il centro sul tuo QTH	中心を自局の QTH に戻します
+Centra sul lobo	ビームを中心に
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	ビーム全体が見えるよう中心をアンテナ方向へ移動します
+Allarga (più territorio)	縮小（広い範囲）
+Stringe (più dettaglio)	拡大（詳細）
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	ドラッグで中心を移動 · ホイール = ズーム · ダブルクリック = そこへ回す · 右クリック = メモリー
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	地図の中心：ロケーター（例 JO70CL83CL）またはコールサインを入力

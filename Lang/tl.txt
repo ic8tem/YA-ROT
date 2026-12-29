@@ -876,3 +876,16 @@ Togli questa memoria	Alisin ang memoryang ito
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Nagdadagdag ng hilera na may kasalukuyang direksyon ng antena; saka isulat ang pangalan
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Hinahanap ang callsign sa file ng mga locator (CALL3.TXT) at sine-save bilang locator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Bagong memorya: ang puntong pinili sa mapa o ang kasalukuyang azimuth ng antena (right-click sa memorya para baguhin o alisin ito)
+Eccentrica	Eksentriko
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimuthal na mapa na nakasentro kung saan mo gusto: nananatili ang istasyon sa puwesto at sinusundan ng lobe ang tunay na great circle
+Eccentrica · centro {0} · {1} km	Eksentriko · sentro {0} · {1} km
+locatore	locator
+Centro	Sentro
+Su di me	Sa akin
+Rimette il centro sul tuo QTH	Ibinabalik ang sentro sa iyong QTH
+Centra sul lobo	Isentro sa lobe
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Inililipat ang sentro sa direksyon ng antena para makita ang buong lobe
+Allarga (più territorio)	Paliitin (mas malawak)
+Stringe (più dettaglio)	Palakihin (mas detalyado)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	I-drag para ilipat ang sentro · gulong = zoom · double-click = pumunta roon · right-click = memorya
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Sentro ng mapa: isulat ang locator (hal. JO70CL83CL) o callsign

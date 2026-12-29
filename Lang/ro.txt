@@ -877,3 +877,16 @@ Togli questa memoria	Șterge această memorie
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Adaugă un rând cu direcția actuală a antenei; apoi scrie numele
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Indicativul se caută în fișierul de locatoare (CALL3.TXT) și se salvează ca locator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Memorie nouă: punctul ales pe hartă sau azimutul actual al antenei (clic dreapta pe o memorie pentru a o modifica sau șterge)
+Eccentrica	Excentrică
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Hartă azimutală centrată unde vrei: stația rămâne pe loc și lobul urmează adevărații cercuri mari
+Eccentrica · centro {0} · {1} km	Excentrică · centru {0} · {1} km
+locatore	locator
+Centro	Centru
+Su di me	Pe mine
+Rimette il centro sul tuo QTH	Pune centrul înapoi pe QTH-ul tău
+Centra sul lobo	Centrează pe lob
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Mută centrul pe direcția antenei pentru a vedea tot lobul
+Allarga (più territorio)	Micșorează (mai mult teritoriu)
+Stringe (più dettaglio)	Mărește (mai multe detalii)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Trage pentru a muta centrul · rotiță = zoom · dublu clic = mergi acolo · clic dreapta = memorie
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Centrul hărții: scrie un locator (de ex. JO70CL83CL) sau un indicativ

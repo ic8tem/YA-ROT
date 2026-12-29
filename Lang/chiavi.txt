@@ -860,3 +860,16 @@ Togli questa memoria
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)
+Eccentrica
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi
+Eccentrica · centro {0} · {1} km
+locatore
+Centro
+Su di me
+Rimette il centro sul tuo QTH
+Centra sul lobo
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo
+Allarga (più territorio)
+Stringe (più dettaglio)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo

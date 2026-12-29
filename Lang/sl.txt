@@ -875,3 +875,16 @@ Togli questa memoria	Odstrani ta pomnilnik
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Doda vrstico s trenutno smerjo antene; nato vpišite ime
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Klicni znak se poišče v datoteki lokatorjev (CALL3.TXT) in shrani kot lokator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nov pomnilnik: točka, izbrana na zemljevidu, ali trenutni azimut antene (desni klik na pomnilnik za spremembo ali odstranitev)
+Eccentrica	Izsredna
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimutni zemljevid s središčem, kjer želite: postaja ostane na mestu, snop pa sledi pravim velikim krogom
+Eccentrica · centro {0} · {1} km	Izsredna · središče {0} · {1} km
+locatore	lokator
+Centro	Središče
+Su di me	Name
+Rimette il centro sul tuo QTH	Vrne središče na vaš QTH
+Centra sul lobo	Središče na snop
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Premakne središče v smeri antene, da se vidi ves snop
+Allarga (più territorio)	Oddalji (več ozemlja)
+Stringe (più dettaglio)	Približaj (več podrobnosti)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Vlecite za premik središča · kolesce = povečava · dvoklik = zasukaj tja · desni klik = pomnilnik
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Središče zemljevida: vpišite lokator (npr. JO70CL83CL) ali klicni znak

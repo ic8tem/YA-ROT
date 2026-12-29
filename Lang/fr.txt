@@ -878,3 +878,16 @@ Togli questa memoria	Supprimer cette mémoire
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Ajoute une ligne avec la direction actuelle de l'antenne ; saisissez ensuite le nom
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	L'indicatif est recherché dans le fichier des locators (CALL3.TXT) et enregistré comme locator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nouvelle mémoire : le point choisi sur la carte ou l'azimut actuel de l'antenne (clic droit sur une mémoire pour la modifier ou la supprimer)
+Eccentrica	Excentrée
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Carte azimutale centrée où vous voulez : la station reste à sa place et le lobe suit les vrais grands cercles
+Eccentrica · centro {0} · {1} km	Excentrée · centre {0} · {1} km
+locatore	locator
+Centro	Centre
+Su di me	Sur moi
+Rimette il centro sul tuo QTH	Remet le centre sur votre QTH
+Centra sul lobo	Centrer sur le lobe
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Déplace le centre dans la direction de l'antenne pour voir tout le lobe
+Allarga (più territorio)	Élargir (plus de territoire)
+Stringe (più dettaglio)	Resserrer (plus de détail)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Glisser pour déplacer le centre · molette = zoom · double-clic = y aller · clic droit = mémoire
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Centre de la carte : saisissez un locator (par ex. JO70CL83CL) ou un indicatif

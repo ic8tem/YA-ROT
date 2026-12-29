@@ -876,3 +876,16 @@ Togli questa memoria	Видалити цю пам'ять
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Додає рядок із поточним напрямком антени; потім введіть назву
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Позивний шукається у файлі локаторів (CALL3.TXT) і зберігається як локатор
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Нова пам'ять: точка, вибрана на мапі, або поточний азимут антени (правий клік на пам'яті — змінити або видалити)
+Eccentrica	Ексцентрична
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Азимутальна мапа з центром будь-де: станція лишається на місці, а пелюстка йде справжніми великими колами
+Eccentrica · centro {0} · {1} km	Ексцентрична · центр {0} · {1} км
+locatore	локатор
+Centro	Центр
+Su di me	На мене
+Rimette il centro sul tuo QTH	Повертає центр на ваш QTH
+Centra sul lobo	Центр на пелюстку
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Зсуває центр у напрямку антени, щоб бачити всю пелюстку
+Allarga (più territorio)	Віддалити (більше території)
+Stringe (più dettaglio)	Наблизити (більше деталей)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Перетягування зсуває центр · коліщатко = масштаб · подвійний клік = повернути туди · правий клік = пам'ять
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Центр мапи: введіть локатор (напр. JO70CL83CL) або позивний

@@ -1,6 +1,7 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
 **Novità della 1.2**:
+- **mappa azimutale eccentrica**: pulsante «Eccentrica» accanto a Continentale e Mondiale. Il centro si sceglie scrivendo un locatore (per esempio JO70CL83CL) o un nominativo, trascinando la mappa, con «Su di me» o «Centra sul lobo»; rotellina e − + per il raggio. La stazione resta al suo posto e lobo, linee, percorso lungo e cerchi di distanza seguono i veri cerchi massimi; bordo graduato, orizzonte e fine corsa su una rosa attorno alla stazione. *New: off-centre azimuthal map with true great-circle beam.*
 - **novità dopo l'aggiornamento**: al primo avvio di una versione nuova YA-ROT mostra cosa è cambiato dalla versione usata prima. *New: a "what's new" window after each update.*
 - **memorie in tabella**: Impostazioni › Memorie ha una riga per memoria con nome, bersaglio e direzione calcolata (gradi e km), i pulsanti ↑ ↓ per l'ordine (i tasti 1…9 richiamano le prime nove) e ✕ per toglierla, più «+ Aggiungi memoria» e «+ Dove punta ora l'antenna». Le righe scritte alla vecchia maniera («vesuvio 26 ;») si correggono da sole. *New: pointing memories edited in a table.*
 - **finestrella della memoria**: tasto destro su un pulsante ★ (mappa e strisce) › «Cambia…» per nome e bersaglio, o per toglierla; «★ +» e il **tasto destro sulla mappa** aprono la stessa finestrella per dare il nome alla memoria nuova. *New: memory popup, right-click on the map to store a point.*

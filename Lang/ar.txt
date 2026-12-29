@@ -877,3 +877,16 @@ Togli questa memoria	إزالة هذه الذاكرة
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	يضيف سطراً بالاتجاه الحالي للهوائي؛ ثم اكتب الاسم
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	يُبحث عن النداء في ملف المحددات (CALL3.TXT) ويُحفظ كمحدد
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	ذاكرة جديدة: النقطة المختارة على الخريطة أو السمت الحالي للهوائي (زر أيمن على ذاكرة لتعديلها أو إزالتها)
+Eccentrica	لا مركزية
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	خريطة سمتية بمركز حيث تشاء: تبقى المحطة في مكانها ويتبع الفص الدوائر العظمى الحقيقية
+Eccentrica · centro {0} · {1} km	لا مركزية · المركز {0} · {1} كم
+locatore	محدد
+Centro	المركز
+Su di me	عليّ
+Rimette il centro sul tuo QTH	يعيد المركز إلى موقعك QTH
+Centra sul lobo	توسيط على الفص
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	يحرك المركز في اتجاه الهوائي لرؤية الفص كاملاً
+Allarga (più territorio)	تصغير (مساحة أكبر)
+Stringe (più dettaglio)	تكبير (تفاصيل أكثر)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	اسحب لتحريك المركز · العجلة = تكبير · نقر مزدوج = التوجه إلى هناك · زر أيمن = ذاكرة
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	مركز الخريطة: اكتب محدداً (مثل JO70CL83CL) أو نداءً

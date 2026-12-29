@@ -877,3 +877,16 @@ Togli questa memoria	यह मेमोरी हटाएँ
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	एंटीना की वर्तमान दिशा के साथ एक पंक्ति जोड़ता है; फिर नाम लिखें
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	कॉल साइन लोकेटर फ़ाइल (CALL3.TXT) में खोजा जाता है और लोकेटर के रूप में सहेजा जाता है
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	नई मेमोरी: मानचित्र पर चुना बिंदु या एंटीना का वर्तमान अज़ीमुथ (बदलने या हटाने के लिए मेमोरी पर दायाँ क्लिक)
+Eccentrica	विकेंद्रित
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	जहाँ चाहें केंद्र वाला अज़ीमुथल मानचित्र: स्टेशन अपनी जगह रहता है और लोब असली बड़े वृत्तों पर चलता है
+Eccentrica · centro {0} · {1} km	विकेंद्रित · केंद्र {0} · {1} किमी
+locatore	लोकेटर
+Centro	केंद्र
+Su di me	मुझ पर
+Rimette il centro sul tuo QTH	केंद्र वापस आपके QTH पर लाता है
+Centra sul lobo	लोब पर केंद्र
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	पूरा लोब देखने के लिए केंद्र को एंटीना की दिशा में खिसकाता है
+Allarga (più territorio)	छोटा करें (अधिक क्षेत्र)
+Stringe (più dettaglio)	बड़ा करें (अधिक विवरण)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	केंद्र खिसकाने के लिए खींचें · पहिया = ज़ूम · डबल क्लिक = वहाँ घुमाएँ · दायाँ क्लिक = मेमोरी
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	मानचित्र केंद्र: लोकेटर (जैसे JO70CL83CL) या कॉल साइन लिखें

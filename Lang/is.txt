@@ -877,3 +877,16 @@ Togli questa memoria	Fjarlægja þetta minni
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Bætir við línu með núverandi stefnu loftnetsins; skrifaðu svo nafnið
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Kallmerkinu er flett upp í staðsetningarskránni (CALL3.TXT) og það vistað sem staðsetningarkóði
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nýtt minni: punkturinn sem valinn er á kortinu eða núverandi áttarhorn loftnetsins (hægrismelltu á minni til að breyta því eða fjarlægja)
+Eccentrica	Miðskakkt
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Áttarhornskort með miðju hvar sem er: stöðin helst á sínum stað og geislinn fylgir raunverulegum stórbaugum
+Eccentrica · centro {0} · {1} km	Miðskakkt · miðja {0} · {1} km
+locatore	staðsetningarkóði
+Centro	Miðja
+Su di me	Á mig
+Rimette il centro sul tuo QTH	Setur miðjuna aftur á QTH-ið þitt
+Centra sul lobo	Miðja á geisla
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Færir miðjuna í stefnu loftnetsins til að sjá allan geislann
+Allarga (più territorio)	Minnka (stærra svæði)
+Stringe (più dettaglio)	Stækka (meiri smáatriði)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Dragðu til að færa miðjuna · hjól = aðdráttur · tvísmella = snúa þangað · hægrismella = minni
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Miðja kortsins: skrifaðu staðsetningarkóða (t.d. JO70CL83CL) eða kallmerki

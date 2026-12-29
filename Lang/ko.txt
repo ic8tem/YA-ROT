@@ -877,3 +877,16 @@ Togli questa memoria	이 메모리 삭제
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	안테나의 현재 방향으로 행을 추가합니다. 그다음 이름을 입력하세요
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	콜사인을 로케이터 파일(CALL3.TXT)에서 찾아 로케이터로 저장합니다
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	새 메모리: 지도에서 고른 지점 또는 안테나의 현재 방위각(메모리를 오른쪽 클릭하면 변경 또는 삭제)
+Eccentrica	편심
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	원하는 곳을 중심으로 하는 방위 지도: 국은 제자리에 있고 빔은 실제 대원을 따릅니다
+Eccentrica · centro {0} · {1} km	편심 · 중심 {0} · {1} km
+locatore	로케이터
+Centro	중심
+Su di me	내 위치로
+Rimette il centro sul tuo QTH	중심을 내 QTH로 되돌립니다
+Centra sul lobo	빔에 맞추기
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	빔 전체가 보이도록 중심을 안테나 방향으로 옮깁니다
+Allarga (più territorio)	축소(더 넓은 지역)
+Stringe (più dettaglio)	확대(더 자세히)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	드래그로 중심 이동 · 휠 = 확대/축소 · 더블클릭 = 그쪽으로 회전 · 오른쪽 클릭 = 메모리
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	지도 중심: 로케이터(예: JO70CL83CL) 또는 콜사인 입력

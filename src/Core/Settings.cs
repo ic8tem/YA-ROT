@@ -204,7 +204,8 @@ namespace YaRot
         public bool HeightManual = false;          // altezza dell'antenna s.l.m. scritta a mano: vale quella, non suolo + antenna (IC8TEM 10/12/2026)
         public string Call = "";
         public int Schema = 0;
-        public string MapMode = "continentale";   // continentale | mondiale
+        public string MapMode = "continentale";   // continentale | mondiale | eccentrica (1.2)
+        public string EccCenter = "";             // 1.2: centro della mappa eccentrica (locatore; vuoto = il QTH)
         public MapProfile Continental = new MapProfile();
         public MapProfile World = new MapProfile { RadiusKm = 20015, RingKm = 2500, Grid = "campi", HighDetail = false, Graticule = false };
         public bool ShowGrayline = true, ShowSunMoon = true, ShowLobe = true, ShowSectors = true, ShowSources = false;

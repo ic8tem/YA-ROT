@@ -878,3 +878,16 @@ Togli questa memoria	Remove this memory
 Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Adds a row with the antenna's current direction; then type the name
 Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	The callsign is looked up in the locator file (CALL3.TXT) and saved as a locator
 Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	New memory: the point chosen on the map or the antenna's current azimuth (right-click a memory to edit or remove it)
+Eccentrica	Off-centre
+Mappa azimutale con il centro dove vuoi: la stazione resta al suo posto e il lobo segue i veri cerchi massimi	Azimuthal map centred wherever you like: the station stays in place and the beam follows the true great circles
+Eccentrica · centro {0} · {1} km	Off-centre · centre {0} · {1} km
+locatore	locator
+Centro	Centre
+Su di me	On me
+Rimette il centro sul tuo QTH	Puts the centre back on your QTH
+Centra sul lobo	Centre on beam
+Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo	Moves the centre along the antenna direction to see the whole beam
+Allarga (più territorio)	Zoom out (more area)
+Stringe (più dettaglio)	Zoom in (more detail)
+Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Drag to move the centre · wheel = zoom · double-click = go there · right-click = memory
+Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Map centre: enter a locator (e.g. JO70CL83CL) or a callsign
