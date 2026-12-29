@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Relê {0}: een klik skakel dit aan of af
 Nessun relè: configurali in Impostazioni › Relè	Geen relês nie: stel hulle op in Instellings › Relais
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Wat die knoppies wys: sones, stede, bakens of relês
+relè {0} già acceso: resta acceso finché non scegli un altro relè	relê {0} is reeds aan: dit bly aan totdat jy 'n ander kies
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Een relê op 'n slag: 'n klik skakel die nuwe aan en die vorige af; met begin bly die een wat reeds aan is, aan

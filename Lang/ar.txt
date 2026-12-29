@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	المرحل {0}: نقرة واحدة تشغله أو تطفئه
 Nessun relè: configurali in Impostazioni › Relè	لا توجد مرحلات: اضبطها في الإعدادات › المرحلات
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	ما تعرضه الأزرار: مناطق أو مدن أو منارات أو مرحلات
+relè {0} già acceso: resta acceso finché non scegli un altro relè	المرحل {0} يعمل بالفعل: يبقى يعمل حتى تختار مرحلاً آخر
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	مرحل واحد في كل مرة: النقرة تشغّل الجديد وتطفئ السابق؛ عند البدء يبقى المرحل الذي كان يعمل قيد التشغيل

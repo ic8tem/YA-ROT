@@ -892,3 +892,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Relä {0}: ett klick slår på eller av
 Nessun relè: configurali in Impostazioni › Relè	Inga reläer: ställ in dem under Inställningar › Reläer
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Vad knapparna visar: zoner, städer, fyrar eller reläer
+relè {0} già acceso: resta acceso finché non scegli un altro relè	relä {0} redan på: det förblir på tills du väljer ett annat
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Ett relä i taget: ett klick slår på det nya och av det förra; vid start förblir det som redan är på påslaget

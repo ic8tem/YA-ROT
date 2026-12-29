@@ -1,5 +1,11 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.2.2**:
+- **un relè alla volta** (Impostazioni › Relè, attivo di serie): come un commutatore d'antenna, il clic accende il nuovo relè e spegne il precedente; un clic sul relè già acceso lo lascia acceso. All'avvio YA-ROT legge la scheda e lascia acceso il relè che è già acceso. Il relè di blocco TX resta a parte. *New: one relay at a time (antenna switch), the relay already on is kept at start-up.*
+- **Copia da PstRotator** attiva anche il modulo relè, così la scheda copiata si usa subito.
+- **Prosistel con overlap**: al collegamento una posizione nella zona di overlap (per esempio 153° con un sud-stop da 140°) non vale più il secondo giro, e la conferma delle rotazioni oltre 180° calcola il giro più breve che il controllore può fare (prima chiedeva 374° per andare da 153° a 139°; segnalazione di Fabio IZ7NLJ).
+- tolto l'errore «task non osservato» nel registro quando si salvano le impostazioni.
+
 **Novità della 1.2.1**:
 - **scelta a tendina nella striscia**: al posto delle linguette Zone, Città, Beacon una sola pillola («Zone ▾») apre la tendina per scegliere cosa mostrare, comoda con la fascia stretta. *New: dropdown to choose zones, cities, beacons or relays on the strip.*
 - **relè sulla striscia**: scelta «Relè» nella tendina: i pulsanti dei relè KMTronic e Modbus, con numero e nome, al posto di tutte le altre pillole; verdi quando sono accesi, un clic li accende o li spegne. *New: relay buttons tab on the strip.*

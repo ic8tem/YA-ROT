@@ -157,6 +157,7 @@ namespace YaRot
         public bool Interlock = true;          // antenne e settori: uno solo acceso
         public bool SectorsWithoutRotor = true;
         public bool OffAtStart = false;
+        public bool OneAtATime = true;         // 1.2.2: un relè alla volta (commutatore d'antenna): acceso il nuovo, spento il precedente
         public int PollMs = 1000;
         public List<RelayDef> Relays = new List<RelayDef>();
     }

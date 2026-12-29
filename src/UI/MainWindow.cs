@@ -1361,7 +1361,18 @@ namespace YaRot
         {
             if (Relays == null || ch < 1 || ch > RelayCount) return;
             bool on = !Relays.State[ch - 1];
-            var d = S.Relay.Relays[ch - 1];
+            var d = S.Relay.Relays.Count >= ch ? S.Relay.Relays[ch - 1] : new RelayDef();
+            // 1.2.2 (IZ7NLJ 29/12/2026): un relè alla volta, come un commutatore d'antenna: il clic accende il nuovo e spegne
+            // il precedente; un clic sul relè già acceso lo lascia acceso. Il relè di blocco TX resta fuori da questa regola.
+            if (S.Relay.OneAtATime && !d.TxBlock)
+            {
+                if (!on) { Log(L.F("relè {0} già acceso: resta acceso finché non scegli un altro relè", ch), true); return; }
+                var sw = new List<(int, bool)> { (ch, true) };
+                for (int i = 1; i <= RelayCount; i++)
+                    if (i != ch && Relays.State[i - 1] && !(S.Relay.Relays.Count >= i && S.Relay.Relays[i - 1].TxBlock)) sw.Add((i, false));
+                SetRelays(sw, "a mano");
+                return;
+            }
             var list = new List<(int, bool)> { (ch, on) };
             if (on && S.Relay.Interlock && (d.Antenna >= 0 || d.Sector != ""))
                 for (int i = 1; i <= RelayCount; i++)
@@ -1779,9 +1790,8 @@ namespace YaRot
             bool ask = AskNext; AskNext = false;
             bool connected = Rot.Target > 0 && Rot.Target <= Rot.Followers.Count ? Rot.Followers[Rot.Target - 1].Connected : Rot.Connected;
             if (!connected) { Alert(L.T("Rotore non collegato: premi Collega")); return false; }
-            if (ask && S.ConfirmBigTurn && Rot.Target <= 0 && Rot.RotorAz.HasValue && Rot.Plan(az, out _) is double plan && Math.Abs(plan - Rot.RotorAz.Value) > 180)
+            if (ask && S.ConfirmBigTurn && Rot.Target <= 0 && Rot.TurnTo(az) is double turn && turn > 180)
             {
-                double turn = Math.Abs(plan - Rot.RotorAz.Value);
                 _ = ConfirmTurn(az, el, why, turn);
                 return true;
             }

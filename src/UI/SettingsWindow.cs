@@ -930,9 +930,10 @@ namespace YaRot
             var inter = U.Check("Interblocco: un solo relè d'antenna o di settore acceso (prima spegne, poi accende)", r.Interlock);
             var noRot = U.Check("Antenne fisse a settori anche senza rotore: puntare sceglie il relè del settore", r.SectorsWithoutRotor);
             var off = U.Check("Spegni tutti i relè all'avvio", r.OffAtStart);
+            var one = U.Check("Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda", r.OneAtATime);
             sp.Children.Add(U.Card("Relè e regole",
                 U.Lbl("Antenna: il relè si accende quando punti con quell'antenna. Settore: si accende quando l'azimut cade nel settore. Bande: si accende con la frequenza letta dai programmi FT8. TX: blocco della trasmissione mentre il rotore gira.", 11.5, false, Pal.Muted),
-                rows, inter, noRot, off));
+                rows, one, inter, noRot, off));
             _save.Add(() =>
             {
                 r.Type = type.SelectedItem as string ?? r.Type; r.Channels = ch.SelectedIndex == 1 ? 16 : 8;
@@ -941,7 +942,7 @@ namespace YaRot
                 r.SerialPort = (com.SelectedItem as string ?? r.SerialPort).Trim();
                 r.Baud = int.TryParse(baud.Text, out int b) && b > 0 ? b : 9600; r.ModbusAddress = int.TryParse(addr.Text, out int a) ? a : 1;
                 foreach (var sv in saves) sv();
-                r.Interlock = inter.IsChecked == true; r.SectorsWithoutRotor = noRot.IsChecked == true; r.OffAtStart = off.IsChecked == true;
+                r.Interlock = inter.IsChecked == true; r.SectorsWithoutRotor = noRot.IsChecked == true; r.OffAtStart = off.IsChecked == true; r.OneAtATime = one.IsChecked == true;
             });
             return sp;
         }

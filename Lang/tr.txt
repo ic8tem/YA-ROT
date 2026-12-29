@@ -892,3 +892,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Röle {0}: bir tık açar veya kapatır
 Nessun relè: configurali in Impostazioni › Relè	Röle yok: Ayarlar › Röleler bölümünden kurun
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Düğmeler ne göstersin: bölgeler, şehirler, işaretçiler veya röleler
+relè {0} già acceso: resta acceso finché non scegli un altro relè	röle {0} zaten açık: başka bir röle seçene kadar açık kalır
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Aynı anda tek röle: tıklama yenisini açar ve öncekini kapatır; başlangıçta zaten açık olan açık kalır

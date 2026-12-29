@@ -175,12 +175,36 @@ namespace YaRot
             // 1.0.1: sud-stop («nord passante»): il primo giro va da 180 a 540 passando per il Nord; l'overlap è 540…540+ov, a Sud
             // 1.1.4: overlap simmetrico rispetto al polo del passaggio: escursione pole−ov/2 … pole+360+ov/2
             double start = RS.NorthPassing ? 180 : 0, h = ov / 2.0;
-            double first = raw < start ? raw + 360 : raw;
+            // 1.2.2 (log di IZ7NLJ 29/12/2026): al collegamento una lettura nella zona di overlap (153° con un sud-stop da 140°)
+            // valeva sempre il secondo giro (513°) e «Ruota 138,7°» chiedeva conferma per 374°: il primo giro parte da pole−ov/2
+            double first = raw < start - h ? raw + 360 : raw;
             if (!RotorAz.HasValue) return first;
             double prev = RotorAz.Value, d = ((raw - Geo.Norm360(prev)) % 360 + 540) % 360 - 180;   // passo più breve
             double u = prev + d;
             if (u < start - h - 2 || u > start + 360 + h + 2) u = first;   // fuori escursione: la lettura del controllore ha ragione
             return u;
+        }
+
+        /// <summary>
+        /// 1.2.2: gradi che il rotore principale gira per andare all'azimut geografico. Col Prosistel il giro lo sceglie il
+        /// controllore dentro i suoi limiti: si prende il più breve tra quelli possibili, perché la posizione dentro la zona di
+        /// overlap può valere due giri.
+        /// </summary>
+        public double? TurnTo(double geoTarget)
+        {
+            if (!RotorAz.HasValue || !(Plan(geoTarget, out _) is double plan)) return null;
+            double cur = RotorAz.Value;
+            if (!RS.Type.StartsWith("Prosistel")) return Math.Abs(plan - cur);
+            var (min, max, _, _) = Range;
+            double best = double.MaxValue;
+            for (int k = -2; k <= 2; k++)
+            {
+                double c = plan + 360 * k;
+                if (c < min - 0.5 || c > max + 0.5) continue;
+                foreach (double p in new[] { cur, cur + 360, cur - 360 })
+                    if (p >= min - 0.5 && p <= max + 0.5) best = Math.Min(best, Math.Abs(c - p));
+            }
+            return best == double.MaxValue ? Math.Abs(plan - cur) : best;
         }
 
         public bool BlockedGeo(double geoAz) => _s.Sectors.Any(x => x.Contains(geoAz));

@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Ρελέ {0}: ένα κλικ το ανάβει ή το σβήνει
 Nessun relè: configurali in Impostazioni › Relè	Κανένα ρελέ: ρυθμίστε τα στις Ρυθμίσεις › Ρελέ
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Τι δείχνουν τα κουμπιά: ζώνες, πόλεις, φάροι ή ρελέ
+relè {0} già acceso: resta acceso finché non scegli un altro relè	το ρελέ {0} είναι ήδη αναμμένο: μένει αναμμένο μέχρι να επιλέξετε άλλο
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Ένα ρελέ τη φορά: ένα κλικ ανάβει το νέο και σβήνει το προηγούμενο· στην εκκίνηση μένει αναμμένο όποιο ήταν ήδη αναμμένο

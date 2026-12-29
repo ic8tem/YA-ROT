@@ -892,3 +892,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Relay {0}: isang click para buksan o patayin
 Nessun relè: configurali in Impostazioni › Relè	Walang relay: i-set up sa Settings › Mga relay
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Ano ang ipapakita ng mga button: zone, lungsod, beacon o relay
+relè {0} già acceso: resta acceso finché non scegli un altro relè	bukas na ang relay {0}: mananatiling bukas hanggang pumili ka ng iba
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Isang relay lang bawat oras: binubuksan ng click ang bago at pinapatay ang nauna; sa pagsisimula, nananatiling bukas ang nakabukas na

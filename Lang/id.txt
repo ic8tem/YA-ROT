@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Relai {0}: satu klik menyalakan atau mematikan
 Nessun relè: configurali in Impostazioni › Relè	Tidak ada relai: atur di Pengaturan › Relai
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Yang ditampilkan tombol: zona, kota, beacon atau relai
+relè {0} già acceso: resta acceso finché non scegli un altro relè	relai {0} sudah menyala: tetap menyala sampai Anda memilih relai lain
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Satu relai sekali waktu: klik menyalakan yang baru dan mematikan yang sebelumnya; saat mulai, relai yang sudah menyala tetap menyala

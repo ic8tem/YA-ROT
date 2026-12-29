@@ -892,3 +892,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	ریلے {0}: ایک کلک سے آن یا آف
 Nessun relè: configurali in Impostazioni › Relè	کوئی ریلے نہیں: ترتیبات › ریلے میں سیٹ کریں
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	بٹن کیا دکھائیں: زون، شہر، بیکن یا ریلے
+relè {0} già acceso: resta acceso finché non scegli un altro relè	ریلے {0} پہلے سے آن ہے: دوسرا ریلے چننے تک آن رہے گا
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	ایک وقت میں ایک ریلے: کلک نیا آن اور پچھلا آف کرتا ہے؛ آغاز پر جو پہلے سے آن ہو وہ آن رہتا ہے

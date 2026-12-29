@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Przekaźnik {0}: kliknięcie włącza lub wyłącza
 Nessun relè: configurali in Impostazioni › Relè	Brak przekaźników: skonfiguruj w Ustawienia › Przekaźniki
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Co pokazują przyciski: strefy, miasta, radiolatarnie lub przekaźniki
+relè {0} già acceso: resta acceso finché non scegli un altro relè	przekaźnik {0} już włączony: zostaje włączony, dopóki nie wybierzesz innego
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Jeden przekaźnik naraz: kliknięcie włącza nowy i wyłącza poprzedni; przy starcie zostaje włączony ten, który już był

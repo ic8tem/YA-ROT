@@ -891,3 +891,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Rele {0}: klik ga vklopi ali izklopi
 Nessun relè: configurali in Impostazioni › Relè	Ni relejev: nastavite jih v Nastavitve › Releji
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Kaj kažejo gumbi: cone, mesta, svetilniki ali releji
+relè {0} già acceso: resta acceso finché non scegli un altro relè	rele {0} je že vklopljen: ostane vklopljen, dokler ne izberete drugega
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	En rele naenkrat: klik vklopi novega in izklopi prejšnjega; ob zagonu ostane vklopljen tisti, ki je že bil

@@ -892,3 +892,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	继电器 {0}：单击开或关
 Nessun relè: configurali in Impostazioni › Relè	没有继电器：请在 设置 › 继电器 中配置
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	按钮显示什么：区域、城市、信标或继电器
+relè {0} già acceso: resta acceso finché non scegli un altro relè	继电器 {0} 已开启：在你选择其他继电器之前保持开启
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	一次只开一个继电器：单击开启新的并关闭之前的；启动时已开启的继电器保持开启

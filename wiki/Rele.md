@@ -50,3 +50,6 @@ KMTronic WEB: `http://IP/FF0101` accende il relè 1, `FF0100` lo spegne, `FF0000
 
 ## Relè sulla striscia
 Nella striscia (orizzontale o verticale) la scelta **Relè** nella tendina della pillola **Zone ▾** mette i pulsanti dei relè al posto delle pillole di puntamento: un pulsante per relè con numero e nome, verde quando è acceso. Un clic lo accende o lo spegne, come i pulsantini piccoli della colonna Relè. Si torna alle zone scegliendo **Zone** nella stessa tendina.
+
+## Un relè alla volta
+Con **Un relè alla volta** (Impostazioni › Relè, attivo di serie) la scheda fa da commutatore d'antenna: un clic su un relè accende quello e spegne il precedente, un clic sul relè già acceso lo lascia acceso. All'avvio YA-ROT legge la scheda e lascia acceso il relè che trova acceso, finché non ne scegli un altro. Il relè di blocco TX non segue questa regola. Togliendo la spunta ogni relè si accende e si spegne per conto suo (resta l'interblocco dei relè d'antenna e di settore).

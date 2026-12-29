@@ -141,6 +141,7 @@ namespace YaRot
             {
                 s.Relay.Type = "KMTronic WEB"; s.Relay.Host = f.RelayHost; s.Relay.Port = f.RelayPort;
                 s.Relay.User = f.RelayUser; s.Relay.Password = f.RelayPassword;
+                s.ModRelays = true;   // 1.2.2: la scheda copiata da PstRotator si usa subito
                 for (int i = 0; i < f.RelayNames.Count && i < 16; i++)
                 {
                     while (s.Relay.Relays.Count <= i) s.Relay.Relays.Add(new RelayDef { Name = L.F("Relè {0}", s.Relay.Relays.Count + 1) });

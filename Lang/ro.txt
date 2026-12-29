@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Releu {0}: un clic îl pornește sau îl oprește
 Nessun relè: configurali in Impostazioni › Relè	Niciun releu: configurează-le în Setări › Relee
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Ce arată butoanele: zone, orașe, balize sau relee
+relè {0} già acceso: resta acceso finché non scegli un altro relè	releul {0} e deja pornit: rămâne pornit până alegi altul
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Un singur releu odată: un clic îl pornește pe cel nou și îl oprește pe cel anterior; la pornire rămâne pornit cel care era deja pornit

@@ -893,3 +893,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Relė {0}: spustelėjimas įjungia arba išjungia
 Nessun relè: configurali in Impostazioni › Relè	Relių nėra: nustatykite Nustatymai › Relės
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Ką rodo mygtukai: zonas, miestus, švyturius ar reles
+relè {0} già acceso: resta acceso finché non scegli un altro relè	relė {0} jau įjungta: ji lieka įjungta, kol pasirinksite kitą
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Viena relė vienu metu: spustelėjimas įjungia naują ir išjungia ankstesnę; paleidžiant lieka įjungta ta, kuri jau buvo įjungta

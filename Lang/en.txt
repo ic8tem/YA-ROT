@@ -894,3 +894,5 @@ Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	
 Relè {0}: un clic lo accende o lo spegne	Relay {0}: one click switches it on or off
 Nessun relè: configurali in Impostazioni › Relè	No relays: set them up in Settings › Relays
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	What the buttons show: zones, cities, beacons or relays
+relè {0} già acceso: resta acceso finché non scegli un altro relè	relay {0} already on: it stays on until you choose another relay
+Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	One relay at a time: a click switches on the new one and off the previous one; at start-up the relay already on stays on
