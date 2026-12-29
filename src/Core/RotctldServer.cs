@@ -53,7 +53,7 @@ namespace YaRot
             while (!ct.IsCancellationRequested)
             {
                 TcpClient c;
-                try { var at = _l.AcceptTcpClientAsync().AsTask(); _ = at.ContinueWith(x => _ = x.Exception, TaskContinuationOptions.OnlyOnFaulted); c = await at.WaitAsync(ct); }
+                try { var at = _l.AcceptTcpClientAsync(); _ = at.ContinueWith(x => _ = x.Exception, TaskContinuationOptions.OnlyOnFaulted); c = await at.WaitAsync(ct); }
                 catch { return; }
                 _ = Serve(c, ct);
             }
