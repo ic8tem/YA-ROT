@@ -615,8 +615,8 @@ namespace YaRot
                 U.Pill("Centra sul lobo", () => Map.CenterOnLobe(AntennaAz ?? CommandedAntennaAz ?? 0), false, null, "Sposta il centro lungo la direzione dell'antenna, per vedere tutto il lobo"),
                 U.Pill("−", () => Zoom(1.25), false, null, "Allarga (più territorio)"),
                 U.Pill("+", () => Zoom(0.8), false, null, "Stringe (più dettaglio)"),
-                U.Lbl("Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria", 11, false, Pal.Muted));
-            eccBar = new Border { Child = eccRow, Padding = new Thickness(10, 4), IsVisible = S.MapMode == "eccentrica" };
+                U.Pill("?", () => Alert(L.T("Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria")), false, null, "Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria"));
+            eccBar = new Border { Child = eccRow, Padding = new Thickness(10, 4), IsVisible = S.MapMode == "eccentrica", ClipToBounds = true };
             DockPanel.SetDock(eccBar, Dock.Top); root.Children.Add(eccBar);
             Map.CenterChanged += () => { eccCenter.Text = S.EccCenter; S.Save(); };
             root.Children.Add(Map);
