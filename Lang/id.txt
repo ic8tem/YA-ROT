@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Koreksi azimut rotor (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Arahkan antena ke acuan yang diketahui (Matahari, Bulan, lokator) dan YA-ROT menghitung koreksinya
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Azimut sebenarnya = bacaan rotor + koreksi: untuk utara rotor yang bergeser atau antena yang terpasang miring. Contoh: rotor membaca 138° tetapi beam menghadap 162° → koreksi +24. Selisih di «Antena pada rotor» untuk dua antena yang menghadap arah berbeda pada tiang yang sama
+Nord del rotore	Utara rotor
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antena «{0}» punya selisih {1}°: jika untuk mengoreksi utara rotor, pindahkan ke sini.
+Sposta qui	Pindahkan ke sini
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Selesai: koreksi rotor diatur dan selisih antena 0. Tekan Simpan.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Memasukkan nilai ini ke koreksi azimut rotor dan mengenolkan selisih antena
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Untuk mengoreksi utara rotor (rotor membaca azimut yang berbeda dari sebenarnya) jangan gunakan selisih antena: gunakan Pengaturan › Rotor › «Koreksi azimut rotor» di bagian atas halaman.

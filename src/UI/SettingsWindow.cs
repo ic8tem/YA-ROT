@@ -305,6 +305,7 @@ namespace YaRot
         {
             var sp = new StackPanel { Spacing = 6 };
             sp.Children.Add(U.Lbl("Fino a 4 antenne sullo stesso rotore. L'offset è l'angolo di cui l'antenna è girata rispetto alla direzione del rotore (0…359°): un dipolo montato a 120° dalla yagi ha offset 120. «Punta con» sceglie l'antenna che si punta.", 12, false, Pal.Muted));
+            sp.Children.Add(U.Lbl("Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.", 12, true, Pal.Orange));
             string[] colors = { "#1F6FD1", "#D97B00", "#139650", "#7C3AED", "#B22222", "#008CA0" };
             var rows = new List<(CheckBox use, TextBox name, TextBox off, TextBox bw, CheckBox bi, ComboBox col)>();
             for (int i = 0; i < 4; i++)
@@ -314,7 +315,7 @@ namespace YaRot
                 var name = Text(a.Name, 150); var off = Text(N(a.Offset), 55); var bw = Text(N(a.BeamWidth), 50);
                 var bi = U.Check("bidir.", a.Bidirectional);
                 var col = U.Combo(colors, colors.Contains(a.Color) ? a.Color : colors[i], 100);
-                rows.Add((use, name, off, bw, bi, col));
+                rows.Add((use, name, off, bw, bi, col)); _antOff.Add(off);
                 sp.Children.Add(U.Card(i == 0 ? "Antenna 1 (riferimento del rotore)" : L.F("Antenna {0}", i + 1),
                     U.Row(use, name, U.Lbl("offset°", 11.5), off, U.Lbl("lobo°", 11.5), bw, bi, col)));
             }
@@ -415,6 +416,8 @@ namespace YaRot
 
         // ------------------------------------------------------------ rotore
 
+        readonly List<TextBox> _antOff = new List<TextBox>();   // 1.3: caselle offset delle antenne, per «Sposta nella correzione del rotore»
+
         Control RotorTab()
         {
             var r = S.Rotor;
@@ -500,13 +503,31 @@ namespace YaRot
             sp.Children.Add(el); sp.Children.Add(autoSp);
             // 1.2.3 (IC8TEM per IZ7NLJ 29/12/2026): la correzione del Nord del rotore stava in fondo alla pagina e non si trovava;
             // ora è subito dopo il collegamento, con il pulsante della taratura guidata che la calcola
-            var offBox = new Border { Background = Pal.B(Pal.Panel2), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 6), Margin = new Thickness(0, 4),
-                Child = new StackPanel { Spacing = 4, Children =
+            var offStack = new StackPanel { Spacing = 4 };
+            var offBox = new Border { Background = Pal.B(Pal.Panel2), BorderBrush = Pal.B(Pal.Accent), BorderThickness = new Thickness(2), CornerRadius = new CornerRadius(8), Padding = new Thickness(10, 8), Margin = new Thickness(0, 0, 0, 8),
+                Child = offStack };
+            offStack.Children.Add(U.Lbl("Nord del rotore", 13.5, true, Pal.Accent));
+            // 1.3: chi aveva corretto il Nord con l'offset dell'unica antenna (IZ7NLJ) lo sposta qui con un clic
+            if (S.Antennas.Count == 1 && Math.Abs(S.Antennas[0].Offset) > 0.05 && Math.Abs(r.AzOffset) < 0.05)
+            {
+                double ao = S.Antennas[0].Offset, signed = ao > 180 ? ao - 360 : ao;
+                var hint = U.Lbl(L.F("L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.", S.Antennas[0].Name, U.F(signed, "0.#")), 12, false, Pal.Orange);
+                hint.TextWrapping = TextWrapping.Wrap;
+                Button mv = null;
+                mv = U.Pill("Sposta qui", () =>
+                {
+                    off.Text = U.F(signed, "0.#");
+                    if (_antOff.Count > 0) _antOff[0].Text = "0";
+                    hint.Text = L.T("Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva."); mv.IsVisible = false;
+                }, true, null, "Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna");
+                offStack.Children.Add(U.Row(hint, mv));
+            }
+            offStack.Children.Add(new StackPanel { Spacing = 4, Children =
                 {
                     U.Field("Correzione azimut del rotore (°)", U.Row(off, U.Pill("Taratura guidata…", () => { var m = MainWindow.Current; if (m != null) CalibrationWindow.Open(m); }, false, null, "Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione")),
                         "Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo"),
-                } } };
-            sp.Children.Add(offBox);
+                } });
+            sp.Children.Insert(0, offBox);
             // 1.1 (IC8TEM 24/12/2026): rampa a tratti, partenza e arrivo dolci
             string Iv(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
             var rampOn = U.Check("Rampa: partenza e arrivo dolci (al posto della velocità automatica)", r.RampOn);

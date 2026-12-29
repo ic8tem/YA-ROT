@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Korekce azimutu rotátoru (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Namiřte anténu na známý cíl (Slunce, Měsíc, lokátor) a YA-ROT spočítá korekci
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Skutečný azimut = údaj rotátoru + korekce: pro posunutý sever rotátoru nebo nakřivo namontovanou anténu. Příklad: rotátor ukazuje 138°, ale beam míří na 162° → korekce +24. Posun v «Antény na rotátoru» slouží pro dvě antény mířící různými směry na stejném stožáru
+Nord del rotore	Sever rotátoru
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Anténa «{0}» má posun {1}°: pokud slouží ke korekci severu rotátoru, přesuňte jej sem.
+Sposta qui	Přesunout sem
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Hotovo: korekce rotátoru nastavena a posun antény na 0. Stiskněte Uložit.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Vloží tuto hodnotu do korekce azimutu rotátoru a vynuluje posun antény
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Ke korekci severu rotátoru (rotátor ukazuje jiný azimut než skutečný) nepoužívejte posun antény: použijte Nastavení › Rotátor › «Korekce azimutu rotátoru» nahoře na stránce.

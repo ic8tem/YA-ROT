@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Korekta azymutu rotora (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Skieruj antenę na znany punkt odniesienia (Słońce, Księżyc, lokator), a YA-ROT obliczy korektę
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Prawdziwy azymut = odczyt rotora + korekta: dla przesuniętej północy rotora lub krzywo zamontowanej anteny. Przykład: rotor pokazuje 138°, a beam patrzy na 162° → korekta +24. Przesunięcie w «Anteny na rotorze» służy dwóm antenom skierowanym różnie na tym samym maszcie
+Nord del rotore	Północ rotora
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antena «{0}» ma przesunięcie {1}°: jeśli służy do korekty północy rotora, przenieś je tutaj.
+Sposta qui	Przenieś tutaj
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Gotowe: korekta rotora ustawiona, przesunięcie anteny na 0. Naciśnij Zapisz.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Wpisuje tę wartość do korekty azymutu rotora i zeruje przesunięcie anteny
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Do korekty północy rotora (rotor pokazuje inny azymut niż prawdziwy) nie używaj przesunięcia anteny: użyj Ustawienia › Rotor › «Korekta azymutu rotora» na górze strony.

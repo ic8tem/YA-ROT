@@ -900,3 +900,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	การแก้มุมแอซิมัทของโรเตเตอร์ (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	ชี้สายอากาศไปยังจุดอ้างอิงที่รู้ (ดวงอาทิตย์ ดวงจันทร์ โลเคเตอร์) แล้ว YA-ROT จะคำนวณค่าแก้ให้
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	แอซิมัทจริง = ค่าที่โรเตเตอร์อ่าน + ค่าแก้: สำหรับทิศเหนือของโรเตเตอร์ที่เลื่อนไปหรือสายอากาศที่ติดเอียง ตัวอย่าง: โรเตเตอร์อ่าน 138° แต่บีมหันไป 162° → ค่าแก้ +24 ค่าเบี่ยงใน «สายอากาศบนโรเตเตอร์» ใช้สำหรับสองสายอากาศที่หันต่างทิศบนเสาเดียวกัน
+Nord del rotore	ทิศเหนือของโรเตเตอร์
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	สายอากาศ «{0}» มีค่าเบี่ยง {1}°: ถ้าใช้แก้ทิศเหนือของโรเตเตอร์ ให้ย้ายมาที่นี่
+Sposta qui	ย้ายมาที่นี่
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	เสร็จ: ตั้งค่าแก้โรเตเตอร์แล้ว และค่าเบี่ยงสายอากาศเป็น 0 กดบันทึก
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	ใส่ค่านี้ในการแก้มุมแอซิมัทของโรเตเตอร์และตั้งค่าเบี่ยงสายอากาศเป็น 0
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	การแก้ทิศเหนือของโรเตเตอร์ (โรเตเตอร์อ่านมุมต่างจากจริง) อย่าใช้ค่าเบี่ยงของสายอากาศ: ใช้ การตั้งค่า › โรเตเตอร์ › «การแก้มุมแอซิมัทของโรเตเตอร์» ที่ด้านบนของหน้า

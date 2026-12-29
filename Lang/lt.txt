@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Rotoriaus azimuto pataisa (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Nukreipkite anteną į žinomą orientyrą (Saulę, Mėnulį, lokatorių), ir YA-ROT apskaičiuos pataisą
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Tikrasis azimutas = rotoriaus rodmuo + pataisa: kai rotoriaus šiaurė pasislinkusi ar antena sumontuota kreivai. Pavyzdys: rotorius rodo 138°, bet antena žiūri į 162° → pataisa +24. Poslinkis skiltyje «Antenos ant rotoriaus» skirtas dviem skirtingomis kryptimis nukreiptoms antenoms ant to paties stiebo
+Nord del rotore	Rotoriaus šiaurė
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antena «{0}» turi {1}° poslinkį: jei jis taiso rotoriaus šiaurę, perkelkite jį čia.
+Sposta qui	Perkelti čia
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Atlikta: rotoriaus pataisa nustatyta, antenos poslinkis 0. Spauskite Įrašyti.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Įrašo šią vertę į rotoriaus azimuto pataisą ir nunulina antenos poslinkį
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rotoriaus šiaurei taisyti (rotorius rodo kitokį azimutą nei tikrasis) nenaudokite antenos poslinkio: naudokite Nustatymai › Rotorius › «Rotoriaus azimuto pataisa» puslapio viršuje.

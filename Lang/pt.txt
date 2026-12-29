@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Correção de azimute do rotor (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Aponte a antena para uma referência conhecida (Sol, Lua, um locator) e o YA-ROT calcula a correção
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Azimute verdadeiro = leitura do rotor + correção: para um Norte do rotor deslocado ou uma antena montada torta. Exemplo: o rotor lê 138° mas a beam aponta a 162° → correção +24. O desvio em «Antenas no rotor» serve para duas antenas orientadas de forma diferente no mesmo mastro
+Nord del rotore	Norte do rotor
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	A antena «{0}» tem um desvio de {1}°: se serve para corrigir o Norte do rotor, mova-o para aqui.
+Sposta qui	Mover para aqui
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Feito: correção do rotor definida e desvio da antena a 0. Prima Guardar.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Coloca este valor na correção de azimute do rotor e põe a 0 o desvio da antena
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Para corrigir o Norte do rotor (o rotor lê um azimute diferente do verdadeiro) não use o desvio da antena: use Definições › Rotor › «Correção de azimute do rotor», no topo da página.

@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Azimutcorrectie van de rotor (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Richt de antenne op een bekende referentie (zon, maan, een locator) en YA-ROT berekent de correctie
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Ware azimut = rotoraflezing + correctie: voor een verschoven rotornoorden of een scheef gemonteerde antenne. Voorbeeld: de rotor leest 138° maar de beam kijkt naar 162° → correctie +24. De afwijking bij «Antennes op de rotor» is voor twee antennes in verschillende richtingen op dezelfde mast
+Nord del rotore	Rotornoorden
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antenne «{0}» heeft een afwijking van {1}°: als die het rotornoorden moet corrigeren, verplaats hem hierheen.
+Sposta qui	Hierheen verplaatsen
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Klaar: rotorcorrectie ingesteld en antenneafwijking op 0. Druk op Opslaan.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Zet deze waarde in de azimutcorrectie van de rotor en zet de antenneafwijking op 0
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Gebruik voor het corrigeren van het rotornoorden (de rotor leest een andere azimut dan de ware) niet de antenneafwijking: gebruik Instellingen › Rotor › «Azimutcorrectie van de rotor», bovenaan de pagina.

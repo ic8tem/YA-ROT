@@ -902,3 +902,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Azimutkorrektur des Rotors (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Richte die Antenne auf eine bekannte Referenz (Sonne, Mond, ein Locator) und YA-ROT berechnet die Korrektur
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Wahrer Azimut = Rotoranzeige + Korrektur: für einen verschobenen Rotor-Nord oder eine schief montierte Antenne. Beispiel: der Rotor zeigt 138°, der Beam schaut auf 162° → Korrektur +24. Der Versatz unter «Antennen am Rotor» ist für zwei Antennen in verschiedenen Richtungen am selben Mast
+Nord del rotore	Rotor-Nord
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Die Antenne «{0}» hat einen Versatz von {1}°: wenn er den Rotor-Nord korrigieren soll, verschiebe ihn hierher.
+Sposta qui	Hierher verschieben
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Erledigt: Rotorkorrektur gesetzt und Antennenversatz auf 0. Speichern drücken.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Übernimmt diesen Wert in die Azimutkorrektur des Rotors und setzt den Antennenversatz auf 0
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Um den Rotor-Nord zu korrigieren (der Rotor zeigt einen anderen Azimut als den wahren), nicht den Antennenversatz verwenden: Einstellungen › Rotor › «Azimutkorrektur des Rotors» oben auf der Seite.

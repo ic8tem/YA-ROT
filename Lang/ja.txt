@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	ローテーターの方位補正（°）
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	アンテナを既知の目標（太陽、月、ロケーター）に向けると、YA-ROT が補正値を計算します
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	真の方位 = ローテーターの読み + 補正：ローテーターの北がずれている、またはアンテナが斜めに付いている場合に。例：ローテーターは 138° だがビームは 162° を向いている → 補正 +24。«ローテーター上のアンテナ»のずれは、同じマストで別方向を向く2本のアンテナ用です
+Nord del rotore	ローテーターの北
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	アンテナ«{0}»に {1}° のずれがあります。ローテーターの北を補正するためのものなら、ここへ移してください。
+Sposta qui	ここへ移す
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	完了：ローテーター補正を設定し、アンテナのずれを 0 にしました。保存を押してください。
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	この値をローテーターの方位補正に入れ、アンテナのずれを 0 にします
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	ローテーターの北を補正する（ローテーターの読みが真の方位と違う）にはアンテナのずれを使わず、設定 › ローテーター › «ローテーターの方位補正»（ページ上部）を使ってください。

@@ -900,3 +900,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	转台方位修正（°）
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	把天线对准已知参照（太阳、月亮、某个网格），YA-ROT 会算出修正值
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	真实方位 = 转台读数 + 修正：用于转台北向偏移或天线装歪。例：转台读 138°，但天线朝向 162° → 修正 +24。«转台上的天线»中的偏移用于同一桅杆上朝不同方向的两副天线
+Nord del rotore	转台北向
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	天线«{0}»有 {1}° 的偏移：如果它是用来修正转台北向的，请移到这里。
+Sposta qui	移到这里
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	完成：已设置转台修正，天线偏移为 0。请按保存。
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	把这个值放进转台方位修正，并把天线偏移设为 0
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	要修正转台北向（转台读数与真实方位不同），不要用天线偏移：请用 设置 › 转台 › «转台方位修正»，在页面顶部。

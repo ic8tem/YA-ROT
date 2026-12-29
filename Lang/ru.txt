@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Поправка азимута ротора (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Наведите антенну на известный ориентир (Солнце, Луна, локатор), и YA-ROT вычислит поправку
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Истинный азимут = показание ротора + поправка: при сдвинутом севере ротора или криво установленной антенне. Пример: ротор показывает 138°, а антенна смотрит на 162° → поправка +24. Смещение в «Антенны на роторе» — для двух антенн, направленных по-разному на одной мачте
+Nord del rotore	Север ротора
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	У антенны «{0}» смещение {1}°: если оно нужно для поправки севера ротора, перенесите его сюда.
+Sposta qui	Перенести сюда
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Готово: поправка ротора задана, смещение антенны 0. Нажмите «Сохранить».
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Записывает это значение в поправку азимута ротора и обнуляет смещение антенны
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Для поправки севера ротора (ротор показывает не истинный азимут) не используйте смещение антенны: используйте Настройки › Ротор › «Поправка азимута ротора» вверху страницы.

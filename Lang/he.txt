@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	תיקון אזימוט של הרוטור (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	כוונו את האנטנה לנקודת ייחוס ידועה (שמש, ירח, לוקטור) ו-YA-ROT יחשב את התיקון
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	אזימוט אמיתי = קריאת הרוטור + תיקון: לצפון רוטור מוסט או לאנטנה שהותקנה עקום. דוגמה: הרוטור קורא 138° אבל הבים מכוון ל-162° → תיקון +24. הסטייה ב«אנטנות על הרוטור» מיועדת לשתי אנטנות בכיוונים שונים על אותו תורן
+Nord del rotore	צפון הרוטור
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	לאנטנה «{0}» יש סטייה של {1}°: אם היא נועדה לתקן את צפון הרוטור, העבירו אותה לכאן.
+Sposta qui	העבר לכאן
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	בוצע: תיקון הרוטור הוגדר וסטיית האנטנה 0. לחצו שמור.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	מכניס ערך זה לתיקון האזימוט של הרוטור ומאפס את סטיית האנטנה
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	כדי לתקן את צפון הרוטור (הרוטור קורא אזימוט שונה מהאמיתי) אל תשתמשו בסטיית האנטנה: השתמשו בהגדרות › רוטור › «תיקון אזימוט של הרוטור» בראש העמוד.

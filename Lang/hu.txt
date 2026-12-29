@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	A rotor azimutkorrekciója (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Irányítsd az antennát egy ismert pontra (Nap, Hold, lokátor), és a YA-ROT kiszámolja a korrekciót
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Valódi azimut = rotor kijelzése + korrekció: elcsúszott rotor-észak vagy ferdén szerelt antenna esetén. Példa: a rotor 138°-ot mutat, de a beam 162° felé néz → korrekció +24. Az «Antennák a rotoron» eltolása két, ugyanazon az árbocon eltérő irányba néző antennához való
+Nord del rotore	A rotor északa
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	A(z) «{0}» antennának {1}° eltolása van: ha a rotor északát javítja, helyezd át ide.
+Sposta qui	Áthelyezés ide
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Kész: rotorkorrekció beállítva, antennaeltolás 0. Nyomd meg a Mentést.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Ezt az értéket a rotor azimutkorrekciójába teszi, és nullázza az antenna eltolását
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	A rotor északának javításához (a rotor a valóditól eltérő azimutot mutat) ne az antenna eltolását használd: Beállítások › Rotor › «A rotor azimutkorrekciója», az oldal tetején.

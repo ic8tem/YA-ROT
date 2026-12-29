@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Áttarhornsleiðrétting snúningsmótors (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Beindu loftnetinu að þekktu viðmiði (sól, tungli, staðsetningarkóða) og YA-ROT reiknar leiðréttinguna
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Rétt áttarhorn = álestur mótors + leiðrétting: fyrir hliðrað norður mótorsins eða skakkt fest loftnet. Dæmi: mótorinn les 138° en geislaloftnetið horfir á 162° → leiðrétting +24. Frávikið í «Loftnet á mótornum» er fyrir tvö loftnet í ólíkar áttir á sama mastri
+Nord del rotore	Norður snúningsmótors
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Loftnetið «{0}» hefur {1}° frávik: ef það á að leiðrétta norður mótorsins, færðu það hingað.
+Sposta qui	Færa hingað
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Búið: leiðrétting mótors stillt og frávik loftnets 0. Ýttu á Vista.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Setur þetta gildi í áttarhornsleiðréttingu mótorsins og núllstillir frávik loftnetsins
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Til að leiðrétta norður mótorsins (mótorinn les annað áttarhorn en hið rétta) skaltu ekki nota frávik loftnetsins: notaðu Stillingar › Snúningsmótor › «Áttarhornsleiðrétting snúningsmótors» efst á síðunni.

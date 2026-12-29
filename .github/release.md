@@ -1,11 +1,11 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
-**Novità della 1.2.3**:
+**Novità della 1.3**:
 - **rotore fermo riconosciuto**: un Prosistel fermo legge 138, 140, 139… (±1° di rumore dell'encoder) e YA-ROT lo credeva sempre in movimento, così il blocco TX accendeva e spegneva i relè ogni pochi secondi. Ora conta lo stato del controllore (gira / fermo) e, per gli altri rotori, uno spostamento di almeno 1,5°. *Fix: a stationary rotator with encoder jitter is no longer seen as moving.*
 - **rotore fermo poco prima del bersaglio**: il Prosistel si ferma a 2–3° dalla direzione comandata (138° invece di 141°) e YA-ROT lo credeva ancora in viaggio; ora vale lo stato «fermo» del controllore.
 - **avviso di overlap**: con l'overlap simmetrico la zona è attorno al polo del passaggio (per esempio 110…250° con un sud-stop da 140°); l'avviso non dice più «oltre il giro di 360°».
 - **un relè alla volta anche per le regole**: le regole di antenna, bande e settori accendono un solo relè; il relè di blocco TX resta a parte. In Impostazioni › Relè la colonna «TX» si chiama ora «Blocco TX» (va spuntata solo sul relè collegato al PTT-inhibit dell'amplificatore).
-- **correzione azimut del rotore più facile da trovare**: in Impostazioni › Rotore è subito dopo il collegamento, con il pulsante «Taratura guidata…» e un esempio (il rotore legge 138° ma il beam guarda a 162° → +24). Lo scostamento in «Antenne sul rotore» resta per due antenne puntate in direzioni diverse sullo stesso palo.
+- **Nord del rotore ben in vista**: la correzione azimut del rotore è in un riquadro evidenziato in cima a Impostazioni › Rotore, con il pulsante «Taratura guidata…» e un esempio (il rotore legge 138° ma il beam guarda a 162° → +24). Chi aveva corretto il Nord con l'offset dell'unica antenna trova il pulsante «Sposta qui», che porta il valore nella correzione del rotore e azzera l'offset dell'antenna. *New: rotator North correction at the top of the Rotator settings.* Lo scostamento in «Antenne sul rotore» resta per due antenne puntate in direzioni diverse sullo stesso palo.
 - **grazie** a Fabio IZ7NLJ per le prove con la scheda relè KMTronic e con il Prosistel, e per i registri che hanno permesso queste correzioni. *Thanks to Fabio IZ7NLJ for testing with the KMTronic relay board and the Prosistel rotator.*
 
 **Novità della 1.2.2**:

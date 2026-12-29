@@ -900,3 +900,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	روٹر ازیمتھ کی درستی (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	اینٹینا کو کسی معلوم حوالے (سورج، چاند، لوکیٹر) کی طرف کریں، YA-ROT درستی نکال لے گا
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	اصل ازیمتھ = روٹر کی ریڈنگ + درستی: روٹر کا شمال سرکا ہو یا اینٹینا ٹیڑھا لگا ہو۔ مثال: روٹر 138° پڑھتا ہے مگر بیم 162° کی طرف ہے ← درستی +24۔ «روٹر پر اینٹینا» کا فرق ایک ہی مستول پر مختلف سمتوں والے دو اینٹینا کے لیے ہے
+Nord del rotore	روٹر کا شمال
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	اینٹینا «{0}» کا فرق {1}° ہے: اگر یہ روٹر کا شمال درست کرنے کے لیے ہے تو اسے یہاں منتقل کریں۔
+Sposta qui	یہاں منتقل کریں
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	ہو گیا: روٹر کی درستی مقرر اور اینٹینا کا فرق 0۔ محفوظ کریں دبائیں۔
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	یہ قدر روٹر ازیمتھ کی درستی میں ڈالتا اور اینٹینا کا فرق صفر کرتا ہے
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	روٹر کا شمال درست کرنے کے لیے (روٹر اصل سے مختلف ازیمتھ پڑھتا ہے) اینٹینا کا فرق استعمال نہ کریں: ترتیبات › روٹر › «روٹر ازیمتھ کی درستی» استعمال کریں، صفحے کے اوپر۔

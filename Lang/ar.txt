@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	تصحيح سمت الدوّار (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	وجّه الهوائي نحو مرجع معروف (الشمس، القمر، محدد) وسيحسب YA-ROT التصحيح
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	السمت الحقيقي = قراءة الدوّار + التصحيح: لشمال دوّار مُزاح أو هوائي مركّب بميل. مثال: الدوّار يقرأ 138° لكن الهوائي يتجه إلى 162° → التصحيح +24. الإزاحة في «الهوائيات على الدوّار» مخصصة لهوائيين باتجاهين مختلفين على الصاري نفسه
+Nord del rotore	شمال الدوّار
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	للهوائي «{0}» إزاحة {1}°: إن كانت لتصحيح شمال الدوّار فانقلها إلى هنا.
+Sposta qui	انقل إلى هنا
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	تم: ضُبط تصحيح الدوّار وصارت إزاحة الهوائي 0. اضغط حفظ.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	يضع هذه القيمة في تصحيح سمت الدوّار ويجعل إزاحة الهوائي 0
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	لتصحيح شمال الدوّار (الدوّار يقرأ سمتاً غير الحقيقي) لا تستخدم إزاحة الهوائي: استخدم الإعدادات › الدوّار › «تصحيح سمت الدوّار» أعلى الصفحة.

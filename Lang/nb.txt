@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Rotorens asimutkorreksjon (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Pek antennen mot en kjent referanse (sol, måne, en lokator), så regner YA-ROT ut korreksjonen
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Sann asimut = rotorens avlesning + korreksjon: for en forskjøvet rotornord eller en skjevt montert antenne. Eksempel: rotoren leser 138°, men beamen peker mot 162° → korreksjon +24. Forskyvningen under «Antenner på rotoren» gjelder to antenner i ulike retninger på samme mast
+Nord del rotore	Rotorens nord
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antennen «{0}» har en forskyvning på {1}°: hvis den skal korrigere rotorens nord, flytt den hit.
+Sposta qui	Flytt hit
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Ferdig: rotorkorreksjon satt og antennens forskyvning til 0. Trykk Lagre.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Legger verdien i rotorens asimutkorreksjon og nullstiller antennens forskyvning
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	For å korrigere rotorens nord (rotoren leser en annen asimut enn den sanne) skal du ikke bruke antennens forskyvning: bruk Innstillinger › Rotor › «Rotorens asimutkorreksjon» øverst på siden.

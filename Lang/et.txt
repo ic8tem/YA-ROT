@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Rootori asimuudi parandus (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Suuna antenn tuntud võrdluspunktile (Päike, Kuu, lokaator) ja YA-ROT arvutab paranduse
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Tõeline asimuut = rootori näit + parandus: nihkunud rootori põhjasuuna või viltu paigaldatud antenni korral. Näide: rootor näitab 138°, kuid antenn vaatab 162° poole → parandus +24. Nihe jaotises «Antennid rootoril» on kahe eri suunda vaatava antenni jaoks samal mastil
+Nord del rotore	Rootori põhi
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antennil «{0}» on nihe {1}°: kui see parandab rootori põhjasuunda, tõsta see siia.
+Sposta qui	Tõsta siia
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Valmis: rootori parandus seatud ja antenni nihe 0. Vajuta Salvesta.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Paneb selle väärtuse rootori asimuudi parandusse ja nullib antenni nihke
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rootori põhjasuuna parandamiseks (rootor näitab tõelisest erinevat asimuuti) ära kasuta antenni nihet: kasuta Seaded › Rootor › «Rootori asimuudi parandus» lehe ülaosas.

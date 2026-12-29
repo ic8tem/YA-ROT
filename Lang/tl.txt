@@ -900,3 +900,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Pagwawasto ng azimuth ng rotor (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Itutok ang antena sa kilalang sanggunian (Araw, Buwan, locator) at kukuwentahin ng YA-ROT ang pagwawasto
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Tunay na azimuth = basa ng rotor + pagwawasto: para sa nalipat na hilaga ng rotor o antenang nakakabit nang pahilis. Halimbawa: 138° ang basa ng rotor pero sa 162° nakaharap ang beam → pagwawasto +24. Ang offset sa «Mga antena sa rotor» ay para sa dalawang antenang magkaiba ang direksyon sa iisang palo
+Nord del rotore	Hilaga ng rotor
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	May offset na {1}° ang antenang «{0}»: kung para itama ang hilaga ng rotor, ilipat ito rito.
+Sposta qui	Ilipat dito
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Tapos: naitakda ang pagwawasto ng rotor at 0 ang offset ng antena. Pindutin ang I-save.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Inilalagay ang halagang ito sa pagwawasto ng azimuth ng rotor at ginagawang 0 ang offset ng antena
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Para itama ang hilaga ng rotor (iba ang azimuth na binabasa ng rotor kaysa sa totoo) huwag gamitin ang offset ng antena: gamitin ang Settings › Rotor › «Pagwawasto ng azimuth ng rotor», sa itaas ng pahina.

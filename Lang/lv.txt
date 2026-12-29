@@ -901,3 +901,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Rotora azimuta labojums (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Pavērs antenu uz zināmu atskaites punktu (Saule, Mēness, lokators), un YA-ROT aprēķina labojumu
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Patiesais azimuts = rotora rādījums + labojums: nobīdītiem rotora ziemeļiem vai šķībi uzstādītai antenai. Piemērs: rotors rāda 138°, bet antena skatās uz 162° → labojums +24. Nobīde sadaļā «Antenas uz rotora» ir divām dažādos virzienos vērstām antenām uz viena masta
+Nord del rotore	Rotora ziemeļi
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	Antenai «{0}» ir {1}° nobīde: ja tā labo rotora ziemeļus, pārnes to šeit.
+Sposta qui	Pārnest šeit
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Gatavs: rotora labojums iestatīts un antenas nobīde 0. Nospied Saglabāt.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Ieliek šo vērtību rotora azimuta labojumā un antenas nobīdi nonullē
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rotora ziemeļu labošanai (rotors rāda citu azimutu nekā patiesais) neizmanto antenas nobīdi: izmanto Iestatījumi › Rotors › «Rotora azimuta labojums» lapas augšā.

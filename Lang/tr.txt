@@ -900,3 +900,9 @@ Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e du
 Correzione azimut del rotore (°)	Rotor azimut düzeltmesi (°)
 Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	Anteni bilinen bir referansa (Güneş, Ay, bir lokatör) yöneltin, YA-ROT düzeltmeyi hesaplar
 Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	Gerçek azimut = rotor okuması + düzeltme: kaymış bir rotor kuzeyi ya da eğri takılmış anten için. Örnek: rotor 138° okuyor ama beam 162°'ye bakıyor → düzeltme +24. «Rotordaki antenler» içindeki sapma, aynı direkte farklı yönlere bakan iki anten içindir
+Nord del rotore	Rotor kuzeyi
+L'antenna «{0}» ha un offset di {1}°: se serve a correggere il Nord del rotore, spostalo qui.	«{0}» anteninin {1}° sapması var: rotor kuzeyini düzeltmek içinse buraya taşıyın.
+Sposta qui	Buraya taşı
+Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Tamam: rotor düzeltmesi ayarlandı, anten sapması 0. Kaydet'e basın.
+Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Bu değeri rotor azimut düzeltmesine koyar ve anten sapmasını sıfırlar
+Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rotor kuzeyini düzeltmek için (rotor gerçekten farklı bir azimut okuyor) anten sapmasını kullanmayın: Ayarlar › Rotor › «Rotor azimut düzeltmesi»ni kullanın, sayfanın en üstünde.

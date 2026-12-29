@@ -34,7 +34,7 @@ Il programma ti dice il motivo:
 
 ## Lettura e correzione
 - **Lettura posizione**: ogni quanti millisecondi si interroga il controllore (predefinito 1000).
-- **Correzione azimut**: si somma all'azimut letto. Serve se il nord del rotore non coincide con il nord vero.
+- **Nord del rotore › Correzione azimut del rotore** (riquadro in cima a Impostazioni › Rotore): si somma all'azimut letto. Serve se il nord del rotore non coincide con il nord vero. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Il pulsante **Taratura guidata…** la calcola puntando un riferimento noto (Sole, Luna, un locatore). Non usare per questo l'offset dell'antenna in «Antenne»: quello serve per due antenne puntate in direzioni diverse sullo stesso palo. Se hai una sola antenna con un offset e la correzione del rotore a 0, il riquadro propone **Sposta qui**, che porta il valore nella correzione e azzera l'offset dell'antenna.
 - **Scarto per inseguire**: in inseguimento il rotore si muove solo quando lo scarto supera questo valore. Così non si consuma il motore.
 
 ## Overlap: dove sta e quanto vale
