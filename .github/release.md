@@ -2,6 +2,8 @@
 
 **Novità della 1.2.3**:
 - **rotore fermo riconosciuto**: un Prosistel fermo legge 138, 140, 139… (±1° di rumore dell'encoder) e YA-ROT lo credeva sempre in movimento, così il blocco TX accendeva e spegneva i relè ogni pochi secondi. Ora conta lo stato del controllore (gira / fermo) e, per gli altri rotori, uno spostamento di almeno 1,5°. *Fix: a stationary rotator with encoder jitter is no longer seen as moving.*
+- **rotore fermo poco prima del bersaglio**: il Prosistel si ferma a 2–3° dalla direzione comandata (138° invece di 141°) e YA-ROT lo credeva ancora in viaggio; ora vale lo stato «fermo» del controllore.
+- **avviso di overlap**: con l'overlap simmetrico la zona è attorno al polo del passaggio (per esempio 110…250° con un sud-stop da 140°); l'avviso non dice più «oltre il giro di 360°».
 - **un relè alla volta anche per le regole**: le regole di antenna, bande e settori accendono un solo relè; il relè di blocco TX resta a parte. In Impostazioni › Relè la colonna «TX» si chiama ora «Blocco TX» (va spuntata solo sul relè collegato al PTT-inhibit dell'amplificatore). Segnalazioni di Fabio IZ7NLJ.
 
 **Novità della 1.2.2**:

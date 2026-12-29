@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	relee {0} 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Üks relee korraga: klõps lülitab uue sisse ja eelmise välja; käivitamisel jääb sisse see, mis juba sees oli
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Lülitub ise sisse, kui sihid selle antenniga; «—» = reeglit pole
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Lülitub ise sisse, kui raadio on neil sagedusaladel; tühi = reeglit pole
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Kattumistsoon: rootor on {0}° juures, suund on saavutatav mõlemast pöördest. Pikkadel pööretel valib pöörde kontroller

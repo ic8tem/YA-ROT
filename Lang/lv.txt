@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	relejs {0}
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Viens relejs vienlaikus: klikšķis ieslēdz jauno un izslēdz iepriekšējo; startējot paliek ieslēgts tas, kas jau bija ieslēgts
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Ieslēdzas pats, kad tēmē ar šo antenu; «—» = nav noteikuma
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Ieslēdzas pats, kad radio ir šajos diapazonos; tukšs = nav noteikuma
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Pārklāšanās zona: rotors ir {0}°, virziens sasniedzams no abiem apgriezieniem. Garos pagriezienos apgriezienu izvēlas kontrolieris

@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	το ρε�
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Ένα ρελέ τη φορά: ένα κλικ ανάβει το νέο και σβήνει το προηγούμενο· στην εκκίνηση μένει αναμμένο όποιο ήταν ήδη αναμμένο
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Ανάβει μόνο του όταν σκοπεύετε με αυτή την κεραία· «—» = κανένας κανόνας
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Ανάβει μόνο του όταν ο πομποδέκτης είναι σε αυτές τις μπάντες· κενό = κανένας κανόνας
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Ζώνη επικάλυψης: ο ρότορας είναι στις {0}°, κατεύθυνση προσβάσιμη και από τις δύο στροφές. Στις μεγάλες περιστροφές ο ελεγκτής επιλέγει τη στροφή

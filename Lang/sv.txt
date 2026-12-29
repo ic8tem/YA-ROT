@@ -896,3 +896,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	relä {0} 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Ett relä i taget: ett klick slår på det nya och av det förra; vid start förblir det som redan är på påslaget
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Slås på av sig själv när du riktar med denna antenn; «—» = ingen regel
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Slås på av sig själv när radion är på dessa band; tomt = ingen regel
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Överlappszon: rotorn står på {0}°, en riktning som nås från båda varven. Vid långa vridningar väljer styrenheten varv

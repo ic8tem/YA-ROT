@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	relé {0} 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Um relé de cada vez: um clique liga o novo e desliga o anterior; no arranque fica ligado o que já estava ligado
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Liga-se sozinho quando aponta com esta antena; «—» = sem regra
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Liga-se sozinho quando o rádio está nestas bandas; vazio = sem regra
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Zona de sobreposição: o rotor está em {0}°, uma direção alcançável pelas duas voltas. Nas rotações longas o controlador escolhe a volta

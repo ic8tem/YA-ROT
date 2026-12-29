@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	릴레이 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	한 번에 릴레이 하나: 클릭하면 새 릴레이를 켜고 이전 것을 끕니다. 시작할 때 이미 켜진 릴레이는 그대로 켜져 있습니다
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	이 안테나로 겨누면 저절로 켜짐; «—» = 규칙 없음
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	무전기가 이 밴드에 있으면 저절로 켜짐; 비움 = 규칙 없음
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	오버랩 구역: 로테이터가 {0}°에 있으며 두 바퀴 모두에서 닿는 방향입니다. 긴 회전에서는 컨트롤러가 바퀴를 고릅니다

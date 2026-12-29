@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	relé {0} 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Jedno relé naráz: kliknutí zapne nové a vypne předchozí; při startu zůstane zapnuté to, které už zapnuté bylo
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Zapne se samo, když míříte touto anténou; «—» = žádné pravidlo
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Zapne se samo, když je rádio na těchto pásmech; prázdné = žádné pravidlo
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Zóna přesahu: rotátor je na {0}°, směr dosažitelný z obou otáček. U dlouhých otáček volí otáčku řadič

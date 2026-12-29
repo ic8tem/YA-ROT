@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	リレー 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	リレーは一度に1つ：クリックで新しいリレーをオンにし前のリレーをオフ。起動時はすでにオンのリレーがそのまま
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	このアンテナで向けると自動でオン。«—» = ルールなし
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	無線機がこれらのバンドのとき自動でオン。空欄 = ルールなし
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	オーバーラップ域：ローテーターは {0}°、どちらの回転からも届く方向です。長い回転では回り方をコントローラーが選びます

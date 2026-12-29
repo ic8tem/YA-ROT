@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	relai {0} 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Satu relai sekali waktu: klik menyalakan yang baru dan mematikan yang sebelumnya; saat mulai, relai yang sudah menyala tetap menyala
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Menyala sendiri saat Anda mengarahkan dengan antena ini; «—» = tanpa aturan
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Menyala sendiri saat radio di band ini; kosong = tanpa aturan
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Zona overlap: rotor di {0}°, arah yang bisa dicapai dari kedua putaran. Pada putaran panjang pengontrol memilih putarannya

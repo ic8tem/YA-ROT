@@ -896,3 +896,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	bukas na a
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Isang relay lang bawat oras: binubuksan ng click ang bago at pinapatay ang nauna; sa pagsisimula, nananatiling bukas ang nakabukas na
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Kusang bumubukas kapag itinutok mo gamit ang antenang ito; «—» = walang patakaran
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Kusang bumubukas kapag nasa mga band na ito ang radyo; walang laman = walang patakaran
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Overlap zone: nasa {0}° ang rotor, direksyong maaabot mula sa dalawang ikot. Sa mahahabang ikot, ang controller ang pumipili

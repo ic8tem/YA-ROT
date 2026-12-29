@@ -896,3 +896,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	röle {0} 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Aynı anda tek röle: tıklama yenisini açar ve öncekini kapatır; başlangıçta zaten açık olan açık kalır
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Bu antenle yöneltince kendiliğinden açılır; «—» = kural yok
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Telsiz bu bantlardayken kendiliğinden açılır; boş = kural yok
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Örtüşme bölgesi: rotor {0}° konumunda, bu yöne iki turdan da ulaşılabilir. Uzun dönüşlerde turu kontrol ünitesi seçer

@@ -896,3 +896,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	реле {
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Одне реле за раз: клік вмикає нове й вимикає попереднє; під час запуску лишається ввімкненим те, що вже було ввімкнене
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Вмикається само, коли ви наводите цією антеною; «—» = без правила
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Вмикається само, коли радіо на цих діапазонах; порожньо = без правила
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Зона перекриття: ротор на {0}°, цей напрямок досяжний з обох обертів. Під час довгих поворотів оберт вибирає контролер

@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	a(z) {0}. 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Egyszerre egy relé: a kattintás bekapcsolja az újat és kikapcsolja az előzőt; induláskor a már bekapcsolt relé bekapcsolva marad
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Magától bekapcsol, ha ezzel az antennával célzol; «—» = nincs szabály
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Magától bekapcsol, ha a rádió ezeken a sávokon van; üres = nincs szabály
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	Átfedési zóna: a rotor {0}°-on áll, ez az irány mindkét körből elérhető. Hosszú forgatásnál a vezérlő választja a kört

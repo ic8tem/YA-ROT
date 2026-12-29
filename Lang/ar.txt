@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	المرح
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	مرحل واحد في كل مرة: النقرة تشغّل الجديد وتطفئ السابق؛ عند البدء يبقى المرحل الذي كان يعمل قيد التشغيل
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	يعمل تلقائياً عند التوجيه بهذا الهوائي؛ «—» = بلا قاعدة
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	يعمل تلقائياً عندما يكون الجهاز على هذه النطاقات؛ فارغ = بلا قاعدة
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	منطقة التداخل: الدوّار عند {0}°، وهو اتجاه يمكن بلوغه من الدورتين. في الدورانات الطويلة تختار وحدة التحكم الدورة

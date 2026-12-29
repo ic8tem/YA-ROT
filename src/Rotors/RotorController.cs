@@ -160,6 +160,12 @@ namespace YaRot
                 var (min, max, _, _) = Range;
                 if (max - min <= 360.5) return false;                  // un giro solo: niente overlap
                 double start = RS.NorthPassing ? 180 : 0;             // 1.0.1: «nord passante» = giro da Sud a Sud, overlap a Sud
+                // 1.2.3: Prosistel (overlap simmetrico rispetto al polo del passaggio, 1.1.4): la zona doppia è pole ± ov/2
+                if (RS.Type.StartsWith("Prosistel") && RS.ProsistelOverlap > 0)
+                {
+                    double h = RS.ProsistelOverlap / 2.0, d = r.Value - start;
+                    return d < h - 0.5 || d > 360 - h + 0.5;
+                }
                 return r.Value > start + 360.5 || r.Value < start - 0.5;
             }
         }

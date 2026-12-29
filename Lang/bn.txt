@@ -897,3 +897,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	রিল�
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	একবারে একটি রিলে: ক্লিকে নতুনটি চালু ও আগেরটি বন্ধ হয়; শুরুতে যেটি আগে থেকে চালু সেটি চালু থাকে
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	এই অ্যান্টেনা দিয়ে তাক করলে নিজে চালু হয়; «—» = কোনো নিয়ম নেই
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	রেডিও এই ব্যান্ডে থাকলে নিজে চালু হয়; খালি = কোনো নিয়ম নেই
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	ওভারল্যাপ অঞ্চল: রোটর {0}°-এ, এই দিক দুই পাক থেকেই পৌঁছানো যায়। লম্বা ঘোরানোয় কন্ট্রোলার পাক বেছে নেয়

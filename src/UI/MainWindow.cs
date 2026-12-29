@@ -1539,7 +1539,8 @@ namespace YaRot
             if (OverlapShown)
             {
                 double r = Rot.RotorAz ?? Rot.CommandedRotorAz ?? 0;
-                a = $"In overlap: il rotore è a {r:0}° (oltre il giro di 360°). Al prossimo spostamento lungo scegli la direzione giusta.";
+                // 1.2.3: con l'overlap simmetrico del Prosistel la zona è attorno al polo del passaggio, non «oltre i 360°»
+                a = L.F("Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro", U.F(Geo.Norm360(r), "0"));
             }
             // 1.0.2 (IC8TEM 15/12/2026): avviso evidente finché il rotore non risponde (spento, cavo staccato)
             bool off = RotorOffWarning;

@@ -896,3 +896,4 @@ relè {0} già acceso: resta acceso finché non scegli un altro relè	继电器 
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	一次只开一个继电器：单击开启新的并关闭之前的；启动时已开启的继电器保持开启
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	用此天线指向时自动开启；«—» = 无规则
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	电台在这些波段时自动开启；空 = 无规则
+Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	重叠区：转台在 {0}°，这个方向两圈都能到达。长距离转动时由控制器选择走哪一圈
