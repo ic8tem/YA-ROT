@@ -897,3 +897,6 @@ Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio 
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	用此天線指向時自動開啟；«—» = 無規則
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	電台在這些波段時自動開啟；空 = 無規則
 Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	重疊區：轉台在 {0}°，這個方向兩圈都能到達。長距離轉動時由控制器選擇走哪一圈
+Correzione azimut del rotore (°)	轉台方位修正（°）
+Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	把天線對準已知參考（太陽、月亮、某個網格），YA-ROT 會算出修正值
+Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	真實方位 = 轉台讀數 + 修正：用於轉台北向偏移或天線裝歪。例：轉台讀 138°，但天線朝向 162° → 修正 +24。«轉台上的天線»中的偏移用於同一桅杆上朝不同方向的兩副天線

@@ -898,3 +898,6 @@ Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio 
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	이 안테나로 겨누면 저절로 켜짐; «—» = 규칙 없음
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	무전기가 이 밴드에 있으면 저절로 켜짐; 비움 = 규칙 없음
 Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	오버랩 구역: 로테이터가 {0}°에 있으며 두 바퀴 모두에서 닿는 방향입니다. 긴 회전에서는 컨트롤러가 바퀴를 고릅니다
+Correzione azimut del rotore (°)	로테이터 방위 보정(°)
+Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	안테나를 알려진 기준(태양, 달, 로케이터)에 맞추면 YA-ROT가 보정값을 계산합니다
+Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	실제 방위 = 로테이터 읽음 + 보정: 로테이터 북쪽이 어긋났거나 안테나가 비뚤게 달린 경우. 예: 로테이터는 138°를 읽지만 빔은 162°를 향함 → 보정 +24. «로테이터의 안테나»의 오프셋은 같은 마스트에서 다른 방향을 보는 두 안테나용입니다

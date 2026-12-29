@@ -498,6 +498,15 @@ namespace YaRot
             sp.Children.Add(U.Field("Fine corsa", stopSide, "Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore"));
             sp.Children.Add(ham); sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros); sp.Children.Add(yae);
             sp.Children.Add(el); sp.Children.Add(autoSp);
+            // 1.2.3 (IC8TEM per IZ7NLJ 29/12/2026): la correzione del Nord del rotore stava in fondo alla pagina e non si trovava;
+            // ora è subito dopo il collegamento, con il pulsante della taratura guidata che la calcola
+            var offBox = new Border { Background = Pal.B(Pal.Panel2), CornerRadius = new CornerRadius(8), Padding = new Thickness(8, 6), Margin = new Thickness(0, 4),
+                Child = new StackPanel { Spacing = 4, Children =
+                {
+                    U.Field("Correzione azimut del rotore (°)", U.Row(off, U.Pill("Taratura guidata…", () => { var m = MainWindow.Current; if (m != null) CalibrationWindow.Open(m); }, false, null, "Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione")),
+                        "Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo"),
+                } } };
+            sp.Children.Add(offBox);
             // 1.1 (IC8TEM 24/12/2026): rampa a tratti, partenza e arrivo dolci
             string Iv(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
             var rampOn = U.Check("Rampa: partenza e arrivo dolci (al posto della velocità automatica)", r.RampOn);
@@ -522,7 +531,6 @@ namespace YaRot
             sp.Children.Add(U.Field("Bande dei rotori", U.Pill("In quali bande girano…", () => { if (MainWindow.Current != null) new BandsWindow(MainWindow.Current).ShowDialog(this); }), "Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì"));
             sp.Children.Add(bandsLbl);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
-            sp.Children.Add(U.Field("Correzione azimut (°)", off, "Azimut vero = letto + correzione (antenna montata storta, nord del rotore spostato)"));
             sp.Children.Add(U.Field("Posizione di parcheggio (°)", park));
             sp.Children.Add(U.Field("Scarto per inseguire az / el (°)", U.Row(stAz, stEl), "In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori"));
             _save.Add(() =>

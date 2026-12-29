@@ -898,3 +898,6 @@ Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio 
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	يعمل تلقائياً عند التوجيه بهذا الهوائي؛ «—» = بلا قاعدة
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	يعمل تلقائياً عندما يكون الجهاز على هذه النطاقات؛ فارغ = بلا قاعدة
 Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	منطقة التداخل: الدوّار عند {0}°، وهو اتجاه يمكن بلوغه من الدورتين. في الدورانات الطويلة تختار وحدة التحكم الدورة
+Correzione azimut del rotore (°)	تصحيح سمت الدوّار (°)
+Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	وجّه الهوائي نحو مرجع معروف (الشمس، القمر، محدد) وسيحسب YA-ROT التصحيح
+Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	السمت الحقيقي = قراءة الدوّار + التصحيح: لشمال دوّار مُزاح أو هوائي مركّب بميل. مثال: الدوّار يقرأ 138° لكن الهوائي يتجه إلى 162° → التصحيح +24. الإزاحة في «الهوائيات على الدوّار» مخصصة لهوائيين باتجاهين مختلفين على الصاري نفسه

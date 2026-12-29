@@ -898,3 +898,6 @@ Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio 
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	このアンテナで向けると自動でオン。«—» = ルールなし
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	無線機がこれらのバンドのとき自動でオン。空欄 = ルールなし
 Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	オーバーラップ域：ローテーターは {0}°、どちらの回転からも届く方向です。長い回転では回り方をコントローラーが選びます
+Correzione azimut del rotore (°)	ローテーターの方位補正（°）
+Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	アンテナを既知の目標（太陽、月、ロケーター）に向けると、YA-ROT が補正値を計算します
+Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	真の方位 = ローテーターの読み + 補正：ローテーターの北がずれている、またはアンテナが斜めに付いている場合に。例：ローテーターは 138° だがビームは 162° を向いている → 補正 +24。«ローテーター上のアンテナ»のずれは、同じマストで別方向を向く2本のアンテナ用です

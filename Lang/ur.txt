@@ -897,3 +897,6 @@ Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio 
 Si accende da solo quando punti con questa antenna; «—» = nessuna regola	اس اینٹینا سے رخ کرنے پر خود آن ہوتا ہے؛ «—» = کوئی اصول نہیں
 Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	ریڈیو ان بینڈز پر ہو تو خود آن ہوتا ہے؛ خالی = کوئی اصول نہیں
 Zona di overlap: il rotore è a {0}°, una direzione raggiungibile da tutti e due i giri. Nei comandi lunghi il controllore sceglie il giro	اوورلیپ زون: روٹر {0}° پر ہے، یہ سمت دونوں چکروں سے حاصل ہو سکتی ہے۔ لمبی گردش میں کنٹرولر چکر چنتا ہے
+Correzione azimut del rotore (°)	روٹر ازیمتھ کی درستی (°)
+Punti l'antenna su un riferimento noto (Sole, Luna, un locatore) e YA-ROT calcola la correzione	اینٹینا کو کسی معلوم حوالے (سورج، چاند، لوکیٹر) کی طرف کریں، YA-ROT درستی نکال لے گا
+Azimut vero = letto dal rotore + correzione: per un Nord del rotore spostato o un'antenna montata storta su tutto il rotore. Esempio: il rotore legge 138° ma il beam guarda a 162° → correzione +24. Lo scostamento in «Antenne sul rotore» serve invece per due antenne puntate in direzioni diverse sullo stesso palo	اصل ازیمتھ = روٹر کی ریڈنگ + درستی: روٹر کا شمال سرکا ہو یا اینٹینا ٹیڑھا لگا ہو۔ مثال: روٹر 138° پڑھتا ہے مگر بیم 162° کی طرف ہے ← درستی +24۔ «روٹر پر اینٹینا» کا فرق ایک ہی مستول پر مختلف سمتوں والے دو اینٹینا کے لیے ہے
