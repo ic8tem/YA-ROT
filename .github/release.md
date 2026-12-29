@@ -1,5 +1,9 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.2.3**:
+- **rotore fermo riconosciuto**: un Prosistel fermo legge 138, 140, 139… (±1° di rumore dell'encoder) e YA-ROT lo credeva sempre in movimento, così il blocco TX accendeva e spegneva i relè ogni pochi secondi. Ora conta lo stato del controllore (gira / fermo) e, per gli altri rotori, uno spostamento di almeno 1,5°. *Fix: a stationary rotator with encoder jitter is no longer seen as moving.*
+- **un relè alla volta anche per le regole**: le regole di antenna, bande e settori accendono un solo relè; il relè di blocco TX resta a parte. In Impostazioni › Relè la colonna «TX» si chiama ora «Blocco TX» (va spuntata solo sul relè collegato al PTT-inhibit dell'amplificatore). Segnalazioni di Fabio IZ7NLJ.
+
 **Novità della 1.2.2**:
 - **un relè alla volta** (Impostazioni › Relè, attivo di serie): come un commutatore d'antenna, il clic accende il nuovo relè e spegne il precedente; un clic sul relè già acceso lo lascia acceso. All'avvio YA-ROT legge la scheda e lascia acceso il relè che è già acceso. Il relè di blocco TX resta a parte. *New: one relay at a time (antenna switch), the relay already on is kept at start-up.*
 - **Copia da PstRotator** attiva anche il modulo relè, così la scheda copiata si usa subito.

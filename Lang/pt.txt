@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	Nenhum relé: configure-os e
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	O que os botões mostram: zonas, cidades, balizas ou relés
 relè {0} già acceso: resta acceso finché non scegli un altro relè	relé {0} já ligado: fica ligado até escolher outro
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Um relé de cada vez: um clique liga o novo e desliga o anterior; no arranque fica ligado o que já estava ligado
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Liga-se sozinho quando aponta com esta antena; «—» = sem regra
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Liga-se sozinho quando o rádio está nestas bandas; vazio = sem regra

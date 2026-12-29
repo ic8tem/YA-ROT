@@ -896,3 +896,5 @@ Nessun relè: configurali in Impostazioni › Relè	No relays: set them up in Se
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	What the buttons show: zones, cities, beacons or relays
 relè {0} già acceso: resta acceso finché non scegli un altro relè	relay {0} already on: it stays on until you choose another relay
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	One relay at a time: a click switches on the new one and off the previous one; at start-up the relay already on stays on
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Switches on by itself when you point with this antenna; «—» = no rule
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Switches on by itself when the radio is on these bands; empty = no rule

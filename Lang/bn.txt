@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	কোনো রিলে �
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	বোতামে কী দেখাবে: জোন, শহর, বীকন বা রিলে
 relè {0} già acceso: resta acceso finché non scegli un altro relè	রিলে {0} আগে থেকেই চালু: অন্য রিলে না বাছা পর্যন্ত চালু থাকবে
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	একবারে একটি রিলে: ক্লিকে নতুনটি চালু ও আগেরটি বন্ধ হয়; শুরুতে যেটি আগে থেকে চালু সেটি চালু থাকে
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	এই অ্যান্টেনা দিয়ে তাক করলে নিজে চালু হয়; «—» = কোনো নিয়ম নেই
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	রেডিও এই ব্যান্ডে থাকলে নিজে চালু হয়; খালি = কোনো নিয়ম নেই

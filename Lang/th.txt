@@ -894,3 +894,5 @@ Nessun relè: configurali in Impostazioni › Relè	ไม่มีรีเล�
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	ปุ่มแสดงอะไร: โซน เมือง บีคอน หรือรีเลย์
 relè {0} già acceso: resta acceso finché non scegli un altro relè	รีเลย์ {0} เปิดอยู่แล้ว: จะเปิดค้างไว้จนกว่าคุณเลือกรีเลย์อื่น
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	ครั้งละหนึ่งรีเลย์: คลิกเปิดตัวใหม่และปิดตัวก่อน เมื่อเริ่มโปรแกรม ตัวที่เปิดอยู่แล้วจะเปิดค้างไว้
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	เปิดเองเมื่อคุณชี้ด้วยสายอากาศนี้; «—» = ไม่มีกฎ
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	เปิดเองเมื่อวิทยุอยู่ในย่านเหล่านี้; ว่าง = ไม่มีกฎ

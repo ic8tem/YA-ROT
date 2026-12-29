@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	リレーがありません�
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	ボタンに表示するもの：ゾーン、都市、ビーコン、リレー
 relè {0} già acceso: resta acceso finché non scegli un altro relè	リレー {0} はすでにオン：別のリレーを選ぶまでオンのままです
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	リレーは一度に1つ：クリックで新しいリレーをオンにし前のリレーをオフ。起動時はすでにオンのリレーがそのまま
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	このアンテナで向けると自動でオン。«—» = ルールなし
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	無線機がこれらのバンドのとき自動でオン。空欄 = ルールなし

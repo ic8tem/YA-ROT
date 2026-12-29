@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	Нет реле: настр�
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Что показывают кнопки: зоны, города, маяки или реле
 relè {0} già acceso: resta acceso finché non scegli un altro relè	реле {0} уже включено: оно останется включённым, пока вы не выберете другое
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Одно реле за раз: щелчок включает новое и выключает прежнее; при запуске остаётся включённым то, что уже было включено
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Включается само, когда вы наводите этой антенной; «—» = без правила
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Включается само, когда радио на этих диапазонах; пусто = без правила

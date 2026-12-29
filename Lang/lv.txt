@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	Nav releju: iestati tos Iest
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Ko rāda pogas: zonas, pilsētas, bākas vai releji
 relè {0} già acceso: resta acceso finché non scegli un altro relè	relejs {0} jau ieslēgts: tas paliek ieslēgts, līdz izvēlies citu
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Viens relejs vienlaikus: klikšķis ieslēdz jauno un izslēdz iepriekšējo; startējot paliek ieslēgts tas, kas jau bija ieslēgts
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Ieslēdzas pats, kad tēmē ar šo antenu; «—» = nav noteikuma
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Ieslēdzas pats, kad radio ir šajos diapazonos; tukšs = nav noteikuma

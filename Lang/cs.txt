@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	Žádná relé: nastavte je 
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Co ukazují tlačítka: zóny, města, majáky nebo relé
 relè {0} già acceso: resta acceso finché non scegli un altro relè	relé {0} už je zapnuté: zůstane zapnuté, dokud nevyberete jiné
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Jedno relé naráz: kliknutí zapne nové a vypne předchozí; při startu zůstane zapnuté to, které už zapnuté bylo
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Zapne se samo, když míříte touto anténou; «—» = žádné pravidlo
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Zapne se samo, když je rádio na těchto pásmech; prázdné = žádné pravidlo

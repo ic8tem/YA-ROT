@@ -412,6 +412,8 @@ namespace YaRot
             return tcs.Task;
         }
         public bool IsProsistel => _r is ProsistelRotor;
+        /// <summary>1.2.3: stato «sta girando» letto dal controllore (Prosistel: B = gira, R = fermo); null se il rotore non lo dice.</summary>
+        public bool? ControllerBusy => _r is ProsistelRotor p ? p.Busy : null;
 
         /// <summary>
         /// Sorveglianza dopo ogni lettura: contatori (secondi e gradi di rotazione) e sicurezza: se la posizione non cambia

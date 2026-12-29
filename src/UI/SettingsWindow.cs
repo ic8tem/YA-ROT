@@ -900,8 +900,8 @@ namespace YaRot
                 U.Row(test, testLbl)));
 
             var rows = new StackPanel { Spacing = 3 };
-            var head = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,50") };
-            string[] hd = { "N.", "Nome", "Antenna", "Settore (°)", "Bande (MHz)", "TX" };
+            var head = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,70") };
+            string[] hd = { "N.", "Nome", "Antenna", "Settore (°)", "Bande (MHz)", "Blocco TX" };
             for (int i = 0; i < hd.Length; i++) { var t = U.Lbl(hd[i], 11.5, true, Pal.Muted); Grid.SetColumn(t, i); head.Children.Add(t); }
             rows.Children.Add(head);
             var antNames = new List<string> { "—" }; antNames.AddRange(S.Antennas.Select(a => a.Name));
@@ -909,7 +909,7 @@ namespace YaRot
             for (int i = 0; i < 16; i++)
             {
                 var d = r.Relays[i];
-                var g = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,50") };
+                var g = new Grid { ColumnDefinitions = new ColumnDefinitions("26,130,110,90,90,70") };
                 var n = U.Lbl((i + 1).ToString(), 12, true);
                 var name = Text(d.Name, 124);
                 var ant = U.Combo(antNames, d.Antenna >= 0 && d.Antenna < S.Antennas.Count ? S.Antennas[d.Antenna].Name : "—", 104);
@@ -917,6 +917,8 @@ namespace YaRot
                 var bands = Text(d.Bands, 84); bands.Watermark = "14 144";
                 var tx = new CheckBox { IsChecked = d.TxBlock };
                 ToolTip.SetTip(tx, L.T("Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)"));
+                ToolTip.SetTip(ant, L.T("Si accende da solo quando punti con questa antenna; «—» = nessuna regola"));
+                ToolTip.SetTip(bands, L.T("Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola"));
                 Control[] cells = { n, name, ant, sec, bands, tx };
                 for (int c = 0; c < cells.Length; c++) { Grid.SetColumn(cells[c], c); g.Children.Add(cells[c]); }
                 rows.Children.Add(g);

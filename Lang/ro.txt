@@ -895,3 +895,5 @@ Nessun relè: configurali in Impostazioni › Relè	Niciun releu: configurează-
 Cosa mostrare nei pulsanti: zone, città, beacon o relè	Ce arată butoanele: zone, orașe, balize sau relee
 relè {0} già acceso: resta acceso finché non scegli un altro relè	releul {0} e deja pornit: rămâne pornit până alegi altul
 Un relè alla volta: il clic accende il nuovo e spegne il precedente; all'avvio resta acceso quello già acceso sulla scheda	Un singur releu odată: un clic îl pornește pe cel nou și îl oprește pe cel anterior; la pornire rămâne pornit cel care era deja pornit
+Si accende da solo quando punti con questa antenna; «—» = nessuna regola	Pornește singur când orientezi cu această antenă; «—» = nicio regulă
+Si accende da solo quando la radio è su queste bande; vuoto = nessuna regola	Pornește singur când radioul e pe aceste benzi; gol = nicio regulă

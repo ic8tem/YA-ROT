@@ -1386,6 +1386,19 @@ namespace YaRot
         void SetRelays(List<(int ch, bool on)> list, string why)
         {
             if (Relays == null || list.Count == 0) return;
+            // 1.2.3: con «un relè alla volta» anche le regole (antenna, bande, settori) ne accendono uno solo: il primo; gli
+            // altri relè accesi (tranne il blocco TX) si spengono
+            if (S.Relay.OneAtATime)
+            {
+                bool Tx(int ch) => S.Relay.Relays.Count >= ch && S.Relay.Relays[ch - 1].TxBlock;
+                var first = list.FirstOrDefault(x => x.on && !Tx(x.ch));
+                if (first.ch > 0)
+                {
+                    list = list.Select(x => x.on && !Tx(x.ch) && x.ch != first.ch ? (x.ch, false) : x).ToList();
+                    for (int i = 1; i <= RelayCount; i++)
+                        if (i != first.ch && !Tx(i) && Relays.State[i - 1] && !list.Any(x => x.ch == i)) list.Add((i, false));
+                }
+            }
             var todo = list.Where(x => Relays.State[x.ch - 1] != x.on).ToList();
             if (todo.Count == 0) return;
             // prima si spegne, poi si accende: due antenne non restano mai accese insieme
@@ -1474,6 +1487,7 @@ namespace YaRot
             {
                 if (!Rot.Connected) return false;
                 if ((DateTime.UtcNow - _rotMoved).TotalSeconds < 2.5) return true;
+                if (Rot.ControllerBusy == false) return false;   // 1.2.3: il controllore dice «fermo»
                 return Rot.CanRead && Rot.ToGo is double g && g > 2;
             }
         }
@@ -1484,8 +1498,17 @@ namespace YaRot
         {
             if (Rot.RotorAz.HasValue)
             {
-                if (_lastRotAz.HasValue && Math.Abs(Rot.RotorAz.Value - _lastRotAz.Value) > 0.4) _rotMoved = now;
-                _lastRotAz = Rot.RotorAz;
+                // 1.2.3 (log di IZ7NLJ 29/12/2026): il Prosistel fermo legge 138, 140, 139… (±1° di rumore dell'encoder) e
+                // YA-ROT lo credeva sempre in movimento: il blocco TX accendeva e spegneva i relè ogni pochi secondi. Ora conta
+                // lo stato del controllore (B/R) quando c'è, altrimenti uno spostamento di almeno 1,5° dall'ultima posizione ferma
+                bool? busy = Rot.ControllerBusy;
+                if (busy == true) { _rotMoved = now; _lastRotAz = Rot.RotorAz; }
+                else if (busy == null)
+                {
+                    if (!_lastRotAz.HasValue) _lastRotAz = Rot.RotorAz;
+                    else if (Math.Abs(Rot.RotorAz.Value - _lastRotAz.Value) >= 1.5) { _rotMoved = now; _lastRotAz = Rot.RotorAz; }
+                }
+                else _lastRotAz = Rot.RotorAz;
             }
             // 1.0.5 (scelta di IC8TEM): collegamento perso mentre il rotore girava → al ritorno YA-ROT non riprende il comando,
             // ferma il rotore dov'è e avvisa
