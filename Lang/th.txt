@@ -845,3 +845,4 @@ Gira in: {0}	หมุนในย่าน: {0}
 Bande dei rotori	ย่านของโรเตเตอร์
 In quali bande girano…	หมุนในย่านใด…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	ในย่านอื่น คำสั่งอัตโนมัติไม่ขยับโรเตเตอร์นั้น คำสั่งด้วยมือขยับ
+Mostra l'overlap (arco arancio e scritta OVERLAP)	แสดงโอเวอร์แลป (ส่วนโค้งสีส้มและป้าย OVERLAP)

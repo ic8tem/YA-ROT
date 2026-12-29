@@ -845,3 +845,4 @@ Gira in: {0}	گھومتا ہے: {0}
 Bande dei rotori	روٹیٹرز کے بینڈ
 In quali bande girano…	کن بینڈز پر گھومتے ہیں…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	باقی بینڈز پر خودکار احکام اس روٹیٹر کو نہیں ہلاتے؛ دستی ہلاتے ہیں
+Mostra l'overlap (arco arancio e scritta OVERLAP)	اوورلیپ دکھائیں (نارنجی قوس اور OVERLAP تحریر)

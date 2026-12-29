@@ -846,3 +846,4 @@ Gira in: {0}	Snýst á: {0}
 Bande dei rotori	Bönd mótoranna
 In quali bande girano…	Á hvaða böndum þeir snúast…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Á hinum böndunum hreyfa sjálfvirkar skipanir ekki þennan mótor; handvirkar gera það
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Sýna skörun (appelsínugulur bogi og merkið OVERLAP)

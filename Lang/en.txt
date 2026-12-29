@@ -847,3 +847,4 @@ Gira in: {0}	Turns on: {0}
 Bande dei rotori	Rotator bands
 In quali bande girano…	Which bands they turn on…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	On the other bands automatic commands do not move that rotator; manual ones do
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Show overlap (orange arc and OVERLAP label)

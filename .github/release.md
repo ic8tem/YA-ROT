@@ -1,5 +1,10 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.1.4**:
+- **icona**: riducendo a icona la finestra principale, la fascia resta sullo schermo.
+- **overlap a scelta**: «Mostra l'overlap» (riquadro «Antenne sul rotore» e Impostazioni) nasconde arco arancio, scritta OVERLAP e colore arancio; resta un solo trattino al polo del passaggio.
+- **Prosistel**: l'overlap è simmetrico rispetto al polo del passaggio (metà prima e metà dopo il Sud per i nord passanti, il Nord per i sud passanti); i fine corsa si vedono ai due capi dell'arco.
+
 **Novità della 1.1.3**:
 - **bande dei rotori**: per ogni rotore (principale e rotori in più) si scelgono le bande in cui deve girare. Sulle altre bande i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM…) e gli inseguimenti non lo muovono, perché sulle bande basse con le verticali è inutile girare la direttiva; i comandi dati a mano girano sempre. YA-ROT lo chiede al primo avvio; poi Impostazioni › Rotore › «In quali bande girano…», con scelte rapide (HF alte, HF alte + 6 m, VHF e su, solo 2 m). La banda si prende dalla frequenza della radio (CAT o programmi). *New: per-rotator band selection.*
 

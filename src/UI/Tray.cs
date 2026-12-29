@@ -68,8 +68,8 @@ namespace YaRot
             var az = M.AntennaAz;
             string num = az.HasValue ? Math.Round(az.Value).ToString("0", CultureInfo.InvariantCulture) : "---";
             if (num == "360") num = "0";
-            Color col = !M.Rot.Connected ? Pal.Rgb(120, 128, 140) : M.HasAlert ? Pal.Rgb(178, 34, 34) : M.Rot.InOverlap ? Pal.Rgb(217, 123, 0) : Pal.Rgb(31, 111, 209);
-            if (M.Rot.InOverlap && M.Rot.RotorAz.HasValue) num = Math.Round(M.Rot.RotorAz.Value).ToString("0", CultureInfo.InvariantCulture);
+            Color col = !M.Rot.Connected ? Pal.Rgb(120, 128, 140) : M.HasAlert ? Pal.Rgb(178, 34, 34) : M.OverlapShown ? Pal.Rgb(217, 123, 0) : Pal.Rgb(31, 111, 209);
+            if (M.OverlapShown && M.Rot.RotorAz.HasValue) num = Math.Round(M.Rot.RotorAz.Value).ToString("0", CultureInfo.InvariantCulture);
             string key = num + "|" + col;
             var now = DateTime.UtcNow;
             if (key != _lastKey && (now - _last).TotalMilliseconds >= 500)

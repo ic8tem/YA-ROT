@@ -136,7 +136,8 @@ namespace YaRot
 
         /// <summary>
         /// 1.0.1: fine corsa e zona di overlap in gradi geografici, per disegnarli sulla mappa e sulle rose: l'overlap parte
-        /// dal fine corsa in senso orario e dura (escursione − 360°).
+        /// dal primo fine corsa (inizio escursione) in senso orario e dura (escursione − 360°); il secondo fine corsa è alla
+        /// fine dell'arco. Prosistel (1.1.4): l'arco è simmetrico rispetto al polo del passaggio.
         /// </summary>
         public (double Stop, double OverlapSpan) StopAndOverlap
         {
@@ -172,12 +173,13 @@ namespace YaRot
             int ov = RS.ProsistelOverlap;
             if (!RS.Type.StartsWith("Prosistel") || ov <= 0 || raw < 0 || raw > 360.5) return raw;
             // 1.0.1: sud-stop («nord passante»): il primo giro va da 180 a 540 passando per il Nord; l'overlap è 540…540+ov, a Sud
-            double start = RS.NorthPassing ? 180 : 0;
+            // 1.1.4: overlap simmetrico rispetto al polo del passaggio: escursione pole−ov/2 … pole+360+ov/2
+            double start = RS.NorthPassing ? 180 : 0, h = ov / 2.0;
             double first = raw < start ? raw + 360 : raw;
             if (!RotorAz.HasValue) return first;
             double prev = RotorAz.Value, d = ((raw - Geo.Norm360(prev)) % 360 + 540) % 360 - 180;   // passo più breve
             double u = prev + d;
-            if (u < start - 0.5 || u > start + 360 + ov + 2) u = first;   // fuori escursione: la lettura del controllore ha ragione
+            if (u < start - h - 2 || u > start + 360 + h + 2) u = first;   // fuori escursione: la lettura del controllore ha ragione
             return u;
         }
 

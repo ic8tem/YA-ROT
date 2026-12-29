@@ -846,3 +846,4 @@ Gira in: {0}	Pöörab: {0}
 Bande dei rotori	Rootorite alad
 In quali bande girano…	Millistel aladel nad pöörlevad…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Teistel aladel automaatsed käsud seda rootorit ei liiguta, käsitsi käsud liigutavad
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Näita kattumist (oranž kaar ja silt OVERLAP)

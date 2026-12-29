@@ -846,3 +846,4 @@ Gira in: {0}	Draai op: {0}
 Bande dei rotori	Bande van die rotors
 In quali bande girano…	Op watter bande hulle draai…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Op die ander bande skuif outomatiese opdragte daardie rotor nie; handopdragte wel
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Wys oorvleueling (oranje boog en die woord OVERLAP)

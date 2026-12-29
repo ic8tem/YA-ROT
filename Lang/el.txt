@@ -846,3 +846,4 @@ Gira in: {0}	Γυρίζει σε: {0}
 Bande dei rotori	Μπάντες ροτόρων
 In quali bande girano…	Σε ποιες μπάντες γυρίζουν…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Στις άλλες μπάντες οι αυτόματες εντολές δεν κινούν αυτόν τον ρότορα· οι χειροκίνητες ναι
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Εμφάνιση επικάλυψης (πορτοκαλί τόξο και ένδειξη OVERLAP)

@@ -846,3 +846,4 @@ Gira in: {0}	Griežas: {0}
 Bande dei rotori	Rotoru diapazoni
 In quali bande girano…	Kuros diapazonos griežas…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Pārējos diapazonos automātiskās komandas šo rotoru nekustina, manuālās gan
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Rādīt pārklāšanos (oranžs loks un uzraksts OVERLAP)

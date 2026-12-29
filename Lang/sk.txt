@@ -846,3 +846,4 @@ Gira in: {0}	Točí sa na: {0}
 Bande dei rotori	Pásma rotátorov
 In quali bande girano…	Na ktorých pásmach sa točia…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na ostatných pásmach automatické príkazy týmto rotátorom nehýbu, ručné áno
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Zobraziť presah (oranžový oblúk a nápis OVERLAP)

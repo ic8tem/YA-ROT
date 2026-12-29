@@ -845,3 +845,4 @@ Gira in: {0}	Umiikot sa: {0}
 Bande dei rotori	Mga band ng rotator
 In quali bande girano…	Saang mga band umiikot…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Sa ibang band hindi ginagalaw ng awtomatikong utos ang rotator na iyon; ang manwal ay oo
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Ipakita ang overlap (kahel na arko at tatak na OVERLAP)

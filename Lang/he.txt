@@ -846,3 +846,4 @@ Gira in: {0}	מסתובב ב: {0}
 Bande dei rotori	תחומי הרוטורים
 In quali bande girano…	באילו תחומים מסתובבים…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	בתחומים האחרים פקודות אוטומטיות לא מזיזות את הרוטור הזה; ידניות כן
+Mostra l'overlap (arco arancio e scritta OVERLAP)	הצג חפיפה (קשת כתומה וכיתוב OVERLAP)

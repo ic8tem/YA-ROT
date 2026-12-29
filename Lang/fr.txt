@@ -847,3 +847,4 @@ Gira in: {0}	Tourne sur : {0}
 Bande dei rotori	Bandes des rotors
 In quali bande girano…	Sur quelles bandes ils tournent…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Sur les autres bandes, les commandes automatiques ne bougent pas ce rotor ; les manuelles oui
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Afficher le chevauchement (arc orange et mention OVERLAP)

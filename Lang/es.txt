@@ -847,3 +847,4 @@ Gira in: {0}	Gira en: {0}
 Bande dei rotori	Bandas de los rotores
 In quali bande girano…	En qué bandas giran…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	En las demás bandas las órdenes automáticas no mueven ese rotor; las manuales sí
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Mostrar el solape (arco naranja y rótulo OVERLAP)

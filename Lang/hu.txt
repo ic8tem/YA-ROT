@@ -846,3 +846,4 @@ Gira in: {0}	Forog: {0}
 Bande dei rotori	A rotorok sávjai
 In quali bande girano…	Mely sávokon forognak…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	A többi sávon az automatikus parancsok nem mozdítják ezt a rotort, a kézi parancsok igen
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Átfedés megjelenítése (narancs ív és OVERLAP felirat)

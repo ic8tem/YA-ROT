@@ -846,3 +846,4 @@ Gira in: {0}	Sukasi: {0}
 Bande dei rotori	Rotorių diapazonai
 In quali bande girano…	Kuriuose diapazonuose sukasi…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Kituose diapazonuose automatinės komandos šio rotoriaus nejudina, rankinės – taip
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Rodyti persidengimą (oranžinis lankas ir užrašas OVERLAP)

@@ -845,3 +845,4 @@ Gira in: {0}	Döndüğü bantlar: {0}
 Bande dei rotori	Rotorların bantları
 In quali bande girano…	Hangi bantlarda dönerler…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Diğer bantlarda otomatik komutlar bu rotoru oynatmaz; elle verilenler oynatır
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Bindirmeyi göster (turuncu yay ve OVERLAP yazısı)

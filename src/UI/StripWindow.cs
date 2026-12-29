@@ -599,9 +599,10 @@ namespace YaRot
             lblRotor.Foreground = Pal.B(rot.Error != "" ? Pal.Red : rot.Connected ? Pal.Green : Pal.Muted);
             string alert = M.AlertText;
             overlap.IsVisible = alert != "";
-            lblOverlap.Text = rot.InOverlap ? $"OVERLAP {(rot.RotorAz ?? rot.CommandedRotorAz ?? 0):0}°" + (alert.Contains('\n') ? " · " + alert.Split('\n')[1] : "") : alert;
-            overlap.Background = Pal.B(rot.InOverlap ? Pal.Orange : M.RotorOffWarning && !alert.Contains("⚠") ? Pal.Rgb(230, 190, 0) : Pal.Red);
-            if (M.RotorOffWarning && !rot.InOverlap) lblOverlap.Text = L.T("Rotore spento?");
+            bool ovs = M.OverlapShown;
+            lblOverlap.Text = ovs ? $"OVERLAP {(rot.RotorAz ?? rot.CommandedRotorAz ?? 0):0}°" + (alert.Contains('\n') ? " · " + alert.Split('\n')[1] : "") : alert;
+            overlap.Background = Pal.B(ovs ? Pal.Orange : M.RotorOffWarning && !alert.Contains("⚠") ? Pal.Rgb(230, 190, 0) : Pal.Red);
+            if (M.RotorOffWarning && !ovs) lblOverlap.Text = L.T("Rotore spento?");
             ToolTip.SetTip(overlap, alert);
             dial.TrackAz = M.TrackAzNow; dial.TrackIcon = M.TrackIconNow;
             if (bTrack != null)
@@ -615,8 +616,8 @@ namespace YaRot
                 bTrack.IsVisible = S.ModSky || S.ModSatellites;
                 ToolTip.SetTip(bTrack, on ? M.TrackBadge + " · " + L.T("clic: smetti di inseguire") : L.T("Insegui la Luna (o l'oggetto scelto) · clic di nuovo per fermare"));
             }
-            dial.Heading = rot.GeoAz ?? (MainWindow.Screenshots ? 40 : null); dial.TargetAz = tgt ?? (MainWindow.Screenshots ? 302 : null); dial.Overlap = rot.InOverlap;
-            dial.Hz = M.Hz; (var stopAz, dial.OverlapSpan) = rot.StopAndOverlap; if (!S.ShowOverlapArc) dial.OverlapSpan = 0; dial.StopAz = rot.Connected || MainWindow.Screenshots ? stopAz : null;
+            dial.Heading = rot.GeoAz ?? (MainWindow.Screenshots ? 40 : null); dial.TargetAz = tgt ?? (MainWindow.Screenshots ? 302 : null); dial.Overlap = ovs;
+            dial.Hz = M.Hz; (var stopAz, dial.OverlapSpan) = rot.StopAndOverlap; if (!S.ShowOverlapArc) { stopAz = Geo.Norm360(stopAz + dial.OverlapSpan / 2); dial.OverlapSpan = 0; } dial.StopAz = rot.Connected || MainWindow.Screenshots ? stopAz : null;
             dial.InvalidateVisual();
             _filling = true;
             try

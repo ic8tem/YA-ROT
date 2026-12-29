@@ -829,3 +829,4 @@ Gira in: {0}
 Bande dei rotori
 In quali bande girano…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì
+Mostra l'overlap (arco arancio e scritta OVERLAP)

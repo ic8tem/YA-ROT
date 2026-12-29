@@ -846,3 +846,4 @@ Gira in: {0}	回すバンド：{0}
 Bande dei rotori	ローテーターのバンド
 In quali bande girano…	回すバンド…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	ほかのバンドでは自動コマンドでそのローテーターは動かず、手動操作では動きます
+Mostra l'overlap (arco arancio e scritta OVERLAP)	オーバーラップを表示（オレンジの弧と OVERLAP の表示）

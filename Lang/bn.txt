@@ -846,3 +846,4 @@ Gira in: {0}	ঘোরে: {0}
 Bande dei rotori	রোটেটরের ব্যান্ড
 In quali bande girano…	কোন ব্যান্ডে ঘোরে…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	অন্য ব্যান্ডে স্বয়ংক্রিয় নির্দেশ ওই রোটেটর নাড়ায় না; হাতের নির্দেশ নাড়ায়
+Mostra l'overlap (arco arancio e scritta OVERLAP)	ওভারল্যাপ দেখান (কমলা চাপ ও OVERLAP লেখা)

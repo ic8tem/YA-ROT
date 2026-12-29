@@ -846,3 +846,4 @@ Gira in: {0}	Dreier på: {0}
 Bande dei rotori	Rotorenes bånd
 In quali bande girano…	Hvilke bånd de dreier på…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	På de andre båndene flytter ikke automatiske kommandoer den rotoren; manuelle gjør det
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Vis overlapp (oransje bue og teksten OVERLAP)

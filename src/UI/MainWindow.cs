@@ -85,7 +85,8 @@ namespace YaRot
             base.OnPropertyChanged(e);
             if (e.Property != WindowStateProperty) return;
             // la striscia (sempre in primo piano) segue la mappa quando questa si riduce a icona o torna
-            if (WindowState == WindowState.Minimized) { if (_strip?.IsVisible == true && _strip.Side) _strip.WindowState = WindowState.Minimized; }
+            // 1.1.4 (IC8TEM 29/12/2026): riducendo a icona la finestra principale la fascia resta sullo schermo
+            if (WindowState == WindowState.Minimized) { }
             else if (e.OldValue is WindowState.Minimized) RestoreAll(this);
         }
         public RelayBoard Relays;
@@ -478,7 +479,8 @@ namespace YaRot
             cbBeam = U.Combo(beams, cur, 76);
             cbBeam.SelectionChanged += (_, _) => { var v = U.Num((cbBeam.SelectedItem as string ?? "").TrimEnd('°')); if (v.HasValue) { S.Antenna.BeamWidth = v.Value; Map.Refresh(); Refreshed?.Invoke(); } };
             var rotSel = RotorSelector(); if (rotSel != null) side.Children.Add(U.Card("Rotori", rotSel));
-            side.Children.Add(U.Card("Antenne sul rotore", U.Row(U.Lbl("Punta con", 12), cbAnt), U.Row(U.Lbl("Lobo", 12), cbBeam, U.Check("mostra", S.ShowLobe, v => { S.ShowLobe = v; Map.Refresh(); }))));
+            side.Children.Add(U.Card("Antenne sul rotore", U.Row(U.Lbl("Punta con", 12), cbAnt), U.Row(U.Lbl("Lobo", 12), cbBeam, U.Check("mostra", S.ShowLobe, v => { S.ShowLobe = v; Map.Refresh(); })),
+                U.Check("Mostra l'overlap (arco arancio e scritta OVERLAP)", S.ShowOverlapArc, v => { S.ShowOverlapArc = v; S.Save(); UpdateRotor(); _strip?.OnRefresh(); })));
 
             // ricerca
             txtSearch = U.Box("", 150, "nominativo o locatore");
@@ -639,8 +641,9 @@ namespace YaRot
             Map.AntennaAz = az;
             Map.TargetAz = CommandedAntennaAz;
             Map.Extra = Rot.Followers.Select(f => (f.Label, f.GeoAz, f.Color)).ToList();
-            Map.Overlap = Rot.InOverlap;
-            { var (stopAz, ovSpan) = Rot.StopAndOverlap; Map.StopAz = Rot.Connected || Screenshots ? stopAz : null; Map.OverlapSpan = S.ShowOverlapArc ? ovSpan : 0; }
+            Map.Overlap = OverlapShown;
+            { var (stopAz, ovSpan) = Rot.StopAndOverlap; if (!S.ShowOverlapArc) { stopAz = Geo.Norm360(stopAz + ovSpan / 2); ovSpan = 0; }   // 1.1.4: senza overlap, un solo segno al polo del passaggio
+              Map.StopAz = Rot.Connected || Screenshots ? stopAz : null; Map.OverlapSpan = ovSpan; }
             UpdateAlert();
             Map.Refresh();
             Refreshed?.Invoke();
@@ -990,7 +993,7 @@ namespace YaRot
                 var az = AntennaAz; var t = CommandedAntennaAz;
                 string l1 = "YA-ROT · " + (az.HasValue ? az.Value.ToString("0.0", CultureInfo.InvariantCulture) + "°" : "---") + (t.HasValue ? " → " + t.Value.ToString("0", CultureInfo.InvariantCulture) + "°" : "");
                 string l2 = Rot.Connected ? $"{Rot.RotorName} {S.Rotor.Port}" + (S.Rotor.NorthPassing ? " · " + L.T("nord passante") : "") : L.T("rotore scollegato");
-                string l3 = _alert != "" ? "⚠ " + _alert : Rot.InOverlap ? "OVERLAP" : "";
+                string l3 = _alert != "" ? "⚠ " + _alert : OverlapShown ? "OVERLAP" : "";
                 var txt = l1 + "\n" + l2 + (l3 != "" ? "\n" + l3 : "");
                 return txt.Length > 120 ? txt.Substring(0, 120) : txt;   // Windows tronca i suggerimenti lunghi
             }
@@ -1418,7 +1421,7 @@ namespace YaRot
         void UpdateAlert()
         {
             string a = "";
-            if (Rot.InOverlap)
+            if (OverlapShown)
             {
                 double r = Rot.RotorAz ?? Rot.CommandedRotorAz ?? 0;
                 a = $"In overlap: il rotore è a {r:0}° (oltre il giro di 360°). Al prossimo spostamento lungo scegli la direzione giusta.";
@@ -1429,8 +1432,8 @@ namespace YaRot
             if (_alert != "" && (DateTime.UtcNow - _alertTime).TotalSeconds < 20) a = a == "" ? _alert : a + "\n" + _alert;
             lblAlert.Text = a;
             alertBox.IsVisible = a != "";
-            alertBox.Background = Pal.B(_alert != "" && (DateTime.UtcNow - _alertTime).TotalSeconds < 20 ? Pal.Red : Rot.InOverlap ? Pal.Orange : off ? Pal.Rgb(230, 190, 0) : Pal.Red);
-            lblAlert.Foreground = Pal.B(off && !Rot.InOverlap && _alert == "" ? Pal.Rgb(30, 30, 30) : Pal.Rgb(255, 255, 255));
+            alertBox.Background = Pal.B(_alert != "" && (DateTime.UtcNow - _alertTime).TotalSeconds < 20 ? Pal.Red : OverlapShown ? Pal.Orange : off ? Pal.Rgb(230, 190, 0) : Pal.Red);
+            lblAlert.Foreground = Pal.B(off && !OverlapShown && _alert == "" ? Pal.Rgb(30, 30, 30) : Pal.Rgb(255, 255, 255));
         }
 
         public void Note(string s) => Log(s, true);
@@ -2132,6 +2135,9 @@ namespace YaRot
         }
 
         public bool Quitting => _quit;
+        /// <summary>1.1.4: «l'overlap mi confonde»: arco, scritte OVERLAP e colore arancio solo se scelti nelle impostazioni.</summary>
+        public bool ShowOverlap => S.ShowOverlapArc;
+        public bool OverlapShown => S.ShowOverlapArc && Rot.InOverlap;
 
         /// <summary>1.1.3: al primo avvio si chiede in quali bande girano i rotori (con le verticali sulle bande basse non serve girare).</summary>
         Control BandsAsk()

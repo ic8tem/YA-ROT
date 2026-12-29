@@ -847,3 +847,4 @@ Gira in: {0}	Dreht auf: {0}
 Bande dei rotori	Bänder der Rotoren
 In quali bande girano…	Auf welchen Bändern sie drehen…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Auf den anderen Bändern bewegen automatische Befehle diesen Rotor nicht, Handbefehle schon
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Überlappung zeigen (oranger Bogen und Schrift OVERLAP)

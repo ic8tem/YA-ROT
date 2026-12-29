@@ -846,3 +846,4 @@ Gira in: {0}	Вращается на: {0}
 Bande dei rotori	Диапазоны ОПУ
 In quali bande girano…	На каких диапазонах вращаются…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	На остальных диапазонах автоматические команды это ОПУ не двигают, ручные — да
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Показывать перекрытие (оранжевая дуга и надпись OVERLAP)

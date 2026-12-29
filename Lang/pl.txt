@@ -846,3 +846,4 @@ Gira in: {0}	Obraca się na: {0}
 Bande dei rotori	Pasma rotorów
 In quali bande girano…	Na jakich pasmach się obracają…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na pozostałych pasmach polecenia automatyczne nie ruszają tego rotora; ręczne tak
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Pokazuj nakładanie (pomarańczowy łuk i napis OVERLAP)

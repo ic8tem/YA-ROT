@@ -845,3 +845,4 @@ Gira in: {0}	轉動波段：{0}
 Bande dei rotori	旋轉器的波段
 In quali bande girano…	在哪些波段轉動…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	在其他波段，自動命令不會轉動該旋轉器；手動命令會
+Mostra l'overlap (arco arancio e scritta OVERLAP)	顯示重疊（橙色弧和 OVERLAP 標示）

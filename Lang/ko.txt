@@ -846,3 +846,4 @@ Gira in: {0}	도는 밴드: {0}
 Bande dei rotori	로테이터 밴드
 In quali bande girano…	어떤 밴드에서 도나…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	다른 밴드에서는 자동 명령이 그 로테이터를 움직이지 않고, 수동 명령은 움직입니다
+Mostra l'overlap (arco arancio e scritta OVERLAP)	오버랩 표시 (주황색 호와 OVERLAP 표시)

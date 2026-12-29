@@ -846,3 +846,4 @@ Gira in: {0}	يدور في: {0}
 Bande dei rotori	نطاقات الدوّارات
 In quali bande girano…	في أي نطاقات تدور…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	في النطاقات الأخرى لا تحرك الأوامر التلقائية هذا الدوّار؛ اليدوية تحركه
+Mostra l'overlap (arco arancio e scritta OVERLAP)	إظهار التداخل (القوس البرتقالي وعبارة OVERLAP)

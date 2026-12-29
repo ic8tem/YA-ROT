@@ -846,3 +846,4 @@ Gira in: {0}	Se rotește pe: {0}
 Bande dei rotori	Benzile rotoarelor
 In quali bande girano…	Pe ce benzi se rotesc…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Pe celelalte benzi comenzile automate nu mișcă acest rotor; cele manuale da
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Arată suprapunerea (arc portocaliu și eticheta OVERLAP)

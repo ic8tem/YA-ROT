@@ -129,6 +129,7 @@ namespace YaRot
                 for (double a = 0; a < OverlapSpan; a += 2)
                     ctx.DrawLine(Pal.P(Pal.A(200, Pal.Orange), band * 0.8), Polar(StopAz.Value + a, _R - band * 1.6), Polar(StopAz.Value + Math.Min(OverlapSpan, a + 2), _R - band * 1.6));
                 ctx.DrawLine(Pal.P(Pal.Red, 2.5), Polar(StopAz.Value, _R - band * 3), Polar(StopAz.Value, _R));
+                if (OverlapSpan > 0.5) ctx.DrawLine(Pal.P(Pal.Red, 2.5), Polar(StopAz.Value + OverlapSpan, _R - band * 3), Polar(StopAz.Value + OverlapSpan, _R));
             }
             if (TrackAz.HasValue)
             {

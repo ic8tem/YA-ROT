@@ -844,3 +844,4 @@ Gira in: {0}	Vrti se na: {0}
 Bande dei rotori	Pasovi rotatorjev
 In quali bande girano…	Na katerih pasovih se vrtijo…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na drugih pasovih samodejni ukazi tega rotatorja ne premikajo, ročni pa
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Prikaži prekrivanje (oranžni lok in napis OVERLAP)

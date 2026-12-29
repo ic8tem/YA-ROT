@@ -846,3 +846,4 @@ Gira in: {0}	घूमता है: {0}
 Bande dei rotori	रोटेटरों के बैंड
 In quali bande girano…	किन बैंड पर घूमते हैं…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	अन्य बैंड पर स्वचालित आदेश उस रोटेटर को नहीं हिलाते; हाथ के आदेश हिलाते हैं
+Mostra l'overlap (arco arancio e scritta OVERLAP)	ओवरलैप दिखाएँ (नारंगी चाप और OVERLAP लेबल)

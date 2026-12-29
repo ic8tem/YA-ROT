@@ -845,3 +845,4 @@ Gira in: {0}	Обертається на: {0}
 Bande dei rotori	Діапазони ОПП
 In quali bande girano…	На яких діапазонах обертаються…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	На інших діапазонах автоматичні команди це ОПП не рухають, ручні — так
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Показувати перекриття (помаранчева дуга і напис OVERLAP)

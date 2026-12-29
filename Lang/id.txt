@@ -846,3 +846,4 @@ Gira in: {0}	Berputar di: {0}
 Bande dei rotori	Band rotator
 In quali bande girano…	Di band mana berputar…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Di band lain perintah otomatis tidak menggerakkan rotator itu; perintah manual menggerakkan
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Tampilkan overlap (busur oranye dan tulisan OVERLAP)

@@ -845,3 +845,4 @@ Gira in: {0}	Vrider på: {0}
 Bande dei rotori	Rotorernas band
 In quali bande girano…	På vilka band de vrider…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	På de andra banden flyttar automatiska kommandon inte den rotorn; manuella gör det
+Mostra l'overlap (arco arancio e scritta OVERLAP)	Visa överlapp (orange båge och texten OVERLAP)

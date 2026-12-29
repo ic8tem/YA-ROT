@@ -431,6 +431,7 @@ namespace YaRot
                 if (OverlapSpan > 0.5)
                     ctx.DrawGeometry(Pal.B(Pal.A(150, Pal.Orange)), null, Wedge(StopAz.Value, StopAz.Value + OverlapSpan, _R * 0.915, _R * 0.945));
                 ctx.DrawLine(Pal.P(Pal.Red, 3), PolarPx(StopAz.Value, _R * 0.88), PolarPx(StopAz.Value, _R));
+                if (OverlapSpan > 0.5) ctx.DrawLine(Pal.P(Pal.Red, 3), PolarPx(StopAz.Value + OverlapSpan, _R * 0.88), PolarPx(StopAz.Value + OverlapSpan, _R));   // 1.1.4: l'altro fine corsa
             }
         }
 

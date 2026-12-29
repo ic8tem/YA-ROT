@@ -78,7 +78,17 @@ namespace YaRot
         // con l'overlap del controllore l'escursione va da 0 a 360 + overlap (YA-ROT segue il giro dalle letture successive);
         // 1.0.1: sud-stop («nord passante»): il giro parte dal fine corsa a Sud, 180…540 passando per il Nord, e l'overlap
         // sta di nuovo a Sud, 540…540 + overlap (IC8TEM 14/12/2026)
-        public override (double, double, double, double) Range => S.NorthPassing ? (180, 540 + Math.Max(0, S.ProsistelOverlap), 0, 90) : (0, 360 + Math.Max(0, S.ProsistelOverlap), 0, 90);
+        // 1.1.4 (IC8TEM 29/12/2026): «per i Prosistel, nel momento in cui ti viene detto se il rotore sia nord passante o sud
+        // passante, l'overlap è simmetrico rispetto al polo dove c'è il passaggio»: metà prima e metà dopo il polo
+        // (nord passante, fine corsa a Sud: 180−ov/2 … 540+ov/2; sud passante, fine corsa a Nord: −ov/2 … 360+ov/2)
+        public override (double, double, double, double) Range
+        {
+            get
+            {
+                double pole = S.NorthPassing ? 180 : 0, h = Math.Max(0, S.ProsistelOverlap) / 2.0;
+                return (pole - h, pole + 360 + h, 0, 90);
+            }
+        }
         char IdAz => string.IsNullOrEmpty(S.ProsistelIdAz) ? 'A' : char.ToUpperInvariant(S.ProsistelIdAz[0]);
         char IdEl => string.IsNullOrEmpty(S.ProsistelIdEl) ? 'B' : char.ToUpperInvariant(S.ProsistelIdEl[0]);
         double Mult => S.ProsistelMult <= 0 ? 1 : S.ProsistelMult;
