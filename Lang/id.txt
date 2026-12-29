@@ -847,3 +847,33 @@ Bande dei rotori	Band rotator
 In quali bande girano…	Di band mana berputar…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Di band lain perintah otomatis tidak menggerakkan rotator itu; perintah manual menggerakkan
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Tampilkan overlap (busur oranye dan tulisan OVERLAP)
++ Aggiungi memoria	+ Tambah memori
++ Dove punta ora l'antenna	+ Arah antena saat ini
+95, JN70FQ o IK0ABC	95, JN70FQ atau IK0ABC
+Azimut, locatore o nominativo	Azimut, lokator atau callsign
+Cambia la memoria «{0}»…	Ubah memori «{0}»…
+Direzione	Arah
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Catatan lengkap dan versi sebelumnya ada di halaman rilis GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Memori «{0}»: {1} tidak ada di file lokator; tulis lokatornya (klik kanan pada memori)
+Nessuna memoria: aggiungine una qui sotto.	Tidak ada memori: tambahkan satu di bawah.
+Novità della {0}	Yang baru di {0}
+Novità di YA-ROT {0}	Yang baru di YA-ROT {0}
+Pagina delle versioni	Halaman rilis
+Togli la memoria	Hapus memori
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT telah diperbarui ke {0}. Ini yang baru:
+es. Monte Faito	mis. Monte Faito
+manca il bersaglio	target tidak ada
+manca il tuo locatore	lokator Anda tidak ada
+memoria cambiata: ★ {0} ({1})	memori diubah: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	tulis setidaknya nama atau target
+scrivi gradi, un locatore o un nominativo	tulis derajat, lokator atau callsign
+tasto destro: cambia o togli	klik kanan: ubah atau hapus
+{0} non è nel file dei locatori: scrivi il locatore	{0} tidak ada di file lokator: tulis lokatornya
+Memoria di puntamento	Memori arah
+Nuova memoria di puntamento	Memori arah baru
+Sposta su	Naikkan
+Sposta giù	Turunkan
+Togli questa memoria	Hapus memori ini
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Menambahkan baris dengan arah antena saat ini; lalu tulis namanya
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Callsign dicari di file lokator (CALL3.TXT) dan disimpan sebagai lokator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Memori baru: titik yang dipilih di peta atau azimut antena saat ini (klik kanan pada memori untuk mengubah atau menghapusnya)

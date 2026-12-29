@@ -197,6 +197,7 @@ namespace YaRot
                     if (Environment.GetEnvironmentVariable("YAROT_PROVA_HAMLIB") == "1") { S.Rotor.Type = "Hamlib (libreria, tutti i modelli)"; S.Rotor.HamlibModel = 1; }
                 }
                 if (TestRealClicks) { S.FirstRunDone = true; S.Locator = "JN70CN83CL"; S.View = "mappa"; S.SideStrip = ""; }
+                bool wasInstalled = S.FirstRunDone;
                 if (!S.FirstRunDone && !Screenshots)
                 {
                     var fr = new FirstRunWindow(S, Http);
@@ -204,6 +205,14 @@ namespace YaRot
                     IsEnabled = true; Activate();   // su alcuni desktop Linux la finestra restava bloccata dopo il dialogo
                     if (fr.Done) { BuildUi(); Title = "YA-ROT" + Instance.Tag + " " + Version + " – " + L.T("controllo rotore e mappa azimutale"); }
                     Map.Rebuild();
+                }
+                // 1.2: dopo un aggiornamento si mostrano le novità (non alla prima installazione né nelle istanze in più)
+                if (S.LastRunVersion != Version)
+                {
+                    string from = S.LastRunVersion == "" ? "1.1.3" : S.LastRunVersion;
+                    if (wasInstalled && !Screenshots && !TestMapSwitch && !TestRealClicks && !TestRotors && Instance.N == 1 && NewsWindow.V(Version) > NewsWindow.V(from))
+                        NewsWindow.ShowIfAny(this, from);
+                    S.LastRunVersion = Version; S.Save();
                 }
                 if (S.ModUdp) Udp.Start(S.Udp);
                 if (Udp.Errors.Count > 0) Alert("UDP: " + string.Join("; ", Udp.Errors));
@@ -581,6 +590,8 @@ namespace YaRot
             // mappa
             Map = new AzMap { S = S, Data = Data, Hz = Hz, Kc2g = Kc2g, Aurora = Aurora, Margin = new Thickness(6) };
             Map.Clicked += (az, g, km) => SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8));
+            // 1.1.4: tasto destro sulla mappa = nuova memoria di quel punto (finestrella col nome)
+            Map.RightClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); AddMemory(); };
             Map.DoubleClicked += (az, g, km) => { SetPoint(g, az, km, "", Locator.FromLatLon(g.Lat, g.Lon, 8)); AskNext = true; GoStation(az, km, "mappa"); };
             Map.LongPathClicked += lp => { AskNext = true; GoTarget(lp, null, "percorso lungo" + (_ptCall != "" ? " " + _ptCall : _ptGrid != "" ? " " + _ptGrid : "")); };
             Map.ZoomChanged += () => { if (S.Continental.HighDetail && !Data.High.Loaded) _ = Data.LoadHighAsync(Http); };
@@ -736,7 +747,7 @@ namespace YaRot
                 b.Margin = new Thickness(0, 0, 4, 4); b.Padding = new Thickness(9, 2);
                 presets.Children.Add(b);
             }
-            var addMem = U.Pill("★ +", AddMemory, false, null, "Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per toglierla)");
+            var addMem = U.Pill("★ +", () => AddMemory(), false, null, "Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)");
             addMem.Margin = new Thickness(0, 0, 4, 4); addMem.Padding = new Thickness(9, 2);
             mem.Children.Add(addMem);
             return U.Card("Zone di puntamento", U.Lbl("Puntamenti rapidi", 11.5, true, Pal.Muted), presets, U.Lbl("Memorie", 11.5, true, Pal.Muted), mem,
@@ -1081,7 +1092,8 @@ namespace YaRot
             return b;
         }
 
-        public void AddMemory()
+        public void AddMemory() => AddMemory(null);
+        public async void AddMemory(Window owner)
         {
             Memory m;
             if (_pt.HasValue && (_ptGrid != "" || _ptCall != ""))
@@ -1089,7 +1101,11 @@ namespace YaRot
             else if (AntennaAz.HasValue)
                 m = new Memory { Name = AntennaAz.Value.ToString("0", CultureInfo.InvariantCulture) + "°", Target = AntennaAz.Value.ToString("0.0", CultureInfo.InvariantCulture) };
             else { Alert(L.T("Per creare una memoria scegli un punto sulla mappa o collega il rotore")); return; }
-            if (S.Memories.Any(x => x.Target == m.Target)) return;
+            // 1.1.4: prima di salvare si conferma o si cambia il nome nella finestrella
+            var w = await MemoryWindow.Ask(owner ?? this, this, m, "Nuova memoria di puntamento", false);
+            if (w.Result != MemoryWindow.Esito.Salva) return;
+            m = new Memory { Name = w.NewName, Target = w.NewTarget };
+            if (S.Memories.Any(x => x.Target == m.Target && x.Name == m.Name)) return;
             S.Memories.Add(m); S.Save();
             Log(L.F("memoria aggiunta: ★ {0} ({1})", m.Name, m.Target), true);
             BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
@@ -1106,10 +1122,12 @@ namespace YaRot
         public Button MemoryPill(Memory m, int i, string text)
         {
             var maz = MemoryAz(m);
-            var b = U.AimPill(text, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (maz.HasValue ? $"{maz.Value:0.0}°" : m.Target) + " · " + L.T("tasto destro: togli"));
+            var b = U.AimPill(text, () => GoMemory(m), false, null, (i < 9 ? $"[{i + 1}] " : "") + (maz.HasValue ? $"{maz.Value:0.0}°" : m.Target) + " · " + L.T("tasto destro: cambia o togli"));
+            var edit = new MenuItem { Header = L.F("Cambia la memoria «{0}»…", m.Name) };
+            edit.Click += (_, _) => EditMemory(m, TopLevel.GetTopLevel(b) as Window);
             var del = new MenuItem { Header = L.F("Togli la memoria «{0}»", m.Name) };
             del.Click += (_, _) => RemoveMemory(m);
-            b.ContextMenu = new ContextMenu { ItemsSource = new[] { del } };
+            b.ContextMenu = new ContextMenu { ItemsSource = new[] { edit, del } };
             return b;
         }
 
@@ -1174,7 +1192,38 @@ namespace YaRot
             var n = U.Num(t.TrimEnd('°'));
             if (n.HasValue) return Geo.Norm360(n.Value);
             if (Locator.TryParse(S.Locator, out var me) && Locator.TryParse(t, out var p)) return Geo.Azimuth(me, p);
+            // 1.1.4: un nominativo si cerca nel file dei locatori (una volta, poi resta in memoria)
+            if (me != null && Memory.LooksLikeCall(t))
+            {
+                var k = t.ToUpperInvariant();
+                lock (_callGrid) if (_callGrid.TryGetValue(k, out var g)) return g != null && Locator.TryParse(g, out var q) ? Geo.Azimuth(me, q) : null;
+                _ = CallGridAsync(k).ContinueWith(r => { if (r.Result != null) Dispatcher.UIThread.Post(() => { BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu(); }); });
+            }
             return null;
+        }
+
+        readonly Dictionary<string, string> _callGrid = new Dictionary<string, string>();
+        /// <summary>1.1.4: locatore di un nominativo dal file CALL3.TXT (null se non c'è).</summary>
+        public async Task<string> CallGridAsync(string call)
+        {
+            var k = (call ?? "").Trim().ToUpperInvariant();
+            if (k == "") return null;
+            lock (_callGrid) if (_callGrid.TryGetValue(k, out var g0)) return g0;
+            string path = S.Call3File;
+            string g = await Task.Run(() => { try { return Call3.Lookup(path, k, out _); } catch { return null; } });
+            lock (_callGrid) _callGrid[k] = g;
+            return g;
+        }
+
+        /// <summary>1.1.4: finestrella per cambiare nome e bersaglio di una memoria, o toglierla.</summary>
+        public async void EditMemory(Memory m, Window owner = null)
+        {
+            var w = await MemoryWindow.Ask(owner ?? this, this, m, "Memoria di puntamento", true);
+            if (w.Result == MemoryWindow.Esito.Togli) { RemoveMemory(m); return; }
+            if (w.Result != MemoryWindow.Esito.Salva) return;
+            m.Name = w.NewName; m.Target = w.NewTarget; S.Save();
+            Log(L.F("memoria cambiata: ★ {0} ({1})", m.Name, m.Target), true);
+            BuildUi(); _strip?.Rebuild(); _tray?.RefreshMenu();
         }
 
         public void GoMemory(Memory m)
@@ -1185,6 +1234,7 @@ namespace YaRot
             if (az.HasValue && Locator.TryParse(S.Locator, out var me) && Locator.TryParse(t, out var p) && !U.Num(t.TrimEnd('°')).HasValue)
                 GoStation(az.Value, Geo.DistKm(me, p), "★ " + m.Name);
             else if (az.HasValue) GoTarget(az.Value, null, "★ " + m.Name);
+            else if (Memory.LooksLikeCall(t)) Alert(L.F("Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)", m.Name, t.ToUpperInvariant()));
             else Alert(L.F("Memoria «{0}»: scrivi un azimut o un locatore", m.Name));
         }
 

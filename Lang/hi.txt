@@ -847,3 +847,33 @@ Bande dei rotori	रोटेटरों के बैंड
 In quali bande girano…	किन बैंड पर घूमते हैं…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	अन्य बैंड पर स्वचालित आदेश उस रोटेटर को नहीं हिलाते; हाथ के आदेश हिलाते हैं
 Mostra l'overlap (arco arancio e scritta OVERLAP)	ओवरलैप दिखाएँ (नारंगी चाप और OVERLAP लेबल)
++ Aggiungi memoria	+ मेमोरी जोड़ें
++ Dove punta ora l'antenna	+ एंटीना अभी कहाँ है
+95, JN70FQ o IK0ABC	95, JN70FQ या IK0ABC
+Azimut, locatore o nominativo	अज़ीमुथ, लोकेटर या कॉल साइन
+Cambia la memoria «{0}»…	मेमोरी «{0}» बदलें…
+Direzione	दिशा
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	पूरे नोट और पिछले संस्करण GitHub के रिलीज़ पेज पर हैं।
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	मेमोरी «{0}»: {1} लोकेटर फ़ाइल में नहीं है; लोकेटर लिखें (मेमोरी पर दायाँ क्लिक)
+Nessuna memoria: aggiungine una qui sotto.	कोई मेमोरी नहीं: नीचे एक जोड़ें।
+Novità della {0}	{0} में नया
+Novità di YA-ROT {0}	YA-ROT {0} में नया
+Pagina delle versioni	रिलीज़ पेज
+Togli la memoria	मेमोरी हटाएँ
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT को {0} पर अपडेट किया गया। यह नया है:
+es. Monte Faito	जैसे Monte Faito
+manca il bersaglio	लक्ष्य नहीं है
+manca il tuo locatore	आपका लोकेटर नहीं है
+memoria cambiata: ★ {0} ({1})	मेमोरी बदली: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	कम से कम नाम या लक्ष्य लिखें
+scrivi gradi, un locatore o un nominativo	डिग्री, लोकेटर या कॉल साइन लिखें
+tasto destro: cambia o togli	दायाँ क्लिक: बदलें या हटाएँ
+{0} non è nel file dei locatori: scrivi il locatore	{0} लोकेटर फ़ाइल में नहीं है: लोकेटर लिखें
+Memoria di puntamento	दिशा मेमोरी
+Nuova memoria di puntamento	नई दिशा मेमोरी
+Sposta su	ऊपर
+Sposta giù	नीचे
+Togli questa memoria	यह मेमोरी हटाएँ
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	एंटीना की वर्तमान दिशा के साथ एक पंक्ति जोड़ता है; फिर नाम लिखें
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	कॉल साइन लोकेटर फ़ाइल (CALL3.TXT) में खोजा जाता है और लोकेटर के रूप में सहेजा जाता है
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	नई मेमोरी: मानचित्र पर चुना बिंदु या एंटीना का वर्तमान अज़ीमुथ (बदलने या हटाने के लिए मेमोरी पर दायाँ क्लिक)

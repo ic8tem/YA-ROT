@@ -847,3 +847,33 @@ Bande dei rotori	Pásma rotátorů
 In quali bande girano…	Na kterých pásmech se točí…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na ostatních pásmech automatické příkazy tímto rotátorem nehýbou, ruční ano
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Zobrazit přesah (oranžový oblouk a nápis OVERLAP)
++ Aggiungi memoria	+ Přidat paměť
++ Dove punta ora l'antenna	+ Kam teď míří anténa
+95, JN70FQ o IK0ABC	95, JN70FQ nebo IK0ABC
+Azimut, locatore o nominativo	Azimut, lokátor nebo značka
+Cambia la memoria «{0}»…	Změnit paměť «{0}»…
+Direzione	Směr
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Úplné poznámky a starší verze jsou na stránce verzí na GitHubu.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Paměť «{0}»: {1} není v souboru lokátorů; zadejte lokátor (pravé tlačítko na paměti)
+Nessuna memoria: aggiungine una qui sotto.	Žádné paměti: přidejte jednu níže.
+Novità della {0}	Novinky ve {0}
+Novità di YA-ROT {0}	Novinky v YA-ROT {0}
+Pagina delle versioni	Stránka verzí
+Togli la memoria	Odebrat paměť
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT byl aktualizován na {0}. Co je nového:
+es. Monte Faito	např. Monte Faito
+manca il bersaglio	chybí cíl
+manca il tuo locatore	chybí váš lokátor
+memoria cambiata: ★ {0} ({1})	paměť změněna: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	zadejte aspoň název nebo cíl
+scrivi gradi, un locatore o un nominativo	zadejte stupně, lokátor nebo značku
+tasto destro: cambia o togli	pravé tlačítko: změnit nebo odebrat
+{0} non è nel file dei locatori: scrivi il locatore	{0} není v souboru lokátorů: zadejte lokátor
+Memoria di puntamento	Paměť směru
+Nuova memoria di puntamento	Nová paměť směru
+Sposta su	Nahoru
+Sposta giù	Dolů
+Togli questa memoria	Odebrat tuto paměť
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Přidá řádek s aktuálním směrem antény; pak napište název
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Značka se hledá v souboru lokátorů (CALL3.TXT) a uloží se jako lokátor
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nová paměť: bod zvolený na mapě nebo aktuální azimut antény (pravým tlačítkem na paměti ji změníte nebo odeberete)

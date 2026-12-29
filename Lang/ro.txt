@@ -847,3 +847,33 @@ Bande dei rotori	Benzile rotoarelor
 In quali bande girano…	Pe ce benzi se rotesc…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Pe celelalte benzi comenzile automate nu mișcă acest rotor; cele manuale da
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Arată suprapunerea (arc portocaliu și eticheta OVERLAP)
++ Aggiungi memoria	+ Adaugă memorie
++ Dove punta ora l'antenna	+ Direcția actuală a antenei
+95, JN70FQ o IK0ABC	95, JN70FQ sau IK0ABC
+Azimut, locatore o nominativo	Azimut, locator sau indicativ
+Cambia la memoria «{0}»…	Modifică memoria «{0}»…
+Direzione	Direcție
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Notele complete și versiunile anterioare sunt pe pagina de versiuni GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Memoria «{0}»: {1} nu este în fișierul de locatoare; scrie locatorul (clic dreapta pe memorie)
+Nessuna memoria: aggiungine una qui sotto.	Nicio memorie: adaugă una mai jos.
+Novità della {0}	Noutăți în {0}
+Novità di YA-ROT {0}	Noutăți în YA-ROT {0}
+Pagina delle versioni	Pagina de versiuni
+Togli la memoria	Șterge memoria
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT a fost actualizat la {0}. Iată noutățile:
+es. Monte Faito	ex. Monte Faito
+manca il bersaglio	lipsește ținta
+manca il tuo locatore	lipsește locatorul tău
+memoria cambiata: ★ {0} ({1})	memorie modificată: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	scrie cel puțin numele sau ținta
+scrivi gradi, un locatore o un nominativo	scrie grade, un locator sau un indicativ
+tasto destro: cambia o togli	clic dreapta: modifică sau șterge
+{0} non è nel file dei locatori: scrivi il locatore	{0} nu este în fișierul de locatoare: scrie locatorul
+Memoria di puntamento	Memorie de orientare
+Nuova memoria di puntamento	Memorie de orientare nouă
+Sposta su	Mută sus
+Sposta giù	Mută jos
+Togli questa memoria	Șterge această memorie
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Adaugă un rând cu direcția actuală a antenei; apoi scrie numele
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Indicativul se caută în fișierul de locatoare (CALL3.TXT) și se salvează ca locator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Memorie nouă: punctul ales pe hartă sau azimutul actual al antenei (clic dreapta pe o memorie pentru a o modifica sau șterge)

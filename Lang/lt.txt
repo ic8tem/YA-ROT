@@ -847,3 +847,33 @@ Bande dei rotori	Rotorių diapazonai
 In quali bande girano…	Kuriuose diapazonuose sukasi…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Kituose diapazonuose automatinės komandos šio rotoriaus nejudina, rankinės – taip
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Rodyti persidengimą (oranžinis lankas ir užrašas OVERLAP)
++ Aggiungi memoria	+ Pridėti atmintį
++ Dove punta ora l'antenna	+ Dabartinė antenos kryptis
+95, JN70FQ o IK0ABC	95, JN70FQ arba IK0ABC
+Azimut, locatore o nominativo	Azimutas, lokatorius arba šaukinys
+Cambia la memoria «{0}»…	Keisti atmintį «{0}»…
+Direzione	Kryptis
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Išsamios pastabos ir ankstesnės versijos yra GitHub versijų puslapyje.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Atmintis «{0}»: {1} nėra lokatorių faile; įrašykite lokatorių (dešiniu pelės mygtuku ant atminties)
+Nessuna memoria: aggiungine una qui sotto.	Atminčių nėra: pridėkite žemiau.
+Novità della {0}	Kas nauja {0}
+Novità di YA-ROT {0}	Kas nauja YA-ROT {0}
+Pagina delle versioni	Versijų puslapis
+Togli la memoria	Pašalinti atmintį
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT atnaujinta iki {0}. Kas nauja:
+es. Monte Faito	pvz. Monte Faito
+manca il bersaglio	trūksta tikslo
+manca il tuo locatore	trūksta jūsų lokatoriaus
+memoria cambiata: ★ {0} ({1})	atmintis pakeista: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	įrašykite bent pavadinimą arba tikslą
+scrivi gradi, un locatore o un nominativo	įrašykite laipsnius, lokatorių arba šaukinį
+tasto destro: cambia o togli	dešinysis mygtukas: keisti arba pašalinti
+{0} non è nel file dei locatori: scrivi il locatore	{0} nėra lokatorių faile: įrašykite lokatorių
+Memoria di puntamento	Krypties atmintis
+Nuova memoria di puntamento	Nauja krypties atmintis
+Sposta su	Aukštyn
+Sposta giù	Žemyn
+Togli questa memoria	Pašalinti šią atmintį
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Prideda eilutę su dabartine antenos kryptimi; tada įrašykite pavadinimą
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Šaukinys ieškomas lokatorių faile (CALL3.TXT) ir išsaugomas kaip lokatorius
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nauja atmintis: žemėlapyje pasirinktas taškas arba dabartinis antenos azimutas (dešiniu mygtuku ant atminties ją pakeisite arba pašalinsite)

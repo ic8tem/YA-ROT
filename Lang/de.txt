@@ -848,3 +848,33 @@ Bande dei rotori	Bänder der Rotoren
 In quali bande girano…	Auf welchen Bändern sie drehen…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Auf den anderen Bändern bewegen automatische Befehle diesen Rotor nicht, Handbefehle schon
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Überlappung zeigen (oranger Bogen und Schrift OVERLAP)
++ Aggiungi memoria	+ Speicher hinzufügen
++ Dove punta ora l'antenna	+ Aktuelle Antennenrichtung
+95, JN70FQ o IK0ABC	95, JN70FQ oder IK0ABC
+Azimut, locatore o nominativo	Azimut, Locator oder Rufzeichen
+Cambia la memoria «{0}»…	Speicher «{0}» ändern…
+Direzione	Richtung
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Vollständige Hinweise und frühere Versionen stehen auf der Versionsseite bei GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Speicher «{0}»: {1} steht nicht in der Locator-Datei; Locator eingeben (Rechtsklick auf den Speicher)
+Nessuna memoria: aggiungine una qui sotto.	Keine Speicher: unten einen hinzufügen.
+Novità della {0}	Neu in {0}
+Novità di YA-ROT {0}	Neu in YA-ROT {0}
+Pagina delle versioni	Versionsseite
+Togli la memoria	Speicher entfernen
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT wurde auf {0} aktualisiert. Das ist neu:
+es. Monte Faito	z. B. Monte Faito
+manca il bersaglio	Ziel fehlt
+manca il tuo locatore	dein Locator fehlt
+memoria cambiata: ★ {0} ({1})	Speicher geändert: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	mindestens Name oder Ziel eingeben
+scrivi gradi, un locatore o un nominativo	Grad, Locator oder Rufzeichen eingeben
+tasto destro: cambia o togli	Rechtsklick: ändern oder entfernen
+{0} non è nel file dei locatori: scrivi il locatore	{0} steht nicht in der Locator-Datei: Locator eingeben
+Memoria di puntamento	Richtungsspeicher
+Nuova memoria di puntamento	Neuer Richtungsspeicher
+Sposta su	Nach oben
+Sposta giù	Nach unten
+Togli questa memoria	Diesen Speicher entfernen
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Fügt eine Zeile mit der aktuellen Antennenrichtung hinzu; dann den Namen eingeben
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Das Rufzeichen wird in der Locator-Datei (CALL3.TXT) gesucht und als Locator gespeichert
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Neuer Speicher: der auf der Karte gewählte Punkt oder der aktuelle Antennenazimut (Rechtsklick auf einen Speicher zum Ändern oder Entfernen)

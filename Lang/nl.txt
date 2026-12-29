@@ -847,3 +847,33 @@ Bande dei rotori	Banden van de rotors
 In quali bande girano…	Op welke banden ze draaien…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Op de andere banden bewegen automatische opdrachten deze rotor niet, handmatige wel
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Overlap tonen (oranje boog en tekst OVERLAP)
++ Aggiungi memoria	+ Geheugen toevoegen
++ Dove punta ora l'antenna	+ Huidige antennerichting
+95, JN70FQ o IK0ABC	95, JN70FQ of IK0ABC
+Azimut, locatore o nominativo	Azimut, locator of roepnaam
+Cambia la memoria «{0}»…	Geheugen «{0}» wijzigen…
+Direzione	Richting
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Volledige notities en eerdere versies staan op de versiepagina op GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Geheugen «{0}»: {1} staat niet in het locatorbestand; vul de locator in (rechtsklik op het geheugen)
+Nessuna memoria: aggiungine una qui sotto.	Geen geheugens: voeg er hieronder een toe.
+Novità della {0}	Nieuw in {0}
+Novità di YA-ROT {0}	Nieuw in YA-ROT {0}
+Pagina delle versioni	Versiepagina
+Togli la memoria	Geheugen verwijderen
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT is bijgewerkt naar {0}. Dit is nieuw:
+es. Monte Faito	bv. Monte Faito
+manca il bersaglio	doel ontbreekt
+manca il tuo locatore	je locator ontbreekt
+memoria cambiata: ★ {0} ({1})	geheugen gewijzigd: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	vul minstens de naam of het doel in
+scrivi gradi, un locatore o un nominativo	vul graden, een locator of een roepnaam in
+tasto destro: cambia o togli	rechtsklik: wijzigen of verwijderen
+{0} non è nel file dei locatori: scrivi il locatore	{0} staat niet in het locatorbestand: vul de locator in
+Memoria di puntamento	Richtingsgeheugen
+Nuova memoria di puntamento	Nieuw richtingsgeheugen
+Sposta su	Omhoog
+Sposta giù	Omlaag
+Togli questa memoria	Dit geheugen verwijderen
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Voegt een regel toe met de huidige antennerichting; typ dan de naam
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	De roepnaam wordt opgezocht in het locatorbestand (CALL3.TXT) en als locator opgeslagen
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nieuw geheugen: het op de kaart gekozen punt of de huidige antenne-azimut (rechtsklik op een geheugen om het te wijzigen of te verwijderen)

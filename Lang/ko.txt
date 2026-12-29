@@ -847,3 +847,33 @@ Bande dei rotori	로테이터 밴드
 In quali bande girano…	어떤 밴드에서 도나…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	다른 밴드에서는 자동 명령이 그 로테이터를 움직이지 않고, 수동 명령은 움직입니다
 Mostra l'overlap (arco arancio e scritta OVERLAP)	오버랩 표시 (주황색 호와 OVERLAP 표시)
++ Aggiungi memoria	+ 메모리 추가
++ Dove punta ora l'antenna	+ 안테나의 현재 방향
+95, JN70FQ o IK0ABC	95, JN70FQ 또는 IK0ABC
+Azimut, locatore o nominativo	방위각, 로케이터 또는 콜사인
+Cambia la memoria «{0}»…	메모리 «{0}» 변경…
+Direzione	방향
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	전체 설명과 이전 버전은 GitHub 릴리스 페이지에 있습니다.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	메모리 «{0}»: {1}이(가) 로케이터 파일에 없습니다. 로케이터를 입력하세요(메모리에서 오른쪽 클릭)
+Nessuna memoria: aggiungine una qui sotto.	메모리가 없습니다: 아래에서 추가하세요.
+Novità della {0}	{0}의 새 기능
+Novità di YA-ROT {0}	YA-ROT {0}의 새 기능
+Pagina delle versioni	릴리스 페이지
+Togli la memoria	메모리 삭제
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT가 {0}(으)로 업데이트되었습니다. 새 기능:
+es. Monte Faito	예: Monte Faito
+manca il bersaglio	목표 없음
+manca il tuo locatore	내 로케이터 없음
+memoria cambiata: ★ {0} ({1})	메모리 변경: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	최소한 이름이나 목표를 입력하세요
+scrivi gradi, un locatore o un nominativo	각도, 로케이터 또는 콜사인을 입력하세요
+tasto destro: cambia o togli	오른쪽 클릭: 변경 또는 삭제
+{0} non è nel file dei locatori: scrivi il locatore	{0}이(가) 로케이터 파일에 없습니다: 로케이터를 입력하세요
+Memoria di puntamento	방향 메모리
+Nuova memoria di puntamento	새 방향 메모리
+Sposta su	위로
+Sposta giù	아래로
+Togli questa memoria	이 메모리 삭제
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	안테나의 현재 방향으로 행을 추가합니다. 그다음 이름을 입력하세요
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	콜사인을 로케이터 파일(CALL3.TXT)에서 찾아 로케이터로 저장합니다
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	새 메모리: 지도에서 고른 지점 또는 안테나의 현재 방위각(메모리를 오른쪽 클릭하면 변경 또는 삭제)

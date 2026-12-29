@@ -847,3 +847,33 @@ Bande dei rotori	ローテーターのバンド
 In quali bande girano…	回すバンド…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	ほかのバンドでは自動コマンドでそのローテーターは動かず、手動操作では動きます
 Mostra l'overlap (arco arancio e scritta OVERLAP)	オーバーラップを表示（オレンジの弧と OVERLAP の表示）
++ Aggiungi memoria	+ メモリーを追加
++ Dove punta ora l'antenna	+ アンテナの現在の方向
+95, JN70FQ o IK0ABC	95、JN70FQ または IK0ABC
+Azimut, locatore o nominativo	方位角、ロケーターまたはコールサイン
+Cambia la memoria «{0}»…	メモリー「{0}」を変更…
+Direzione	方向
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	詳しい説明と以前のバージョンは GitHub のリリースページにあります。
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	メモリー「{0}」：{1} はロケーターファイルにありません。ロケーターを入力してください（メモリーを右クリック）
+Nessuna memoria: aggiungine una qui sotto.	メモリーがありません：下で追加してください。
+Novità della {0}	{0} の新機能
+Novità di YA-ROT {0}	YA-ROT {0} の新機能
+Pagina delle versioni	リリースページ
+Togli la memoria	メモリーを削除
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT は {0} に更新されました。新機能：
+es. Monte Faito	例：Monte Faito
+manca il bersaglio	目標がありません
+manca il tuo locatore	あなたのロケーターがありません
+memoria cambiata: ★ {0} ({1})	メモリーを変更：★ {0}（{1}）
+scrivi almeno il nome o il bersaglio	少なくとも名前か目標を入力してください
+scrivi gradi, un locatore o un nominativo	度数、ロケーターまたはコールサインを入力
+tasto destro: cambia o togli	右クリック：変更または削除
+{0} non è nel file dei locatori: scrivi il locatore	{0} はロケーターファイルにありません：ロケーターを入力してください
+Memoria di puntamento	方向メモリー
+Nuova memoria di puntamento	新しい方向メモリー
+Sposta su	上へ
+Sposta giù	下へ
+Togli questa memoria	このメモリーを削除
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	アンテナの現在の方向で行を追加します。続いて名前を入力
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	コールサインをロケーターファイル（CALL3.TXT）で検索し、ロケーターとして保存します
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	新しいメモリー：地図で選んだ地点またはアンテナの現在の方位角（メモリーを右クリックで変更または削除）

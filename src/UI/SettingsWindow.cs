@@ -951,10 +951,56 @@ namespace YaRot
         Control MemoryTab()
         {
             var sp = new StackPanel { Spacing = 6 };
-            var mem = new TextBox { AcceptsReturn = true, Height = 150, FontSize = 12.5, Watermark = L.T("una per riga: nome ; azimut o locatore\nPonte M. Faito ; 95\nIK0ABC ; JN61FW"),
-                Text = string.Join("\n", S.Memories.Select(m => m.Name + " ; " + m.Target)) };
+            // 1.1.4 (IC8TEM 29/12/2026): memorie in tabella (nome, bersaglio, direzione calcolata, sposta, togli)
+            var memRows = new StackPanel { Spacing = 3 };
+            var memList = S.Memories.Select(m => { var c = new Memory { Name = m.Name, Target = m.Target }; Memory.Repair(c); return c; }).ToList();
+            async void AzText(TextBlock info, string t)
+            {
+                var mw = MainWindow.Current; if (mw == null) return;
+                info.Tag = t;
+                var (txt, _) = await MemoryWindow.Describe(mw, t);
+                if (Equals(info.Tag, t)) info.Text = txt;
+            }
+            void Rebuild()
+            {
+                memRows.Children.Clear();
+                var head = new Grid { ColumnDefinitions = new ColumnDefinitions("26,*,130,150,96") };
+                void H(string t, int c) { var l = U.Lbl(t, 11, true, Pal.Muted); Grid.SetColumn(l, c); head.Children.Add(l); }
+                H("#", 0); H("Nome", 1); H("Azimut, locatore o nominativo", 2); H("Direzione", 3);
+                memRows.Children.Add(head);
+                for (int i = 0; i < memList.Count; i++)
+                {
+                    var m = memList[i]; int idx = i;
+                    var g = new Grid { ColumnDefinitions = new ColumnDefinitions("26,*,130,150,96") };
+                    var num = U.Lbl(i < 9 ? (i + 1).ToString() : "", 12, true, Pal.Accent); num.VerticalAlignment = VerticalAlignment.Center;
+                    var name = new TextBox { Text = m.Name, FontSize = 12.5, Margin = new Thickness(0, 0, 4, 0), Watermark = L.T("es. Monte Faito") };
+                    var tgt = new TextBox { Text = m.Target, FontSize = 12.5, Margin = new Thickness(0, 0, 4, 0), Watermark = L.T("95, JN70FQ o IK0ABC") };
+                    var info = U.Lbl("", 11.5, false, Pal.Muted); info.VerticalAlignment = VerticalAlignment.Center; info.TextWrapping = TextWrapping.Wrap;
+                    AzText(info, m.Target);
+                    name.TextChanged += (_, _) => m.Name = name.Text ?? "";
+                    tgt.TextChanged += (_, _) => { m.Target = tgt.Text ?? ""; AzText(info, m.Target); };
+                    var up = U.Pill("↑", () => { if (idx > 0) { (memList[idx - 1], memList[idx]) = (memList[idx], memList[idx - 1]); Rebuild(); } }, false, null, "Sposta su");
+                    var dn = U.Pill("↓", () => { if (idx < memList.Count - 1) { (memList[idx + 1], memList[idx]) = (memList[idx], memList[idx + 1]); Rebuild(); } }, false, null, "Sposta giù");
+                    var del = U.Pill("✕", () => { memList.RemoveAt(idx); Rebuild(); }, false, Pal.Red, "Togli questa memoria");
+                    foreach (var b in new[] { up, dn, del }) { b.Padding = new Thickness(7, 2); b.Margin = new Thickness(0, 0, 2, 0); }
+                    var btns = new StackPanel { Orientation = Orientation.Horizontal, Children = { up, dn, del } };
+                    Grid.SetColumn(num, 0); Grid.SetColumn(name, 1); Grid.SetColumn(tgt, 2); Grid.SetColumn(info, 3); Grid.SetColumn(btns, 4);
+                    g.Children.Add(num); g.Children.Add(name); g.Children.Add(tgt); g.Children.Add(info); g.Children.Add(btns);
+                    memRows.Children.Add(g);
+                }
+                if (memList.Count == 0) memRows.Children.Add(U.Lbl("Nessuna memoria: aggiungine una qui sotto.", 11.5, false, Pal.Muted));
+            }
+            Rebuild();
+            var addMem = U.Pill("+ Aggiungi memoria", () => { memList.Add(new Memory()); Rebuild(); }, true);
+            var addHere = U.Pill("+ Dove punta ora l'antenna", () =>
+            {
+                var az = MainWindow.Current?.AntennaAz;
+                if (az == null) return;
+                memList.Add(new Memory { Name = az.Value.ToString("0", CultureInfo.InvariantCulture) + "°", Target = az.Value.ToString("0", CultureInfo.InvariantCulture) }); Rebuild();
+            }, false, null, "Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome");
             sp.Children.Add(U.Card("Memorie di puntamento",
-                U.Lbl("Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).", 11.5, false, Pal.Muted), mem));
+                U.Lbl("Pulsanti ★ nella mappa e nelle strisce, prima delle zone; i tasti 1…9 richiamano le prime nove. Il bersaglio è un azimut in gradi o un locatore (fino a 10 caratteri).", 11.5, false, Pal.Muted),
+                memRows, U.Row(addMem, addHere)));
             var routes = new TextBox { AcceptsReturn = true, Height = 90, FontSize = 12.5, Text = string.Join("\n", S.Routes), Watermark = L.T("nome ; azimut/secondi, azimut/secondi, … ; ripeti") };
             sp.Children.Add(U.Card("Percorsi a tappe",
                 U.Lbl("Una riga per percorso: il rotore va a ogni direzione, aspetta di arrivare, resta i secondi indicati e passa alla successiva; «; ripeti» lo fa ricominciare. Esempio: Giro d'ascolto ; 0/60, 90/60, 180/60, 270/60 ; ripeti. Si avvia dalla finestra della mappa; STOP o ■ lo ferma.", 11.5, false, Pal.Muted), routes));
@@ -995,9 +1041,18 @@ namespace YaRot
                 U.Pill("Apri la finestra dei beacon", () => { var m = MainWindow.Current; if (m != null) BeaconWindow.Open(m); })));
             _save.Add(() =>
             {
-                S.Memories = (mem.Text ?? "").Split('\n').Select(l => l.Trim()).Where(l => l != "")
-                    .Select(l => { var p = l.Split(';', 2); return new Memory { Name = p[0].Trim(), Target = p.Length > 1 ? p[1].Trim() : "" }; })
-                    .Where(m => m.Name != "").ToList();
+                foreach (var m in memList)
+                {
+                    Memory.Repair(m);
+                    // 1.1.4: un nominativo trovato nel file dei locatori si salva come locatore (il nome resta, o diventa il nominativo)
+                    if (Memory.LooksLikeCall(m.Target))
+                    {
+                        string g = null; try { g = Call3.Lookup(S.Call3File, m.Target, out _); } catch { }
+                        if (g != null) { if (m.Name == "") m.Name = m.Target.ToUpperInvariant(); m.Target = g; }
+                    }
+                    if (m.Name == "" && m.Target != "") m.Name = m.Target;
+                }
+                S.Memories = memList.Where(m => m.Name != "" || m.Target != "").Select(m => new Memory { Name = m.Name, Target = m.Target }).ToList();
                 S.AutoParkMin = int.TryParse(parkMin.Text, out int pm) ? Math.Max(0, pm) : 0;
                 S.ParkOnExit = parkExit.IsChecked == true;
                 S.N1mmSend = n1.IsChecked == true; S.N1mmSendAddress = (n1a.Text ?? "127.0.0.1").Trim();

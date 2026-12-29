@@ -115,6 +115,23 @@ namespace YaRot
     public sealed class Memory
     {
         public string Name = "", Target = "";      // Target: azimut in gradi oppure locatore
+
+        /// <summary>1.1.4: sembra un nominativo (lettere e cifre, almeno una cifra, non un locatore né un numero).</summary>
+        public static bool LooksLikeCall(string t)
+        {
+            t = (t ?? "").Trim().ToUpperInvariant();
+            if (t.Length < 3 || t.Length > 14 || Locator.IsValid(t)) return false;
+            return System.Text.RegularExpressions.Regex.IsMatch(t, @"^([A-Z0-9]{1,4}/)?[A-Z0-9]{0,3}[0-9][A-Z]{1,4}(/[A-Z0-9]{1,4})?$") && t.Any(char.IsLetter);
+        }
+
+        /// <summary>1.1.4: «vesuvio 26 ;» (bersaglio scritto nel nome, vecchia casella di testo) diventa nome «vesuvio», bersaglio «26».</summary>
+        public static void Repair(Memory m)
+        {
+            m.Name = (m.Name ?? "").Trim(); m.Target = (m.Target ?? "").Trim();
+            if (m.Target != "") return;
+            var x = System.Text.RegularExpressions.Regex.Match(m.Name, @"^(.*\S)\s+(\d{1,3}(?:[.,]\d+)?°?|[A-Ra-r]{2}\d{2}(?:[A-Xa-x]{2}(?:\d{2}(?:[A-Xa-x]{2})?)?)?)$");
+            if (x.Success) { m.Name = x.Groups[1].Value.Trim(); m.Target = x.Groups[2].Value.Trim(); }
+        }
         public override string ToString() => Name;
     }
 
@@ -218,6 +235,7 @@ namespace YaRot
         public bool ModSatellites = true, ModSky = true, ModProp = true, ModUdp = true, ModHorizon = true, ModRelays = false, ModTray = true;
         public bool AutoStartOs;
         public List<ExtraRotor> ExtraRotors = new List<ExtraRotor>();
+        public string LastRunVersion = "";  // 1.2: ultima versione avviata, per mostrare le novità dopo l'aggiornamento
         public bool BandsAsked = false;   // 1.1.3: si è già chiesto in quali bande girano i rotori
         public string MainRotorName = "R1";     // 0.7.6: nome del rotore principale (scelta del rotore, N1MM <rotor>)
         public int RotorTarget = -1;            // 0.7.6: quale rotore comandare: -1 tutti, 0 il principale, 1…3 i rotori in più   // 0.7.6: fino a 3 rotori in più   // 0.7.6: avvio automatico con il sistema operativo
@@ -413,6 +431,8 @@ namespace YaRot
             foreach (var r in new[] { Rotor }.Concat(ExtraRotors.Select(x => x.R))) r.Bands ??= new List<string>();
             if (ExtraRotors.Count > 3) ExtraRotors.RemoveRange(3, ExtraRotors.Count - 3);
             Memories ??= new List<Memory>();
+            Memories.RemoveAll(m => m == null);
+            foreach (var m in Memories) Memory.Repair(m);
             QuickSlots ??= new List<Memory>(); while (QuickSlots.Count < 6) QuickSlots.Add(new Memory()); if (QuickSlots.Count > 6) QuickSlots.RemoveRange(6, QuickSlots.Count - 6);
             for (int i = 0; i < 6; i++) QuickSlots[i] ??= new Memory(); StripVWPx = Math.Max(150, Math.Min(400, StripVWPx)); MapTextScale = Math.Max(0.7, Math.Min(2.5, MapTextScale));
             Relay ??= new RelaySettings(); Relay.Relays ??= new List<RelayDef>();

@@ -845,3 +845,33 @@ Bande dei rotori	Pasovi rotatorjev
 In quali bande girano…	Na katerih pasovih se vrtijo…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na drugih pasovih samodejni ukazi tega rotatorja ne premikajo, ročni pa
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Prikaži prekrivanje (oranžni lok in napis OVERLAP)
++ Aggiungi memoria	+ Dodaj pomnilnik
++ Dove punta ora l'antenna	+ Kamor zdaj kaže antena
+95, JN70FQ o IK0ABC	95, JN70FQ ali IK0ABC
+Azimut, locatore o nominativo	Azimut, lokator ali klicni znak
+Cambia la memoria «{0}»…	Spremeni pomnilnik «{0}»…
+Direzione	Smer
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Celotne opombe in prejšnje različice so na strani izdaj na GitHubu.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Pomnilnik «{0}»: {1} ni v datoteki lokatorjev; vpišite lokator (desni klik na pomnilnik)
+Nessuna memoria: aggiungine una qui sotto.	Ni pomnilnikov: dodajte enega spodaj.
+Novità della {0}	Novosti v {0}
+Novità di YA-ROT {0}	Novosti v YA-ROT {0}
+Pagina delle versioni	Stran izdaj
+Togli la memoria	Odstrani pomnilnik
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT je posodobljen na {0}. Novosti:
+es. Monte Faito	npr. Monte Faito
+manca il bersaglio	manjka cilj
+manca il tuo locatore	manjka vaš lokator
+memoria cambiata: ★ {0} ({1})	pomnilnik spremenjen: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	vpišite vsaj ime ali cilj
+scrivi gradi, un locatore o un nominativo	vpišite stopinje, lokator ali klicni znak
+tasto destro: cambia o togli	desni klik: spremeni ali odstrani
+{0} non è nel file dei locatori: scrivi il locatore	{0} ni v datoteki lokatorjev: vpišite lokator
+Memoria di puntamento	Pomnilnik smeri
+Nuova memoria di puntamento	Nov pomnilnik smeri
+Sposta su	Gor
+Sposta giù	Dol
+Togli questa memoria	Odstrani ta pomnilnik
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Doda vrstico s trenutno smerjo antene; nato vpišite ime
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Klicni znak se poišče v datoteki lokatorjev (CALL3.TXT) in shrani kot lokator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nov pomnilnik: točka, izbrana na zemljevidu, ali trenutni azimut antene (desni klik na pomnilnik za spremembo ali odstranitev)

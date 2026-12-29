@@ -847,3 +847,33 @@ Bande dei rotori	Rotorernes bånd
 In quali bande girano…	Hvilke bånd de drejer på…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	På de andre bånd flytter automatiske kommandoer ikke den rotor; manuelle gør
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Vis overlap (orange bue og teksten OVERLAP)
++ Aggiungi memoria	+ Tilføj hukommelse
++ Dove punta ora l'antenna	+ Antennens nuværende retning
+95, JN70FQ o IK0ABC	95, JN70FQ eller IK0ABC
+Azimut, locatore o nominativo	Azimut, lokator eller kaldesignal
+Cambia la memoria «{0}»…	Ret hukommelsen «{0}»…
+Direzione	Retning
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Fulde noter og tidligere versioner findes på versionssiden på GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Hukommelse «{0}»: {1} findes ikke i lokatorfilen; skriv lokatoren (højreklik på hukommelsen)
+Nessuna memoria: aggiungine una qui sotto.	Ingen hukommelser: tilføj én nedenfor.
+Novità della {0}	Nyt i {0}
+Novità di YA-ROT {0}	Nyt i YA-ROT {0}
+Pagina delle versioni	Versionssiden
+Togli la memoria	Fjern hukommelsen
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT er opdateret til {0}. Dette er nyt:
+es. Monte Faito	f.eks. Monte Faito
+manca il bersaglio	mål mangler
+manca il tuo locatore	din lokator mangler
+memoria cambiata: ★ {0} ({1})	hukommelse ændret: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	skriv mindst navnet eller målet
+scrivi gradi, un locatore o un nominativo	skriv grader, en lokator eller et kaldesignal
+tasto destro: cambia o togli	højreklik: ret eller fjern
+{0} non è nel file dei locatori: scrivi il locatore	{0} findes ikke i lokatorfilen: skriv lokatoren
+Memoria di puntamento	Retningshukommelse
+Nuova memoria di puntamento	Ny retningshukommelse
+Sposta su	Flyt op
+Sposta giù	Flyt ned
+Togli questa memoria	Fjern denne hukommelse
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Tilføjer en række med antennens nuværende retning; skriv derefter navnet
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Kaldesignalet slås op i lokatorfilen (CALL3.TXT) og gemmes som lokator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Ny hukommelse: punktet valgt på kortet eller antennens nuværende azimut (højreklik på en hukommelse for at rette eller fjerne den)

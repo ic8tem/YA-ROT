@@ -847,3 +847,33 @@ Bande dei rotori	Rotoru diapazoni
 In quali bande girano…	Kuros diapazonos griežas…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Pārējos diapazonos automātiskās komandas šo rotoru nekustina, manuālās gan
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Rādīt pārklāšanos (oranžs loks un uzraksts OVERLAP)
++ Aggiungi memoria	+ Pievienot atmiņu
++ Dove punta ora l'antenna	+ Antenas pašreizējais virziens
+95, JN70FQ o IK0ABC	95, JN70FQ vai IK0ABC
+Azimut, locatore o nominativo	Azimuts, lokators vai izsaukums
+Cambia la memoria «{0}»…	Mainīt atmiņu «{0}»…
+Direzione	Virziens
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Pilnas piezīmes un iepriekšējās versijas ir GitHub versiju lapā.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Atmiņa «{0}»: {1} nav lokatoru failā; ieraksti lokatoru (labais klikšķis uz atmiņas)
+Nessuna memoria: aggiungine una qui sotto.	Nav atmiņu: pievieno vienu zemāk.
+Novità della {0}	Jaunumi {0}
+Novità di YA-ROT {0}	Jaunumi YA-ROT {0}
+Pagina delle versioni	Versiju lapa
+Togli la memoria	Noņemt atmiņu
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT ir atjaunināts uz {0}. Jaunumi:
+es. Monte Faito	piem. Monte Faito
+manca il bersaglio	trūkst mērķa
+manca il tuo locatore	trūkst tava lokatora
+memoria cambiata: ★ {0} ({1})	atmiņa mainīta: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	ieraksti vismaz nosaukumu vai mērķi
+scrivi gradi, un locatore o un nominativo	ieraksti grādus, lokatoru vai izsaukumu
+tasto destro: cambia o togli	labais klikšķis: mainīt vai noņemt
+{0} non è nel file dei locatori: scrivi il locatore	{0} nav lokatoru failā: ieraksti lokatoru
+Memoria di puntamento	Virziena atmiņa
+Nuova memoria di puntamento	Jauna virziena atmiņa
+Sposta su	Uz augšu
+Sposta giù	Uz leju
+Togli questa memoria	Noņemt šo atmiņu
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Pievieno rindu ar antenas pašreizējo virzienu; tad ieraksti nosaukumu
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Izsaukumu meklē lokatoru failā (CALL3.TXT) un saglabā kā lokatoru
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Jauna atmiņa: kartē izvēlētais punkts vai antenas pašreizējais azimuts (labais klikšķis uz atmiņas, lai to mainītu vai noņemtu)

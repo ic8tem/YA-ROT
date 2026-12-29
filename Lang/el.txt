@@ -847,3 +847,33 @@ Bande dei rotori	Μπάντες ροτόρων
 In quali bande girano…	Σε ποιες μπάντες γυρίζουν…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Στις άλλες μπάντες οι αυτόματες εντολές δεν κινούν αυτόν τον ρότορα· οι χειροκίνητες ναι
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Εμφάνιση επικάλυψης (πορτοκαλί τόξο και ένδειξη OVERLAP)
++ Aggiungi memoria	+ Προσθήκη μνήμης
++ Dove punta ora l'antenna	+ Πού δείχνει τώρα η κεραία
+95, JN70FQ o IK0ABC	95, JN70FQ ή IK0ABC
+Azimut, locatore o nominativo	Αζιμούθιο, locator ή διακριτικό
+Cambia la memoria «{0}»…	Αλλαγή μνήμης «{0}»…
+Direzione	Κατεύθυνση
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Πλήρεις σημειώσεις και παλαιότερες εκδόσεις στη σελίδα εκδόσεων του GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Μνήμη «{0}»: το {1} δεν υπάρχει στο αρχείο locator· γράψτε το locator (δεξί κλικ στη μνήμη)
+Nessuna memoria: aggiungine una qui sotto.	Καμία μνήμη: προσθέστε μία παρακάτω.
+Novità della {0}	Τι νέο στην {0}
+Novità di YA-ROT {0}	Τι νέο στο YA-ROT {0}
+Pagina delle versioni	Σελίδα εκδόσεων
+Togli la memoria	Αφαίρεση μνήμης
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	Το YA-ROT ενημερώθηκε στην {0}. Τι νέο υπάρχει:
+es. Monte Faito	π.χ. Monte Faito
+manca il bersaglio	λείπει ο στόχος
+manca il tuo locatore	λείπει το locator σας
+memoria cambiata: ★ {0} ({1})	η μνήμη άλλαξε: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	γράψτε τουλάχιστον το όνομα ή τον στόχο
+scrivi gradi, un locatore o un nominativo	γράψτε μοίρες, locator ή διακριτικό
+tasto destro: cambia o togli	δεξί κλικ: αλλαγή ή αφαίρεση
+{0} non è nel file dei locatori: scrivi il locatore	Το {0} δεν υπάρχει στο αρχείο locator: γράψτε το locator
+Memoria di puntamento	Μνήμη κατεύθυνσης
+Nuova memoria di puntamento	Νέα μνήμη κατεύθυνσης
+Sposta su	Πάνω
+Sposta giù	Κάτω
+Togli questa memoria	Αφαίρεση αυτής της μνήμης
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Προσθέτει γραμμή με την τρέχουσα κατεύθυνση της κεραίας· μετά γράψτε το όνομα
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Το διακριτικό αναζητείται στο αρχείο locator (CALL3.TXT) και αποθηκεύεται ως locator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Νέα μνήμη: το σημείο που επιλέχθηκε στον χάρτη ή το τρέχον αζιμούθιο της κεραίας (δεξί κλικ σε μνήμη για αλλαγή ή αφαίρεση)

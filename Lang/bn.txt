@@ -847,3 +847,33 @@ Bande dei rotori	রোটেটরের ব্যান্ড
 In quali bande girano…	কোন ব্যান্ডে ঘোরে…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	অন্য ব্যান্ডে স্বয়ংক্রিয় নির্দেশ ওই রোটেটর নাড়ায় না; হাতের নির্দেশ নাড়ায়
 Mostra l'overlap (arco arancio e scritta OVERLAP)	ওভারল্যাপ দেখান (কমলা চাপ ও OVERLAP লেখা)
++ Aggiungi memoria	+ মেমরি যোগ করুন
++ Dove punta ora l'antenna	+ অ্যান্টেনা এখন কোন দিকে
+95, JN70FQ o IK0ABC	95, JN70FQ বা IK0ABC
+Azimut, locatore o nominativo	অ্যাজিমাথ, লোকেটর বা কল সাইন
+Cambia la memoria «{0}»…	মেমরি «{0}» বদলান…
+Direzione	দিক
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	সম্পূর্ণ নোট ও আগের সংস্করণ GitHub-এর রিলিজ পাতায় আছে।
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	মেমরি «{0}»: {1} লোকেটর ফাইলে নেই; লোকেটর লিখুন (মেমরিতে ডান ক্লিক)
+Nessuna memoria: aggiungine una qui sotto.	কোনো মেমরি নেই: নিচে একটি যোগ করুন।
+Novità della {0}	{0}-এ নতুন
+Novità di YA-ROT {0}	YA-ROT {0}-এ নতুন
+Pagina delle versioni	রিলিজ পাতা
+Togli la memoria	মেমরি সরান
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT {0}-এ হালনাগাদ হয়েছে। নতুন যা আছে:
+es. Monte Faito	যেমন Monte Faito
+manca il bersaglio	লক্ষ্য নেই
+manca il tuo locatore	আপনার লোকেটর নেই
+memoria cambiata: ★ {0} ({1})	মেমরি বদলেছে: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	অন্তত নাম বা লক্ষ্য লিখুন
+scrivi gradi, un locatore o un nominativo	ডিগ্রি, লোকেটর বা কল সাইন লিখুন
+tasto destro: cambia o togli	ডান ক্লিক: বদলান বা সরান
+{0} non è nel file dei locatori: scrivi il locatore	{0} লোকেটর ফাইলে নেই: লোকেটর লিখুন
+Memoria di puntamento	দিক মেমরি
+Nuova memoria di puntamento	নতুন দিক মেমরি
+Sposta su	উপরে
+Sposta giù	নিচে
+Togli questa memoria	এই মেমরি সরান
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	অ্যান্টেনার বর্তমান দিকসহ একটি সারি যোগ করে; তারপর নাম লিখুন
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	কল সাইন লোকেটর ফাইলে (CALL3.TXT) খোঁজা হয় এবং লোকেটর হিসেবে সংরক্ষিত হয়
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	নতুন মেমরি: মানচিত্রে বাছাই করা বিন্দু বা অ্যান্টেনার বর্তমান অ্যাজিমাথ (বদলাতে বা সরাতে মেমরিতে ডান ক্লিক)

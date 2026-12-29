@@ -846,3 +846,33 @@ Bande dei rotori	ย่านของโรเตเตอร์
 In quali bande girano…	หมุนในย่านใด…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	ในย่านอื่น คำสั่งอัตโนมัติไม่ขยับโรเตเตอร์นั้น คำสั่งด้วยมือขยับ
 Mostra l'overlap (arco arancio e scritta OVERLAP)	แสดงโอเวอร์แลป (ส่วนโค้งสีส้มและป้าย OVERLAP)
++ Aggiungi memoria	+ เพิ่มหน่วยความจำ
++ Dove punta ora l'antenna	+ ทิศที่สายอากาศชี้อยู่ตอนนี้
+95, JN70FQ o IK0ABC	95, JN70FQ หรือ IK0ABC
+Azimut, locatore o nominativo	มุมแอซิมัท โลเคเตอร์ หรือนามเรียกขาน
+Cambia la memoria «{0}»…	แก้ไขหน่วยความจำ «{0}»…
+Direzione	ทิศทาง
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	บันทึกฉบับเต็มและรุ่นก่อนหน้าอยู่ในหน้ารุ่นบน GitHub
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	หน่วยความจำ «{0}»: ไม่มี {1} ในไฟล์โลเคเตอร์ พิมพ์โลเคเตอร์ (คลิกขวาที่หน่วยความจำ)
+Nessuna memoria: aggiungine una qui sotto.	ไม่มีหน่วยความจำ: เพิ่มด้านล่าง
+Novità della {0}	มีอะไรใหม่ใน {0}
+Novità di YA-ROT {0}	มีอะไรใหม่ใน YA-ROT {0}
+Pagina delle versioni	หน้ารุ่น
+Togli la memoria	ลบหน่วยความจำ
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT อัปเดตเป็น {0} แล้ว สิ่งที่ใหม่:
+es. Monte Faito	เช่น Monte Faito
+manca il bersaglio	ไม่มีเป้าหมาย
+manca il tuo locatore	ไม่มีโลเคเตอร์ของคุณ
+memoria cambiata: ★ {0} ({1})	เปลี่ยนหน่วยความจำ: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	พิมพ์อย่างน้อยชื่อหรือเป้าหมาย
+scrivi gradi, un locatore o un nominativo	พิมพ์องศา โลเคเตอร์ หรือนามเรียกขาน
+tasto destro: cambia o togli	คลิกขวา: แก้ไขหรือลบ
+{0} non è nel file dei locatori: scrivi il locatore	ไม่มี {0} ในไฟล์โลเคเตอร์: พิมพ์โลเคเตอร์
+Memoria di puntamento	หน่วยความจำทิศ
+Nuova memoria di puntamento	หน่วยความจำทิศใหม่
+Sposta su	เลื่อนขึ้น
+Sposta giù	เลื่อนลง
+Togli questa memoria	ลบหน่วยความจำนี้
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	เพิ่มแถวพร้อมทิศปัจจุบันของสายอากาศ แล้วพิมพ์ชื่อ
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	ค้นหานามเรียกขานในไฟล์โลเคเตอร์ (CALL3.TXT) และบันทึกเป็นโลเคเตอร์
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	หน่วยความจำใหม่: จุดที่เลือกบนแผนที่หรือแอซิมัทปัจจุบันของสายอากาศ (คลิกขวาที่หน่วยความจำเพื่อแก้ไขหรือลบ)

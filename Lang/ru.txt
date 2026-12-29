@@ -847,3 +847,33 @@ Bande dei rotori	Диапазоны ОПУ
 In quali bande girano…	На каких диапазонах вращаются…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	На остальных диапазонах автоматические команды это ОПУ не двигают, ручные — да
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Показывать перекрытие (оранжевая дуга и надпись OVERLAP)
++ Aggiungi memoria	+ Добавить память
++ Dove punta ora l'antenna	+ Куда сейчас смотрит антенна
+95, JN70FQ o IK0ABC	95, JN70FQ или IK0ABC
+Azimut, locatore o nominativo	Азимут, локатор или позывной
+Cambia la memoria «{0}»…	Изменить память «{0}»…
+Direzione	Направление
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Полные заметки и прежние версии — на странице выпусков GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Память «{0}»: {1} нет в файле локаторов; введите локатор (правый клик по памяти)
+Nessuna memoria: aggiungine una qui sotto.	Нет ячеек памяти: добавьте ниже.
+Novità della {0}	Новое в {0}
+Novità di YA-ROT {0}	Новое в YA-ROT {0}
+Pagina delle versioni	Страница выпусков
+Togli la memoria	Удалить память
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT обновлён до {0}. Что нового:
+es. Monte Faito	напр. Monte Faito
+manca il bersaglio	нет цели
+manca il tuo locatore	нет вашего локатора
+memoria cambiata: ★ {0} ({1})	память изменена: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	введите хотя бы имя или цель
+scrivi gradi, un locatore o un nominativo	введите градусы, локатор или позывной
+tasto destro: cambia o togli	правый клик: изменить или удалить
+{0} non è nel file dei locatori: scrivi il locatore	{0} нет в файле локаторов: введите локатор
+Memoria di puntamento	Память направления
+Nuova memoria di puntamento	Новая память направления
+Sposta su	Вверх
+Sposta giù	Вниз
+Togli questa memoria	Удалить эту память
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Добавляет строку с текущим направлением антенны; затем введите имя
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Позывной ищется в файле локаторов (CALL3.TXT) и сохраняется как локатор
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Новая память: точка, выбранная на карте, или текущий азимут антенны (правый клик по памяти — изменить или удалить)

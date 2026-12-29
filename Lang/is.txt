@@ -847,3 +847,33 @@ Bande dei rotori	Bönd mótoranna
 In quali bande girano…	Á hvaða böndum þeir snúast…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Á hinum böndunum hreyfa sjálfvirkar skipanir ekki þennan mótor; handvirkar gera það
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Sýna skörun (appelsínugulur bogi og merkið OVERLAP)
++ Aggiungi memoria	+ Bæta við minni
++ Dove punta ora l'antenna	+ Núverandi stefna loftnetsins
+95, JN70FQ o IK0ABC	95, JN70FQ eða IK0ABC
+Azimut, locatore o nominativo	Áttarhorn, staðsetningarkóði eða kallmerki
+Cambia la memoria «{0}»…	Breyta minninu «{0}»…
+Direzione	Stefna
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Ítarlegar athugasemdir og eldri útgáfur eru á útgáfusíðunni á GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Minni «{0}»: {1} er ekki í staðsetningarskránni; skrifaðu staðsetningarkóðann (hægrismelltu á minnið)
+Nessuna memoria: aggiungine una qui sotto.	Engin minni: bættu einu við hér fyrir neðan.
+Novità della {0}	Nýtt í {0}
+Novità di YA-ROT {0}	Nýtt í YA-ROT {0}
+Pagina delle versioni	Útgáfusíða
+Togli la memoria	Fjarlægja minni
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT hefur verið uppfært í {0}. Þetta er nýtt:
+es. Monte Faito	t.d. Monte Faito
+manca il bersaglio	markmið vantar
+manca il tuo locatore	staðsetningarkóðann þinn vantar
+memoria cambiata: ★ {0} ({1})	minni breytt: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	skrifaðu a.m.k. nafnið eða markmiðið
+scrivi gradi, un locatore o un nominativo	skrifaðu gráður, staðsetningarkóða eða kallmerki
+tasto destro: cambia o togli	hægrismella: breyta eða fjarlægja
+{0} non è nel file dei locatori: scrivi il locatore	{0} er ekki í staðsetningarskránni: skrifaðu staðsetningarkóðann
+Memoria di puntamento	Stefnuminni
+Nuova memoria di puntamento	Nýtt stefnuminni
+Sposta su	Færa upp
+Sposta giù	Færa niður
+Togli questa memoria	Fjarlægja þetta minni
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Bætir við línu með núverandi stefnu loftnetsins; skrifaðu svo nafnið
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Kallmerkinu er flett upp í staðsetningarskránni (CALL3.TXT) og það vistað sem staðsetningarkóði
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nýtt minni: punkturinn sem valinn er á kortinu eða núverandi áttarhorn loftnetsins (hægrismelltu á minni til að breyta því eða fjarlægja)

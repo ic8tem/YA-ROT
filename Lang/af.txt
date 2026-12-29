@@ -847,3 +847,33 @@ Bande dei rotori	Bande van die rotors
 In quali bande girano…	Op watter bande hulle draai…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Op die ander bande skuif outomatiese opdragte daardie rotor nie; handopdragte wel
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Wys oorvleueling (oranje boog en die woord OVERLAP)
++ Aggiungi memoria	+ Voeg geheue by
++ Dove punta ora l'antenna	+ Waarheen die antenna nou wys
+95, JN70FQ o IK0ABC	95, JN70FQ of IK0ABC
+Azimut, locatore o nominativo	Asimut, lokator of roepsein
+Cambia la memoria «{0}»…	Verander geheue «{0}»…
+Direzione	Rigting
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Volledige notas en vorige weergawes is op die GitHub-weergawebladsy.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Geheue «{0}»: {1} is nie in die lokatorlêer nie; tik die lokator (regsklik op die geheue)
+Nessuna memoria: aggiungine una qui sotto.	Geen geheues nie: voeg een hieronder by.
+Novità della {0}	Nuut in {0}
+Novità di YA-ROT {0}	Nuut in YA-ROT {0}
+Pagina delle versioni	Weergawebladsy
+Togli la memoria	Verwyder geheue
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT is opgedateer na {0}. Dit is nuut:
+es. Monte Faito	bv. Monte Faito
+manca il bersaglio	teiken ontbreek
+manca il tuo locatore	jou lokator ontbreek
+memoria cambiata: ★ {0} ({1})	geheue verander: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	tik ten minste die naam of die teiken
+scrivi gradi, un locatore o un nominativo	tik grade, 'n lokator of 'n roepsein
+tasto destro: cambia o togli	regsklik: verander of verwyder
+{0} non è nel file dei locatori: scrivi il locatore	{0} is nie in die lokatorlêer nie: tik die lokator
+Memoria di puntamento	Rigtinggeheue
+Nuova memoria di puntamento	Nuwe rigtinggeheue
+Sposta su	Skuif op
+Sposta giù	Skuif af
+Togli questa memoria	Verwyder hierdie geheue
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Voeg 'n ry by met die antenna se huidige rigting; tik dan die naam
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Die roepsein word in die lokatorlêer (CALL3.TXT) opgesoek en as lokator gestoor
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nuwe geheue: die punt gekies op die kaart of die antenna se huidige asimut (regsklik op 'n geheue om dit te verander of te verwyder)

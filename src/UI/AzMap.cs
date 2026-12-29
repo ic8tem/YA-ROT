@@ -34,6 +34,7 @@ namespace YaRot
 
         public event Action<double, LatLon, double> Clicked;        // azimut, punto, km
         public event Action<double, LatLon, double> DoubleClicked;
+        public event Action<double, LatLon, double> RightClicked;   // 1.1.4: tasto destro = memoria del punto
         public event Action ZoomChanged;
         /// <summary>0.7.6: clic sul riquadro «LP» del punto scelto (o Maiusc + doppio clic): percorso lungo, azimut opposto.</summary>
         public event Action<double> LongPathClicked;
@@ -599,6 +600,11 @@ namespace YaRot
         protected override void OnPointerPressed(PointerPressedEventArgs e)
         {
             base.OnPointerPressed(e);
+            if (e.GetCurrentPoint(this).Properties.IsRightButtonPressed && RightClicked != null)
+            {
+                if (At(e.GetPosition(this), out double raz, out var rg, out double rkm)) { RightClicked.Invoke(raz, rg, rkm); e.Handled = true; }
+                return;
+            }
             if (!e.GetCurrentPoint(this).Properties.IsLeftButtonPressed) return;
             var pos = e.GetPosition(this);
             if (_lpBox.Width > 0 && _lpBox.Contains(pos) && MarkerAz.HasValue) { LongPathClicked?.Invoke(Geo.Norm360(MarkerAz.Value + 180)); e.Handled = true; return; }

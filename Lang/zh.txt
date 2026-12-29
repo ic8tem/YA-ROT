@@ -846,3 +846,33 @@ Bande dei rotori	旋转器的波段
 In quali bande girano…	在哪些波段转动…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	在其他波段，自动命令不会转动该旋转器；手动命令会
 Mostra l'overlap (arco arancio e scritta OVERLAP)	显示重叠（橙色弧和 OVERLAP 标记）
++ Aggiungi memoria	+ 添加记忆
++ Dove punta ora l'antenna	+ 天线当前方向
+95, JN70FQ o IK0ABC	95、JN70FQ 或 IK0ABC
+Azimut, locatore o nominativo	方位角、网格或呼号
+Cambia la memoria «{0}»…	修改记忆「{0}」…
+Direzione	方向
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	完整说明和旧版本见 GitHub 发布页面。
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	记忆「{0}」：{1} 不在网格文件中；请输入网格（右键点击该记忆）
+Nessuna memoria: aggiungine una qui sotto.	没有记忆：在下面添加一个。
+Novità della {0}	{0} 的新功能
+Novità di YA-ROT {0}	YA-ROT {0} 的新功能
+Pagina delle versioni	发布页面
+Togli la memoria	删除记忆
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT 已更新到 {0}。新内容如下：
+es. Monte Faito	例如 Monte Faito
+manca il bersaglio	缺少目标
+manca il tuo locatore	缺少你的网格
+memoria cambiata: ★ {0} ({1})	记忆已修改：★ {0}（{1}）
+scrivi almeno il nome o il bersaglio	至少输入名称或目标
+scrivi gradi, un locatore o un nominativo	输入度数、网格或呼号
+tasto destro: cambia o togli	右键：修改或删除
+{0} non è nel file dei locatori: scrivi il locatore	{0} 不在网格文件中：请输入网格
+Memoria di puntamento	指向记忆
+Nuova memoria di puntamento	新指向记忆
+Sposta su	上移
+Sposta giù	下移
+Togli questa memoria	删除此记忆
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	添加一行天线当前方向；然后输入名称
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	呼号在网格文件（CALL3.TXT）中查找，并保存为网格
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	新记忆：地图上选中的点或天线当前方位角（右键点击记忆可修改或删除）

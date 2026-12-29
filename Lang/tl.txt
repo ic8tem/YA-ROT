@@ -846,3 +846,33 @@ Bande dei rotori	Mga band ng rotator
 In quali bande girano…	Saang mga band umiikot…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Sa ibang band hindi ginagalaw ng awtomatikong utos ang rotator na iyon; ang manwal ay oo
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Ipakita ang overlap (kahel na arko at tatak na OVERLAP)
++ Aggiungi memoria	+ Magdagdag ng memorya
++ Dove punta ora l'antenna	+ Kung saan nakaturo ngayon ang antena
+95, JN70FQ o IK0ABC	95, JN70FQ o IK0ABC
+Azimut, locatore o nominativo	Azimuth, locator o callsign
+Cambia la memoria «{0}»…	Baguhin ang memoryang «{0}»…
+Direzione	Direksyon
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Ang buong tala at mga naunang bersyon ay nasa pahina ng mga release sa GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Memoryang «{0}»: wala ang {1} sa file ng mga locator; isulat ang locator (right-click sa memorya)
+Nessuna memoria: aggiungine una qui sotto.	Walang memorya: magdagdag ng isa sa ibaba.
+Novità della {0}	Bago sa {0}
+Novità di YA-ROT {0}	Bago sa YA-ROT {0}
+Pagina delle versioni	Pahina ng mga release
+Togli la memoria	Alisin ang memorya
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	Na-update ang YA-ROT sa {0}. Ito ang bago:
+es. Monte Faito	hal. Monte Faito
+manca il bersaglio	walang target
+manca il tuo locatore	wala ang iyong locator
+memoria cambiata: ★ {0} ({1})	binago ang memorya: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	isulat man lang ang pangalan o ang target
+scrivi gradi, un locatore o un nominativo	isulat ang digri, locator o callsign
+tasto destro: cambia o togli	right-click: baguhin o alisin
+{0} non è nel file dei locatori: scrivi il locatore	Wala ang {0} sa file ng mga locator: isulat ang locator
+Memoria di puntamento	Memorya ng direksyon
+Nuova memoria di puntamento	Bagong memorya ng direksyon
+Sposta su	Itaas
+Sposta giù	Ibaba
+Togli questa memoria	Alisin ang memoryang ito
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Nagdadagdag ng hilera na may kasalukuyang direksyon ng antena; saka isulat ang pangalan
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Hinahanap ang callsign sa file ng mga locator (CALL3.TXT) at sine-save bilang locator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Bagong memorya: ang puntong pinili sa mapa o ang kasalukuyang azimuth ng antena (right-click sa memorya para baguhin o alisin ito)

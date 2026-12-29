@@ -847,3 +847,33 @@ Bande dei rotori	نطاقات الدوّارات
 In quali bande girano…	في أي نطاقات تدور…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	في النطاقات الأخرى لا تحرك الأوامر التلقائية هذا الدوّار؛ اليدوية تحركه
 Mostra l'overlap (arco arancio e scritta OVERLAP)	إظهار التداخل (القوس البرتقالي وعبارة OVERLAP)
++ Aggiungi memoria	+ إضافة ذاكرة
++ Dove punta ora l'antenna	+ الاتجاه الحالي للهوائي
+95, JN70FQ o IK0ABC	95 أو JN70FQ أو IK0ABC
+Azimut, locatore o nominativo	السمت أو المحدد أو النداء
+Cambia la memoria «{0}»…	تعديل الذاكرة «{0}»…
+Direzione	الاتجاه
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	الملاحظات الكاملة والإصدارات السابقة في صفحة الإصدارات على GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	الذاكرة «{0}»: {1} غير موجود في ملف المحددات؛ اكتب المحدد (نقر بالزر الأيمن على الذاكرة)
+Nessuna memoria: aggiungine una qui sotto.	لا توجد ذاكرات: أضف واحدة أدناه.
+Novità della {0}	الجديد في {0}
+Novità di YA-ROT {0}	الجديد في YA-ROT {0}
+Pagina delle versioni	صفحة الإصدارات
+Togli la memoria	إزالة الذاكرة
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	تم تحديث YA-ROT إلى {0}. إليك الجديد:
+es. Monte Faito	مثلاً Monte Faito
+manca il bersaglio	الهدف مفقود
+manca il tuo locatore	محددك مفقود
+memoria cambiata: ★ {0} ({1})	تغيرت الذاكرة: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	اكتب على الأقل الاسم أو الهدف
+scrivi gradi, un locatore o un nominativo	اكتب درجات أو محدداً أو نداءً
+tasto destro: cambia o togli	زر أيمن: تعديل أو إزالة
+{0} non è nel file dei locatori: scrivi il locatore	{0} غير موجود في ملف المحددات: اكتب المحدد
+Memoria di puntamento	ذاكرة توجيه
+Nuova memoria di puntamento	ذاكرة توجيه جديدة
+Sposta su	نقل لأعلى
+Sposta giù	نقل لأسفل
+Togli questa memoria	إزالة هذه الذاكرة
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	يضيف سطراً بالاتجاه الحالي للهوائي؛ ثم اكتب الاسم
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	يُبحث عن النداء في ملف المحددات (CALL3.TXT) ويُحفظ كمحدد
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	ذاكرة جديدة: النقطة المختارة على الخريطة أو السمت الحالي للهوائي (زر أيمن على ذاكرة لتعديلها أو إزالتها)

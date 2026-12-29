@@ -848,3 +848,33 @@ Bande dei rotori	Bandas de los rotores
 In quali bande girano…	En qué bandas giran…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	En las demás bandas las órdenes automáticas no mueven ese rotor; las manuales sí
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Mostrar el solape (arco naranja y rótulo OVERLAP)
++ Aggiungi memoria	+ Añadir memoria
++ Dove punta ora l'antenna	+ Dirección actual de la antena
+95, JN70FQ o IK0ABC	95, JN70FQ o IK0ABC
+Azimut, locatore o nominativo	Acimut, locator o indicativo
+Cambia la memoria «{0}»…	Cambiar la memoria «{0}»…
+Direzione	Dirección
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Las notas completas y las versiones anteriores están en la página de versiones de GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Memoria «{0}»: {1} no está en el archivo de locators; escribe el locator (clic derecho en la memoria)
+Nessuna memoria: aggiungine una qui sotto.	Ninguna memoria: añade una abajo.
+Novità della {0}	Novedades de la {0}
+Novità di YA-ROT {0}	Novedades de YA-ROT {0}
+Pagina delle versioni	Página de versiones
+Togli la memoria	Quitar la memoria
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT se ha actualizado a la {0}. Estas son las novedades:
+es. Monte Faito	p. ej. Monte Faito
+manca il bersaglio	falta el objetivo
+manca il tuo locatore	falta tu locator
+memoria cambiata: ★ {0} ({1})	memoria cambiada: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	escribe al menos el nombre o el objetivo
+scrivi gradi, un locatore o un nominativo	escribe grados, un locator o un indicativo
+tasto destro: cambia o togli	clic derecho: cambiar o quitar
+{0} non è nel file dei locatori: scrivi il locatore	{0} no está en el archivo de locators: escribe el locator
+Memoria di puntamento	Memoria de apuntamiento
+Nuova memoria di puntamento	Nueva memoria de apuntamiento
+Sposta su	Subir
+Sposta giù	Bajar
+Togli questa memoria	Quitar esta memoria
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Añade una fila con la dirección actual de la antena; luego escribe el nombre
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	El indicativo se busca en el archivo de locators (CALL3.TXT) y se guarda como locator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nueva memoria: el punto elegido en el mapa o el acimut actual de la antena (clic derecho en una memoria para cambiarla o quitarla)

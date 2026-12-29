@@ -846,3 +846,33 @@ Bande dei rotori	Rotorernas band
 In quali bande girano…	På vilka band de vrider…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	På de andra banden flyttar automatiska kommandon inte den rotorn; manuella gör det
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Visa överlapp (orange båge och texten OVERLAP)
++ Aggiungi memoria	+ Lägg till minne
++ Dove punta ora l'antenna	+ Antennens nuvarande riktning
+95, JN70FQ o IK0ABC	95, JN70FQ eller IK0ABC
+Azimut, locatore o nominativo	Azimut, lokator eller anropssignal
+Cambia la memoria «{0}»…	Ändra minnet «{0}»…
+Direzione	Riktning
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Fullständiga noter och tidigare versioner finns på versionssidan på GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Minne «{0}»: {1} finns inte i lokatorfilen; skriv lokatorn (högerklicka på minnet)
+Nessuna memoria: aggiungine una qui sotto.	Inga minnen: lägg till ett nedan.
+Novità della {0}	Nyheter i {0}
+Novità di YA-ROT {0}	Nyheter i YA-ROT {0}
+Pagina delle versioni	Versionssidan
+Togli la memoria	Ta bort minnet
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT har uppdaterats till {0}. Detta är nytt:
+es. Monte Faito	t.ex. Monte Faito
+manca il bersaglio	mål saknas
+manca il tuo locatore	din lokator saknas
+memoria cambiata: ★ {0} ({1})	minne ändrat: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	skriv åtminstone namnet eller målet
+scrivi gradi, un locatore o un nominativo	skriv grader, en lokator eller en anropssignal
+tasto destro: cambia o togli	högerklick: ändra eller ta bort
+{0} non è nel file dei locatori: scrivi il locatore	{0} finns inte i lokatorfilen: skriv lokatorn
+Memoria di puntamento	Riktningsminne
+Nuova memoria di puntamento	Nytt riktningsminne
+Sposta su	Flytta upp
+Sposta giù	Flytta ned
+Togli questa memoria	Ta bort detta minne
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Lägger till en rad med antennens nuvarande riktning; skriv sedan namnet
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Anropssignalen söks i lokatorfilen (CALL3.TXT) och sparas som lokator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nytt minne: punkten vald på kartan eller antennens nuvarande azimut (högerklicka på ett minne för att ändra eller ta bort det)

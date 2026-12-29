@@ -847,3 +847,33 @@ Bande dei rotori	Pasma rotorów
 In quali bande girano…	Na jakich pasmach się obracają…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Na pozostałych pasmach polecenia automatyczne nie ruszają tego rotora; ręczne tak
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Pokazuj nakładanie (pomarańczowy łuk i napis OVERLAP)
++ Aggiungi memoria	+ Dodaj pamięć
++ Dove punta ora l'antenna	+ Obecny kierunek anteny
+95, JN70FQ o IK0ABC	95, JN70FQ lub IK0ABC
+Azimut, locatore o nominativo	Azymut, lokator lub znak
+Cambia la memoria «{0}»…	Zmień pamięć «{0}»…
+Direzione	Kierunek
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Pełne informacje i wcześniejsze wersje są na stronie wydań w GitHub.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	Pamięć «{0}»: {1} nie ma w pliku lokatorów; wpisz lokator (prawy klik na pamięci)
+Nessuna memoria: aggiungine una qui sotto.	Brak pamięci: dodaj jedną poniżej.
+Novità della {0}	Nowości w {0}
+Novità di YA-ROT {0}	Nowości w YA-ROT {0}
+Pagina delle versioni	Strona wydań
+Togli la memoria	Usuń pamięć
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT zaktualizowano do {0}. Oto nowości:
+es. Monte Faito	np. Monte Faito
+manca il bersaglio	brak celu
+manca il tuo locatore	brak twojego lokatora
+memoria cambiata: ★ {0} ({1})	pamięć zmieniona: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	wpisz przynajmniej nazwę lub cel
+scrivi gradi, un locatore o un nominativo	wpisz stopnie, lokator lub znak
+tasto destro: cambia o togli	prawy klik: zmień lub usuń
+{0} non è nel file dei locatori: scrivi il locatore	{0} nie ma w pliku lokatorów: wpisz lokator
+Memoria di puntamento	Pamięć kierunku
+Nuova memoria di puntamento	Nowa pamięć kierunku
+Sposta su	W górę
+Sposta giù	W dół
+Togli questa memoria	Usuń tę pamięć
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Dodaje wiersz z obecnym kierunkiem anteny; potem wpisz nazwę
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Znak jest wyszukiwany w pliku lokatorów (CALL3.TXT) i zapisywany jako lokator
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Nowa pamięć: punkt wybrany na mapie lub obecny azymut anteny (prawy klik na pamięci, aby ją zmienić lub usunąć)

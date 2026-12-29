@@ -846,3 +846,33 @@ Bande dei rotori	روٹیٹرز کے بینڈ
 In quali bande girano…	کن بینڈز پر گھومتے ہیں…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	باقی بینڈز پر خودکار احکام اس روٹیٹر کو نہیں ہلاتے؛ دستی ہلاتے ہیں
 Mostra l'overlap (arco arancio e scritta OVERLAP)	اوورلیپ دکھائیں (نارنجی قوس اور OVERLAP تحریر)
++ Aggiungi memoria	+ میموری شامل کریں
++ Dove punta ora l'antenna	+ اینٹینا ابھی کدھر ہے
+95, JN70FQ o IK0ABC	95، JN70FQ یا IK0ABC
+Azimut, locatore o nominativo	ازیمتھ، لوکیٹر یا کال سائن
+Cambia la memoria «{0}»…	میموری «{0}» تبدیل کریں…
+Direzione	سمت
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	مکمل نوٹس اور پچھلے ورژن GitHub کے ریلیز صفحے پر ہیں۔
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	میموری «{0}»: {1} لوکیٹر فائل میں نہیں؛ لوکیٹر لکھیں (میموری پر دایاں کلک)
+Nessuna memoria: aggiungine una qui sotto.	کوئی میموری نہیں: نیچے ایک شامل کریں۔
+Novità della {0}	{0} میں نیا
+Novità di YA-ROT {0}	YA-ROT {0} میں نیا
+Pagina delle versioni	ریلیز صفحہ
+Togli la memoria	میموری ہٹائیں
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT کو {0} پر اپ ڈیٹ کر دیا گیا۔ یہ نیا ہے:
+es. Monte Faito	مثلاً Monte Faito
+manca il bersaglio	ہدف موجود نہیں
+manca il tuo locatore	آپ کا لوکیٹر موجود نہیں
+memoria cambiata: ★ {0} ({1})	میموری تبدیل: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	کم از کم نام یا ہدف لکھیں
+scrivi gradi, un locatore o un nominativo	ڈگری، لوکیٹر یا کال سائن لکھیں
+tasto destro: cambia o togli	دایاں کلک: تبدیل کریں یا ہٹائیں
+{0} non è nel file dei locatori: scrivi il locatore	{0} لوکیٹر فائل میں نہیں: لوکیٹر لکھیں
+Memoria di puntamento	سمت کی میموری
+Nuova memoria di puntamento	نئی سمت کی میموری
+Sposta su	اوپر
+Sposta giù	نیچے
+Togli questa memoria	یہ میموری ہٹائیں
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	اینٹینا کی موجودہ سمت کے ساتھ ایک قطار شامل کرتا ہے؛ پھر نام لکھیں
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	کال سائن لوکیٹر فائل (CALL3.TXT) میں تلاش کر کے لوکیٹر کے طور پر محفوظ کیا جاتا ہے
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	نئی میموری: نقشے پر چنا گیا نقطہ یا اینٹینا کا موجودہ ازیمتھ (تبدیل کرنے یا ہٹانے کے لیے میموری پر دایاں کلک)

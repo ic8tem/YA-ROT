@@ -846,3 +846,33 @@ Bande dei rotori	Rotorların bantları
 In quali bande girano…	Hangi bantlarda dönerler…
 Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì	Diğer bantlarda otomatik komutlar bu rotoru oynatmaz; elle verilenler oynatır
 Mostra l'overlap (arco arancio e scritta OVERLAP)	Bindirmeyi göster (turuncu yay ve OVERLAP yazısı)
++ Aggiungi memoria	+ Hafıza ekle
++ Dove punta ora l'antenna	+ Antenin şu anki yönü
+95, JN70FQ o IK0ABC	95, JN70FQ veya IK0ABC
+Azimut, locatore o nominativo	Azimut, lokatör veya çağrı işareti
+Cambia la memoria «{0}»…	«{0}» hafızasını değiştir…
+Direzione	Yön
+Le note complete e le versioni precedenti sono nella pagina delle versioni su GitHub.	Tam notlar ve önceki sürümler GitHub sürüm sayfasında.
+Memoria «{0}»: {1} non è nel file dei locatori; scrivi il locatore (tasto destro sulla memoria)	«{0}» hafızası: {1} lokatör dosyasında yok; lokatörü yazın (hafızaya sağ tık)
+Nessuna memoria: aggiungine una qui sotto.	Hafıza yok: aşağıdan bir tane ekleyin.
+Novità della {0}	{0} sürümündeki yenilikler
+Novità di YA-ROT {0}	YA-ROT {0} yenilikleri
+Pagina delle versioni	Sürüm sayfası
+Togli la memoria	Hafızayı kaldır
+YA-ROT è stato aggiornato alla {0}. Ecco cosa c'è di nuovo:	YA-ROT {0} sürümüne güncellendi. Yenilikler:
+es. Monte Faito	örn. Monte Faito
+manca il bersaglio	hedef eksik
+manca il tuo locatore	lokatörünüz eksik
+memoria cambiata: ★ {0} ({1})	hafıza değişti: ★ {0} ({1})
+scrivi almeno il nome o il bersaglio	en azından adı veya hedefi yazın
+scrivi gradi, un locatore o un nominativo	derece, lokatör veya çağrı işareti yazın
+tasto destro: cambia o togli	sağ tık: değiştir veya kaldır
+{0} non è nel file dei locatori: scrivi il locatore	{0} lokatör dosyasında yok: lokatörü yazın
+Memoria di puntamento	Yön hafızası
+Nuova memoria di puntamento	Yeni yön hafızası
+Sposta su	Yukarı taşı
+Sposta giù	Aşağı taşı
+Togli questa memoria	Bu hafızayı kaldır
+Aggiunge una riga con la direzione attuale dell'antenna; poi scrivi il nome	Antenin şu anki yönüyle bir satır ekler; sonra adı yazın
+Il nominativo si cerca nel file dei locatori (CALL3.TXT) e si salva come locatore	Çağrı işareti lokatör dosyasında (CALL3.TXT) aranır ve lokatör olarak kaydedilir
+Nuova memoria: il punto scelto sulla mappa o l'azimut attuale dell'antenna (tasto destro su una memoria per cambiarla o toglierla)	Yeni hafıza: haritada seçilen nokta veya antenin şu anki azimutu (değiştirmek veya kaldırmak için hafızaya sağ tıklayın)

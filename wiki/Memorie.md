@@ -3,7 +3,17 @@
 ![Taratura guidata](immagini/22-taratura.png)
 
 ## Memorie di puntamento
-In **Impostazioni › Memorie e altro** scrivi una memoria per riga, `nome ; azimut o locatore`, per esempio `Ponte M. Faito ; 95` oppure `IK0ABC ; JN61FW`. Compaiono come pulsanti **★** nella mappa e nelle strisce, prima delle zone. I tasti **1…9** richiamano le prime nove.
+In **Impostazioni › Memorie e altro** le memorie sono in una tabella: una riga per memoria con **nome**, **bersaglio** e la **direzione** calcolata dal tuo locatore (gradi e km). Il bersaglio può essere:
+- un **azimut** in gradi, per esempio `95`;
+- un **locatore**, per esempio `JN61FW` (fino a 10 caratteri);
+- un **nominativo**, per esempio `IK0ABC`: il locatore si cerca nel file dei locatori (CALL3.TXT) e si salva al posto del nominativo.
+
+I pulsanti **↑ ↓** cambiano l'ordine, **✕** toglie la riga; **+ Aggiungi memoria** aggiunge una riga vuota e **+ Dove punta ora l'antenna** una riga con la direzione attuale. Le righe scritte alla vecchia maniera, con il numero nel nome («vesuvio 26 ;»), si correggono da sole in nome e bersaglio.
+
+Le memorie compaiono come pulsanti **★** nella mappa e nelle strisce, prima delle zone. I tasti **1…9** richiamano le prime nove. Con il **tasto destro** su un pulsante ★: **Cambia…** apre una finestrella con nome e bersaglio (e «Togli la memoria»), **Togli** la toglie subito. **★ +** e il **tasto destro sulla mappa** creano una memoria nuova (il punto scelto o la direzione dell'antenna) e aprono la stessa finestrella per darle il nome.
+
+## Novità dopo l'aggiornamento
+Al primo avvio di una versione nuova YA-ROT mostra una finestra con le novità dalla versione usata prima, e il pulsante per la pagina delle versioni su GitHub.
 
 ## Parcheggio automatico
 - **Dopo N minuti di fermo** l'antenna va nella posizione di parcheggio (non durante l'inseguimento). 0 = mai.

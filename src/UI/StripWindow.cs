@@ -379,7 +379,7 @@ namespace YaRot
                 S.CitiesShow ? Small2("Città", () => { S.StripPanel = "citta"; S.Save(); Rebuild(); }, cityMode) : null,
                 Small2("Beacon", () => { S.StripPanel = "beacon"; S.Save(); Rebuild(); }, beaconMode),
                 Small2("…", () => BeaconWindow.Open(M), false),
-                Small2("★+", M.AddMemory, false));
+                Small2("★+", () => M.AddMemory(this), false));
             panelSwitch.Spacing = 3;
             cbOther.SelectionChanged += (_, _) =>
             {
