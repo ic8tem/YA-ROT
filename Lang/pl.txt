@@ -890,3 +890,5 @@ Allarga (più territorio)	Oddal (większy obszar)
 Stringe (più dettaglio)	Przybliż (więcej szczegółów)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Przeciągnij, by przesunąć środek · kółko = zoom · dwuklik = obróć tam · prawy klik = pamięć
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Środek mapy: wpisz lokator (np. JO70CL83CL) lub znak
+Relè {0}: un clic lo accende o lo spegne	Przekaźnik {0}: kliknięcie włącza lub wyłącza
+Nessun relè: configurali in Impostazioni › Relè	Brak przekaźników: skonfiguruj w Ustawienia › Przekaźniki

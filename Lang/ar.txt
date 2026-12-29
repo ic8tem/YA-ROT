@@ -890,3 +890,5 @@ Allarga (più territorio)	تصغير (مساحة أكبر)
 Stringe (più dettaglio)	تكبير (تفاصيل أكثر)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	اسحب لتحريك المركز · العجلة = تكبير · نقر مزدوج = التوجه إلى هناك · زر أيمن = ذاكرة
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	مركز الخريطة: اكتب محدداً (مثل JO70CL83CL) أو نداءً
+Relè {0}: un clic lo accende o lo spegne	المرحل {0}: نقرة واحدة تشغله أو تطفئه
+Nessun relè: configurali in Impostazioni › Relè	لا توجد مرحلات: اضبطها في الإعدادات › المرحلات

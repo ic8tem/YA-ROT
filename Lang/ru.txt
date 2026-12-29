@@ -890,3 +890,5 @@ Allarga (più territorio)	Отдалить (больше территории)
 Stringe (più dettaglio)	Приблизить (больше деталей)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Перетаскивание сдвигает центр · колесо = масштаб · двойной клик = повернуть туда · правый клик = память
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Центр карты: введите локатор (напр. JO70CL83CL) или позывной
+Relè {0}: un clic lo accende o lo spegne	Реле {0}: щелчок включает или выключает
+Nessun relè: configurali in Impostazioni › Relè	Нет реле: настройте их в Настройки › Реле

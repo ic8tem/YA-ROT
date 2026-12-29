@@ -890,3 +890,5 @@ Allarga (più territorio)	छोटा करें (अधिक क्षे�
 Stringe (più dettaglio)	बड़ा करें (अधिक विवरण)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	केंद्र खिसकाने के लिए खींचें · पहिया = ज़ूम · डबल क्लिक = वहाँ घुमाएँ · दायाँ क्लिक = मेमोरी
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	मानचित्र केंद्र: लोकेटर (जैसे JO70CL83CL) या कॉल साइन लिखें
+Relè {0}: un clic lo accende o lo spegne	रिले {0}: एक क्लिक से चालू या बंद
+Nessun relè: configurali in Impostazioni › Relè	कोई रिले नहीं: सेटिंग्स › रिले में सेट करें

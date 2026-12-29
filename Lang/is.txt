@@ -890,3 +890,5 @@ Allarga (più territorio)	Minnka (stærra svæði)
 Stringe (più dettaglio)	Stækka (meiri smáatriði)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Dragðu til að færa miðjuna · hjól = aðdráttur · tvísmella = snúa þangað · hægrismella = minni
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Miðja kortsins: skrifaðu staðsetningarkóða (t.d. JO70CL83CL) eða kallmerki
+Relè {0}: un clic lo accende o lo spegne	Liði {0}: einn smellur kveikir eða slekkur
+Nessun relè: configurali in Impostazioni › Relè	Engin liðar: settu þá upp í Stillingar › Liðar

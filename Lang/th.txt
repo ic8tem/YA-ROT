@@ -889,3 +889,5 @@ Allarga (più territorio)	ย่อ (พื้นที่มากขึ้น)
 Stringe (più dettaglio)	ขยาย (รายละเอียดมากขึ้น)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	ลากเพื่อย้ายศูนย์กลาง · ล้อเมาส์ = ซูม · ดับเบิลคลิก = หมุนไปที่นั่น · คลิกขวา = หน่วยความจำ
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	ศูนย์กลางแผนที่: พิมพ์โลเคเตอร์ (เช่น JO70CL83CL) หรือนามเรียกขาน
+Relè {0}: un clic lo accende o lo spegne	รีเลย์ {0}: คลิกเดียวเพื่อเปิดหรือปิด
+Nessun relè: configurali in Impostazioni › Relè	ไม่มีรีเลย์: ตั้งค่าใน การตั้งค่า › รีเลย์

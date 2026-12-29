@@ -890,3 +890,5 @@ Allarga (più territorio)	הקטן (יותר שטח)
 Stringe (più dettaglio)	הגדל (יותר פרטים)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	גרור כדי להזיז את המרכז · גלגלת = זום · לחיצה כפולה = סובב לשם · לחיצה ימנית = זיכרון
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	מרכז המפה: הקלד לוקטור (למשל JO70CL83CL) או אות קריאה
+Relè {0}: un clic lo accende o lo spegne	ממסר {0}: לחיצה מפעילה או מכבה
+Nessun relè: configurali in Impostazioni › Relè	אין ממסרים: הגדר אותם בהגדרות › ממסרים

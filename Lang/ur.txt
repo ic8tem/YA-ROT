@@ -889,3 +889,5 @@ Allarga (più territorio)	دور (زیادہ علاقہ)
 Stringe (più dettaglio)	قریب (زیادہ تفصیل)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	مرکز سرکانے کے لیے گھسیٹیں · پہیہ = زوم · ڈبل کلک = وہاں گھمائیں · دایاں کلک = میموری
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	نقشے کا مرکز: لوکیٹر (مثلاً JO70CL83CL) یا کال سائن لکھیں
+Relè {0}: un clic lo accende o lo spegne	ریلے {0}: ایک کلک سے آن یا آف
+Nessun relè: configurali in Impostazioni › Relè	کوئی ریلے نہیں: ترتیبات › ریلے میں سیٹ کریں

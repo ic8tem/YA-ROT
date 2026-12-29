@@ -315,8 +315,10 @@ namespace YaRot
                 return b;
             }
             bool beaconMode = S.StripPanel == "beacon", cityMode = S.StripPanel == "citta" && S.CitiesShow;
+            // 1.2.1 (IC8TEM 29/12/2026): linguetta «Relè»: i pulsanti dei relè (KMTronic, Modbus) al posto di tutte le altre pillole
+            bool relayMode = S.StripPanel == "rele" && S.ModRelays;
             // 6 pulsanti di puntamento a scelta, sempre per primi
-            for (int i = 0; i < 6; i++)
+            for (int i = 0; i < (relayMode ? 0 : 6); i++)
             {
                 var pb = M.PresetPill(i, true);
                 pb.FontSize = 11.5; pb.Padding = new Thickness(8, 1); pb.Margin = new Thickness(0, 0, 4, 4); pb.MinHeight = 23;
@@ -324,7 +326,7 @@ namespace YaRot
                 wp.Children.Add(pb);
             }
             // memorie personali (prima di tutto)
-            if (!beaconMode)
+            if (!beaconMode && !relayMode)
                 for (int i = 0; i < S.Memories.Count; i++)
                 {
                     var m = S.Memories[i]; var maz = M.MemoryAz(m);
@@ -359,7 +361,7 @@ namespace YaRot
                 }
                 if (wp.Children.Count == 0) wp.Children.Add(U.Lbl(Cities.Status != "" ? Cities.Status : "Nessuna città: attivale in Impostazioni › Zone", 11, false, Pal.Muted));
             }
-            foreach (var z in beaconMode || cityMode ? new List<Zone>() : zones)
+            foreach (var z in beaconMode || cityMode || relayMode ? new List<Zone>() : zones)
             {
                 var zz = z;
                 var b = U.AimPill($"{z.Prefix} {Geo.Azimuth(me, z.Pos):0}°", () => M.GoZone(zz), false, null, $"{z.City} · {Geo.DistKm(me, z.Pos):0} km");
@@ -372,12 +374,13 @@ namespace YaRot
             var otherCities = cityMode ? Cities.Others(S, me) : new List<CityPick>();
             cbOther = cityMode
                 ? new ComboBox { ItemsSource = otherCities, PlaceholderText = L.T("Altre città…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = otherCities.Count > 0, MinHeight = 23 }
-                : new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode, MinHeight = 23 };
+                : new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode && !relayMode, MinHeight = 23 };
             // interruttore Zone / Beacon e apertura della finestra dei beacon
             panelSwitch = U.Row(
-                Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode && !cityMode),
+                Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode && !cityMode && !relayMode),
                 S.CitiesShow ? Small2("Città", () => { S.StripPanel = "citta"; S.Save(); Rebuild(); }, cityMode) : null,
                 Small2("Beacon", () => { S.StripPanel = "beacon"; S.Save(); Rebuild(); }, beaconMode),
+                S.ModRelays ? Small2("Relè", () => { S.StripPanel = "rele"; S.Save(); Rebuild(); }, relayMode) : null,
                 Small2("…", () => BeaconWindow.Open(M), false),
                 Small2("★+", () => M.AddMemory(this), false));
             panelSwitch.Spacing = 3;
@@ -400,7 +403,20 @@ namespace YaRot
             // relè
             relayBtns.Clear();
             var relWrap = new WrapPanel();
-            if (S.ModRelays)
+            if (relayMode)
+            {
+                // pulsanti grandi con il nome del relè, verdi quando è acceso; un clic lo accende o lo spegne
+                for (int i = 1; i <= M.RelayCount; i++)
+                {
+                    int ch = i;
+                    string nm = (S.Relay.Relays.Count >= ch ? S.Relay.Relays[ch - 1].Name : "").Trim();
+                    var b = Small(nm != "" ? $"{ch} · {nm}" : L.F("Relè {0}", ch), () => M.ToggleRelay(ch), false, L.F("Relè {0}: un clic lo accende o lo spegne", ch) + (nm != "" ? " · " + nm : ""));
+                    b.HorizontalContentAlignment = HorizontalAlignment.Left;
+                    relayBtns.Add(b); wp.Children.Add(b);
+                }
+                if (M.RelayCount == 0) wp.Children.Add(U.Lbl("Nessun relè: configurali in Impostazioni › Relè", 11, false, Pal.Muted));
+            }
+            else if (S.ModRelays)
                 for (int i = 1; i <= M.RelayCount; i++)
                 {
                     int ch = i;
@@ -454,7 +470,7 @@ namespace YaRot
                 body.Children.Add(U.Lbl("Punta con", 11, true, Pal.Muted)); body.Children.Add(cbAnt);
                 if (M.RotorSelector(StripVW - 90) is Control rsv) body.Children.Add(rsv);
                 body.Children.Add(panelSwitch); body.Children.Add(wp); body.Children.Add(cbOther);
-                if (S.ModRelays) { body.Children.Add(U.Lbl("Relè", 11, true, Pal.Muted)); body.Children.Add(relWrap); body.Children.Add(lblRelay); }
+                if (S.ModRelays) { body.Children.Add(U.Lbl("Relè", 11, true, Pal.Muted)); if (!relayMode) body.Children.Add(relWrap); body.Children.Add(lblRelay); }
                 body.Children.Add(U.Lbl("Inseguimento", 11, true, Pal.Muted));
                 body.Children.Add(U.Row(cbMode, chkTrack)); body.Children.Add(cbObj); body.Children.Add(lblTrack); body.Children.Add(lblRemote);
                 body.Children.Add(lblRotor);

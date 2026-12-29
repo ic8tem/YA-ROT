@@ -890,3 +890,5 @@ Allarga (più territorio)	縮小（広い範囲）
 Stringe (più dettaglio)	拡大（詳細）
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	ドラッグで中心を移動 · ホイール = ズーム · ダブルクリック = そこへ回す · 右クリック = メモリー
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	地図の中心：ロケーター（例 JO70CL83CL）またはコールサインを入力
+Relè {0}: un clic lo accende o lo spegne	リレー {0}：クリックでオン／オフ
+Nessun relè: configurali in Impostazioni › Relè	リレーがありません：設定 › リレー で設定してください

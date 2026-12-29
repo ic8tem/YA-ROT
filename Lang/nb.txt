@@ -890,3 +890,5 @@ Allarga (più territorio)	Zoom ut (større område)
 Stringe (più dettaglio)	Zoom inn (mer detalj)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Dra for å flytte sentrum · hjul = zoom · dobbeltklikk = gå dit · høyreklikk = minne
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kartsentrum: skriv en lokator (f.eks. JO70CL83CL) eller en kallesignal
+Relè {0}: un clic lo accende o lo spegne	Relé {0}: ett klikk slår det på eller av
+Nessun relè: configurali in Impostazioni › Relè	Ingen releer: sett dem opp i Innstillinger › Releer

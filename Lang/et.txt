@@ -890,3 +890,5 @@ Allarga (più territorio)	Vähenda (rohkem ala)
 Stringe (più dettaglio)	Suurenda (rohkem detaile)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Lohista keskpunkti nihutamiseks · ratas = suum · topeltklõps = pööra sinna · paremklõps = mälu
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaardi kese: kirjuta lokaator (nt JO70CL83CL) või kutsung
+Relè {0}: un clic lo accende o lo spegne	Relee {0}: klõps lülitab sisse või välja
+Nessun relè: configurali in Impostazioni › Relè	Releesid pole: seadista need Seaded › Releed

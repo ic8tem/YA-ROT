@@ -889,3 +889,5 @@ Allarga (più territorio)	缩小（更大范围）
 Stringe (più dettaglio)	放大（更多细节）
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	拖动移动中心 · 滚轮 = 缩放 · 双击 = 转到那里 · 右键 = 记忆
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	地图中心：输入网格（如 JO70CL83CL）或呼号
+Relè {0}: un clic lo accende o lo spegne	继电器 {0}：单击开或关
+Nessun relè: configurali in Impostazioni › Relè	没有继电器：请在 设置 › 继电器 中配置

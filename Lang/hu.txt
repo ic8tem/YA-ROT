@@ -890,3 +890,5 @@ Allarga (più territorio)	Kicsinyítés (nagyobb terület)
 Stringe (più dettaglio)	Nagyítás (több részlet)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Húzással mozgatod a középpontot · görgő = zoom · dupla klikk = forgatás oda · jobb klikk = memória
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Térkép középpontja: írj lokátort (pl. JO70CL83CL) vagy hívójelet
+Relè {0}: un clic lo accende o lo spegne	{0}. relé: egy kattintás be- vagy kikapcsolja
+Nessun relè: configurali in Impostazioni › Relè	Nincs relé: állítsd be: Beállítások › Relék

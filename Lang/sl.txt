@@ -888,3 +888,5 @@ Allarga (più territorio)	Oddalji (več ozemlja)
 Stringe (più dettaglio)	Približaj (več podrobnosti)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Vlecite za premik središča · kolesce = povečava · dvoklik = zasukaj tja · desni klik = pomnilnik
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Središče zemljevida: vpišite lokator (npr. JO70CL83CL) ali klicni znak
+Relè {0}: un clic lo accende o lo spegne	Rele {0}: klik ga vklopi ali izklopi
+Nessun relè: configurali in Impostazioni › Relè	Ni relejev: nastavite jih v Nastavitve › Releji

@@ -890,3 +890,5 @@ Allarga (più territorio)	Tolinti (daugiau teritorijos)
 Stringe (più dettaglio)	Artinti (daugiau detalių)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Tempkite centrui perkelti · ratukas = mastelis · dvigubas spustelėjimas = sukti ten · dešinysis mygtukas = atmintis
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Žemėlapio centras: įrašykite lokatorių (pvz. JO70CL83CL) arba šaukinį
+Relè {0}: un clic lo accende o lo spegne	Relė {0}: spustelėjimas įjungia arba išjungia
+Nessun relè: configurali in Impostazioni › Relè	Relių nėra: nustatykite Nustatymai › Relės

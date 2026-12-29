@@ -890,3 +890,5 @@ Allarga (più territorio)	Σμίκρυνση (περισσότερη περιο�
 Stringe (più dettaglio)	Μεγέθυνση (περισσότερη λεπτομέρεια)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Σύρετε για να μετακινήσετε το κέντρο · ροδέλα = ζουμ · διπλό κλικ = στροφή εκεί · δεξί κλικ = μνήμη
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Κέντρο χάρτη: γράψτε locator (π.χ. JO70CL83CL) ή διακριτικό
+Relè {0}: un clic lo accende o lo spegne	Ρελέ {0}: ένα κλικ το ανάβει ή το σβήνει
+Nessun relè: configurali in Impostazioni › Relè	Κανένα ρελέ: ρυθμίστε τα στις Ρυθμίσεις › Ρελέ

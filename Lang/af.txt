@@ -890,3 +890,5 @@ Allarga (più territorio)	Zoem uit (meer gebied)
 Stringe (più dettaglio)	Zoem in (meer detail)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	Sleep om die middel te skuif · wiel = zoem · dubbelklik = gaan daarheen · regsklik = geheue
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaartmiddel: tik 'n lokator (bv. JO70CL83CL) of 'n roepsein
+Relè {0}: un clic lo accende o lo spegne	Relê {0}: een klik skakel dit aan of af
+Nessun relè: configurali in Impostazioni › Relè	Geen relês nie: stel hulle op in Instellings › Relais

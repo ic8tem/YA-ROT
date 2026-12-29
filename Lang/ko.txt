@@ -890,3 +890,5 @@ Allarga (più territorio)	축소(더 넓은 지역)
 Stringe (più dettaglio)	확대(더 자세히)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	드래그로 중심 이동 · 휠 = 확대/축소 · 더블클릭 = 그쪽으로 회전 · 오른쪽 클릭 = 메모리
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	지도 중심: 로케이터(예: JO70CL83CL) 또는 콜사인 입력
+Relè {0}: un clic lo accende o lo spegne	릴레이 {0}: 클릭하면 켜거나 끔
+Nessun relè: configurali in Impostazioni › Relè	릴레이 없음: 설정 › 릴레이에서 설정하세요

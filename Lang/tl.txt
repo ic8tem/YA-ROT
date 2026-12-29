@@ -889,3 +889,5 @@ Allarga (più territorio)	Paliitin (mas malawak)
 Stringe (più dettaglio)	Palakihin (mas detalyado)
 Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · tasto destro = memoria	I-drag para ilipat ang sentro · gulong = zoom · double-click = pumunta roon · right-click = memorya
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Sentro ng mapa: isulat ang locator (hal. JO70CL83CL) o callsign
+Relè {0}: un clic lo accende o lo spegne	Relay {0}: isang click para buksan o patayin
+Nessun relè: configurali in Impostazioni › Relè	Walang relay: i-set up sa Settings › Mga relay
