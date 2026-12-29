@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaardi kese: kirjuta lokaator (nt JO70CL83CL) või kutsung
 Relè {0}: un clic lo accende o lo spegne	Relee {0}: klõps lülitab sisse või välja
 Nessun relè: configurali in Impostazioni › Relè	Releesid pole: seadista need Seaded › Releed
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Mida nupud näitavad: tsoonid, linnad, majakad või releed

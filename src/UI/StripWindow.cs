@@ -376,13 +376,26 @@ namespace YaRot
                 ? new ComboBox { ItemsSource = otherCities, PlaceholderText = L.T("Altre città…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = otherCities.Count > 0, MinHeight = 23 }
                 : new ComboBox { ItemsSource = others, PlaceholderText = L.T("Altre zone…"), FontSize = 11.5, MaxDropDownHeight = 400, IsVisible = others.Count > 0 && !beaconMode && !relayMode, MinHeight = 23 };
             // interruttore Zone / Beacon e apertura della finestra dei beacon
-            panelSwitch = U.Row(
-                Small2("Zone", () => { S.StripPanel = "zone"; S.Save(); Rebuild(); }, !beaconMode && !cityMode && !relayMode),
-                S.CitiesShow ? Small2("Città", () => { S.StripPanel = "citta"; S.Save(); Rebuild(); }, cityMode) : null,
-                Small2("Beacon", () => { S.StripPanel = "beacon"; S.Save(); Rebuild(); }, beaconMode),
-                S.ModRelays ? Small2("Relè", () => { S.StripPanel = "rele"; S.Save(); Rebuild(); }, relayMode) : null,
-                Small2("…", () => BeaconWindow.Open(M), false),
-                Small2("★+", () => M.AddMemory(this), false));
+            // 1.2.1 (IC8TEM 29/12/2026): con la fascia stretta le linguette non entravano: una sola pillola con il nome di
+            // quello che si vede (Zone, Città, Beacon, Relè) apre la tendina per scegliere
+            string cur = relayMode ? "Relè" : beaconMode ? "Beacon" : cityMode ? "Città" : "Zone";
+            var pick = Small2(L.T(cur) + " ▾", () => { }, true);
+            ToolTip.SetTip(pick, L.T("Cosa mostrare nei pulsanti: zone, città, beacon o relè"));
+            MenuItem Pm(string t, string key, bool on)
+            {
+                var mi = new MenuItem { Header = (on ? "● " : "    ") + L.T(t) };
+                mi.Click += (_, _) => { S.StripPanel = key; S.Save(); Rebuild(); };
+                return mi;
+            }
+            var items = new List<object> { Pm("Zone", "zone", cur == "Zone") };
+            if (S.CitiesShow) items.Add(Pm("Città", "citta", cur == "Città"));
+            items.Add(Pm("Beacon", "beacon", cur == "Beacon"));
+            if (S.ModRelays) items.Add(Pm("Relè", "rele", cur == "Relè"));
+            items.Add(new Separator());
+            var miBw = new MenuItem { Header = L.T("Finestra dei beacon (B)") }; miBw.Click += (_, _) => BeaconWindow.Open(M); items.Add(miBw);
+            pick.ContextMenu = new ContextMenu { ItemsSource = items };
+            pick.Click += (_, _) => pick.ContextMenu?.Open(pick);
+            panelSwitch = U.Row(pick, Small2("★+", () => M.AddMemory(this), false));
             panelSwitch.Spacing = 3;
             cbOther.SelectionChanged += (_, _) =>
             {

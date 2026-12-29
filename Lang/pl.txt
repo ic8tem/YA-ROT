@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Środek mapy: wpisz lokator (np. JO70CL83CL) lub znak
 Relè {0}: un clic lo accende o lo spegne	Przekaźnik {0}: kliknięcie włącza lub wyłącza
 Nessun relè: configurali in Impostazioni › Relè	Brak przekaźników: skonfiguruj w Ustawienia › Przekaźniki
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Co pokazują przyciski: strefy, miasta, radiolatarnie lub przekaźniki

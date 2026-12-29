@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kaartmidden: vul een locator (bv. JO70CL83CL) of een roepnaam in
 Relè {0}: un clic lo accende o lo spegne	Relais {0}: één klik zet het aan of uit
 Nessun relè: configurali in Impostazioni › Relè	Geen relais: stel ze in bij Instellingen › Relais
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Wat de knoppen tonen: zones, steden, bakens of relais

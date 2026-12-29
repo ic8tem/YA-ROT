@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	مركز الخريطة: اكتب محدداً (مثل JO70CL83CL) أو نداءً
 Relè {0}: un clic lo accende o lo spegne	المرحل {0}: نقرة واحدة تشغله أو تطفئه
 Nessun relè: configurali in Impostazioni › Relè	لا توجد مرحلات: اضبطها في الإعدادات › المرحلات
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	ما تعرضه الأزرار: مناطق أو مدن أو منارات أو مرحلات

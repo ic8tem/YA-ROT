@@ -875,3 +875,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo
 Relè {0}: un clic lo accende o lo spegne
 Nessun relè: configurali in Impostazioni › Relè
+Cosa mostrare nei pulsanti: zone, città, beacon o relè

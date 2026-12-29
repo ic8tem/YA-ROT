@@ -21,7 +21,7 @@ Da sinistra a destra:
 - **orologio azimutale**: mappa stilizzata centrata sul tuo QTH, i lobi delle antenne, la direzione comandata;
 - azimut dell'antenna scelta, destinazione, rotore e avviso **OVERLAP**;
 - azimut a mano con **Vai**, **STOP**, **−10** e **+10**, e «Punta con»;
-- **zone** di puntamento con il loro azimut, più «Altre zone…»; le linguette **Zone**, **Città**, **Beacon** e **Relè** scelgono cosa mostrare. Con **Relè** (solo se i relè sono attivi) al posto di tutte le altre pillole compaiono i pulsanti dei relè KMTronic o Modbus, con numero e nome: verdi quando sono accesi, un clic li accende o li spegne;
+- **zone** di puntamento con il loro azimut, più «Altre zone…»; la pillola con la freccetta (per esempio **Zone ▾**) apre una tendina per scegliere cosa mostrare: **Zone**, **Città**, **Beacon** o **Relè**, e la finestra dei beacon. Con **Relè** (solo se i relè sono attivi) al posto di tutte le altre pillole compaiono i pulsanti dei relè KMTronic o Modbus, con numero e nome: verdi quando sono accesi, un clic li accende o li spegne;
 - **inseguimento** e l'ultimo comando arrivato da AirScout o dai programmi FT8;
 - **Mappa**, **Verticale**, **Impostazioni**, **⇅** (cambia bordo), **–** (riduce a icona solo la striscia, la mappa resta aperta) e **×** (chiude).
 

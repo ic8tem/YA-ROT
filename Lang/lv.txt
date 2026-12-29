@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Kartes centrs: ieraksti lokatoru (piem. JO70CL83CL) vai izsaukumu
 Relè {0}: un clic lo accende o lo spegne	Relejs {0}: klikšķis ieslēdz vai izslēdz
 Nessun relè: configurali in Impostazioni › Relè	Nav releju: iestati tos Iestatījumi › Releji
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Ko rāda pogas: zonas, pilsētas, bākas vai releji

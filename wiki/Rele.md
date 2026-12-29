@@ -49,4 +49,4 @@ I pulsanti numerati accendono e spengono i relè a mano (verde = acceso). Sotto 
 KMTronic WEB: `http://IP/FF0101` accende il relè 1, `FF0100` lo spegne, `FF0000` legge lo stato. KMTronic UDP usa le stesse stringhe sulla porta 12345. KMTronic USB usa i byte `FF 01 01` / `FF 01 00`. Modbus: funzione 05 (scrivi bobina) e 01 (leggi bobine), CRC16 per RTU.
 
 ## Relè sulla striscia
-Nella striscia (orizzontale o verticale) la linguetta **Relè**, accanto a Zone, Città e Beacon, mette i pulsanti dei relè al posto delle pillole di puntamento: un pulsante per relè con numero e nome, verde quando è acceso. Un clic lo accende o lo spegne, come i pulsantini piccoli della colonna Relè. Si torna alle zone con **Zone**.
+Nella striscia (orizzontale o verticale) la scelta **Relè** nella tendina della pillola **Zone ▾** mette i pulsanti dei relè al posto delle pillole di puntamento: un pulsante per relè con numero e nome, verde quando è acceso. Un clic lo accende o lo spegne, come i pulsantini piccoli della colonna Relè. Si torna alle zone scegliendo **Zone** nella stessa tendina.

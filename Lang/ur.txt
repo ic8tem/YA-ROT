@@ -891,3 +891,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	نقشے کا مرکز: لوکیٹر (مثلاً JO70CL83CL) یا کال سائن لکھیں
 Relè {0}: un clic lo accende o lo spegne	ریلے {0}: ایک کلک سے آن یا آف
 Nessun relè: configurali in Impostazioni › Relè	کوئی ریلے نہیں: ترتیبات › ریلے میں سیٹ کریں
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	بٹن کیا دکھائیں: زون، شہر، بیکن یا ریلے

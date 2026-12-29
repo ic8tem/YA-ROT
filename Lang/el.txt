@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Κέντρο χάρτη: γράψτε locator (π.χ. JO70CL83CL) ή διακριτικό
 Relè {0}: un clic lo accende o lo spegne	Ρελέ {0}: ένα κλικ το ανάβει ή το σβήνει
 Nessun relè: configurali in Impostazioni › Relè	Κανένα ρελέ: ρυθμίστε τα στις Ρυθμίσεις › Ρελέ
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Τι δείχνουν τα κουμπιά: ζώνες, πόλεις, φάροι ή ρελέ

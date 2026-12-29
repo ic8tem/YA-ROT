@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	지도 중심: 로케이터(예: JO70CL83CL) 또는 콜사인 입력
 Relè {0}: un clic lo accende o lo spegne	릴레이 {0}: 클릭하면 켜거나 끔
 Nessun relè: configurali in Impostazioni › Relè	릴레이 없음: 설정 › 릴레이에서 설정하세요
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	버튼에 표시할 것: 존, 도시, 비컨 또는 릴레이

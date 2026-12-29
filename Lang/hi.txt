@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	मानचित्र केंद्र: लोकेटर (जैसे JO70CL83CL) या कॉल साइन लिखें
 Relè {0}: un clic lo accende o lo spegne	रिले {0}: एक क्लिक से चालू या बंद
 Nessun relè: configurali in Impostazioni › Relè	कोई रिले नहीं: सेटिंग्स › रिले में सेट करें
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	बटन क्या दिखाएँ: ज़ोन, शहर, बीकन या रिले

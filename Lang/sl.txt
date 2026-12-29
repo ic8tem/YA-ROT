@@ -890,3 +890,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Središče zemljevida: vpišite lokator (npr. JO70CL83CL) ali klicni znak
 Relè {0}: un clic lo accende o lo spegne	Rele {0}: klik ga vklopi ali izklopi
 Nessun relè: configurali in Impostazioni › Relè	Ni relejev: nastavite jih v Nastavitve › Releji
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Kaj kažejo gumbi: cone, mesta, svetilniki ali releji

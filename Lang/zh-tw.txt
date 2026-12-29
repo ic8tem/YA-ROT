@@ -891,3 +891,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	地圖中心：輸入網格（如 JO70CL83CL）或呼號
 Relè {0}: un clic lo accende o lo spegne	繼電器 {0}：按一下開或關
 Nessun relè: configurali in Impostazioni › Relè	沒有繼電器：請在 設定 › 繼電器 中設定
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	按鈕顯示什麼：區域、城市、信標或繼電器

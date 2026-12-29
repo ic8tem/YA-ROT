@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Střed mapy: zadejte lokátor (např. JO70CL83CL) nebo značku
 Relè {0}: un clic lo accende o lo spegne	Relé {0}: kliknutím zapnete nebo vypnete
 Nessun relè: configurali in Impostazioni › Relè	Žádná relé: nastavte je v Nastavení › Relé
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Co ukazují tlačítka: zóny, města, majáky nebo relé

@@ -891,3 +891,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	Harita merkezi: bir lokatör (örn. JO70CL83CL) veya çağrı işareti yazın
 Relè {0}: un clic lo accende o lo spegne	Röle {0}: bir tık açar veya kapatır
 Nessun relè: configurali in Impostazioni › Relè	Röle yok: Ayarlar › Röleler bölümünden kurun
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	Düğmeler ne göstersin: bölgeler, şehirler, işaretçiler veya röleler

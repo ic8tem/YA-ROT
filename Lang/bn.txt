@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	মানচিত্রের কেন্দ্র: লোকেটর (যেমন JO70CL83CL) বা কল সাইন লিখুন
 Relè {0}: un clic lo accende o lo spegne	রিলে {0}: এক ক্লিকে চালু বা বন্ধ
 Nessun relè: configurali in Impostazioni › Relè	কোনো রিলে নেই: সেটিংস › রিলে-এ সেট করুন
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	বোতামে কী দেখাবে: জোন, শহর, বীকন বা রিলে

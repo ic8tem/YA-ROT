@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	מרכז המפה: הקלד לוקטור (למשל JO70CL83CL) או אות קריאה
 Relè {0}: un clic lo accende o lo spegne	ממסר {0}: לחיצה מפעילה או מכבה
 Nessun relè: configurali in Impostazioni › Relè	אין ממסרים: הגדר אותם בהגדרות › ממסרים
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	מה הכפתורים מציגים: אזורים, ערים, משואות או ממסרים

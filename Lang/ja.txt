@@ -892,3 +892,4 @@ Trascina per spostare il centro · rotella = zoom · doppio clic = vai lì · ta
 Centro della mappa: scrivi un locatore (per esempio JO70CL83CL) o un nominativo	地図の中心：ロケーター（例 JO70CL83CL）またはコールサインを入力
 Relè {0}: un clic lo accende o lo spegne	リレー {0}：クリックでオン／オフ
 Nessun relè: configurali in Impostazioni › Relè	リレーがありません：設定 › リレー で設定してください
+Cosa mostrare nei pulsanti: zone, città, beacon o relè	ボタンに表示するもの：ゾーン、都市、ビーコン、リレー
