@@ -907,3 +907,9 @@ Sposta qui	Færa hingað
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Búið: leiðrétting mótors stillt og frávik loftnets 0. Ýttu á Vista.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Setur þetta gildi í áttarhornsleiðréttingu mótorsins og núllstillir frávik loftnetsins
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Til að leiðrétta norður mótorsins (mótorinn les annað áttarhorn en hið rétta) skaltu ekki nota frávik loftnetsins: notaðu Stillingar › Snúningsmótor › «Áttarhornsleiðrétting snúningsmótors» efst á síðunni.
+comando da riga di comando: {0}	skipun af skipanalínu: {0}
+riga di comando	skipanalína
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	stöðvaðist {0}° frá markinu: endurtek skipunina ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Endurtaka skipunina fyrir STOP (sinnum)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Ef mótorinn stöðvast meira en 5° frá markinu eða fer fram hjá, sendir YA-ROT skipunina aftur allt að þetta oft. 0 = aldrei
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Stillir GS-232A um TCP á gátt 23: skrifaðu svo IP-tölu WRC

@@ -906,3 +906,9 @@ Sposta qui	ย้ายมาที่นี่
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	เสร็จ: ตั้งค่าแก้โรเตเตอร์แล้ว และค่าเบี่ยงสายอากาศเป็น 0 กดบันทึก
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	ใส่ค่านี้ในการแก้มุมแอซิมัทของโรเตเตอร์และตั้งค่าเบี่ยงสายอากาศเป็น 0
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	การแก้ทิศเหนือของโรเตเตอร์ (โรเตเตอร์อ่านมุมต่างจากจริง) อย่าใช้ค่าเบี่ยงของสายอากาศ: ใช้ การตั้งค่า › โรเตเตอร์ › «การแก้มุมแอซิมัทของโรเตเตอร์» ที่ด้านบนของหน้า
+comando da riga di comando: {0}	คำสั่งจากบรรทัดคำสั่ง: {0}
+riga di comando	บรรทัดคำสั่ง
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	หยุดห่างเป้า {0}°: ส่งคำสั่งซ้ำ ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	ก่อน STOP ส่งคำสั่งซ้ำ (ครั้ง)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	ถ้าโรเตเตอร์หยุดห่างเป้าเกิน 5° หรือเลยเป้า YA-ROT จะส่งคำสั่งซ้ำได้ถึงจำนวนนี้ 0 = ไม่เลย
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	ตั้ง GS-232A ผ่าน TCP พอร์ต 23 แล้วพิมพ์ที่อยู่ IP ของ WRC

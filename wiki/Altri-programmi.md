@@ -56,3 +56,43 @@ Dopo un comando dato a mano (clic sulla mappa, frecce, pulsanti, memorie, città
 ## Senza clic (dalla 1.1)
 
 L'attesa dopo un comando a mano si sceglie in Impostazioni › Programmi FT8 (di serie 60 s; 0 = i programmi comandano sempre). Con **«Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi»** (di serie acceso) YA-ROT va da solo sull'ultima stazione chiesta da NBMODES, JTDX, WSJT-X o MSHV, senza clic; spegnendola torna il pulsante «Vai su…?».
+
+## Log4OM2, DXLab e gli altri log (dalla 1.4)
+
+YA-ROT ascolta i pacchetti **PstRotator** sulla porta UDP **12000** e quelli di **N1MM** sulla **12040** (Impostazioni › UDP e FT8). Due cose devono essere uguali nei due programmi: l'**indirizzo** (`127.0.0.1` se il log è sullo stesso PC, altrimenti l'indirizzo del PC con YA-ROT) e la **porta**.
+
+**Log4OM2** vuole **due** pagine; se ne manca una non succede niente:
+1. *Software integration › Connections › UDP*: in «UDP OUTBOUND» aggiungi una connessione, porta `12000`, indirizzo `127.0.0.1` e **Service type: `PSTRotator`**. È il campo che si dimentica: di serie è un'altra cosa (per esempio `N1MM_CONTACT`, che manda solo i QSO registrati, mai la direzione). Spunta la connessione e premi «Save and apply».
+2. *Software integration › Antenna rotator*: scegli **PSTRotator** e spunta **Send Azimuth**; salva.
+
+**DXLab Commander**: Setup › Rotator, interfaccia PstRotator, indirizzo e porta come sopra.
+
+**N1MM Logger+**: Config › Configure Ports… › Antenna/Rotator, rotore abilitato, porta `12040`.
+
+Se il rotore non si muove:
+1. nella barra di stato di YA-ROT, la porta UDP del log deve comparire senza errori;
+2. indirizzo: `127.0.0.1` vale solo se i due programmi sono sullo stesso PC;
+3. porta uguale nei due programmi;
+4. nel log è scelto il formato giusto (in Log4OM2 il Service type `PSTRotator`);
+5. il firewall di Windows lascia passare YA-ROT (Sicurezza di Windows › Firewall › App consentite, reti private e pubbliche);
+6. al controllore del rotore deve parlare **solo** YA-ROT: il log parla a YA-ROT, mai direttamente al rotore.
+
+## Riga di comando, script e Thetis (dalla 1.4)
+
+Con YA-ROT già aperto, da un'altra finestra, da uno script o da una macro:
+
+| Comando | Cosa fa |
+|---|---|
+| `YA-ROT --vai 270` | punta a 270° (se YA-ROT non è aperto lo apre e punta appena il rotore è collegato) |
+| `YA-ROT --stop` | STOP |
+| `YA-ROT --park` | va al parcheggio |
+| `YA-ROT --chiudi` | ferma il rotore, salva e chiude YA-ROT senza domande |
+
+Per un'altra istanza si aggiunge `--istanza N`. Valgono anche i nomi inglesi `--goto`, `--close`.
+
+**Thetis** (e gli altri programmi che avviano e chiudono programmi esterni): YA-ROT è un solo programma, senza processi figli, quindi Thetis lo avvia e lo chiude senza problemi. Se vuoi che alla chiusura il rotore si fermi e le impostazioni si salvino in ordine, fai eseguire `YA-ROT --chiudi`.
+
+## WRC Wi-Fi Rotor Controller (dalla 1.4)
+
+Il **WRC Wi-Fi Rotor Controller** parla GS-232 via rete TCP sulla porta 23. In Impostazioni › Rotore il pulsante **WRC Wi-Fi Rotor Controller**, accanto al protocollo, imposta GS-232A, rete TCP e porta 23: resta da scrivere l'indirizzo IP del WRC. Come per tutti i controllori, deve essere solo YA-ROT a collegarsi al WRC; i log parlano a YA-ROT via UDP. Idee riprese dal programma di Jonny SM5TOG ([wrc-rotor-control](https://github.com/sm5tog/wrc-rotor-control)), senza copiarne il codice.
+

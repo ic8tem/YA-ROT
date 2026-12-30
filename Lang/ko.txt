@@ -907,3 +907,9 @@ Sposta qui	여기로 옮기기
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	완료: 로테이터 보정을 설정하고 안테나 오프셋을 0으로 했습니다. 저장을 누르세요.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	이 값을 로테이터 방위 보정에 넣고 안테나 오프셋을 0으로 만듭니다
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	로테이터 북쪽을 보정하려면(로테이터가 실제와 다른 방위를 읽음) 안테나 오프셋을 쓰지 말고 설정 › 로테이터 › «로테이터 방위 보정»(페이지 맨 위)을 쓰세요.
+comando da riga di comando: {0}	명령줄에서 온 명령: {0}
+riga di comando	명령줄
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	목표에서 {0}° 떨어져 멈춤: 명령 반복 ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	STOP 전에 명령 반복(회)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	로테이터가 목표에서 5° 넘게 떨어져 멈추거나 지나치면 YA-ROT가 이 횟수까지 명령을 다시 보냅니다. 0 = 안 함
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP 포트 23의 GS-232A로 설정: 그다음 WRC의 IP 주소를 입력

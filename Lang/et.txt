@@ -907,3 +907,9 @@ Sposta qui	Tõsta siia
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Valmis: rootori parandus seatud ja antenni nihe 0. Vajuta Salvesta.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Paneb selle väärtuse rootori asimuudi parandusse ja nullib antenni nihke
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rootori põhjasuuna parandamiseks (rootor näitab tõelisest erinevat asimuuti) ära kasuta antenni nihet: kasuta Seaded › Rootor › «Rootori asimuudi parandus» lehe ülaosas.
+comando da riga di comando: {0}	käsk käsurealt: {0}
+riga di comando	käsurida
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	peatus sihist {0}° kaugusel: kordan käsku ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Enne STOP-i korda käsku (korda)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Kui rootor peatub sihist üle 5° kaugusel või läheb mööda, saadab YA-ROT käsu uuesti kuni nii mitu korda. 0 = mitte kunagi
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Seab GS-232A üle TCP pordil 23: seejärel kirjuta WRC IP-aadress

@@ -890,3 +890,9 @@ Sposta qui
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.
+comando da riga di comando: {0}
+riga di comando
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})
+Prima dello STOP ripeti il comando (volte)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC

@@ -20,6 +20,9 @@ namespace YaRot
 
         static string LockPath(int n) => Path.Combine(AppSettings.DataDir, "YA-ROT" + (n == 1 ? "" : "-" + n) + ".lock");
         /// <summary>File-segnale: chi lo trova (la propria istanza) si mostra e lo cancella.</summary>
+        /// <summary>1.4: comando da riga di comando per un'istanza già aperta (--vai, --stop, --park, --chiudi).</summary>
+        public static string CommandFile(int n) => Path.Combine(AppSettings.DataDir, "YA-ROT" + (n == 1 ? "" : "-" + n) + ".comando");
+
         public static string ShowSignal(int n) => Path.Combine(AppSettings.DataDir, "YA-ROT" + (n == 1 ? "" : "-" + n) + ".mostra");
 
         /// <summary>true se l'istanza n è aperta (il suo file di blocco è tenuto da un altro processo).</summary>

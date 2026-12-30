@@ -10,6 +10,7 @@ namespace YaRot
         {
             CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
             if (CommandLine.Handle(args)) return;   // --help, --version, --view-cfg: stampano e escono
+            if (RemoteCommand.Handle(args)) return;   // 1.4: --vai 270, --stop, --park, --chiudi mandati alla finestra già aperta
             AppDomain.CurrentDomain.UnhandledException += (s, e) => ErrorLog.Write("eccezione non gestita", e.ExceptionObject as Exception);
             TaskScheduler.UnobservedTaskException += (s, e) => { ErrorLog.Write("task", e.Exception); e.SetObserved(); };
             Updater.WaitForPrevious(args);   // riavvio dopo un aggiornamento: si aspetta che la copia vecchia sia chiusa
@@ -25,6 +26,38 @@ namespace YaRot
 
         public static AppBuilder BuildAvaloniaApp() =>
             AppBuilder.Configure<App>().UsePlatformDetect().WithInterFont().LogToTrace();
+    }
+
+    /// <summary>
+    /// 1.4 (idea da SM5TOG, WRC rotor control): comandi da riga di comando per script, macro e programmi come Thetis.
+    /// «YA-ROT --vai 270», «--stop», «--park», «--chiudi» (anche --goto, --park, --close; --istanza N per un'altra istanza).
+    /// Se YA-ROT è già aperto il comando va a lui ed esce; se non lo è, --chiudi e --stop non fanno nulla, --vai e --park
+    /// aprono YA-ROT che esegue il comando appena il rotore è collegato.
+    /// </summary>
+    public static class RemoteCommand
+    {
+        public static bool Handle(string[] args)
+        {
+            string cmd = null;
+            for (int i = 0; i < args.Length; i++)
+            {
+                string a = args[i].ToLowerInvariant();
+                if ((a == "--vai" || a == "--goto") && i + 1 < args.Length && double.TryParse(args[i + 1].Replace(',', '.'), NumberStyles.Float, CultureInfo.InvariantCulture, out double az)) cmd = "vai " + az.ToString("0.#", CultureInfo.InvariantCulture);
+                else if (a == "--stop" || a == "--ferma") cmd = "stop";
+                else if (a == "--park" || a == "--parcheggia") cmd = "park";
+                else if (a == "--chiudi" || a == "--close") cmd = "chiudi";
+            }
+            if (cmd == null) return false;
+            int n = 1;
+            for (int i = 0; i + 1 < args.Length; i++)
+                if ((args[i] == "--istanza" || args[i] == "--instance" || args[i] == "-i") && int.TryParse(args[i + 1], out int k) && k >= 1 && k <= 99) n = k;
+            bool running = Instance.IsRunning(n);
+            if (!running && (cmd == "stop" || cmd == "chiudi")) { Console.WriteLine("YA-ROT non è aperto: niente da fare"); return true; }
+            try { Directory.CreateDirectory(AppSettings.DataDir); File.WriteAllText(Instance.CommandFile(n), cmd + "\n" + DateTime.UtcNow.ToString("o")); }
+            catch (Exception ex) { Console.Error.WriteLine("YA-ROT: " + ex.Message); Environment.ExitCode = 1; return true; }
+            Console.WriteLine("YA-ROT: " + cmd + (running ? "" : " (apro YA-ROT)"));
+            return running;   // se non è aperto si continua con l'avvio normale e il comando resta in attesa
+        }
     }
 
     /// <summary>Registro degli errori in Dati/errori.txt accanto al programma (mai in AppData).</summary>

@@ -907,3 +907,9 @@ Sposta qui	העבר לכאן
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	בוצע: תיקון הרוטור הוגדר וסטיית האנטנה 0. לחצו שמור.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	מכניס ערך זה לתיקון האזימוט של הרוטור ומאפס את סטיית האנטנה
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	כדי לתקן את צפון הרוטור (הרוטור קורא אזימוט שונה מהאמיתי) אל תשתמשו בסטיית האנטנה: השתמשו בהגדרות › רוטור › «תיקון אזימוט של הרוטור» בראש העמוד.
+comando da riga di comando: {0}	פקודה משורת הפקודה: {0}
+riga di comando	שורת פקודה
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	נעצר {0}° מהיעד: חוזר על הפקודה ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	לפני STOP לחזור על הפקודה (פעמים)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	אם הרוטור נעצר יותר מ-5° מהיעד או עובר אותו, YA-ROT שולח את הפקודה שוב עד מספר זה. 0 = אף פעם
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	מגדיר GS-232A ב-TCP בפורט 23: אחר כך הקלידו את כתובת ה-IP של ה-WRC

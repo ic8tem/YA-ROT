@@ -906,3 +906,9 @@ Sposta qui	Ilipat dito
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Tapos: naitakda ang pagwawasto ng rotor at 0 ang offset ng antena. Pindutin ang I-save.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Inilalagay ang halagang ito sa pagwawasto ng azimuth ng rotor at ginagawang 0 ang offset ng antena
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Para itama ang hilaga ng rotor (iba ang azimuth na binabasa ng rotor kaysa sa totoo) huwag gamitin ang offset ng antena: gamitin ang Settings › Rotor › «Pagwawasto ng azimuth ng rotor», sa itaas ng pahina.
+comando da riga di comando: {0}	utos mula sa command line: {0}
+riga di comando	command line
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	huminto {0}° mula sa target: inuulit ang utos ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Bago ang STOP ulitin ang utos (beses)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Kapag huminto ang rotor nang higit 5° mula sa target o lumampas, ipinapadala muli ng YA-ROT ang utos hanggang ganitong dami. 0 = hindi kailanman
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Itinatakda ang GS-232A sa TCP port 23: saka isulat ang IP address ng WRC

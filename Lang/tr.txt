@@ -906,3 +906,9 @@ Sposta qui	Buraya taşı
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Tamam: rotor düzeltmesi ayarlandı, anten sapması 0. Kaydet'e basın.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Bu değeri rotor azimut düzeltmesine koyar ve anten sapmasını sıfırlar
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rotor kuzeyini düzeltmek için (rotor gerçekten farklı bir azimut okuyor) anten sapmasını kullanmayın: Ayarlar › Rotor › «Rotor azimut düzeltmesi»ni kullanın, sayfanın en üstünde.
+comando da riga di comando: {0}	komut satırından komut: {0}
+riga di comando	komut satırı
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	hedefe {0}° kala durdu: komut tekrarlanıyor ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	STOP'tan önce komutu tekrarla (kez)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Rotor hedeften 5°'den fazla uzakta durursa veya geçerse YA-ROT komutu bu kadar kez yeniden gönderir. 0 = asla
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP üzerinden 23 numaralı portta GS-232A ayarlar: sonra WRC'nin IP adresini yazın

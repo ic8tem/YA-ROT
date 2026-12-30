@@ -907,3 +907,9 @@ Sposta qui	Pindahkan ke sini
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Selesai: koreksi rotor diatur dan selisih antena 0. Tekan Simpan.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Memasukkan nilai ini ke koreksi azimut rotor dan mengenolkan selisih antena
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Untuk mengoreksi utara rotor (rotor membaca azimut yang berbeda dari sebenarnya) jangan gunakan selisih antena: gunakan Pengaturan › Rotor › «Koreksi azimut rotor» di bagian atas halaman.
+comando da riga di comando: {0}	perintah dari baris perintah: {0}
+riga di comando	baris perintah
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	berhenti {0}° dari target: mengulang perintah ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Sebelum STOP ulangi perintah (kali)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Jika rotor berhenti lebih dari 5° dari target atau melewatinya, YA-ROT mengirim ulang perintah hingga sebanyak ini. 0 = tidak pernah
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Mengatur GS-232A lewat TCP di port 23: lalu tulis alamat IP WRC

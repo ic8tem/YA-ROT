@@ -907,3 +907,9 @@ Sposta qui	Pārnest šeit
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Gatavs: rotora labojums iestatīts un antenas nobīde 0. Nospied Saglabāt.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Ieliek šo vērtību rotora azimuta labojumā un antenas nobīdi nonullē
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rotora ziemeļu labošanai (rotors rāda citu azimutu nekā patiesais) neizmanto antenas nobīdi: izmanto Iestatījumi › Rotors › «Rotora azimuta labojums» lapas augšā.
+comando da riga di comando: {0}	komanda no komandrindas: {0}
+riga di comando	komandrinda
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	apstājās {0}° no mērķa: atkārtoju komandu ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Pirms STOP atkārtot komandu (reizes)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Ja rotors apstājas vairāk nekā 5° no mērķa vai pārskrien, YA-ROT komandu atkārto līdz tik reizēm. 0 = nekad
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Iestata GS-232A caur TCP uz porta 23: tad ieraksti WRC IP adresi

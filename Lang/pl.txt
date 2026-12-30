@@ -907,3 +907,9 @@ Sposta qui	Przenieś tutaj
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Gotowe: korekta rotora ustawiona, przesunięcie anteny na 0. Naciśnij Zapisz.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Wpisuje tę wartość do korekty azymutu rotora i zeruje przesunięcie anteny
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Do korekty północy rotora (rotor pokazuje inny azymut niż prawdziwy) nie używaj przesunięcia anteny: użyj Ustawienia › Rotor › «Korekta azymutu rotora» na górze strony.
+comando da riga di comando: {0}	polecenie z wiersza poleceń: {0}
+riga di comando	wiersz poleceń
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	zatrzymany {0}° od celu: powtarzam polecenie ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Przed STOP powtórz polecenie (razy)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Jeśli rotor zatrzyma się ponad 5° od celu lub go przekroczy, YA-ROT wyśle polecenie ponownie do tylu razy. 0 = nigdy
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Ustawia GS-232A przez TCP na porcie 23: potem wpisz adres IP WRC

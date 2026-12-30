@@ -907,3 +907,9 @@ Sposta qui	Skuif hierheen
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Klaar: rotorkorreksie gestel en antenna-afwyking op 0. Druk Stoor.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Sit hierdie waarde in die rotor se asimutkorreksie en stel die antenna-afwyking op 0
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Om die rotor se noord reg te stel (die rotor lees 'n ander asimut as die ware) moenie die antenna-afwyking gebruik nie: gebruik Instellings › Rotor › «Rotor se asimutkorreksie» bo-aan die bladsy.
+comando da riga di comando: {0}	opdrag van die opdragreël: {0}
+riga di comando	opdragreël
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	{0}° van die teiken gestop: herhaal die opdrag ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Herhaal die opdrag voor STOP (kere)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	As die rotor meer as 5° van die teiken stop of verbygaan, stuur YA-ROT die opdrag weer tot soveel kere. 0 = nooit
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Stel GS-232A oor TCP op poort 23: tik dan die WRC se IP-adres

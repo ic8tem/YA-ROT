@@ -907,3 +907,9 @@ Sposta qui	Áthelyezés ide
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Kész: rotorkorrekció beállítva, antennaeltolás 0. Nyomd meg a Mentést.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Ezt az értéket a rotor azimutkorrekciójába teszi, és nullázza az antenna eltolását
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	A rotor északának javításához (a rotor a valóditól eltérő azimutot mutat) ne az antenna eltolását használd: Beállítások › Rotor › «A rotor azimutkorrekciója», az oldal tetején.
+comando da riga di comando: {0}	parancssori parancs: {0}
+riga di comando	parancssor
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	{0}°-ra a céltól megállt: megismétlem a parancsot ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	A STOP előtt ismételd a parancsot (alkalom)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Ha a rotor a céltól több mint 5°-ra megáll vagy túlmegy, a YA-ROT ennyiszer újraküldi a parancsot. 0 = soha
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	GS-232A-t állít be TCP-n a 23-as porton: utána írd be a WRC IP-címét

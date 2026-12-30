@@ -907,3 +907,9 @@ Sposta qui	انقل إلى هنا
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	تم: ضُبط تصحيح الدوّار وصارت إزاحة الهوائي 0. اضغط حفظ.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	يضع هذه القيمة في تصحيح سمت الدوّار ويجعل إزاحة الهوائي 0
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	لتصحيح شمال الدوّار (الدوّار يقرأ سمتاً غير الحقيقي) لا تستخدم إزاحة الهوائي: استخدم الإعدادات › الدوّار › «تصحيح سمت الدوّار» أعلى الصفحة.
+comando da riga di comando: {0}	أمر من سطر الأوامر: {0}
+riga di comando	سطر الأوامر
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	توقف على بعد {0}° من الهدف: أكرر الأمر ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	قبل الإيقاف كرّر الأمر (مرات)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	إذا توقف الدوّار على بعد أكثر من 5° من الهدف أو تجاوزه، يعيد YA-ROT إرسال الأمر حتى هذا العدد. 0 = أبداً
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	يضبط GS-232A عبر TCP على المنفذ 23: ثم اكتب عنوان IP لجهاز WRC

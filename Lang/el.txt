@@ -907,3 +907,9 @@ Sposta qui	Μετακίνηση εδώ
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Έγινε: ορίστηκε η διόρθωση του ρότορα και η απόκλιση της κεραίας στο 0. Πατήστε Αποθήκευση.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Βάζει αυτή την τιμή στη διόρθωση αζιμουθίου του ρότορα και μηδενίζει την απόκλιση της κεραίας
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Για διόρθωση του Βορρά του ρότορα (ο ρότορας δείχνει άλλο αζιμούθιο από το πραγματικό) μη χρησιμοποιείτε την απόκλιση της κεραίας: χρησιμοποιήστε Ρυθμίσεις › Ρότορας › «Διόρθωση αζιμουθίου ρότορα», στην κορυφή της σελίδας.
+comando da riga di comando: {0}	εντολή από τη γραμμή εντολών: {0}
+riga di comando	γραμμή εντολών
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	σταμάτησε {0}° από τον στόχο: επαναλαμβάνω την εντολή ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Πριν το STOP επανάληψη εντολής (φορές)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Αν ο ρότορας σταματήσει πάνω από 5° από τον στόχο ή τον ξεπεράσει, το YA-ROT ξαναστέλνει την εντολή έως τόσες φορές. 0 = ποτέ
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Ορίζει GS-232A μέσω TCP στη θύρα 23: μετά γράψτε τη διεύθυνση IP του WRC

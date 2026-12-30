@@ -906,3 +906,9 @@ Sposta qui	یہاں منتقل کریں
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	ہو گیا: روٹر کی درستی مقرر اور اینٹینا کا فرق 0۔ محفوظ کریں دبائیں۔
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	یہ قدر روٹر ازیمتھ کی درستی میں ڈالتا اور اینٹینا کا فرق صفر کرتا ہے
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	روٹر کا شمال درست کرنے کے لیے (روٹر اصل سے مختلف ازیمتھ پڑھتا ہے) اینٹینا کا فرق استعمال نہ کریں: ترتیبات › روٹر › «روٹر ازیمتھ کی درستی» استعمال کریں، صفحے کے اوپر۔
+comando da riga di comando: {0}	کمانڈ لائن سے حکم: {0}
+riga di comando	کمانڈ لائن
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	ہدف سے {0}° پر رک گیا: حکم دہرا رہا ہوں ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	STOP سے پہلے حکم دہرائیں (بار)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	اگر روٹر ہدف سے 5° سے زیادہ دور رکے یا آگے نکل جائے تو YA-ROT اتنی بار حکم دوبارہ بھیجتا ہے۔ 0 = کبھی نہیں
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP پر پورٹ 23 کے ساتھ GS-232A مقرر کرتا ہے: پھر WRC کا IP پتا لکھیں

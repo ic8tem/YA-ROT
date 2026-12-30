@@ -470,6 +470,8 @@ namespace YaRot
             if (got.HasValue && got.Value != _rampPct) { _rampPct = got.Value; Trace?.Invoke(L.F("rampa: velocità {0}%", got.Value)); }
         }
 
+        int _retries;   // 1.4: comandi ripetuti dopo uno stallo
+
         void Watch()
         {
             var now = DateTime.UtcNow;
@@ -489,7 +491,19 @@ namespace YaRot
             if (ToGo <= 2.5) { _watch = false; return; }   // arrivato
             if (!_progressAz.HasValue || Math.Abs(RotorAz.Value - _progressAz.Value) >= 1) { _progressAz = RotorAz; _lastProgress = now; }
             string why = "";
-            if (_s.SafetyStallSec > 0 && (now - _lastProgress).TotalSeconds >= _s.SafetyStallSec)
+            bool stalled = _s.SafetyStallSec > 0 && (now - _lastProgress).TotalSeconds >= _s.SafetyStallSec;
+            // 1.4: fermo a pochi gradi dal bersaglio (il controllore ha la sua tolleranza): arrivato, senza allarme
+            if (stalled && ToGo <= 5) { _watch = false; return; }
+            // 1.4 (idea da SM5TOG, WRC rotor control): fermo lontano dal bersaglio o andato oltre → si rimanda il comando,
+            // fino a SafetyRetries volte, prima dello STOP di sicurezza
+            if (stalled && _retries < _s.SafetyRetries && CommandedRotorAz.HasValue)
+            {
+                _retries++; _lastProgress = now; _progressAz = RotorAz;
+                double ra = CommandedRotorAz.Value; double? re = CommandedEl; int n = _retries;
+                Enqueue(() => { _r.Set(ra, re); Trace?.Invoke(L.F("fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})", (ToGo ?? 0).ToString("0"), n, _s.SafetyRetries)); });
+                return;
+            }
+            if (stalled)
                 why = L.F("{0}: la posizione non cambia da {1} s dopo il comando (rotore bloccato, fine corsa, encoder o cavo?)", Label == "" ? MainName : Label, _s.SafetyStallSec);
             else if (_s.SafetyMaxSec > 0 && (now - _moveStart).TotalSeconds >= _s.SafetyMaxSec)
                 why = L.F("{0}: la rotazione dura da più di {1} s senza arrivare", Label == "" ? MainName : Label, _s.SafetyMaxSec);
@@ -534,7 +548,7 @@ namespace YaRot
             // (fermo davvero, dopo il ritardo d'inversione) il comando nuovo; se intanto ne arriva un altro vale l'ultimo
             bool moving = _watch || (_r is ProsistelRotor bp && bp.Busy == true);
             CommandedRotorAz = rot; CommandedEl = e;
-            _watch = CanRead; _moveStart = _lastProgress = DateTime.UtcNow; _progressAz = RotorAz;
+            _watch = CanRead; _moveStart = _lastProgress = DateTime.UtcNow; _progressAz = RotorAz; _retries = 0;
             int seq = Interlocked.Increment(ref _cmdSeq);
             Enqueue(() =>
             {

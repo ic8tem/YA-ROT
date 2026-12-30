@@ -907,3 +907,9 @@ Sposta qui	Перенести сюда
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Готово: поправка ротора задана, смещение антенны 0. Нажмите «Сохранить».
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Записывает это значение в поправку азимута ротора и обнуляет смещение антенны
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Для поправки севера ротора (ротор показывает не истинный азимут) не используйте смещение антенны: используйте Настройки › Ротор › «Поправка азимута ротора» вверху страницы.
+comando da riga di comando: {0}	команда из командной строки: {0}
+riga di comando	командная строка
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	остановился в {0}° от цели: повторяю команду ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Перед STOP повторить команду (раз)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Если ротор остановился дальше 5° от цели или проскочил её, YA-ROT повторит команду до этого числа раз. 0 = никогда
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Задаёт GS-232A по TCP на порту 23: затем введите IP-адрес WRC

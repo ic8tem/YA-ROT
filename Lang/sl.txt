@@ -905,3 +905,9 @@ Sposta qui	Premakni sem
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Narejeno: popravek rotatorja nastavljen, odmik antene 0. Pritisnite Shrani.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Vpiše to vrednost v popravek azimuta rotatorja in odmik antene nastavi na 0
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Za popravek severa rotatorja (rotator kaže drug azimut od pravega) ne uporabljajte odmika antene: uporabite Nastavitve › Rotator › «Popravek azimuta rotatorja» na vrhu strani.
+comando da riga di comando: {0}	ukaz iz ukazne vrstice: {0}
+riga di comando	ukazna vrstica
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	ustavljen {0}° od cilja: ponavljam ukaz ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Pred STOP ponovi ukaz (krat)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Če se rotator ustavi več kot 5° od cilja ali ga preskoči, YA-ROT ukaz pošlje znova do tolikokrat. 0 = nikoli
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Nastavi GS-232A prek TCP na vratih 23: nato vpišite naslov IP naprave WRC

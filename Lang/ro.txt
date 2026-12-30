@@ -907,3 +907,9 @@ Sposta qui	Mută aici
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Gata: corecția rotorului setată și decalajul antenei la 0. Apasă Salvează.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Pune această valoare în corecția de azimut a rotorului și aduce la 0 decalajul antenei
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Pentru a corecta Nordul rotorului (rotorul citește alt azimut decât cel real) nu folosi decalajul antenei: folosește Setări › Rotor › «Corecția de azimut a rotorului», în partea de sus a paginii.
+comando da riga di comando: {0}	comandă din linia de comandă: {0}
+riga di comando	linie de comandă
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	oprit la {0}° de țintă: repet comanda ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Înainte de STOP repetă comanda (ori)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Dacă rotorul se oprește la peste 5° de țintă sau o depășește, YA-ROT retrimite comanda de atâtea ori. 0 = niciodată
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Setează GS-232A prin TCP pe portul 23: apoi scrie adresa IP a WRC

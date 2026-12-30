@@ -1,5 +1,12 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.4**:
+- **riprova dopo uno stallo**: se dopo un comando il rotore resta fermo a più di 5° dal bersaglio (o è andato oltre), YA-ROT rimanda il comando, di serie fino a 2 volte, prima dello STOP di sicurezza (Impostazioni › Memorie e altro › Sicurezza della rotazione). Fermo a 5° o meno vale come arrivato, senza allarme. *New: the command is repeated when the rotator stalls short of the target.*
+- **riga di comando**: con YA-ROT aperto, `YA-ROT --vai 270`, `--stop`, `--park` e `--chiudi` (ferma, salva e chiude senza domande) per script, macro e programmi come Thetis; `--istanza N` per le altre istanze. *New: --goto, --stop, --park, --close for the running YA-ROT.*
+- **WRC Wi-Fi Rotor Controller**: pulsante accanto al protocollo che imposta GS-232A via rete TCP sulla porta 23.
+- **guida per i log**: nella wiki (Altri programmi) Log4OM2 con il «Service type: PSTRotator» da non dimenticare, DXLab, N1MM e un elenco di controlli quando il rotore non si muove; Thetis e la riga di comando.
+- idee riprese dal programma di Jonny SM5TOG (wrc-rotor-control), senza copiarne il codice: grazie.
+
 **Novità della 1.3**:
 - **rotore fermo riconosciuto**: un Prosistel fermo legge 138, 140, 139… (±1° di rumore dell'encoder) e YA-ROT lo credeva sempre in movimento, così il blocco TX accendeva e spegneva i relè ogni pochi secondi. Ora conta lo stato del controllore (gira / fermo) e, per gli altri rotori, uno spostamento di almeno 1,5°. *Fix: a stationary rotator with encoder jitter is no longer seen as moving.*
 - **rotore fermo poco prima del bersaglio**: il Prosistel si ferma a 2–3° dalla direzione comandata (138° invece di 141°) e YA-ROT lo credeva ancora in viaggio; ora vale lo stato «fermo» del controllore.

@@ -71,12 +71,16 @@ namespace YaRot
                 o.WriteLine("      --force-setup   open the first-setup window again at start (settings are kept and pre-filled)");
                 o.WriteLine("  -i, --instance N    run instance number N (own settings, UDP ports +10*(N-1), own rotator)");
                 o.WriteLine("  --new-instance      open a new instance with the first free number (independent rotator)");
+                o.WriteLine("      --goto AZ       send the open YA-ROT to azimuth AZ (opens YA-ROT if needed)");
+                o.WriteLine("      --stop          stop the rotator of the open YA-ROT");
+                o.WriteLine("      --park          send the open YA-ROT to the park azimuth");
+                o.WriteLine("      --close         stop the rotator and close the open YA-ROT tidily (e.g. from Thetis or a script)");
                 o.WriteLine("      --server        no windows: connect the rotators and serve them on the network");
                 o.WriteLine("                      (rotctld 4533 + one port per extra rotator, PstRotator/N1MM UDP, web page)");
                 o.WriteLine("                      e.g. on a Raspberry Pi; --web forces the web page, --solo-locale = this PC only,");
                 o.WriteLine("                      --debug shows every byte sent to and received from the controllers");
                 o.WriteLine();
-                o.WriteLine("Italian aliases: --aiuto, --versione, --mostra-cfg, --forza-setup, --istanza N, --nuova-istanza, --senza-finestre");
+                o.WriteLine("Italian aliases: --aiuto, --versione, --mostra-cfg, --forza-setup, --istanza N, --nuova-istanza, --senza-finestre, --vai AZ, --ferma, --parcheggia, --chiudi");
                 o.WriteLine("Docs: https://github.com/ic8tem/YA-ROT/wiki");
             }
             if (cfg)

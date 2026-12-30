@@ -907,3 +907,9 @@ Sposta qui	Perkelti čia
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Atlikta: rotoriaus pataisa nustatyta, antenos poslinkis 0. Spauskite Įrašyti.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Įrašo šią vertę į rotoriaus azimuto pataisą ir nunulina antenos poslinkį
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Rotoriaus šiaurei taisyti (rotorius rodo kitokį azimutą nei tikrasis) nenaudokite antenos poslinkio: naudokite Nustatymai › Rotorius › «Rotoriaus azimuto pataisa» puslapio viršuje.
+comando da riga di comando: {0}	komanda iš komandų eilutės: {0}
+riga di comando	komandų eilutė
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	sustojo {0}° nuo tikslo: kartoju komandą ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Prieš STOP kartoti komandą (kartų)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Jei rotorius sustoja toliau nei 5° nuo tikslo ar jį peršoka, YA-ROT kartoja komandą iki tiek kartų. 0 = niekada
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Nustato GS-232A per TCP 23 prievade: tada įrašykite WRC IP adresą

@@ -284,6 +284,7 @@ namespace YaRot
         // 0.7.6: sicurezza della rotazione
         public int SafetyMaxSec = 120;             // STOP se il rotore gira più di N secondi senza arrivare (0 = spento)
         public int SafetyStallSec = 10;            // STOP se la posizione non cambia per N secondi dopo un comando (0 = spento)
+        public int SafetyRetries = 2;              // 1.4: prima dello STOP si ripete il comando fino a N volte se il rotore è fermo lontano dal bersaglio
         public bool ConfirmBigTurn = true;         // chiede conferma per rotazioni oltre 180° comandate a mano
         // 0.7.6: contatori per la manutenzione e cronologia delle direzioni
         public double StatSeconds, StatDegrees;    // tempo di rotazione e gradi percorsi in totale (rotore principale)

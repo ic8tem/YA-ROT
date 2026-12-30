@@ -122,3 +122,7 @@ Sulle bande basse, con le verticali, è inutile far girare la direttiva. Per ogn
 - Con più rotori, i comandi «a tutti» muovono solo quelli della banda in uso.
 
 È diverso da «Solo su queste bande» dei programmi FT8 (Altri programmi), che decide se seguire o no un programma: queste sono le bande di ciascun rotore.
+
+## Rotore fermo lontano dal bersaglio (dalla 1.4)
+
+In Impostazioni › Memorie e altro › **Sicurezza della rotazione**, «Prima dello STOP ripeti il comando (volte)», di serie 2: se dopo un comando il rotore resta fermo per i secondi indicati a più di 5° dal bersaglio (oppure è andato oltre), YA-ROT rimanda il comando; solo dopo l'ultimo tentativo arrivano lo STOP di sicurezza e l'allarme. Se si ferma a 5° o meno, YA-ROT lo considera arrivato: molti controllori hanno una loro tolleranza di qualche grado.

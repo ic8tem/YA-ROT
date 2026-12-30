@@ -907,3 +907,9 @@ Sposta qui	Presunúť sem
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Hotovo: korekcia rotátora nastavená a posun antény na 0. Stlačte Uložiť.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Vloží túto hodnotu do korekcie azimutu rotátora a vynuluje posun antény
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	Na korekciu severu rotátora (rotátor ukazuje iný azimut než skutočný) nepoužívajte posun antény: použite Nastavenia › Rotátor › «Korekcia azimutu rotátora» hore na stránke.
+comando da riga di comando: {0}	príkaz z príkazového riadka: {0}
+riga di comando	príkazový riadok
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	zastavený {0}° od cieľa: opakujem príkaz ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Pred STOP opakovať príkaz (krát)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Keď sa rotátor zastaví viac než 5° od cieľa alebo ho prejde, YA-ROT pošle príkaz znova až toľkokrát. 0 = nikdy
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Nastaví GS-232A cez TCP na porte 23: potom zadajte IP adresu WRC

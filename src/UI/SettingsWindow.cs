@@ -479,6 +479,13 @@ namespace YaRot
             var link = U.Combo(links, r.Network ? links[1] : links[0], 420); link.ItemTemplate = U.TrTemplate;
             var linkRow = U.Field("Collegamento", link, "Lo stesso protocollo del controllore, sulla porta seriale o via rete TCP");
             net.Children.Add(U.Field("Indirizzo e porta TCP", U.Row(host, tcp), "rotctld di Hamlib, oppure l'apparecchio in rete che parla il protocollo scelto"));
+            // 1.4: WRC Wi-Fi Rotor Controller (GS-232 su TCP, porta 23), come nel programma di SM5TOG
+            var wrcBtn = U.Row(U.Pill("WRC Wi-Fi Rotor Controller", () =>
+            {
+                type.SelectedItem = "GS-232A"; link.SelectedIndex = 1;
+                if (string.IsNullOrWhiteSpace(host.Text) || host.Text == "127.0.0.1" || host.Text == "localhost") host.Text = "192.168.1.";
+                tcp.Text = "23"; host.Focus();
+            }, false, null, "Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC"));
             var ser = new StackPanel { Spacing = 4 };
             ser.Children.Add(U.Field("Porta seriale", U.Row(port, U.Pill("Aggiorna", () => { var sel = port.SelectedItem as string; var l = SerialPorts.List(); if (sel != null && !l.Contains(sel)) l.Insert(0, sel); port.ItemsSource = l; port.SelectedItem = sel; }, false, null, "L'elenco si aggiorna anche da solo quando apri la tendina"))));
             ser.Children.Add(U.Field("Velocità", U.Row(baud, dtr, rts)));
@@ -497,7 +504,7 @@ namespace YaRot
             };
             link.SelectionChanged += (_, _) => Vis();
             Vis();
-            sp.Children.Add(U.Field("Protocollo", type, "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"));
+            sp.Children.Add(U.Field("Protocollo", U.Row(type, wrcBtn), "Protocolli riscritti dai driver di Hamlib; con «rotctld» si usa qualsiasi rotore supportato da Hamlib"));
             sp.Children.Add(U.Field("Fine corsa", stopSide, "Con il fine corsa a Nord da 283° a 87° si gira passando per il Sud e l'eventuale overlap sta a Nord; con il fine corsa a Sud («nord passante») si passa per il Nord e l'overlap sta a Sud. Conta per i settori vietati, per la strada scelta e per l'indicazione OVERLAP. Per i Prosistel lo legge YA-ROT dal controllore"));
             sp.Children.Add(ham); sp.Children.Add(linkRow); sp.Children.Add(ser); sp.Children.Add(net); sp.Children.Add(pros); sp.Children.Add(yae);
             sp.Children.Add(el); sp.Children.Add(autoSp);
@@ -1043,11 +1050,12 @@ namespace YaRot
                 U.Field("Dopo minuti di fermo (0 = mai)", parkMin, "Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata"),
                 parkExit, U.Pill("Taratura guidata…", () => { var m = MainWindow.Current; if (m != null) CalibrationWindow.Open(m); })));
             // 0.7.6: sicurezza della rotazione e contatori per la manutenzione
-            var sMax = Text(S.SafetyMaxSec.ToString(), 60); var sStall = Text(S.SafetyStallSec.ToString(), 60);
+            var sMax = Text(S.SafetyMaxSec.ToString(), 60); var sStall = Text(S.SafetyStallSec.ToString(), 60); var sRetry = Text(S.SafetyRetries.ToString(), 60);
             var sBig = U.Check("Chiedi conferma per le rotazioni oltre 180° comandate a mano", S.ConfirmBigTurn);
             var stat = U.Lbl(L.F("Rotore principale: {0} ore di rotazione, {1} giri completi ({2}°)", (S.StatSeconds / 3600).ToString("0.0"), (S.StatDegrees / 360).ToString("0"), S.StatDegrees.ToString("0")), 12, false, Pal.Fore);
             sp.Children.Add(U.Card("Sicurezza della rotazione",
                 U.Field("STOP se la posizione non cambia per (s)", sStall, "Dopo un comando: rotore bloccato, fine corsa, encoder o cavo guasto. 0 = spento"),
+                U.Field("Prima dello STOP ripeti il comando (volte)", sRetry, "Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai"),
                 U.Field("STOP se la rotazione dura più di (s)", sMax, "Il rotore gira ma non arriva mai. 0 = spento"),
                 sBig,
                 stat,
@@ -1056,6 +1064,7 @@ namespace YaRot
             {
                 S.SafetyStallSec = int.TryParse(sStall.Text, out int st) ? Math.Clamp(st, 0, 600) : 10;
                 S.SafetyMaxSec = int.TryParse(sMax.Text, out int mx) ? Math.Clamp(mx, 0, 3600) : 120;
+                S.SafetyRetries = int.TryParse(sRetry.Text, out int rt) ? Math.Clamp(rt, 0, 5) : 2;
                 S.ConfirmBigTurn = sBig.IsChecked == true;
             });
             var n1 = U.Check("Invia la posizione dell'antenna a N1MM Logger+", S.N1mmSend);

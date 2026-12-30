@@ -907,3 +907,9 @@ Sposta qui	ここへ移す
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	完了：ローテーター補正を設定し、アンテナのずれを 0 にしました。保存を押してください。
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	この値をローテーターの方位補正に入れ、アンテナのずれを 0 にします
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	ローテーターの北を補正する（ローテーターの読みが真の方位と違う）にはアンテナのずれを使わず、設定 › ローテーター › «ローテーターの方位補正»（ページ上部）を使ってください。
+comando da riga di comando: {0}	コマンドラインからの命令：{0}
+riga di comando	コマンドライン
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	目標から {0}° の位置で停止：命令を繰り返します（{1}/{2}）
+Prima dello STOP ripeti il comando (volte)	STOP の前に命令を繰り返す（回）
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	ローテーターが目標から 5° 以上離れて止まるか行き過ぎたとき、YA-ROT はこの回数まで命令を送り直します。0 = しない
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP ポート 23 の GS-232A に設定します。続いて WRC の IP アドレスを入力

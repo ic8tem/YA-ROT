@@ -906,3 +906,9 @@ Sposta qui	移到這裡
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	完成：已設定轉台修正，天線偏移為 0。請按儲存。
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	把這個值放進轉台方位修正，並把天線偏移設為 0
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	要修正轉台北向（轉台讀數與真實方位不同），不要用天線偏移：請用 設定 › 轉台 › «轉台方位修正»，在頁面頂部。
+comando da riga di comando: {0}	來自命令列的命令：{0}
+riga di comando	命令列
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	停在離目標 {0}° 處：重複命令（{1}/{2}）
+Prima dello STOP ripeti il comando (volte)	停止前重複命令（次）
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	若轉台停在離目標 5° 以外或越過目標，YA-ROT 最多重發命令這麼多次。0 = 從不
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	設定為經 TCP 連接埠 23 的 GS-232A：然後輸入 WRC 的 IP 位址

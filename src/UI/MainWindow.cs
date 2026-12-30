@@ -1002,6 +1002,25 @@ namespace YaRot
 
         public void Quit() { _quit = true; Close(); }
 
+        /// <summary>1.4: esegue un comando arrivato con «YA-ROT --vai / --stop / --park / --chiudi».</summary>
+        void RemoteTick()
+        {
+            string f = Instance.CommandFile(Instance.N);
+            if (!File.Exists(f)) return;
+            var lines = File.ReadAllLines(f);
+            string cmd = lines.Length > 0 ? lines[0].Trim() : "";
+            DateTime when = lines.Length > 1 && DateTime.TryParse(lines[1], null, System.Globalization.DateTimeStyles.RoundtripKind, out var w) ? w : DateTime.UtcNow;
+            bool needRotor = cmd.StartsWith("vai") || cmd == "park";
+            if (needRotor && !Rot.Connected && (DateTime.UtcNow - when).TotalSeconds < 60) return;   // aspetta il rotore (al massimo 1 minuto)
+            File.Delete(f);
+            Log(L.F("comando da riga di comando: {0}", cmd), true);
+            if (cmd == "stop") { StopRoute(); Rot.Stop(); Log("STOP", true); }
+            else if (cmd == "park") GoHeading(S.Rotor.ParkAz, null, "park");
+            else if (cmd == "chiudi") { _closeAsked = true; StopRoute(); try { Rot.Stop(); } catch { } Quit(); }
+            else if (cmd.StartsWith("vai ") && double.TryParse(cmd.Substring(4), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double az))
+                GoHeading(Geo.Norm360(az), null, L.T("riga di comando"));
+        }
+
         async Task AskCloseMoving()
         {
             var w = new Window { Title = "YA-ROT", Width = 440, SizeToContent = SizeToContent.Height, CanResize = false, WindowStartupLocation = WindowStartupLocation.CenterOwner, Background = Pal.B(Pal.Back) };
@@ -2211,8 +2230,9 @@ namespace YaRot
             {
                 string sig = Instance.ShowSignal(Instance.N);
                 if (File.Exists(sig)) { File.Delete(sig); BringToFront(); }
+                RemoteTick();
             }
-            catch { }
+            catch (Exception ex) { ErrorLog.Write("comando da riga di comando", ex); }
             var now = DateTime.UtcNow;
             if (!Locator.TryParse(S.Locator, out var me)) { lblStatus.Text = L.T("Imposta il tuo locatore in Impostazioni › Stazione"); return; }
             var sun = Sky.SunAt(now, me);

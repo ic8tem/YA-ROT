@@ -906,3 +906,9 @@ Sposta qui	Flytta hit
 Fatto: correzione del rotore impostata e offset dell'antenna a 0. Premi Salva.	Klart: rotorkorrigering inställd och antennens förskjutning till 0. Tryck Spara.
 Mette questo valore nella correzione azimut del rotore e azzera l'offset dell'antenna	Lägger värdet i rotorns azimutkorrigering och nollställer antennens förskjutning
 Per correggere il Nord del rotore (il rotore legge un azimut diverso da quello vero) non usare l'offset dell'antenna: usa Impostazioni › Rotore › «Correzione azimut del rotore», in cima alla pagina.	För att korrigera rotorns nord (rotorn läser en annan azimut än den sanna) ska du inte använda antennens förskjutning: använd Inställningar › Rotor › «Rotorns azimutkorrigering» högst upp på sidan.
+comando da riga di comando: {0}	kommando från kommandoraden: {0}
+riga di comando	kommandorad
+fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	stannade {0}° från målet: upprepar kommandot ({1}/{2})
+Prima dello STOP ripeti il comando (volte)	Upprepa kommandot före STOP (gånger)
+Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Om rotorn stannar mer än 5° från målet eller går förbi skickar YA-ROT kommandot igen så många gånger. 0 = aldrig
+Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Ställer in GS-232A via TCP på port 23: skriv sedan WRC:ns IP-adress
