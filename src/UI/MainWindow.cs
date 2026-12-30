@@ -1002,6 +1002,58 @@ namespace YaRot
 
         public void Quit() { _quit = true; Close(); }
 
+        // ============================================================ 1.4: vento forte
+        DateTime _windNext = DateTime.MinValue, _windSnooze = DateTime.MinValue; WindReading _windRef; bool _windOpen, _windBusy;
+
+        void WindTick(DateTime now, LatLon me)
+        {
+            if (!S.Wind.On || _windBusy || now < _windNext || Screenshots) return;
+            _windNext = now.AddMinutes(S.Wind.EveryMin); _windBusy = true;
+            _ = Task.Run(async () =>
+            {
+                try
+                {
+                    var r = await Wind.FetchAsync(Http, me, S.Wind, CancellationToken.None);
+                    Dispatcher.UIThread.Post(() => { _windBusy = false; if (r != null) WindCheck(r); else DiagLog.Write("vento", "lettura non riuscita: " + Wind.LastError); });
+                }
+                catch { _windBusy = false; }
+            });
+        }
+
+        /// <summary>
+        /// Sopra la soglia si apre l'avviso. Dopo una risposta («Gira» o «Non ora») si riapre solo se la direzione del vento
+        /// cambia oltre la tolleranza scelta o (opzione) se il vento sale ancora; sotto l'85% della soglia si ricomincia da capo.
+        /// </summary>
+        void WindCheck(WindReading r)
+        {
+            var w = S.Wind; double thr = Wind.ToKmh(w.Threshold, w.Unit), v = r.ValueKmh(w);
+            DiagLog.Write("vento", $"{v:0} km/h da {r.DirDeg:0}°{(r.Forecast ? " (previsto " + r.When.ToString("HH:mm") + " UTC)" : "")}, soglia {thr:0} km/h");
+            if (v < thr * 0.85) { _windRef = null; return; }
+            if (v < thr || _windOpen || DateTime.UtcNow < _windSnooze) return;
+            if (_windRef != null)
+            {
+                bool turned = Wind.AngDiff(r.DirDeg, _windRef.DirDeg) > w.DirTolerance;
+                bool rose = w.RepeatOnRise && v >= _windRef.ValueKmh(w) + Wind.ToKmh(w.RiseStep, w.Unit);
+                if (!turned && !rose) return;   // il vento oscilla entro la tolleranza: non si muove nulla
+            }
+            ShowWind(r);
+        }
+
+        public void ShowWind(WindReading r)
+        {
+            _windOpen = true;
+            Log(L.F("vento forte: {0} da {1}°", Wind.Fmt(r.ValueKmh(S.Wind), S.Wind.Unit), U.F(r.DirDeg, "0")), true);
+            var win = new WindWindow(this, r);
+            win.Closed += (_, _) =>
+            {
+                _windOpen = false;
+                if (win.Result == "dopo") { _windSnooze = DateTime.UtcNow.AddMinutes(30); _windRef = null; }
+                else _windRef = r;   // «Gira» o «Non ora»: si richiede solo se il vento cambia oltre la tolleranza
+            };
+            win.Show();
+            try { win.Activate(); } catch { }
+        }
+
         /// <summary>1.4: esegue un comando arrivato con «YA-ROT --vai / --stop / --park / --chiudi».</summary>
         void RemoteTick()
         {
@@ -2241,6 +2293,7 @@ namespace YaRot
             if (now.Second % 20 == 0 || !Map.SunSub.HasValue) { Map.SunSub = Sky.SubSolar(now); Map.MoonSub = Sky.SubLunar(now); }
             lblSky.Text = $"{L.T("Sole")} az {sun.Az:0}° el {sun.El:0}° · {L.T("Luna")} az {moon.Az:0}° el {moon.El:0}°";
             TrackTick(now, me);
+            WindTick(now, me);
             if (S.Udp.StatusFilesEnabled) StatusFiles.Poll(S.Udp.StatusFiles.Concat(StatusFileWatcher.DefaultCandidates()));
             if (S.ModProp && (S.ShowKc2g || S.ShowAurora) && (now - _lastOverlay).TotalMinutes >= 15)
             {
@@ -2365,6 +2418,14 @@ namespace YaRot
                 var oldR = S.Continental.RadiusKm; S.Continental.RadiusKm = 2500;
                 S.EccCenter = "JO70CL83CL"; SetMode("eccentrica"); Map.AntennaAz = 339; Map.TargetAz = 339;
                 await Shot(this, dir, "35-mappa-eccentrica");
+                // 1.4: avviso di vento forte (dati di prova)
+                try
+                {
+                    var wr = new WindReading { SpeedKmh = 68, GustKmh = 85, DirDeg = 240, When = DateTime.UtcNow };
+                    var ww = new WindWindow(this, wr); ww.Show(); await Task.Delay(900);
+                    await Shot(ww, dir, "36-vento-forte"); ww.Close();
+                }
+                catch (Exception ex) { ErrorLog.Write("schermata vento", ex); }
                 S.Continental.RadiusKm = oldR; SetMode("continentale"); Map.AntennaAz = 40; Map.TargetAz = 40;
                 var fr = new FirstRunWindow(S, Http);
                 fr.Show(this);

@@ -914,3 +914,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	parado a {0}° del obje
 Prima dello STOP ripeti il comando (volte)	Antes del STOP repetir la orden (veces)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Si el rotor se para a más de 5° del objetivo o se pasa, YA-ROT reenvía la orden hasta estas veces. 0 = nunca
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Ajusta GS-232A por TCP en el puerto 23: luego escribe la dirección IP del WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Abre el aviso con la última lectura (o datos de prueba) sin esperar al viento
+Avvisa di nuovo se il vento sale ancora di	Avisar de nuevo si el viento sube otros
+Avvisa e proponi il parcheggio sopra	Avisar y proponer aparcar por encima de
+Boom al vento	Boom de través al viento
+Boom allineato al vento	Boom alineado con el viento
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Alineado: antena hacia el viento o 180° más allá. De través: antena a 90° o 270° del viento. Siempre vale la dirección más cercana
+Conta le raffiche (altrimenti il vento medio)	Contar las rachas (si no, el viento medio)
+Controlla il vento	Vigilar el viento
+Controlla ogni (minuti)	Comprobar cada (minutos)
+Cosa faccio?	¿Qué hago?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Para tu QTH ({0}) YA-ROT lee el viento actual y previsto de Open-Meteo, sin clave.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Por defecto: {0}. Para cada opción vale la dirección con menos grados de giro, finales de carrera y solape incluidos.
+Dove punta ora	Dónde apunta ahora
+Gira sulla scelta	Girar según la opción
+Mette come parcheggio la direzione attuale del rotore	Pone como aparcamiento la dirección actual del rotor
+Nessuna lettura ancora	Ninguna lectura todavía
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	No vuelve a preguntar hasta que el viento cambie más allá de la tolerancia o suba más
+Non ora	Ahora no
+O	O
+Parcheggio	Aparcar
+Proposta di serie nell'avviso	Propuesta por defecto del aviso
+Prova l'avviso	Probar el aviso
+Raffiche a {0} da {1}° ({2})	Rachas de {0} desde {1}° ({2})
+Ricordamelo tra 30 min	Recuérdamelo en 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Si el viento cambia dentro de estos grados no se mueve nada; más allá el aviso se repite
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Si nadie responde en 5 minutos, gira solo a la propuesta por defecto
+Tolleranza della direzione (°)	Tolerancia de dirección (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Última lectura: {0}, rachas {1}, desde {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Cualquier acimut: el aparcamiento de los botones Park, del aparcamiento automático y del aviso de viento fuerte
+Velocità minima del vento da cui parte l'avviso	Velocidad mínima del viento que activa el aviso
+Vento a {0} da {1}° ({2})	Viento de {0} desde {1}° ({2})
+Vento forte	Viento fuerte
+antenna ora a {0}°	antena ahora a {0}°
+azimut scelto nelle impostazioni	acimut elegido en los ajustes
+e nelle prossime ore di previsione:	y en las próximas horas de previsión:
+gira di {0}°	gira {0}°
+giro da solo tra {0}	giro solo en {0}
+l'altra, {0}°, sarebbe {1}°	la otra, {0}°, serían {1}°
+nodi	nudos
+previsto alle {0} UTC	previsto a las {0} UTC
+vento forte	viento fuerte
+vento forte: {0} da {1}°	viento fuerte: {0} desde {1}°
+vento forte: {0} → {1}° (gira di {2}°)	viento fuerte: {0} → {1}° (gira {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	viento medio {0} · rachas {1} · umbral {2} · Open-Meteo, {3}

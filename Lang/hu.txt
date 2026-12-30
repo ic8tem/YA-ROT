@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	{0}°-ra a céltól meg
 Prima dello STOP ripeti il comando (volte)	A STOP előtt ismételd a parancsot (alkalom)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Ha a rotor a céltól több mint 5°-ra megáll vagy túlmegy, a YA-ROT ennyiszer újraküldi a parancsot. 0 = soha
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	GS-232A-t állít be TCP-n a 23-as porton: utána írd be a WRC IP-címét
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Megnyitja a figyelmeztetést az utolsó méréssel (vagy tesztadatokkal), a szélre várás nélkül
+Avvisa di nuovo se il vento sale ancora di	Figyelmeztess újra, ha a szél tovább erősödik ennyivel
+Avvisa e proponi il parcheggio sopra	Figyelmeztetés és parkolási javaslat e felett
+Boom al vento	Boom keresztben a széllel
+Boom allineato al vento	Boom a széliránnyal
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Széliránnyal: antenna a szél felé vagy 180°-kal túl. Keresztben: antenna 90° vagy 270° a széltől. Mindig a legközelebbi irány
+Conta le raffiche (altrimenti il vento medio)	Széllökések számítanak (különben az átlagszél)
+Controlla il vento	Szél figyelése
+Controlla ogni (minuti)	Ellenőrzés gyakorisága (perc)
+Cosa faccio?	Mit tegyek?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	A QTH-dra ({0}) a YA-ROT az Open-Meteóról olvassa a jelenlegi és várható szelet, kulcs nélkül.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Alapértelmezés: {0}. Minden választásnál a legkisebb elfordulással járó irány érvényes, végállásokkal és átfedéssel együtt.
+Dove punta ora	Ahová most mutat
+Gira sulla scelta	Fordítás a választásra
+Mette come parcheggio la direzione attuale del rotore	A rotor jelenlegi irányát állítja be parkolónak
+Nessuna lettura ancora	Még nincs mérés
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Nem kérdez újra, amíg a szél a tűrésen túl nem fordul vagy tovább nem erősödik
+Non ora	Most nem
+O	Ny
+Parcheggio	Parkolás
+Proposta di serie nell'avviso	Alapértelmezett javaslat a figyelmeztetésben
+Prova l'avviso	Figyelmeztetés kipróbálása
+Raffiche a {0} da {1}° ({2})	{0} széllökések {1}° felől ({2})
+Ricordamelo tra 30 min	Emlékeztess 30 perc múlva
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Ha a szél ezen fokokon belül fordul, semmi sem mozdul; azon túl a figyelmeztetés ismétlődik
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Ha 5 percen belül senki sem válaszol, magától fordul az alapértelmezett javaslatra
+Tolleranza della direzione (°)	Iránytűrés (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Utolsó mérés: {0}, széllökések {1}, {2}° felől ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Bármely azimut: a Park gombok, az automatikus parkolás és a viharjelzés parkolóiránya
+Velocità minima del vento da cui parte l'avviso	A figyelmeztetést indító legkisebb szélsebesség
+Vento a {0} da {1}° ({2})	{0} szél {1}° felől ({2})
+Vento forte	Erős szél
+antenna ora a {0}°	az antenna most {0}°-on
+azimut scelto nelle impostazioni	a beállításokban választott azimut
+e nelle prossime ore di previsione:	és a következő előrejelzési órákban:
+gira di {0}°	{0}°-ot fordul
+giro da solo tra {0}	magától fordulok {0} múlva
+l'altra, {0}°, sarebbe {1}°	a másik, {0}°, {1}° lenne
+nodi	csomó
+previsto alle {0} UTC	előrejelzés {0} UTC-re
+vento forte	erős szél
+vento forte: {0} da {1}°	erős szél: {0} {1}° felől
+vento forte: {0} → {1}° (gira di {2}°)	erős szél: {0} → {1}° ({2}°-ot fordul)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	átlagszél {0} · széllökések {1} · küszöb {2} · Open-Meteo, {3}

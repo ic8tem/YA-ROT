@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	{0}° voor het doel ges
 Prima dello STOP ripeti il comando (volte)	Voor de STOP de opdracht herhalen (keer)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Stopt de rotor meer dan 5° van het doel of schiet hij door, dan stuurt YA-ROT de opdracht zo vaak opnieuw. 0 = nooit
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Stelt GS-232A via TCP op poort 23 in: typ daarna het IP-adres van de WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Opent de waarschuwing met de laatste meting (of testgegevens) zonder op de wind te wachten
+Avvisa di nuovo se il vento sale ancora di	Opnieuw waarschuwen als de wind nog stijgt met
+Avvisa e proponi il parcheggio sopra	Waarschuwen en parkeren voorstellen boven
+Boom al vento	Boom dwars op de wind
+Boom allineato al vento	Boom in de windrichting
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	In de wind: antenne naar de wind of 180° verder. Dwars: antenne op 90° of 270° van de wind. Altijd de dichtstbijzijnde richting
+Conta le raffiche (altrimenti il vento medio)	Windstoten tellen (anders de gemiddelde wind)
+Controlla il vento	Wind bewaken
+Controlla ogni (minuti)	Controleren elke (minuten)
+Cosa faccio?	Wat moet ik doen?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Voor je QTH ({0}) leest YA-ROT de huidige en verwachte wind bij Open-Meteo, zonder sleutel.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Standaard: {0}. Per keuze geldt de richting met de minste graden draaien, eindstops en overlap inbegrepen.
+Dove punta ora	Huidige richting
+Gira sulla scelta	Draai naar de keuze
+Mette come parcheggio la direzione attuale del rotore	Zet de huidige rotorrichting als parkeerstand
+Nessuna lettura ancora	Nog geen meting
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Vraagt niet meer tot de wind buiten de tolerantie draait of verder toeneemt
+Non ora	Niet nu
+O	W
+Parcheggio	Parkeren
+Proposta di serie nell'avviso	Standaardvoorstel in de waarschuwing
+Prova l'avviso	Waarschuwing testen
+Raffiche a {0} da {1}° ({2})	Windstoten van {0} uit {1}° ({2})
+Ricordamelo tra 30 min	Herinner me over 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Draait de wind binnen deze graden, dan beweegt er niets; daarbuiten herhaalt de waarschuwing zich
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Antwoordt niemand binnen 5 minuten, dan zelf naar het standaardvoorstel draaien
+Tolleranza della direzione (°)	Richtingstolerantie (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Laatste meting: {0}, windstoten {1}, uit {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Een willekeurige azimut: de parkeerstand voor de Park-knoppen, het automatisch parkeren en de stormwaarschuwing
+Velocità minima del vento da cui parte l'avviso	Minimale windsnelheid voor de waarschuwing
+Vento a {0} da {1}° ({2})	Wind van {0} uit {1}° ({2})
+Vento forte	Harde wind
+antenna ora a {0}°	antenne nu op {0}°
+azimut scelto nelle impostazioni	in de instellingen gekozen azimut
+e nelle prossime ore di previsione:	en in de komende verwachtingsuren:
+gira di {0}°	draait {0}°
+giro da solo tra {0}	draai zelf over {0}
+l'altra, {0}°, sarebbe {1}°	de andere, {0}°, zou {1}° zijn
+nodi	knopen
+previsto alle {0} UTC	verwacht om {0} UTC
+vento forte	harde wind
+vento forte: {0} da {1}°	harde wind: {0} uit {1}°
+vento forte: {0} → {1}° (gira di {2}°)	harde wind: {0} → {1}° (draait {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	gemiddelde wind {0} · windstoten {1} · drempel {2} · Open-Meteo, {3}

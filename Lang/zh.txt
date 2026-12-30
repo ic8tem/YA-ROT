@@ -912,3 +912,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	停在离目标 {0}° �
 Prima dello STOP ripeti il comando (volte)	停止前重复命令（次）
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	若转台停在离目标 5° 以外或越过目标，YA-ROT 最多重发命令这么多次。0 = 从不
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	设置为经 TCP 端口 23 的 GS-232A：然后输入 WRC 的 IP 地址
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	不等刮风，用最新读数（或测试数据）打开警告
+Avvisa di nuovo se il vento sale ancora di	若风速再增加以下数值则再次警告
+Avvisa e proponi il parcheggio sopra	超过此值时警告并建议停放
+Boom al vento	横杆与风垂直
+Boom allineato al vento	横杆顺风
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	顺风：天线朝向风或再转 180°。垂直：天线与风成 90° 或 270°。总是取最近的方向
+Conta le raffiche (altrimenti il vento medio)	计算阵风（否则用平均风速）
+Controlla il vento	监视风力
+Controlla ogni (minuti)	检查间隔（分钟）
+Cosa faccio?	我该怎么做？
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	YA-ROT 从 Open-Meteo 读取你的 QTH（{0}）的当前和预报风力，无需密钥。
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	默认：{0}。每个选项都取转动最少的方向，已考虑限位和重叠。
+Dove punta ora	当前指向
+Gira sulla scelta	转到所选
+Mette come parcheggio la direzione attuale del rotore	把转台当前方向设为停放位置
+Nessuna lettura ancora	还没有读数
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	在风向变化超出容差或风力继续增强前不再询问
+Non ora	暂不
+O	西
+Parcheggio	停放
+Proposta di serie nell'avviso	警告中的默认建议
+Prova l'avviso	测试警告
+Raffiche a {0} da {1}° ({2})	阵风 {0}，来自 {1}°（{2}）
+Ricordamelo tra 30 min	30 分钟后提醒我
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	风向在这些度数内变化时不动作；超出则再次警告
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	若 5 分钟内无人回应，自动转到默认建议
+Tolleranza della direzione (°)	风向容差（°）
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	最新读数：{0}，阵风 {1}，来自 {2}°（{3}）
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	任意方位：Park 按钮、自动停放和大风警告使用的停放位置
+Velocità minima del vento da cui parte l'avviso	触发警告的最低风速
+Vento a {0} da {1}° ({2})	风速 {0}，来自 {1}°（{2}）
+Vento forte	大风
+antenna ora a {0}°	天线现在在 {0}°
+azimut scelto nelle impostazioni	设置中选择的方位
+e nelle prossime ore di previsione:	以及接下来几小时的预报：
+gira di {0}°	转动 {0}°
+giro da solo tra {0}	{0} 后自动转动
+l'altra, {0}°, sarebbe {1}°	另一个，{0}°，需要 {1}°
+nodi	节
+previsto alle {0} UTC	预报时间 {0} UTC
+vento forte	大风
+vento forte: {0} da {1}°	大风：{0}，来自 {1}°
+vento forte: {0} → {1}° (gira di {2}°)	大风：{0} → {1}°（转动 {2}°）
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	平均风 {0} · 阵风 {1} · 阈值 {2} · Open-Meteo，{3}

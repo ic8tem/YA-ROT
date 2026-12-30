@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	berhenti {0}° dari tar
 Prima dello STOP ripeti il comando (volte)	Sebelum STOP ulangi perintah (kali)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Jika rotor berhenti lebih dari 5° dari target atau melewatinya, YA-ROT mengirim ulang perintah hingga sebanyak ini. 0 = tidak pernah
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Mengatur GS-232A lewat TCP di port 23: lalu tulis alamat IP WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Membuka peringatan dengan bacaan terakhir (atau data uji) tanpa menunggu angin
+Avvisa di nuovo se il vento sale ancora di	Peringatkan lagi jika angin naik lagi sebesar
+Avvisa e proponi il parcheggio sopra	Peringatkan dan usulkan parkir di atas
+Boom al vento	Boom melintang angin
+Boom allineato al vento	Boom searah angin
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Searah: antena menghadap angin atau 180° di baliknya. Melintang: antena 90° atau 270° dari angin. Selalu arah terdekat
+Conta le raffiche (altrimenti il vento medio)	Hitung hembusan (jika tidak, angin rata-rata)
+Controlla il vento	Pantau angin
+Controlla ogni (minuti)	Periksa setiap (menit)
+Cosa faccio?	Apa yang harus saya lakukan?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Untuk QTH Anda ({0}) YA-ROT membaca angin saat ini dan prakiraan dari Open-Meteo, tanpa kunci.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Bawaan: {0}. Untuk setiap pilihan berlaku arah dengan putaran terkecil, termasuk batas dan overlap.
+Dove punta ora	Arah saat ini
+Gira sulla scelta	Putar ke pilihan
+Mette come parcheggio la direzione attuale del rotore	Menjadikan arah rotor saat ini sebagai parkir
+Nessuna lettura ancora	Belum ada bacaan
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Tidak bertanya lagi sampai angin berubah melebihi toleransi atau makin kencang
+Non ora	Jangan sekarang
+O	B
+Parcheggio	Parkir
+Proposta di serie nell'avviso	Usulan bawaan dalam peringatan
+Prova l'avviso	Uji peringatan
+Raffiche a {0} da {1}° ({2})	Hembusan {0} dari {1}° ({2})
+Ricordamelo tra 30 min	Ingatkan 30 menit lagi
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Jika angin berubah dalam derajat ini tidak ada yang bergerak; lebih dari itu peringatan diulang
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Jika tidak ada yang menjawab dalam 5 menit, putar sendiri ke usulan bawaan
+Tolleranza della direzione (°)	Toleransi arah (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Bacaan terakhir: {0}, hembusan {1}, dari {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Azimut apa saja: parkir untuk tombol Park, parkir otomatis, dan peringatan angin kencang
+Velocità minima del vento da cui parte l'avviso	Kecepatan angin minimum yang memicu peringatan
+Vento a {0} da {1}° ({2})	Angin {0} dari {1}° ({2})
+Vento forte	Angin kencang
+antenna ora a {0}°	antena sekarang di {0}°
+azimut scelto nelle impostazioni	azimut yang dipilih di pengaturan
+e nelle prossime ore di previsione:	dan pada jam prakiraan berikutnya:
+gira di {0}°	berputar {0}°
+giro da solo tra {0}	berputar sendiri dalam {0}
+l'altra, {0}°, sarebbe {1}°	yang lain, {0}°, akan {1}°
+nodi	knot
+previsto alle {0} UTC	prakiraan pukul {0} UTC
+vento forte	angin kencang
+vento forte: {0} da {1}°	angin kencang: {0} dari {1}°
+vento forte: {0} → {1}° (gira di {2}°)	angin kencang: {0} → {1}° (berputar {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	angin rata-rata {0} · hembusan {1} · ambang {2} · Open-Meteo, {3}

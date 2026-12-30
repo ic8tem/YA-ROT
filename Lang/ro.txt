@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	oprit la {0}° de țint
 Prima dello STOP ripeti il comando (volte)	Înainte de STOP repetă comanda (ori)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Dacă rotorul se oprește la peste 5° de țintă sau o depășește, YA-ROT retrimite comanda de atâtea ori. 0 = niciodată
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Setează GS-232A prin TCP pe portul 23: apoi scrie adresa IP a WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Deschide avertizarea cu ultima citire (sau date de test) fără a aștepta vântul
+Avvisa di nuovo se il vento sale ancora di	Avertizează din nou dacă vântul mai crește cu
+Avvisa e proponi il parcheggio sopra	Avertizează și propune parcarea peste
+Boom al vento	Boom transversal pe vânt
+Boom allineato al vento	Boom aliniat cu vântul
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Aliniat: antena spre vânt sau 180° mai departe. Transversal: antena la 90° sau 270° de vânt. Se alege mereu direcția cea mai apropiată
+Conta le raffiche (altrimenti il vento medio)	Numără rafalele (altfel vântul mediu)
+Controlla il vento	Urmărește vântul
+Controlla ogni (minuti)	Verifică la fiecare (minute)
+Cosa faccio?	Ce să fac?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Pentru QTH-ul tău ({0}) YA-ROT citește vântul actual și prognozat de pe Open-Meteo, fără cheie.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Implicit: {0}. Pentru fiecare alegere se ia direcția cu cele mai puține grade de rotit, cu limite și suprapunere incluse.
+Dove punta ora	Unde arată acum
+Gira sulla scelta	Rotește la alegere
+Mette come parcheggio la direzione attuale del rotore	Pune ca parcare direcția actuală a rotorului
+Nessuna lettura ancora	Nicio citire încă
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Nu mai întreabă până când vântul nu se întoarce peste toleranță sau nu crește
+Non ora	Nu acum
+O	V
+Parcheggio	Parcare
+Proposta di serie nell'avviso	Propunerea implicită din avertizare
+Prova l'avviso	Testează avertizarea
+Raffiche a {0} da {1}° ({2})	Rafale de {0} din {1}° ({2})
+Ricordamelo tra 30 min	Amintește-mi în 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Dacă vântul se întoarce în aceste grade nu se mișcă nimic; peste, avertizarea se repetă
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Dacă nimeni nu răspunde în 5 minute, rotește singur la propunerea implicită
+Tolleranza della direzione (°)	Toleranța direcției (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Ultima citire: {0}, rafale {1}, din {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Orice azimut: parcarea butoanelor Park, a parcării automate și a avertizării de vânt puternic
+Velocità minima del vento da cui parte l'avviso	Viteza minimă a vântului care pornește avertizarea
+Vento a {0} da {1}° ({2})	Vânt de {0} din {1}° ({2})
+Vento forte	Vânt puternic
+antenna ora a {0}°	antena acum la {0}°
+azimut scelto nelle impostazioni	azimut ales în setări
+e nelle prossime ore di previsione:	și în următoarele ore de prognoză:
+gira di {0}°	rotește {0}°
+giro da solo tra {0}	rotesc singur în {0}
+l'altra, {0}°, sarebbe {1}°	cealaltă, {0}°, ar fi {1}°
+nodi	noduri
+previsto alle {0} UTC	prognozat la {0} UTC
+vento forte	vânt puternic
+vento forte: {0} da {1}°	vânt puternic: {0} din {1}°
+vento forte: {0} → {1}° (gira di {2}°)	vânt puternic: {0} → {1}° (rotește {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	vânt mediu {0} · rafale {1} · prag {2} · Open-Meteo, {3}

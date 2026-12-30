@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	sustojo {0}° nuo tiksl
 Prima dello STOP ripeti il comando (volte)	Prieš STOP kartoti komandą (kartų)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Jei rotorius sustoja toliau nei 5° nuo tikslo ar jį peršoka, YA-ROT kartoja komandą iki tiek kartų. 0 = niekada
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Nustato GS-232A per TCP 23 prievade: tada įrašykite WRC IP adresą
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Atidaro įspėjimą su paskutiniu matavimu (ar bandomaisiais duomenimis), nelaukiant vėjo
+Avvisa di nuovo se il vento sale ancora di	Įspėti vėl, jei vėjas sustiprės dar
+Avvisa e proponi il parcheggio sopra	Įspėti ir siūlyti parkavimą virš
+Boom al vento	Skersinis skersai vėjo
+Boom allineato al vento	Skersinis pavėjui
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Pavėjui: antena prieš vėją arba 180° toliau. Skersai: antena 90° ar 270° nuo vėjo. Visada artimiausia kryptis
+Conta le raffiche (altrimenti il vento medio)	Skaičiuoti gūsius (kitaip vidutinį vėją)
+Controlla il vento	Stebėti vėją
+Controlla ogni (minuti)	Tikrinti kas (minučių)
+Cosa faccio?	Ką daryti?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Jūsų QTH ({0}) YA-ROT skaito dabartinį ir prognozuojamą vėją iš Open-Meteo, be rakto.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Numatyta: {0}. Kiekvienam pasirinkimui galioja kryptis su mažiausiu posūkiu, įskaitant galines padėtis ir persidengimą.
+Dove punta ora	Kur rodo dabar
+Gira sulla scelta	Sukti pagal pasirinkimą
+Mette come parcheggio la direzione attuale del rotore	Nustato dabartinę rotoriaus kryptį kaip parkavimą
+Nessuna lettura ancora	Matavimų dar nėra
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Nebeklausia, kol vėjas nepasikeičia daugiau nei leistina ar nesustiprėja
+Non ora	Ne dabar
+O	V
+Parcheggio	Parkavimas
+Proposta di serie nell'avviso	Numatytas pasiūlymas įspėjime
+Prova l'avviso	Išbandyti įspėjimą
+Raffiche a {0} da {1}° ({2})	Gūsiai {0} iš {1}° ({2})
+Ricordamelo tra 30 min	Priminti po 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Jei vėjas keičiasi šiais laipsniais, niekas nejuda; daugiau – įspėjimas kartojasi
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Jei niekas neatsako per 5 minutes, pasukti pačiam pagal numatytą pasiūlymą
+Tolleranza della direzione (°)	Krypties leistinas nuokrypis (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Paskutinis matavimas: {0}, gūsiai {1}, iš {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Bet koks azimutas: parkavimas Park mygtukams, automatiniam parkavimui ir stipraus vėjo įspėjimui
+Velocità minima del vento da cui parte l'avviso	Mažiausias vėjo greitis, nuo kurio įspėjama
+Vento a {0} da {1}° ({2})	Vėjas {0} iš {1}° ({2})
+Vento forte	Stiprus vėjas
+antenna ora a {0}°	antena dabar ties {0}°
+azimut scelto nelle impostazioni	nustatymuose pasirinktas azimutas
+e nelle prossime ore di previsione:	ir per artimiausias prognozės valandas:
+gira di {0}°	suka {0}°
+giro da solo tra {0}	suksiu pats po {0}
+l'altra, {0}°, sarebbe {1}°	kita, {0}°, būtų {1}°
+nodi	mazgai
+previsto alle {0} UTC	prognozė {0} UTC
+vento forte	stiprus vėjas
+vento forte: {0} da {1}°	stiprus vėjas: {0} iš {1}°
+vento forte: {0} → {1}° (gira di {2}°)	stiprus vėjas: {0} → {1}° (suka {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	vidutinis vėjas {0} · gūsiai {1} · slenkstis {2} · Open-Meteo, {3}

@@ -559,7 +559,8 @@ namespace YaRot
             sp.Children.Add(U.Field("Bande dei rotori", U.Pill("In quali bande girano…", () => { if (MainWindow.Current != null) new BandsWindow(MainWindow.Current).ShowDialog(this); }), "Sulle altre bande i comandi automatici non muovono quel rotore; quelli a mano sì"));
             sp.Children.Add(bandsLbl);
             sp.Children.Add(U.Field("Lettura posizione (ms)", poll));
-            sp.Children.Add(U.Field("Posizione di parcheggio (°)", park));
+            sp.Children.Add(U.Field("Posizione di parcheggio (°)", U.Row(park, U.Pill("Dove punta ora", () => { var g = MainWindow.Current?.Rot.GeoAz; if (g.HasValue) park.Text = U.F(Geo.Norm360(g.Value), "0"); }, false, null, "Mette come parcheggio la direzione attuale del rotore")),
+                "Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte"));
             sp.Children.Add(U.Field("Scarto per inseguire az / el (°)", U.Row(stAz, stEl), "In inseguimento (Luna, satelliti, AirScout…) il rotore si muove solo quando lo scarto supera questi valori"));
             _save.Add(() =>
             {
@@ -1049,6 +1050,63 @@ namespace YaRot
             sp.Children.Add(U.Card("Parcheggio automatico",
                 U.Field("Dopo minuti di fermo (0 = mai)", parkMin, "Non durante l'inseguimento; la posizione di parcheggio si sceglie in Rotore o nella taratura guidata"),
                 parkExit, U.Pill("Taratura guidata…", () => { var m = MainWindow.Current; if (m != null) CalibrationWindow.Open(m); })));
+            // 1.4 (bozzetto approvato da IC8TEM il 30/12/2026): vento forte dal QTH con Open-Meteo
+            var W = S.Wind;
+            var wOn = U.Check("Controlla il vento", W.On);
+            var wThr = Text(U.F(W.Threshold, "0"), 70);
+            string unit = W.Unit;
+            var uK = U.Pill("km/h", () => { }); var uM = U.Pill("mi/h", () => { }); var uN = U.Pill("nodi", () => { });
+            var wGust = U.Check("Conta le raffiche (altrimenti il vento medio)", W.Gusts);
+            var wEvery = Text(W.EveryMin.ToString(), 60); var wAhead = Text(W.AheadHours.ToString(), 50);
+            var wTol = Text(U.F(W.DirTolerance, "0"), 60);
+            var wRise = U.Check("Avvisa di nuovo se il vento sale ancora di", W.RepeatOnRise); var wRiseV = Text(U.F(W.RiseStep, "0"), 50);
+            var wAuto = U.Check("Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie", W.AutoAfter5);
+            string[] defs = { "Boom allineato al vento", "Boom al vento", "Parcheggio" }; string[] defK = { "aligned", "cross", "park" };
+            var wDef = U.Combo(defs, defs[Math.Max(0, Array.IndexOf(defK, W.Default))], 220); wDef.ItemTemplate = U.TrTemplate;
+            var uLbl = U.Lbl("", 12, false, Pal.Muted);
+            void PaintU()
+            {
+                foreach (var (b, k) in new[] { (uK, "kmh"), (uM, "mph"), (uN, "kn") }) { b.Background = Pal.B(unit == k ? Pal.Accent : Pal.Panel3); b.Foreground = Pal.B(unit == k ? Colors.White : Pal.Fore); }
+                uLbl.Text = Wind.UnitLabel(unit);
+            }
+            void SetU(string k)
+            {
+                if (k == unit) return;
+                double tk = Wind.ToKmh(U.Num(wThr.Text) ?? W.Threshold, unit), rk = Wind.ToKmh(U.Num(wRiseV.Text) ?? W.RiseStep, unit);
+                unit = k; wThr.Text = U.F(Wind.FromKmh(tk, unit), "0"); wRiseV.Text = U.F(Wind.FromKmh(rk, unit), "0"); PaintU();
+            }
+            uK.Click += (_, _) => SetU("kmh"); uM.Click += (_, _) => SetU("mph"); uN.Click += (_, _) => SetU("kn");
+            PaintU();
+            var last = Wind.Last;
+            var wLast = U.Lbl(last == null ? L.T("Nessuna lettura ancora") : L.F("Ultima lettura: {0}, raffiche {1}, da {2}° ({3})", Wind.Fmt(last.SpeedKmh, unit), Wind.Fmt(last.GustKmh, unit), U.F(last.DirDeg, "0"), Wind.Compass(last.DirDeg)), 11.5, false, Pal.Muted);
+            var wTest = U.Pill("Prova l'avviso", () =>
+            {
+                var m = MainWindow.Current; if (m == null) return;
+                m.ShowWind(Wind.Last ?? new WindReading { SpeedKmh = Wind.ToKmh(U.Num(wThr.Text) ?? 60, unit) + 5, GustKmh = Wind.ToKmh(U.Num(wThr.Text) ?? 60, unit) + 15, DirDeg = 240, When = DateTime.UtcNow });
+            }, false, null, "Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento");
+            sp.Children.Add(U.Card("Vento forte",
+                U.Lbl(L.F("Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.", S.Locator.ToUpperInvariant()), 11.5, false, Pal.Muted),
+                wOn,
+                U.Field("Avvisa e proponi il parcheggio sopra", U.Row(wThr, uK, uM, uN), "Velocità minima del vento da cui parte l'avviso"),
+                wGust,
+                U.Field("Controlla ogni (minuti)", U.Row(wEvery, U.Lbl("e nelle prossime ore di previsione:", 12, false, Pal.Muted), wAhead)),
+                U.Field("Tolleranza della direzione (°)", wTol, "Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete"),
+                U.Field("Proposta di serie nell'avviso", wDef, "Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina"),
+                U.Row(wRise, wRiseV, uLbl),
+                wAuto,
+                U.Row(wTest, wLast)));
+            _save.Add(() =>
+            {
+                W.On = wOn.IsChecked == true; W.Unit = unit;
+                W.Threshold = Math.Clamp(U.Num(wThr.Text) ?? W.Threshold, 5, 300);
+                W.Gusts = wGust.IsChecked == true;
+                W.EveryMin = int.TryParse(wEvery.Text, out int ev) ? Math.Clamp(ev, 5, 180) : 15;
+                W.AheadHours = int.TryParse(wAhead.Text, out int ah) ? Math.Clamp(ah, 0, 24) : 3;
+                W.DirTolerance = Math.Clamp(U.Num(wTol.Text) ?? 30, 5, 180);
+                W.RepeatOnRise = wRise.IsChecked == true; W.RiseStep = Math.Clamp(U.Num(wRiseV.Text) ?? 10, 1, 100);
+                W.AutoAfter5 = wAuto.IsChecked == true;
+                W.Default = defK[Math.Max(0, wDef.SelectedIndex)];
+            });
             // 0.7.6: sicurezza della rotazione e contatori per la manutenzione
             var sMax = Text(S.SafetyMaxSec.ToString(), 60); var sStall = Text(S.SafetyStallSec.ToString(), 60); var sRetry = Text(S.SafetyRetries.ToString(), 60);
             var sBig = U.Check("Chiedi conferma per le rotazioni oltre 180° comandate a mano", S.ConfirmBigTurn);

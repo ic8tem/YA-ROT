@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	σταμάτησε {0}�
 Prima dello STOP ripeti il comando (volte)	Πριν το STOP επανάληψη εντολής (φορές)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Αν ο ρότορας σταματήσει πάνω από 5° από τον στόχο ή τον ξεπεράσει, το YA-ROT ξαναστέλνει την εντολή έως τόσες φορές. 0 = ποτέ
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Ορίζει GS-232A μέσω TCP στη θύρα 23: μετά γράψτε τη διεύθυνση IP του WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Ανοίγει την προειδοποίηση με την τελευταία μέτρηση (ή δοκιμαστικά δεδομένα) χωρίς αναμονή
+Avvisa di nuovo se il vento sale ancora di	Ξανά προειδοποίηση αν ο άνεμος αυξηθεί κι άλλο κατά
+Avvisa e proponi il parcheggio sopra	Προειδοποίηση και πρόταση στάθμευσης πάνω από
+Boom al vento	Μπουμ κάθετα στον άνεμο
+Boom allineato al vento	Μπουμ ευθυγραμμισμένο με τον άνεμο
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Ευθυγραμμισμένο: κεραία προς τον άνεμο ή 180° πέρα. Κάθετα: κεραία στις 90° ή 270° από τον άνεμο. Πάντα η πλησιέστερη κατεύθυνση
+Conta le raffiche (altrimenti il vento medio)	Μέτρηση ριπών (αλλιώς μέσος άνεμος)
+Controlla il vento	Παρακολούθηση ανέμου
+Controlla ogni (minuti)	Έλεγχος κάθε (λεπτά)
+Cosa faccio?	Τι να κάνω;
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Για το QTH σας ({0}) το YA-ROT διαβάζει τον τρέχοντα και τον προβλεπόμενο άνεμο από το Open-Meteo, χωρίς κλειδί.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Προεπιλογή: {0}. Για κάθε επιλογή ισχύει η κατεύθυνση με τη μικρότερη στροφή, μαζί με τέρματα και επικάλυψη.
+Dove punta ora	Πού δείχνει τώρα
+Gira sulla scelta	Στροφή στην επιλογή
+Mette come parcheggio la direzione attuale del rotore	Ορίζει την τρέχουσα κατεύθυνση του ρότορα ως στάθμευση
+Nessuna lettura ancora	Καμία μέτρηση ακόμα
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Δεν ρωτά ξανά μέχρι ο άνεμος να αλλάξει πέρα από την ανοχή ή να δυναμώσει
+Non ora	Όχι τώρα
+O	Δ
+Parcheggio	Στάθμευση
+Proposta di serie nell'avviso	Προεπιλεγμένη πρόταση στην προειδοποίηση
+Prova l'avviso	Δοκιμή προειδοποίησης
+Raffiche a {0} da {1}° ({2})	Ριπές {0} από {1}° ({2})
+Ricordamelo tra 30 min	Υπενθύμιση σε 30 λεπτά
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Αν ο άνεμος αλλάζει μέσα σε αυτές τις μοίρες δεν κινείται τίποτα· πέρα από αυτό η προειδοποίηση επαναλαμβάνεται
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Αν κανείς δεν απαντήσει σε 5 λεπτά, στροφή μόνο του στην προεπιλογή
+Tolleranza della direzione (°)	Ανοχή κατεύθυνσης (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Τελευταία μέτρηση: {0}, ριπές {1}, από {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Οποιοδήποτε αζιμούθιο: η στάθμευση για τα κουμπιά Park, την αυτόματη στάθμευση και την προειδοποίηση ισχυρού ανέμου
+Velocità minima del vento da cui parte l'avviso	Ελάχιστη ταχύτητα ανέμου που ξεκινά την προειδοποίηση
+Vento a {0} da {1}° ({2})	Άνεμος {0} από {1}° ({2})
+Vento forte	Ισχυρός άνεμος
+antenna ora a {0}°	κεραία τώρα στις {0}°
+azimut scelto nelle impostazioni	αζιμούθιο από τις ρυθμίσεις
+e nelle prossime ore di previsione:	και τις επόμενες ώρες πρόγνωσης:
+gira di {0}°	στροφή {0}°
+giro da solo tra {0}	στρίβω μόνος σε {0}
+l'altra, {0}°, sarebbe {1}°	η άλλη, {0}°, θα ήταν {1}°
+nodi	κόμβοι
+previsto alle {0} UTC	πρόγνωση στις {0} UTC
+vento forte	ισχυρός άνεμος
+vento forte: {0} da {1}°	ισχυρός άνεμος: {0} από {1}°
+vento forte: {0} → {1}° (gira di {2}°)	ισχυρός άνεμος: {0} → {1}° (στροφή {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	μέσος άνεμος {0} · ριπές {1} · όριο {2} · Open-Meteo, {3}

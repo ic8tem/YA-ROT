@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	লক্ষ্য থ�
 Prima dello STOP ripeti il comando (volte)	STOP-এর আগে নির্দেশ আবার দিন (বার)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	রোটর লক্ষ্য থেকে 5°-এর বেশি দূরে থামলে বা পেরিয়ে গেলে YA-ROT এতবার নির্দেশ আবার পাঠায়। 0 = কখনো না
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP-তে পোর্ট 23-এ GS-232A সেট করে: তারপর WRC-এর IP ঠিকানা লিখুন
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	বাতাসের অপেক্ষা না করে শেষ মাপ (বা পরীক্ষার ডেটা) দিয়ে সতর্কতা খোলে
+Avvisa di nuovo se il vento sale ancora di	আবার সতর্ক করুন যদি বাতাস আরও বাড়ে
+Avvisa e proponi il parcheggio sopra	সতর্ক করুন ও পার্কিং প্রস্তাব দিন এর উপরে
+Boom al vento	বুম বাতাসের আড়াআড়ি
+Boom allineato al vento	বুম বাতাসের সাথে সারিবদ্ধ
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	সারিবদ্ধ: অ্যান্টেনা বাতাসের দিকে বা 180° পরে। আড়াআড়ি: অ্যান্টেনা বাতাস থেকে 90° বা 270°। সবসময় নিকটতম দিক
+Conta le raffiche (altrimenti il vento medio)	দমকা গুনুন (নইলে গড় বাতাস)
+Controlla il vento	বাতাসের দিকে নজর রাখুন
+Controlla ogni (minuti)	প্রতি (মিনিট) পরীক্ষা
+Cosa faccio?	কী করব?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	আপনার QTH ({0})-এর জন্য YA-ROT বর্তমান ও পূর্বাভাসিত বাতাস Open-Meteo থেকে, কী ছাড়া, পড়ে।
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	ডিফল্ট: {0}। প্রতিটি পছন্দে সবচেয়ে কম ঘোরানোর দিক, সীমা ও ওভারল্যাপসহ।
+Dove punta ora	এখন কোথায়
+Gira sulla scelta	পছন্দের দিকে ঘোরান
+Mette come parcheggio la direzione attuale del rotore	রোটরের বর্তমান দিককে পার্কিং করে
+Nessuna lettura ancora	এখনো কোনো মাপ নেই
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	বাতাস সহনসীমার বেশি না বদলালে বা আরও না বাড়লে আর জিজ্ঞেস করে না
+Non ora	এখন না
+O	প
+Parcheggio	পার্কিং
+Proposta di serie nell'avviso	সতর্কতায় ডিফল্ট প্রস্তাব
+Prova l'avviso	সতর্কতা পরীক্ষা
+Raffiche a {0} da {1}° ({2})	{1}° ({2}) থেকে {0} দমকা
+Ricordamelo tra 30 min	30 মিনিট পরে মনে করান
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	এই ডিগ্রির মধ্যে বাতাস বদলালে কিছু নড়ে না; তার বেশি হলে সতর্কতা আবার আসে
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	5 মিনিটে কেউ উত্তর না দিলে নিজে ডিফল্ট প্রস্তাবে ঘোরে
+Tolleranza della direzione (°)	দিকের সহনসীমা (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	শেষ মাপ: {0}, দমকা {1}, {2}° ({3}) থেকে
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	যেকোনো অ্যাজিমাথ: Park বোতাম, স্বয়ংক্রিয় পার্কিং ও জোরালো বাতাসের সতর্কতার পার্কিং
+Velocità minima del vento da cui parte l'avviso	সতর্কতা শুরুর সর্বনিম্ন বাতাসের গতি
+Vento a {0} da {1}° ({2})	{1}° ({2}) থেকে {0} বাতাস
+Vento forte	জোরালো বাতাস
+antenna ora a {0}°	অ্যান্টেনা এখন {0}°-এ
+azimut scelto nelle impostazioni	সেটিংসে বাছাই করা অ্যাজিমাথ
+e nelle prossime ore di previsione:	এবং পরের পূর্বাভাসের ঘণ্টাগুলোতে:
+gira di {0}°	{0}° ঘোরে
+giro da solo tra {0}	{0} পরে নিজে ঘুরব
+l'altra, {0}°, sarebbe {1}°	অন্যটি, {0}°, হতো {1}°
+nodi	নট
+previsto alle {0} UTC	{0} UTC-র পূর্বাভাস
+vento forte	জোরালো বাতাস
+vento forte: {0} da {1}°	জোরালো বাতাস: {1}° থেকে {0}
+vento forte: {0} → {1}° (gira di {2}°)	জোরালো বাতাস: {0} → {1}° ({2}° ঘোরে)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	গড় বাতাস {0} · দমকা {1} · সীমা {2} · Open-Meteo, {3}

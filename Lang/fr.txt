@@ -914,3 +914,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	arrêté à {0}° de la
 Prima dello STOP ripeti il comando (volte)	Avant le STOP, répéter la commande (fois)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Si le rotor s'arrête à plus de 5° de la cible ou la dépasse, YA-ROT renvoie la commande jusqu'à ce nombre de fois. 0 = jamais
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Règle GS-232A via TCP sur le port 23 : saisissez ensuite l'adresse IP du WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Ouvre l'avertissement avec la dernière mesure (ou des données d'essai) sans attendre le vent
+Avvisa di nuovo se il vento sale ancora di	Avertir de nouveau si le vent monte encore de
+Avvisa e proponi il parcheggio sopra	Avertir et proposer le parking au-dessus de
+Boom al vento	Boom en travers du vent
+Boom allineato al vento	Boom aligné sur le vent
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Aligné : antenne face au vent ou 180° au-delà. En travers : antenne à 90° ou 270° du vent. La direction la plus proche est toujours retenue
+Conta le raffiche (altrimenti il vento medio)	Compter les rafales (sinon le vent moyen)
+Controlla il vento	Surveiller le vent
+Controlla ogni (minuti)	Vérifier toutes les (minutes)
+Cosa faccio?	Que dois-je faire ?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Pour votre QTH ({0}), YA-ROT lit le vent actuel et prévu sur Open-Meteo, sans clé.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Par défaut : {0}. Pour chaque choix, la direction avec le moins de degrés à tourner est retenue, butées et chevauchement compris.
+Dove punta ora	Direction actuelle
+Gira sulla scelta	Tourner selon le choix
+Mette come parcheggio la direzione attuale del rotore	Prend la direction actuelle du rotor comme parking
+Nessuna lettura ancora	Aucune mesure pour l'instant
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Ne demande plus tant que le vent ne tourne pas au-delà de la tolérance ou ne forcit pas
+Non ora	Pas maintenant
+O	O
+Parcheggio	Parking
+Proposta di serie nell'avviso	Proposition par défaut de l'avertissement
+Prova l'avviso	Tester l'avertissement
+Raffiche a {0} da {1}° ({2})	Rafales à {0} du {1}° ({2})
+Ricordamelo tra 30 min	Rappelle-moi dans 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Si le vent tourne dans ces degrés, rien ne bouge ; au-delà, l'avertissement se répète
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Si personne ne répond sous 5 minutes, tourner seul selon la proposition par défaut
+Tolleranza della direzione (°)	Tolérance de direction (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Dernière mesure : {0}, rafales {1}, du {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Un azimut quelconque : le parking des boutons Park, du parking automatique et de l'avertissement de vent fort
+Velocità minima del vento da cui parte l'avviso	Vitesse minimale du vent qui déclenche l'avertissement
+Vento a {0} da {1}° ({2})	Vent à {0} du {1}° ({2})
+Vento forte	Vent fort
+antenna ora a {0}°	antenne maintenant à {0}°
+azimut scelto nelle impostazioni	azimut choisi dans les paramètres
+e nelle prossime ore di previsione:	et dans les prochaines heures de prévision :
+gira di {0}°	tourne de {0}°
+giro da solo tra {0}	je tourne seul dans {0}
+l'altra, {0}°, sarebbe {1}°	l'autre, {0}°, serait {1}°
+nodi	nœuds
+previsto alle {0} UTC	prévu à {0} UTC
+vento forte	vent fort
+vento forte: {0} da {1}°	vent fort : {0} du {1}°
+vento forte: {0} → {1}° (gira di {2}°)	vent fort : {0} → {1}° (tourne de {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	vent moyen {0} · rafales {1} · seuil {2} · Open-Meteo, {3}

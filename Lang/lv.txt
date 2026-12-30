@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	apstājās {0}° no mē
 Prima dello STOP ripeti il comando (volte)	Pirms STOP atkārtot komandu (reizes)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Ja rotors apstājas vairāk nekā 5° no mērķa vai pārskrien, YA-ROT komandu atkārto līdz tik reizēm. 0 = nekad
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Iestata GS-232A caur TCP uz porta 23: tad ieraksti WRC IP adresi
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Atver brīdinājumu ar pēdējo mērījumu (vai testa datiem), negaidot vēju
+Avvisa di nuovo se il vento sale ancora di	Brīdināt vēlreiz, ja vējš pieaug vēl par
+Avvisa e proponi il parcheggio sopra	Brīdināt un ieteikt novietošanu virs
+Boom al vento	Šķērsis šķērsām vējam
+Boom allineato al vento	Šķērsis pa vējam
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Pa vējam: antena pret vēju vai 180° tālāk. Šķērsām: antena 90° vai 270° no vēja. Vienmēr tuvākais virziens
+Conta le raffiche (altrimenti il vento medio)	Skaitīt brāzmas (citādi vidējo vēju)
+Controlla il vento	Uzraudzīt vēju
+Controlla ogni (minuti)	Pārbaudīt ik pēc (minūtēm)
+Cosa faccio?	Ko man darīt?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Tavam QTH ({0}) YA-ROT nolasa pašreizējo un prognozēto vēju no Open-Meteo, bez atslēgas.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Noklusējums: {0}. Katrai izvēlei der virziens ar mazāko pagriezienu, ieskaitot galapunktus un pārklāšanos.
+Dove punta ora	Kur rāda tagad
+Gira sulla scelta	Pagriezt uz izvēli
+Mette come parcheggio la direzione attuale del rotore	Iestata pašreizējo rotora virzienu kā novietojumu
+Nessuna lettura ancora	Mērījumu vēl nav
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Vairs nejautā, līdz vējš mainās pāri pielaidei vai pieaug
+Non ora	Ne tagad
+O	R
+Parcheggio	Novietošana
+Proposta di serie nell'avviso	Noklusējuma ieteikums brīdinājumā
+Prova l'avviso	Pārbaudīt brīdinājumu
+Raffiche a {0} da {1}° ({2})	Brāzmas {0} no {1}° ({2})
+Ricordamelo tra 30 min	Atgādini pēc 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Ja vējš mainās šo grādu robežās, nekas nekustas; pāri tam brīdinājums atkārtojas
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Ja neviens neatbild 5 minūtēs, pagriezt pašam uz noklusējuma ieteikumu
+Tolleranza della direzione (°)	Virziena pielaide (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Pēdējais mērījums: {0}, brāzmas {1}, no {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Jebkurš azimuts: novietojums Park pogām, automātiskajai novietošanai un brīdinājumam par stipru vēju
+Velocità minima del vento da cui parte l'avviso	Mazākais vēja ātrums, kas sāk brīdinājumu
+Vento a {0} da {1}° ({2})	Vējš {0} no {1}° ({2})
+Vento forte	Stiprs vējš
+antenna ora a {0}°	antena tagad {0}°
+azimut scelto nelle impostazioni	iestatījumos izvēlētais azimuts
+e nelle prossime ore di previsione:	un nākamajās prognozes stundās:
+gira di {0}°	pagriež {0}°
+giro da solo tra {0}	pagriezīšu pats pēc {0}
+l'altra, {0}°, sarebbe {1}°	otrs, {0}°, būtu {1}°
+nodi	mezgli
+previsto alle {0} UTC	prognoze {0} UTC
+vento forte	stiprs vējš
+vento forte: {0} da {1}°	stiprs vējš: {0} no {1}°
+vento forte: {0} → {1}° (gira di {2}°)	stiprs vējš: {0} → {1}° (pagriež {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	vidējais vējš {0} · brāzmas {1} · slieksnis {2} · Open-Meteo, {3}

@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	목표에서 {0}° 떨�
 Prima dello STOP ripeti il comando (volte)	STOP 전에 명령 반복(회)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	로테이터가 목표에서 5° 넘게 떨어져 멈추거나 지나치면 YA-ROT가 이 횟수까지 명령을 다시 보냅니다. 0 = 안 함
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP 포트 23의 GS-232A로 설정: 그다음 WRC의 IP 주소를 입력
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	바람을 기다리지 않고 최근 측정값(또는 테스트 데이터)으로 경고를 엽니다
+Avvisa di nuovo se il vento sale ancora di	바람이 다음만큼 더 세지면 다시 경고
+Avvisa e proponi il parcheggio sopra	다음 값을 넘으면 경고하고 주차 제안
+Boom al vento	붐을 바람에 직각
+Boom allineato al vento	붐을 바람과 나란히
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	나란히: 안테나를 바람 쪽 또는 180° 너머로. 직각: 바람에서 90° 또는 270°. 항상 가장 가까운 방향
+Conta le raffiche (altrimenti il vento medio)	돌풍 기준(아니면 평균 풍속)
+Controlla il vento	바람 감시
+Controlla ogni (minuti)	확인 주기(분)
+Cosa faccio?	어떻게 할까요?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	QTH({0})의 현재·예보 바람을 Open-Meteo에서 키 없이 읽습니다.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	기본: {0}. 각 선택은 회전이 가장 적은 방향이며, 한계와 오버랩을 포함합니다.
+Dove punta ora	지금 방향
+Gira sulla scelta	선택한 방향으로 돌리기
+Mette come parcheggio la direzione attuale del rotore	로테이터의 현재 방향을 주차 위치로
+Nessuna lettura ancora	아직 측정값 없음
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	풍향이 허용 범위를 넘게 바뀌거나 더 세지기 전까지 묻지 않음
+Non ora	지금은 안 함
+O	서
+Parcheggio	주차
+Proposta di serie nell'avviso	경고의 기본 제안
+Prova l'avviso	경고 테스트
+Raffiche a {0} da {1}° ({2})	돌풍 {0}, {1}°({2})에서
+Ricordamelo tra 30 min	30분 후 알림
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	이 각도 안에서 풍향이 바뀌면 움직이지 않고, 넘으면 경고를 반복
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	5분 안에 응답이 없으면 기본 제안으로 자동 회전
+Tolleranza della direzione (°)	풍향 허용 범위(°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	최근 측정: {0}, 돌풍 {1}, {2}°({3})에서
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	임의 방위: Park 버튼, 자동 주차, 강풍 경고의 주차 위치
+Velocità minima del vento da cui parte l'avviso	경고를 시작하는 최저 풍속
+Vento a {0} da {1}° ({2})	바람 {0}, {1}°({2})에서
+Vento forte	강풍
+antenna ora a {0}°	안테나 현재 {0}°
+azimut scelto nelle impostazioni	설정에서 고른 방위
+e nelle prossime ore di previsione:	다음 예보 시간:
+gira di {0}°	{0}° 회전
+giro da solo tra {0}	{0} 후 자동 회전
+l'altra, {0}°, sarebbe {1}°	다른 쪽 {0}°는 {1}°
+nodi	노트
+previsto alle {0} UTC	{0} UTC 예보
+vento forte	강풍
+vento forte: {0} da {1}°	강풍: {0}, {1}°에서
+vento forte: {0} → {1}° (gira di {2}°)	강풍: {0} → {1}° ({2}° 회전)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	평균 바람 {0} · 돌풍 {1} · 기준 {2} · Open-Meteo, {3}

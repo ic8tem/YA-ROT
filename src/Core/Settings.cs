@@ -242,6 +242,7 @@ namespace YaRot
         public string MainRotorName = "R1";     // 0.7.6: nome del rotore principale (scelta del rotore, N1MM <rotor>)
         public int RotorTarget = -1;            // 0.7.6: quale rotore comandare: -1 tutti, 0 il principale, 1…3 i rotori in più   // 0.7.6: fino a 3 rotori in più   // 0.7.6: avvio automatico con il sistema operativo
         public RelaySettings Relay = new RelaySettings();
+        public WindSettings Wind = new WindSettings();   // 1.4: vento forte e parcheggio
         public string Language = "";               // vuoto = quella del sistema
         public string ZoneSet = "popolose";         // popolose | completo (capitali e città, per es. 50 MHz) | mio
         public List<string> ZonesShown = new List<string>();
@@ -439,6 +440,8 @@ namespace YaRot
             QuickSlots ??= new List<Memory>(); while (QuickSlots.Count < 6) QuickSlots.Add(new Memory()); if (QuickSlots.Count > 6) QuickSlots.RemoveRange(6, QuickSlots.Count - 6);
             for (int i = 0; i < 6; i++) QuickSlots[i] ??= new Memory(); StripVWPx = Math.Max(150, Math.Min(400, StripVWPx)); MapTextScale = Math.Max(0.7, Math.Min(2.5, MapTextScale));
             Relay ??= new RelaySettings(); Relay.Relays ??= new List<RelayDef>();
+            Wind ??= new WindSettings(); if (Wind.Unit != "mph" && Wind.Unit != "kn") Wind.Unit = "kmh";
+            Wind.Threshold = Math.Clamp(Wind.Threshold, 5, 300); Wind.EveryMin = Math.Clamp(Wind.EveryMin, 5, 180); Wind.DirTolerance = Math.Clamp(Wind.DirTolerance, 5, 180);
             Relay.Channels = Relay.Channels > 8 ? 16 : 8;
             while (Relay.Relays.Count < 16) Relay.Relays.Add(new RelayDef { Name = "Relè " + (Relay.Relays.Count + 1) });
             Antennas ??= new List<AntennaDef>();

@@ -126,3 +126,21 @@ Sulle bande basse, con le verticali, è inutile far girare la direttiva. Per ogn
 ## Rotore fermo lontano dal bersaglio (dalla 1.4)
 
 In Impostazioni › Memorie e altro › **Sicurezza della rotazione**, «Prima dello STOP ripeti il comando (volte)», di serie 2: se dopo un comando il rotore resta fermo per i secondi indicati a più di 5° dal bersaglio (oppure è andato oltre), YA-ROT rimanda il comando; solo dopo l'ultimo tentativo arrivano lo STOP di sicurezza e l'allarme. Se si ferma a 5° o meno, YA-ROT lo considera arrivato: molti controllori hanno una loro tolleranza di qualche grado.
+
+## Parcheggio e vento forte (dalla 1.4)
+
+**Parcheggio**: in Impostazioni › Rotore, «Posizione di parcheggio» è un azimut qualsiasi; il pulsante **Dove punta ora** mette quello attuale. Vale per i pulsanti Park, il parcheggio automatico, la chiusura di YA-ROT e l'avviso di vento.
+
+**Vento forte**: in Impostazioni › Memorie e altro › **Vento forte**, «Controlla il vento». Dal locatore della stazione YA-ROT chiede a Open-Meteo (gratuito, senza chiave) il vento attuale e quello delle prossime ore, ogni tanti minuti.
+- **Avvisa e proponi il parcheggio sopra**: la velocità minima, in km/h, mi/h o nodi; si contano le raffiche o il vento medio.
+- Sopra la soglia si apre l'avviso: bussola con la freccia del vento (la direzione **da cui** arriva) e tre scelte, ognuna con la direzione d'arrivo e i gradi che il rotore deve girare:
+  - **Boom allineato al vento**: antenna verso il vento o 180° oltre;
+  - **Boom al vento**: antenna a 90° o 270° dal vento;
+  - **Parcheggio**: l'azimut scelto.
+  Per le prime due YA-ROT prende sempre la direzione con meno gradi da girare, fine corsa e overlap compresi.
+- **Tolleranza della direzione**: dopo una risposta, se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete. Con «Avvisa di nuovo se il vento sale ancora di…» si ripete anche se il vento rinforza. Sotto l'85% della soglia si ricomincia da capo.
+- **Ricordamelo tra 30 min**, **Non ora** (non chiede più finché il vento non cambia), **Gira sulla scelta**; con l'opzione apposita, se nessuno risponde entro 5 minuti YA-ROT gira da solo sulla proposta di serie.
+- **Prova l'avviso** apre l'avviso subito, con l'ultima lettura o con dati di prova.
+
+![Avviso di vento forte](immagini/36-vento-forte.png)
+

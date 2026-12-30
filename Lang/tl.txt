@@ -912,3 +912,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	huminto {0}° mula sa t
 Prima dello STOP ripeti il comando (volte)	Bago ang STOP ulitin ang utos (beses)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Kapag huminto ang rotor nang higit 5° mula sa target o lumampas, ipinapadala muli ng YA-ROT ang utos hanggang ganitong dami. 0 = hindi kailanman
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Itinatakda ang GS-232A sa TCP port 23: saka isulat ang IP address ng WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Binubuksan ang babala gamit ang huling sukat (o datos pansubok) nang hindi hinihintay ang hangin
+Avvisa di nuovo se il vento sale ancora di	Magbabala ulit kung lumakas pa ang hangin nang
+Avvisa e proponi il parcheggio sopra	Magbabala at imungkahing i-park kapag lampas sa
+Boom al vento	Boom pahalang sa hangin
+Boom allineato al vento	Boom kahanay ng hangin
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Kahanay: antena paharap sa hangin o 180° lampas. Pahalang: antena 90° o 270° mula sa hangin. Laging ang pinakamalapit
+Conta le raffiche (altrimenti il vento medio)	Bilangin ang bugso (kung hindi, karaniwang hangin)
+Controlla il vento	Bantayan ang hangin
+Controlla ogni (minuti)	Suriin tuwing (minuto)
+Cosa faccio?	Ano ang gagawin ko?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Para sa QTH mo ({0}) binabasa ng YA-ROT ang kasalukuyan at tinatayang hangin mula sa Open-Meteo, walang susi.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Default: {0}. Sa bawat pagpili, ang direksyong may pinakamaikling ikot, kasama ang hangganan at overlap.
+Dove punta ora	Kung saan nakaturo ngayon
+Gira sulla scelta	Iikot sa pinili
+Mette come parcheggio la direzione attuale del rotore	Ginagawang park ang kasalukuyang direksyon ng rotor
+Nessuna lettura ancora	Wala pang sukat
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Hindi na magtatanong hanggang lumipat ang hangin lampas sa tolerance o lumakas pa
+Non ora	Hindi ngayon
+O	K
+Parcheggio	Park
+Proposta di serie nell'avviso	Default na mungkahi sa babala
+Prova l'avviso	Subukan ang babala
+Raffiche a {0} da {1}° ({2})	Bugso na {0} mula {1}° ({2})
+Ricordamelo tra 30 min	Paalalahanan ako sa loob ng 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Kung lumipat ang hangin sa loob ng mga digring ito, walang gagalaw; lampas dito, uulitin ang babala
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Kung walang sumagot sa loob ng 5 minuto, kusang iikot sa default na mungkahi
+Tolleranza della direzione (°)	Tolerance ng direksyon (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Huling sukat: {0}, bugso {1}, mula {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Anumang azimuth: ang park ng mga button na Park, ng awtomatikong park at ng babala sa malakas na hangin
+Velocità minima del vento da cui parte l'avviso	Pinakamababang bilis ng hangin para sa babala
+Vento a {0} da {1}° ({2})	Hangin na {0} mula {1}° ({2})
+Vento forte	Malakas na hangin
+antenna ora a {0}°	antena ngayon sa {0}°
+azimut scelto nelle impostazioni	azimuth na pinili sa settings
+e nelle prossime ore di previsione:	at sa susunod na oras ng tantiya:
+gira di {0}°	iikot ng {0}°
+giro da solo tra {0}	kusang iikot sa {0}
+l'altra, {0}°, sarebbe {1}°	ang isa pa, {0}°, ay {1}°
+nodi	knot
+previsto alle {0} UTC	tantiya sa {0} UTC
+vento forte	malakas na hangin
+vento forte: {0} da {1}°	malakas na hangin: {0} mula {1}°
+vento forte: {0} → {1}° (gira di {2}°)	malakas na hangin: {0} → {1}° (iikot ng {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	karaniwang hangin {0} · bugso {1} · hangganan {2} · Open-Meteo, {3}

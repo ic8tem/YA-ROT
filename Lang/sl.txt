@@ -911,3 +911,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	ustavljen {0}° od cilj
 Prima dello STOP ripeti il comando (volte)	Pred STOP ponovi ukaz (krat)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Če se rotator ustavi več kot 5° od cilja ali ga preskoči, YA-ROT ukaz pošlje znova do tolikokrat. 0 = nikoli
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Nastavi GS-232A prek TCP na vratih 23: nato vpišite naslov IP naprave WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Odpre opozorilo z zadnjo meritvijo (ali preizkusnimi podatki), ne da čaka na veter
+Avvisa di nuovo se il vento sale ancora di	Znova opozori, če se veter okrepi še za
+Avvisa e proponi il parcheggio sopra	Opozori in predlagaj parkiranje nad
+Boom al vento	Nosilec prečno na veter
+Boom allineato al vento	Nosilec v smeri vetra
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	V smeri: antena proti vetru ali 180° dlje. Prečno: antena 90° ali 270° od vetra. Vedno najbližja smer
+Conta le raffiche (altrimenti il vento medio)	Upoštevaj sunke (sicer povprečni veter)
+Controlla il vento	Spremljaj veter
+Controlla ogni (minuti)	Preveri vsakih (minut)
+Cosa faccio?	Kaj naj naredim?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Za vaš QTH ({0}) YA-ROT bere trenutni in napovedani veter z Open-Meteo, brez ključa.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Privzeto: {0}. Za vsako izbiro velja smer z najmanjšim zasukom, upoštevani so končni položaji in prekrivanje.
+Dove punta ora	Kamor kaže zdaj
+Gira sulla scelta	Zasukaj na izbiro
+Mette come parcheggio la direzione attuale del rotore	Trenutno smer rotatorja nastavi za parkiranje
+Nessuna lettura ancora	Še ni meritve
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Ne vpraša več, dokler se veter ne obrne prek tolerance ali okrepi
+Non ora	Ne zdaj
+O	Z
+Parcheggio	Parkiranje
+Proposta di serie nell'avviso	Privzeti predlog v opozorilu
+Prova l'avviso	Preizkusi opozorilo
+Raffiche a {0} da {1}° ({2})	Sunki {0} iz {1}° ({2})
+Ricordamelo tra 30 min	Opomni me čez 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Če se veter obrne znotraj teh stopinj, se nič ne premakne; prek tega se opozorilo ponovi
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Če nihče ne odgovori v 5 minutah, se sam zasuka na privzeti predlog
+Tolleranza della direzione (°)	Toleranca smeri (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Zadnja meritev: {0}, sunki {1}, iz {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Poljuben azimut: parkiranje za gumbe Park, samodejno parkiranje in opozorilo pred močnim vetrom
+Velocità minima del vento da cui parte l'avviso	Najmanjša hitrost vetra, ki sproži opozorilo
+Vento a {0} da {1}° ({2})	Veter {0} iz {1}° ({2})
+Vento forte	Močan veter
+antenna ora a {0}°	antena zdaj na {0}°
+azimut scelto nelle impostazioni	azimut, izbran v nastavitvah
+e nelle prossime ore di previsione:	in v naslednjih urah napovedi:
+gira di {0}°	zasuka {0}°
+giro da solo tra {0}	zasukam sam čez {0}
+l'altra, {0}°, sarebbe {1}°	druga, {0}°, bi bila {1}°
+nodi	vozli
+previsto alle {0} UTC	napoved za {0} UTC
+vento forte	močan veter
+vento forte: {0} da {1}°	močan veter: {0} iz {1}°
+vento forte: {0} → {1}° (gira di {2}°)	močan veter: {0} → {1}° (zasuka {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	povprečni veter {0} · sunki {1} · prag {2} · Open-Meteo, {3}

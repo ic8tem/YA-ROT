@@ -914,3 +914,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	stopped {0}° from the 
 Prima dello STOP ripeti il comando (volte)	Before STOP repeat the command (times)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	If the rotator stops more than 5° from the target or overshoots, YA-ROT sends the command again up to this many times. 0 = never
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Sets GS-232A over TCP on port 23: then type the WRC's IP address
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Opens the warning with the last reading (or test data) without waiting for the wind
+Avvisa di nuovo se il vento sale ancora di	Warn again if the wind rises by another
+Avvisa e proponi il parcheggio sopra	Warn and propose parking above
+Boom al vento	Boom across the wind
+Boom allineato al vento	Boom aligned with the wind
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Aligned: antenna into the wind or 180° beyond. Across: antenna at 90° or 270° from the wind. The nearest direction is always used
+Conta le raffiche (altrimenti il vento medio)	Count gusts (otherwise the mean wind)
+Controlla il vento	Check the wind
+Controlla ogni (minuti)	Check every (minutes)
+Cosa faccio?	What shall I do?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	From your QTH ({0}) YA-ROT reads the current and forecast wind from Open-Meteo, no key needed.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Default: {0}. For each choice the direction with the fewest degrees to turn is used, stops and overlap included.
+Dove punta ora	Where it points now
+Gira sulla scelta	Turn to the choice
+Mette come parcheggio la direzione attuale del rotore	Sets the rotator's current direction as park
+Nessuna lettura ancora	No reading yet
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	No more asking until the wind shifts beyond the tolerance or rises further
+Non ora	Not now
+O	W
+Parcheggio	Park
+Proposta di serie nell'avviso	Default proposal in the warning
+Prova l'avviso	Test the warning
+Raffiche a {0} da {1}° ({2})	Gusts of {0} from {1}° ({2})
+Ricordamelo tra 30 min	Remind me in 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	If the wind shifts within these degrees nothing moves; beyond that the warning repeats
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	If nobody answers within 5 minutes, turn by itself to the default proposal
+Tolleranza della direzione (°)	Direction tolerance (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Last reading: {0}, gusts {1}, from {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Any azimuth: the park for the Park buttons, the automatic park and the strong-wind warning
+Velocità minima del vento da cui parte l'avviso	Minimum wind speed that starts the warning
+Vento a {0} da {1}° ({2})	Wind of {0} from {1}° ({2})
+Vento forte	Strong wind
+antenna ora a {0}°	antenna now at {0}°
+azimut scelto nelle impostazioni	azimuth chosen in the settings
+e nelle prossime ore di previsione:	and in the next forecast hours:
+gira di {0}°	turns {0}°
+giro da solo tra {0}	turning by itself in {0}
+l'altra, {0}°, sarebbe {1}°	the other, {0}°, would be {1}°
+nodi	knots
+previsto alle {0} UTC	forecast at {0} UTC
+vento forte	strong wind
+vento forte: {0} da {1}°	strong wind: {0} from {1}°
+vento forte: {0} → {1}° (gira di {2}°)	strong wind: {0} → {1}° (turns {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	mean wind {0} · gusts {1} · threshold {2} · Open-Meteo, {3}

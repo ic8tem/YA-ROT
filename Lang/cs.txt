@@ -913,3 +913,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	zastaven {0}° od cíle
 Prima dello STOP ripeti il comando (volte)	Před STOP opakovat příkaz (krát)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	Když se rotátor zastaví víc než 5° od cíle nebo ho přejede, YA-ROT pošle příkaz znovu až tolikrát. 0 = nikdy
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	Nastaví GS-232A přes TCP na portu 23: pak zadejte IP adresu WRC
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	Otevře varování s posledním měřením (nebo testovacími daty) bez čekání na vítr
+Avvisa di nuovo se il vento sale ancora di	Znovu varovat, když vítr zesílí ještě o
+Avvisa e proponi il parcheggio sopra	Varovat a navrhnout parkování nad
+Boom al vento	Ráhno napříč větru
+Boom allineato al vento	Ráhno po větru
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	Po větru: anténa proti větru nebo o 180° dál. Napříč: anténa 90° nebo 270° od větru. Vždy platí nejbližší směr
+Conta le raffiche (altrimenti il vento medio)	Počítat nárazy (jinak průměrný vítr)
+Controlla il vento	Hlídat vítr
+Controlla ogni (minuti)	Kontrolovat každých (minut)
+Cosa faccio?	Co mám udělat?
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	Pro váš QTH ({0}) čte YA-ROT aktuální a předpovídaný vítr z Open-Meteo, bez klíče.
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	Výchozí: {0}. Pro každou volbu platí směr s nejmenším otočením, včetně dorazů a přesahu.
+Dove punta ora	Kam míří teď
+Gira sulla scelta	Otočit podle volby
+Mette come parcheggio la direzione attuale del rotore	Nastaví současný směr rotátoru jako parkování
+Nessuna lettura ancora	Zatím žádné měření
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	Už se neptá, dokud vítr nezmění směr nad toleranci nebo nezesílí
+Non ora	Teď ne
+O	Z
+Parcheggio	Parkování
+Proposta di serie nell'avviso	Výchozí návrh ve varování
+Prova l'avviso	Vyzkoušet varování
+Raffiche a {0} da {1}° ({2})	Nárazy {0} od {1}° ({2})
+Ricordamelo tra 30 min	Připomeň za 30 min
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	Mění-li vítr směr v těchto stupních, nic se nehne; nad tím se varování opakuje
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	Když nikdo neodpoví do 5 minut, otočí se samo podle výchozího návrhu
+Tolleranza della direzione (°)	Tolerance směru (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	Poslední měření: {0}, nárazy {1}, od {2}° ({3})
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	Libovolný azimut: parkování tlačítek Park, automatické parkování a varování před silným větrem
+Velocità minima del vento da cui parte l'avviso	Minimální rychlost větru, která spustí varování
+Vento a {0} da {1}° ({2})	Vítr {0} od {1}° ({2})
+Vento forte	Silný vítr
+antenna ora a {0}°	anténa nyní na {0}°
+azimut scelto nelle impostazioni	azimut zvolený v nastavení
+e nelle prossime ore di previsione:	a v příštích hodinách předpovědi:
+gira di {0}°	otočí o {0}°
+giro da solo tra {0}	otočím sám za {0}
+l'altra, {0}°, sarebbe {1}°	druhý, {0}°, by byl {1}°
+nodi	uzly
+previsto alle {0} UTC	předpověď na {0} UTC
+vento forte	silný vítr
+vento forte: {0} da {1}°	silný vítr: {0} od {1}°
+vento forte: {0} → {1}° (gira di {2}°)	silný vítr: {0} → {1}° (otočí o {2}°)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	průměrný vítr {0} · nárazy {1} · práh {2} · Open-Meteo, {3}

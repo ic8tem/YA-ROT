@@ -912,3 +912,47 @@ fermo a {0}° dal bersaglio: ripeto il comando ({1}/{2})	ہدف سے {0}° پر 
 Prima dello STOP ripeti il comando (volte)	STOP سے پہلے حکم دہرائیں (بار)
 Se il rotore si ferma a più di 5° dal bersaglio o va oltre, YA-ROT rimanda il comando fino a queste volte. 0 = mai	اگر روٹر ہدف سے 5° سے زیادہ دور رکے یا آگے نکل جائے تو YA-ROT اتنی بار حکم دوبارہ بھیجتا ہے۔ 0 = کبھی نہیں
 Imposta GS-232A via rete TCP sulla porta 23: scrivi poi l'indirizzo IP del WRC	TCP پر پورٹ 23 کے ساتھ GS-232A مقرر کرتا ہے: پھر WRC کا IP پتا لکھیں
+Apre l'avviso con l'ultima lettura (o con dati di prova) senza aspettare il vento	ہوا کا انتظار کیے بغیر آخری پیمائش (یا آزمائشی ڈیٹا) کے ساتھ انتباہ کھولتا ہے
+Avvisa di nuovo se il vento sale ancora di	دوبارہ خبردار کریں اگر ہوا مزید بڑھے
+Avvisa e proponi il parcheggio sopra	خبردار کریں اور پارکنگ تجویز کریں اس سے اوپر
+Boom al vento	بوم ہوا کے آر پار
+Boom allineato al vento	بوم ہوا کے رخ پر
+Boom allineato: antenna verso il vento o 180° oltre. Boom al vento: antenna a 90° o 270° dal vento. Vale sempre la direzione più vicina	رخ پر: اینٹینا ہوا کی طرف یا 180° آگے۔ آر پار: اینٹینا ہوا سے 90° یا 270° پر۔ ہمیشہ قریب ترین سمت
+Conta le raffiche (altrimenti il vento medio)	جھونکے گنیں (ورنہ اوسط ہوا)
+Controlla il vento	ہوا پر نظر رکھیں
+Controlla ogni (minuti)	ہر (منٹ) جانچیں
+Cosa faccio?	کیا کروں؟
+Dal tuo QTH ({0}) YA-ROT legge il vento attuale e previsto da Open-Meteo, senza chiave.	آپ کے QTH ({0}) کے لیے YA-ROT موجودہ اور متوقع ہوا Open-Meteo سے، بغیر کلید، پڑھتا ہے۔
+Di serie: {0}. Per ogni scelta vale la direzione con meno gradi da girare, fine corsa e overlap compresi.	پہلے سے طے: {0}۔ ہر انتخاب میں کم سے کم گھماؤ والی سمت، حدود اور اوورلیپ سمیت۔
+Dove punta ora	ابھی کدھر ہے
+Gira sulla scelta	انتخاب کی طرف گھمائیں
+Mette come parcheggio la direzione attuale del rotore	روٹر کی موجودہ سمت کو پارکنگ بناتا ہے
+Nessuna lettura ancora	ابھی کوئی پیمائش نہیں
+Non chiede più finché il vento non cambia direzione oltre la tolleranza o non sale ancora	دوبارہ نہیں پوچھتا جب تک ہوا رواداری سے زیادہ نہ بدلے یا مزید نہ بڑھے
+Non ora	ابھی نہیں
+O	م
+Parcheggio	پارکنگ
+Proposta di serie nell'avviso	انتباہ میں پہلے سے طے تجویز
+Prova l'avviso	انتباہ آزمائیں
+Raffiche a {0} da {1}° ({2})	{1}° ({2}) سے {0} کے جھونکے
+Ricordamelo tra 30 min	30 منٹ بعد یاد دلائیں
+Se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete	اگر ہوا ان درجوں کے اندر بدلے تو کچھ نہیں ہلتا؛ اس سے زیادہ پر انتباہ دہرایا جاتا ہے
+Se nessuno risponde entro 5 minuti, gira da solo sulla proposta di serie	اگر 5 منٹ میں کوئی جواب نہ دے تو خود پہلے سے طے تجویز کی طرف گھوم جائے
+Tolleranza della direzione (°)	سمت کی رواداری (°)
+Ultima lettura: {0}, raffiche {1}, da {2}° ({3})	آخری پیمائش: {0}، جھونکے {1}، {2}° ({3}) سے
+Un azimut qualsiasi: il parcheggio dei pulsanti Park, del parcheggio automatico e dell'avviso di vento forte	کوئی بھی ازیمتھ: Park بٹن، خودکار پارکنگ اور تیز ہوا کے انتباہ کی پارکنگ
+Velocità minima del vento da cui parte l'avviso	انتباہ شروع کرنے والی کم سے کم ہوا کی رفتار
+Vento a {0} da {1}° ({2})	{1}° ({2}) سے {0} کی ہوا
+Vento forte	تیز ہوا
+antenna ora a {0}°	اینٹینا اب {0}° پر
+azimut scelto nelle impostazioni	ترتیبات میں چنا گیا ازیمتھ
+e nelle prossime ore di previsione:	اور اگلے پیش گوئی کے گھنٹوں میں:
+gira di {0}°	{0}° گھومتا ہے
+giro da solo tra {0}	{0} میں خود گھوموں گا
+l'altra, {0}°, sarebbe {1}°	دوسرا، {0}°، {1}° ہوتا
+nodi	ناٹ
+previsto alle {0} UTC	{0} UTC کی پیش گوئی
+vento forte	تیز ہوا
+vento forte: {0} da {1}°	تیز ہوا: {1}° سے {0}
+vento forte: {0} → {1}° (gira di {2}°)	تیز ہوا: {0} → {1}° ({2}° گھومتا ہے)
+vento medio {0} · raffiche {1} · soglia {2} · Open-Meteo, {3}	اوسط ہوا {0} · جھونکے {1} · حد {2} · Open-Meteo، {3}
