@@ -98,6 +98,8 @@ Con il GS-232B YA-ROT sceglie da sé la velocità: lenta (X1) per gli spostament
 
 ## Rampa a tratti (dalla 1.1)
 
+Grazie a Matteo IW5DHN per la richiesta della rampa con valori personalizzabili alla partenza e all'arrivo.
+
 In Impostazioni › Rotore, **«Rampa: partenza e arrivo dolci»**: fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto si scrivono i secondi e la velocità in percentuale (per esempio partenza 1: 1 s al 50%, partenza 2: 1 s al 75%, arrivo 2: 2 s al 75%, arrivo 1: 1 s al 50%). I secondi dell'arrivo si contano sulla velocità piena, che YA-ROT misura e ricorda.
 
 | Controllore | Rampa |

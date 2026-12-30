@@ -44,6 +44,9 @@ Windows (anche 7) · Linux · Raspberry · Mac — gratuito, GPL-3.0 — di Cost
 - IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
 - IK7FPV Giuseppe (Pino) e IK7IMK Nicola per i primi test e per l'aiuto.
 - IU5HIU Simona per le prove su Linux e per l'aiuto: grazie a lei YA-ROT ha l'elenco delle porte seriali che si aggiorna da solo, host e porta di rotctld nella prima configurazione, i parametri da riga di comando (--help, --version, --view-cfg, --force-setup), l'avviso quando le impostazioni non si possono salvare e la prova automatica con clic veri del mouse.
+- IW5DHN Matteo per la rampa del rotore (partenza e arrivo dolci, a tratti) e per i passi di un grado.
+- IZ7NLJ Fabio per le prove con la scheda relè KMTronic e con il Prosistel, e per la richiesta di rendere più visibile l'inseguimento della Luna.
+- IK0XBX Francesco per le richieste realizzate nella 1.2.
 
 ## Le prove su Linux di IU5HIU Simona
 
