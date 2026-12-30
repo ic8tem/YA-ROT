@@ -10,7 +10,7 @@ namespace YaRot
         {
             CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
             if (CommandLine.Handle(args)) return;   // --help, --version, --view-cfg: stampano e escono
-            if (RemoteCommand.Handle(args)) return;   // 1.4: --vai 270, --stop, --park, --chiudi mandati alla finestra già aperta
+            if (CmdLineCommand.Handle(args)) return;   // 1.4: --vai 270, --stop, --park, --chiudi mandati alla finestra già aperta
             AppDomain.CurrentDomain.UnhandledException += (s, e) => ErrorLog.Write("eccezione non gestita", e.ExceptionObject as Exception);
             TaskScheduler.UnobservedTaskException += (s, e) => { ErrorLog.Write("task", e.Exception); e.SetObserved(); };
             Updater.WaitForPrevious(args);   // riavvio dopo un aggiornamento: si aspetta che la copia vecchia sia chiusa
@@ -34,7 +34,7 @@ namespace YaRot
     /// Se YA-ROT è già aperto il comando va a lui ed esce; se non lo è, --chiudi e --stop non fanno nulla, --vai e --park
     /// aprono YA-ROT che esegue il comando appena il rotore è collegato.
     /// </summary>
-    public static class RemoteCommand
+    public static class CmdLineCommand
     {
         public static bool Handle(string[] args)
         {
