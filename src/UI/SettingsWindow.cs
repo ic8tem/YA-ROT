@@ -951,7 +951,7 @@ namespace YaRot
                 var name = Text(d.Name, 124);
                 var ant = U.Combo(antNames, d.Antenna >= 0 && d.Antenna < S.Antennas.Count ? S.Antennas[d.Antenna].Name : "—", 104);
                 var sec = Text(d.Sector, 84); sec.Watermark = "30-60";
-                var bands = Text(d.Bands, 84); bands.Watermark = "14 144";
+                var bands = Text(d.Bands, 84); bands.Watermark = "3.5 14 144";
                 var tx = new CheckBox { IsChecked = d.TxBlock };
                 ToolTip.SetTip(tx, L.T("Blocco TX: acceso mentre il rotore gira (collegalo al PTT-inhibit dell'amplificatore)"));
                 ToolTip.SetTip(ant, L.T("Si accende da solo quando punti con questa antenna; «—» = nessuna regola"));

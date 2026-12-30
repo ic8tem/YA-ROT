@@ -244,7 +244,12 @@ namespace YaRot
                 if (TestMapSwitch) { S.FirstRunDone = true; S.View = "orizzontale"; }
                 // 0.7.6: fascia orizzontale + mappa, fascia verticale + mappa, solo mappa; 1.0.2: di nuovo anche solo il fascione
                 if (!Screenshots && (TestMapSwitch || S.View == "orizzontale" || S.View == "verticale")) ShowStrip();
-                else if (!Screenshots && S.SideStrip != "") ShowSideStrip();
+                else if (!Screenshots && S.SideStrip != "" && (!S.SideStripOff || S.CompactStart))
+                {
+                    ShowSideStrip();
+                    // 1.4 (IC8TEM 30/12/2026): chiuso in vista compatta (sola striscia) riparte in vista compatta
+                    if (S.CompactStart && !TestMapSwitch && !TestRealClicks && !TestRotors) { DiagLog.Write("vista", "riparte compatta, come alla chiusura"); Hide(); }
+                }
                 if (TestRealClicks)
                 {
                     // --prova-clic: le coordinate sullo schermo dei pulsanti vanno in Dati/pulsanti.txt; xdotool (CI) ci clicca
@@ -923,7 +928,7 @@ namespace YaRot
             w.Content = sp;
             await w.ShowDialog(this);
             if (pick == 1) Quit();
-            else if (pick == 2) { DiagLog.Write("vista", "mappa chiusa, resta la fascia"); Hide(); }
+            else if (pick == 2) { DiagLog.Write("vista", "mappa chiusa, resta la fascia"); Hide(); S.CompactStart = true; S.SideStripOff = false; S.Save(); }
         }
 
         public void ToggleSideStrip()
@@ -934,9 +939,11 @@ namespace YaRot
             {
                 DiagLog.Write("vista", "fascia a lato chiusa, resta la mappa");
                 var st = _strip; _strip = null; try { st.CloseForSwitch(); } catch { }
+                S.SideStripOff = true; S.CompactStart = false; S.Save();
                 return;
             }
             if (_strip != null) { _strip.WindowState = WindowState.Normal; _strip.Activate(); return; }
+            if (S.SideStripOff) { S.SideStripOff = false; S.Save(); }
             ShowSideStrip(S.SideStrip != "" ? S.SideStrip : "orizzontale");
         }
 
@@ -986,7 +993,7 @@ namespace YaRot
             sp.Children.Add(row);
             w.Content = sp;
             await w.ShowDialog(this);
-            S.SideStrip = pick; S.StripFloat = flt.IsChecked == true; S.Save();
+            S.SideStrip = pick; S.StripFloat = flt.IsChecked == true; S.SideStripOff = false; S.Save();
             DiagLog.Write("primo avvio", "finestra a lato: " + (pick == "" ? "no" : pick) + (S.StripFloat ? " (mobile)" : ""));
         }
 
@@ -994,6 +1001,7 @@ namespace YaRot
         {
             DiagLog.Write("vista", "finestra con la mappa" + (keepStrip ? " (striscia aperta)" : ""));
             // prima si mostra la finestra con la mappa, poi si chiude la striscia: il programma non resta mai senza finestre
+            if (S.CompactStart && !Screenshots) { S.CompactStart = false; S.Save(); }   // 1.4: di nuovo vista completa
             try { Show(); Activate(); Map?.Rebuild(); }
             catch (Exception ex) { ErrorLog.Write("apertura della mappa", ex); }
             if (WindowState == WindowState.Minimized) WindowState = WindowState.Normal;
@@ -1539,6 +1547,7 @@ namespace YaRot
             if (!string.IsNullOrEmpty(source)) _srcFreq[source] = mhz;
             string band = ((int)Math.Floor(mhz)).ToString(CultureInfo.InvariantCulture);
             if (mhz >= 1.8 && mhz < 2) band = "1.8";
+            if (mhz >= 3.5 && mhz < 4) band = "3.5";   // 1.4: gli 80 m sono 3.5 (vale ancora anche 3)
             if (band == Band) return;
             Band = band;
             if (Relays == null) return;
@@ -2579,6 +2588,7 @@ namespace YaRot
             else
             {
                 ShowMapWindow(true);
+                S.SideStripOff = false;
                 if (S.SideStrip != "") ShowSideStrip();
                 else if (_strip != null) { var st = _strip; _strip = null; try { st.CloseForSwitch(); } catch { } }
             }

@@ -53,3 +53,10 @@ Con la vista «Finestra con la mappa» si può tenere aperta anche la striscia (
 ## Passi di un grado e inseguimento (dalla 1.0.9)
 
 Accanto a −10 e +10 ci sono **−1** e **+1**, per antenne a lobo stretto e parabole: premuti di seguito si sommano anche mentre il rotore gira. Il pulsante **«☾ Insegui la Luna»** accende e spegne l'inseguimento con un clic; acceso diventa blu con azimut ed elevazione, e sul quadrante compare la linea blu verso l'oggetto.
+
+## La vista si ricorda (dalla 1.4)
+
+YA-ROT riparte come l'hai chiuso:
+- **vista compatta**: se hai chiuso la mappa lasciando solo la striscia («Solo la mappa» alla chiusura), al prossimo avvio si apre solo la striscia; la mappa torna con il pulsante **Mappa**;
+- **vista completa**: se chiudi con la mappa aperta, riparte con la mappa (e con la fascia a lato, se era aperta);
+- se hai chiuso la fascia a lato con il pulsante **Striscia**, riparte con la sola mappa finché non la riapri.

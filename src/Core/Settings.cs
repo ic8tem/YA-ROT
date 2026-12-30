@@ -140,7 +140,7 @@ namespace YaRot
         public string Name = "";
         public int Antenna = -1;               // indice dell'antenna sul rotore (-1 = nessuna)
         public string Sector = "";             // "30-60": settore di azimut di un'antenna fissa
-        public string Bands = "";              // "14 144": bande in MHz (parte intera della frequenza)
+        public string Bands = "";              // "3.5 14 144": bande in MHz (parte intera della frequenza; 1.8 e 3.5 per 160 e 80 m)
         public bool TxBlock;                   // acceso mentre il rotore gira
     }
 
@@ -216,6 +216,8 @@ namespace YaRot
         public string GroundLocator = "";          // locatore per cui è stata letta la quota del suolo
         public bool FirstRunDone = false;
         // viste: striscia orizzontale, striscia verticale o finestra con la mappa
+        public bool CompactStart = false;          // 1.4: chiuso con la sola striscia (mappa nascosta): riparte così
+        public bool SideStripOff = false;          // 1.4: fascia a lato chiusa con il pulsante Striscia: riparte senza
         public string View = "orizzontale";        // orizzontale | verticale | mappa
         public string StripEdgeH = "basso";        // basso | alto
         public string StripEdgeV = "destra";       // destra | sinistra
@@ -444,6 +446,10 @@ namespace YaRot
             Wind.Threshold = Math.Clamp(Wind.Threshold, 5, 300); Wind.EveryMin = Math.Clamp(Wind.EveryMin, 5, 180); Wind.DirTolerance = Math.Clamp(Wind.DirTolerance, 5, 180);
             Relay.Channels = Relay.Channels > 8 ? 16 : 8;
             while (Relay.Relays.Count < 16) Relay.Relays.Add(new RelayDef { Name = "Relè " + (Relay.Relays.Count + 1) });
+            // 1.4 (IC8TEM 30/12/2026): gli 80 m si scrivono 3.5 (non 3); 3,5 con la virgola diventa 3.5
+            foreach (var r in Relay.Relays)
+                if (!string.IsNullOrWhiteSpace(r.Bands))
+                    r.Bands = string.Join(" ", r.Bands.Replace("3,5", "3.5").Split(new[] { ' ', ',', ';' }, StringSplitOptions.RemoveEmptyEntries).Select(x => x == "3" ? "3.5" : x));
             Antennas ??= new List<AntennaDef>();
             if (Antennas.Count == 0) Antennas.Add(new AntennaDef { Name = "Antenna principale", BeamWidth = BeamWidth });
             if (Antennas.Count > 4) Antennas = Antennas.Take(4).ToList();

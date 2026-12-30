@@ -29,7 +29,7 @@ Per ogni relè si scrive un **nome** e una o più regole:
 
 - **Antenna**: il relè si accende quando punti con quell'antenna (scelta «Punta con»). Con più antenne sullo stesso rotore, YA-ROT commuta da solo il cavo giusto.
 - **Settore (°)**: per esempio `300-60`. Il relè si accende quando l'azimut scelto cade nel settore. Serve per le antenne fisse: verticali, yagi puntate a nord e a sud, ecc.
-- **Bande (MHz)**: per esempio `144` o `14 21 28`. Il relè si accende quando WSJT-X, JTDX, MSHV o NBMODES-IC8TEM passano su quella banda (si usa la parte intera della frequenza).
+- **Bande (MHz)**: per esempio `144` o `14 21 28`. Il relè si accende quando WSJT-X, JTDX, MSHV o NBMODES-IC8TEM passano su quella banda (si usa la parte intera della frequenza; i 160 m sono `1.8` e gli 80 m `3.5`).
 - **TX**: blocco della trasmissione. Il relè resta acceso mentre il rotore gira: collegalo all'ingresso PTT-inhibit dell'amplificatore o del ricetrasmettitore.
 
 Altre opzioni:
