@@ -1,10 +1,12 @@
 **YA-ROT @VER@** - controllo del rotore d'antenna con mappa azimutale, a cura di Costantino IC8TEM.
 
+**Novità della 1.4.1**:
+- **la vista si ricorda**: chiuso in vista compatta (sola striscia, mappa chiusa) YA-ROT riparte compatto; chiuso con la mappa riparte completo; se avevi chiuso la fascia a lato con il pulsante Striscia, riparte senza. *The compact or full view is remembered.*
+- **relè: gli 80 m sono 3.5** (non più 3; il vecchio 3 viene corretto da solo), come i 160 m sono 1.8.
+
 **Novità della 1.4**:
 - **vento forte**: dal QTH YA-ROT legge da Open-Meteo (senza chiave) il vento attuale e delle prossime ore. Sopra la velocità minima scelta (km/h, mi/h o nodi; raffiche o vento medio) compare un avviso con la bussola e tre scelte, ognuna con la direzione più vicina e i gradi da girare: **boom allineato al vento** (antenna verso il vento o 180° oltre), **boom al vento** (antenna a 90° o 270° dal vento) o **parcheggio**. Se il vento cambia direzione entro la tolleranza scelta non si muove nulla; oltre, l'avviso si ripete. Opzioni: proposta di serie, giro automatico dopo 5 minuti senza risposta, nuovo avviso se il vento sale ancora. Impostazioni › Memorie e altro › Vento forte. *New: strong-wind warning with boom aligned / across the wind or park, shortest turn.*
 - **parcheggio a un azimut qualsiasi**, con il pulsante «Dove punta ora» (Impostazioni › Rotore).
-- **la vista si ricorda**: chiuso in vista compatta (sola striscia, mappa chiusa) YA-ROT riparte compatto; chiuso con la mappa riparte completo; se avevi chiuso la fascia a lato con il pulsante Striscia, riparte senza. *The compact or full view is remembered.*
-- **relè: gli 80 m sono 3.5** (non più 3; il vecchio 3 viene corretto da solo), come i 160 m sono 1.8.
 - **riprova dopo uno stallo**: se dopo un comando il rotore resta fermo a più di 5° dal bersaglio (o è andato oltre), YA-ROT rimanda il comando, di serie fino a 2 volte, prima dello STOP di sicurezza (Impostazioni › Memorie e altro › Sicurezza della rotazione). Fermo a 5° o meno vale come arrivato, senza allarme. *New: the command is repeated when the rotator stalls short of the target.*
 - **riga di comando**: con YA-ROT aperto, `YA-ROT --vai 270`, `--stop`, `--park` e `--chiudi` (ferma, salva e chiude senza domande) per script, macro e programmi come Thetis; `--istanza N` per le altre istanze. *New: --goto, --stop, --park, --close for the running YA-ROT.*
 - **WRC Wi-Fi Rotor Controller**: pulsante accanto al protocollo che imposta GS-232A via rete TCP sulla porta 23.
